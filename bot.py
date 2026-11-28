@@ -1221,6 +1221,34 @@ def calistir(kuru=False, test=False):
              gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["haftalik"], z["analiz"])
 
 
+DUYURU_METNI = """🐋 <b>BalinaDex Bot Aktif!</b>
+
+Bundan sonra bu kanalda:
+📰 Önemli kripto haberleri (Türkçe, anında)
+🇺🇸 ABD verileri, borsa açılışı ve kapanışı
+📊 Her gün BTC, ETH, SOL teknik analiz grafikleri
+🗓️ Her pazartesi haftanın önemli gelişmeleri
+☀️ Her sabah günaydın mesajı
+
+Bildirimleri açmayı unutma 🔔"""
+
+
+def duyuru_gonder(kuru=False):
+    """Kanala (ve sana) tanıtım mesajı yollar. Kanal ayarını test etmek için de kullanılır."""
+    metin = DUYURU_METNI + (f"\n\n{yazi(IMZA)}" if IMZA else "")
+    if not TELEGRAM_KANAL:
+        log.error("TELEGRAM_KANAL girilmemiş, duyuru sadece sana gidiyor.")
+        kisisel_gonder(metin, kuru)
+        return False
+    kanal_ok = telegram_gonder(TELEGRAM_KANAL, metin, kuru)
+    if kanal_ok:
+        kisisel_gonder("✅ Duyuru kanala gönderildi.", kuru)
+    else:
+        kisisel_gonder("❌ Duyuru kanala gönderilemedi. Bot kanalda yönetici mi ve mesaj gönderme "
+                       "izni var mı? TELEGRAM_KANAL değeri @balinadex mi?", kuru)
+    return kanal_ok
+
+
 def main():
     try:
         sys.stdout.reconfigure(encoding="utf-8")
@@ -1235,7 +1263,8 @@ def main():
     ap.add_argument("--dongu", action="store_true", help="sürekli çalış")
     ap.add_argument("--dakika", type=float, default=10, help="döngü aralığı (dakika)")
     a = ap.parse_args()
-    test = a.test or ortam("CALISMA_MODU").lower() == "test"   # GitHub'daki "Run workflow" seçimi
+    mod = ortam("CALISMA_MODU").lower()                       # GitHub'daki "Run workflow" seçimi
+    test = a.test or mod == "test"
 
     if not a.kuru and not TELEGRAM_BOT_TOKEN:
         log.error("TELEGRAM_BOT_TOKEN eksik. KURULUM.md dosyasındaki adımlara bak.")
@@ -1243,6 +1272,9 @@ def main():
     if not a.kuru and not haber_hedefleri():
         log.error("TELEGRAM_CHAT_ID veya TELEGRAM_KANAL girilmemiş.")
         sys.exit(1)
+
+    if mod == "duyuru":
+        sys.exit(0 if duyuru_gonder(kuru=a.kuru) else 1)
 
     if a.dongu:
         while True:

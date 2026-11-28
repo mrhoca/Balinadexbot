@@ -6,9 +6,9 @@ on:
   workflow_dispatch:            # Actions sekmesinden elle çalıştırmak için
     inputs:
       mod:
-        description: "normal = haberleri tara, test = sana deneme mesajı at"
+        description: "normal = haberleri tara, test = sana deneme mesajı at, duyuru = kanala tanıtım mesajı at"
         type: choice
-        options: [normal, test]
+        options: [normal, test, duyuru]
         default: normal
 
 permissions:
@@ -59,7 +59,7 @@ jobs:
         run: python bot.py
 
       - name: Durumu kaydet
-        if: ${{ inputs.mod != 'test' }}
+        if: ${{ inputs.mod != 'test' && inputs.mod != 'duyuru' }}
         run: |
           git config user.name "haber-bot"
           git config user.email "haber-bot@users.noreply.github.com"
