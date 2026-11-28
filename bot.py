@@ -9,7 +9,8 @@ Türkçe olarak Telegram'a gönderir. Ayrıca:
   - önemli ABD verilerinden (TÜFE, NFP, FED...) önce haber verir,
   - ABD borsalarının açılışını ve kapanışını özel bir tabloyla yollar,
   - her sabah (TR saatiyle 10:00) günaydın mesajı atar,
-  - her pazartesi haftanın önemli gelişmelerini paylaşır.
+  - her pazartesi haftanın önemli gelişmelerini paylaşır,
+  - her gün BTC, ETH, SOL için destek/direnç ve trend grafiği çizip yollar.
 
 Mesajlarda başka kanalların @ isimleri, t.me linkleri ve site linkleri
 otomatik olarak silinir. Sadece senin imzan (IMZA) kalır.
@@ -86,6 +87,10 @@ ABD_BORSA = ortam("ABD_BORSA", "1") == "1"                  # ABD borsası açı
 ABD_ENDEKSLER = ortam("ABD_ENDEKSLER", "^GSPC:S&P 500,^IXIC:Nasdaq,^DJI:Dow Jones")
 HAFTALIK_OZET = ortam("HAFTALIK_OZET", "1") == "1"          # her pazartesi haftalık gelişmeler
 HAFTALIK_SAAT = ortam("HAFTALIK_SAAT", "11:00")             # pazartesi, Türkiye saati
+ANALIZ = ortam("ANALIZ", "1") == "1"                        # günlük teknik analiz grafikleri
+ANALIZ_COINLER = ortam("ANALIZ_COINLER", "BTC,ETH,SOL")
+ANALIZ_SAATI = ortam("ANALIZ_SAATI", "10:30")               # her gün, Türkiye saati
+ANALIZ_NOTU = ortam("ANALIZ_NOTU", "Otomatik teknik analizdir.")
 
 TR_SAAT = timezone(timedelta(hours=3))      # Türkiye (yaz/kış değişmez)
 NY_SAAT = ZoneInfo("America/New_York")      # ABD borsası saati
@@ -973,11 +978,117 @@ def haftalik_ozet(durum, kripto, kuru=False):
     return 0
 
 
+# ─────────────────────────────── GÜNLÜK TEKNİK ANALİZ ───────────────────────────────
+
+COIN_SIMGE = {"BTC": "₿", "ETH": "Ξ", "SOL": "◎", "XRP": "✕", "DOGE": "Ð"}
+EGILIM_YAZI = {"yukselis": "🟢 Yükseliş eğilimi", "dusus": "🔴 Düşüş eğilimi", "yatay": "⚪ Yatay / kararsız"}
+
+
+def analizleri_hazirla():
+    import analiz  # grafik kütüphanesi sadece gerektiğinde yüklenir
+    sonuclar = []
+    for sembol in [x.strip().upper() for x in ANALIZ_COINLER.split(",") if x.strip()]:
+        try:
+            r = analiz.analiz_et(sembol)
+        except Exception:  # noqa: BLE001
+            log.exception("%s analizi yapılamadı", sembol)
+            r = None
+        if r:
+            sonuclar.append(r)
+    return sonuclar
+
+
+def analiz_aciklamasi(sonuclar, simdi_tr, test=False, detay=True):
+    satirlar = ["🧪 <i>TEST MESAJI</i>"] if test else []
+    satirlar += ["📊 <b>GÜNLÜK TEKNİK ANALİZ</b>",
+                 f"<i>{simdi_tr.day} {AYLAR[simdi_tr.month - 1]} • 4 saatlik grafikler</i>"]
+    for r in sonuclar:
+        satirlar += ["", f"<b>{COIN_SIMGE.get(r['sembol'], '•')} {r['sembol']}</b> {tr_fiyat(r['fiyat'])} "
+                         f"(24s {tr_yuzde(r['degisim24'])}) • {EGILIM_YAZI[r['egilim']]}"]
+        if r["direnc"]:
+            satirlar.append("🟥 Direnç: " + " / ".join(tr_fiyat(x) for x in r["direnc"]))
+        if r["destek"]:
+            satirlar.append("🟦 Destek: " + " / ".join(tr_fiyat(x) for x in r["destek"]))
+        if detay:
+            trend = []
+            if r["trend_destek"]:
+                trend.append(f"trend desteği {tr_fiyat(r['trend_destek']['son'])}")
+            if r["trend_direnc"]:
+                trend.append(f"trend direnci {tr_fiyat(r['trend_direnc']['son'])}")
+            if trend:
+                satirlar.append("📐 " + (" • ".join(trend)).capitalize())
+    if ANALIZ_NOTU:
+        satirlar += ["", f"<i>{yazi(ANALIZ_NOTU)}</i>"]
+    satirlar += ["", " ".join(f"#{r['sembol']}" for r in sonuclar) + " #TeknikAnaliz"]
+    if IMZA:
+        satirlar += ["", yazi(IMZA)]
+    return "\n".join(satirlar)
+
+
+def gorunen_uzunluk(metin):
+    return len(html.unescape(re.sub(r"<[^>]+>", "", metin)))
+
+
+def telegram_album(chat_id, resimler, aciklama, kuru=False):
+    """Grafikleri tek gönderide albüm olarak yollar (açıklama ilk resmin altında)."""
+    if kuru:
+        for ad, veri in resimler:
+            Path(f"analiz_{ad}.png").write_bytes(veri)
+        print(f"\n──── [{chat_id}] albüm: {', '.join(f'analiz_{a}.png' for a, _ in resimler)} ────\n{aciklama}\n")
+        return True
+    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/"
+    try:
+        if len(resimler) == 1:
+            yanit = requests.post(url + "sendPhoto", data={"chat_id": chat_id, "caption": aciklama,
+                                                           "parse_mode": "HTML"},
+                                  files={"photo": ("grafik.png", resimler[0][1], "image/png")}, timeout=60)
+        else:
+            medya = [{"type": "photo", "media": f"attach://r{i}"} for i in range(len(resimler))]
+            medya[0].update({"caption": aciklama, "parse_mode": "HTML"})
+            yanit = requests.post(url + "sendMediaGroup",
+                                  data={"chat_id": chat_id, "media": json.dumps(medya, ensure_ascii=False)},
+                                  files={f"r{i}": (f"{ad}.png", veri, "image/png")
+                                         for i, (ad, veri) in enumerate(resimler)}, timeout=90)
+        if yanit.ok and yanit.json().get("ok"):
+            return True
+        log.error("Telegram grafik gönderemedi (%s): %s", chat_id, yanit.text[:300])
+    except requests.RequestException as hata:
+        log.warning("Telegram bağlantı hatası: %s", str(hata).replace(TELEGRAM_BOT_TOKEN or "-", "***"))
+    return False
+
+
+def analiz_gonder(hedefler, sonuclar, test=False, kuru=False):
+    simdi_tr = datetime.now(TR_SAAT)
+    aciklama = analiz_aciklamasi(sonuclar, simdi_tr, test)
+    if gorunen_uzunluk(aciklama) > 1024:   # Telegram resim açıklaması sınırı
+        aciklama = analiz_aciklamasi(sonuclar, simdi_tr, test, detay=False)
+    resimler = [(r["sembol"], r["resim"]) for r in sonuclar]
+    return any([telegram_album(h, resimler, aciklama, kuru) for h in hedefler])
+
+
+def gunluk_analiz(durum, kuru=False):
+    simdi_tr = datetime.now(TR_SAAT)
+    bugun = simdi_tr.strftime("%Y-%m-%d")
+    try:
+        sa, dk = (int(x) for x in ANALIZ_SAATI.split(":"))
+    except ValueError:
+        sa, dk = 10, 30
+    baslangic = simdi_tr.replace(hour=sa, minute=dk, second=0, microsecond=0)
+    if durum.get("analiz_tarih") == bugun or not (baslangic <= simdi_tr < baslangic + timedelta(hours=4)):
+        return 0
+    sonuclar = analizleri_hazirla()
+    if sonuclar and analiz_gonder(haber_hedefleri(), sonuclar, kuru=kuru):
+        durum["analiz_tarih"] = bugun
+        return 1
+    return 0
+
+
 def zamanli_mesajlar(durum, kuru=False):
     """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
     kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA or HAFTALIK_OZET) else []
-    sonuc = {"sabah": 0, "haftalik": 0, "veri": 0, "borsa": 0, "fiyat": 0}
+    sonuc = {"sabah": 0, "haftalik": 0, "analiz": 0, "veri": 0, "borsa": 0, "fiyat": 0}
     for ad, calis in (("sabah", lambda: sabah_mesaji(durum, kuru)),
+                      ("analiz", lambda: gunluk_analiz(durum, kuru) if ANALIZ else 0),
                       ("haftalik", lambda: haftalik_ozet(durum, kripto, kuru) if HAFTALIK_OZET else 0),
                       ("veri", lambda: abd_veri_uyarisi(durum, kuru) if ABD_VERI_UYARISI else 0),
                       ("borsa", lambda: abd_borsa(durum, kripto, kuru) if ABD_BORSA else 0),
@@ -997,6 +1108,12 @@ def test_onizlemeleri(durum, kuru=False):
         haftalik = haftalik_metni(durum, simdi_tr, kripto_piyasa(), test=True)
         if haftalik:
             kisisel_gonder(haftalik, kuru)
+    if ANALIZ and TELEGRAM_CHAT_ID:
+        sonuclar = analizleri_hazirla()
+        if sonuclar:
+            analiz_gonder([TELEGRAM_CHAT_ID], sonuclar, test=True, kuru=kuru)
+        else:
+            kisisel_gonder("🧪 Grafik verisine şu an ulaşılamadı.", kuru)
     if ABD_BORSA:
         veriler = borsa_verisi()
         if veriler:
@@ -1100,8 +1217,8 @@ def calistir(kuru=False, test=False):
 
     z = zamanli_mesajlar(durum, kuru)
     durum_kaydet(durum)
-    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d haftalık mesaj gönderildi.",
-             gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["haftalik"])
+    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d haftalık, %d analiz gönderildi.",
+             gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["haftalik"], z["analiz"])
 
 
 def main():

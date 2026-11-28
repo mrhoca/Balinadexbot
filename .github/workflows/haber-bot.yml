@@ -53,6 +53,9 @@ jobs:
           ABD_BORSA: "1"                # ABD borsası açılış ve kapanış mesajı
           HAFTALIK_OZET: "1"            # her pazartesi haftanın önemli gelişmeleri
           HAFTALIK_SAAT: "11:00"        # pazartesi, Türkiye saati
+          ANALIZ: "1"                   # günlük destek/direnç grafikleri
+          ANALIZ_COINLER: "BTC,ETH,SOL"
+          ANALIZ_SAATI: "10:30"         # her gün, Türkiye saati
         run: python bot.py
 
       - name: Durumu kaydet

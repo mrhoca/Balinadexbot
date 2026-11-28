@@ -8,6 +8,7 @@ Bot ne yapar:
 - **Her sabah 10:00 (TR):** "Günaydın bol kazançlar Balinadex ailesi ❤️🔥" + o gün açıklanacak önemli ABD verileri.
 - **ABD verileri:** TÜFE, NFP, FED faiz kararı, GSYH, PCE gibi önemli verilerden yaklaşık 1 saat önce beklenti ve önceki değerle uyarı atar.
 - **Her pazartesi 11:00 (TR):** "Haftanın önemli gelişmeleri": bu haftanın ABD verileri (gün gün), geçen haftanın öne çıkan haberleri ve kripto haftalık performans tablosu.
+- **Her gün 10:30 (TR):** BTC, ETH ve SOL için 4 saatlik grafik: destek/direnç bölgeleri, trend çizgileri ve trend bulutu, üzerinde BalinaDex yazısıyla. Üç grafik tek gönderide albüm olarak gider, altında seviyelerin yazılı özeti olur.
 - **ABD borsası:** Açılışta ve kapanışta S&P 500, Nasdaq, Dow Jones için özel tablolu mesaj (yüzde değişim + yorum + Bitcoin fiyatı). Hafta sonu ve tatillerde atmaz.
 - Mesajlarda **başka kanalların @ isimleri, t.me linkleri ve site linkleri otomatik silinir**. Sadece senin imzan kalır: `🐋 BalinaDex | @balinadex`
 
@@ -64,6 +65,7 @@ Depoda **Settings → Secrets and variables → Actions → New repository secre
 - `SABAH_TAKVIM`: `0` yaparsan sabah mesajına ABD verileri eklenmez.
 - `ABD_VERI_UYARISI`, `ABD_BORSA`, `HAFTALIK_OZET`: `0` yaparsan o özellik kapanır.
 - `HAFTALIK_SAAT`: Pazartesi özetinin saati (Türkiye saati).
+- `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI`: Günlük grafiklerin açık/kapalı durumu, hangi coinler (BTC, ETH, SOL, XRP, DOGE) ve saati.
 
 Not: ABD verisinin **sonucu** (açıklanan rakam), kripto sitelerinde haber olunca haber filtresinden geçip gelir.
 Bot 30 dakikada bir çalıştığı için mesajlar birkaç dakika geç gelebilir (örn. sabah mesajı 10:05-10:20 arası).
