@@ -1,0 +1,1048 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+BalinaDex Kripto Haber Botu
+===========================
+Büyük kripto haber sitelerini tarar, sadece ÖNEMLİ haberleri seçer,
+Türkçe olarak Telegram'a gönderir. Ayrıca:
+  - BTC, ETH, SOL gibi coinlerde 1 saatte sert hareket olursa uyarı atar,
+  - önemli ABD verilerinden (TÜFE, NFP, FED...) önce haber verir,
+  - ABD borsalarının açılışını ve kapanışını özel bir tabloyla yollar,
+  - her sabah (TR saatiyle 10:00) günaydın mesajı atar.
+
+Mesajlarda başka kanalların @ isimleri, t.me linkleri ve site linkleri
+otomatik olarak silinir. Sadece senin imzan (IMZA) kalır.
+
+Kullanım:
+    python bot.py            -> bir kez çalışır (GitHub Actions bunu kullanır)
+    python bot.py --test     -> en önemli güncel haberi deneme olarak sana yollar
+    python bot.py --kuru     -> hiçbir şey göndermez, mesajları ekrana yazar
+    python bot.py --dongu    -> bilgisayarda sürekli çalışır (varsayılan 10 dk'da bir)
+"""
+
+import argparse
+import hashlib
+import html
+import json
+import logging
+import os
+import re
+import sys
+import time
+from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import quote
+from zoneinfo import ZoneInfo
+
+import feedparser
+import requests
+
+
+# ─────────────────────────────── AYARLAR ───────────────────────────────
+# Hepsi ortam değişkeniyle (GitHub Secrets / workflow env) değiştirilebilir.
+
+def ortam(ad, varsayilan=""):
+    deger = os.environ.get(ad, "").strip()
+    return deger if deger else varsayilan
+
+
+TELEGRAM_BOT_TOKEN = ortam("TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHAT_ID = ortam("TELEGRAM_CHAT_ID")          # senin kişisel Telegram ID'n
+TELEGRAM_KANAL = ortam("TELEGRAM_KANAL")              # örn. @balinadex (boşsa kanala atılmaz)
+ANTHROPIC_API_KEY = ortam("ANTHROPIC_API_KEY")        # isteğe bağlı: daha akıcı Türkçe
+ANTHROPIC_MODEL = ortam("ANTHROPIC_MODEL", "claude-haiku-5-5")
+
+IMZA = ortam("IMZA", "🐋 BalinaDex | @balinadex")
+# Mesajda kalmasına izin verilen @ isimleri (gerisi silinir)
+IZINLI_KULLANICI_ADLARI = {
+    x.strip().lstrip("@").lower()
+    for x in ortam("IZINLI_KULLANICI_ADLARI", "balinadex,BalinadexDestek").split(",")
+    if x.strip()
+}
+KAYNAK_LINKI_GOSTER = ortam("KAYNAK_LINKI_GOSTER", "0") == "1"   # varsayılan: kapalı
+
+ONEM_ESIGI_AI = int(ortam("ONEM_ESIGI_AI", "7"))           # yapay zekâ puanı (1-10)
+ONEM_ESIGI_KELIME = int(ortam("ONEM_ESIGI_KELIME", "6"))   # anahtar kelime puanı
+MAKS_HABER_CALISMA = int(ortam("MAKS_HABER_CALISMA", "4")) # bir çalışmada en fazla haber
+MAKS_HABER_YASI_SAAT = float(ortam("MAKS_HABER_YASI_SAAT", "6"))
+
+FIYAT_UYARISI = ortam("FIYAT_UYARISI", "1") == "1"
+# coingecko_id:SEMBOL:eşik_yüzde  (eşik yazılmazsa FIYAT_ESIGI_YUZDE kullanılır)
+FIYAT_COINLER = ortam(
+    "FIYAT_COINLER",
+    "bitcoin:BTC:3,ethereum:ETH:4,solana:SOL:5,ripple:XRP:5,binancecoin:BNB:4,dogecoin:DOGE:6",
+)
+FIYAT_ESIGI_YUZDE = float(ortam("FIYAT_ESIGI_YUZDE", "3"))
+FIYAT_BEKLEME_SAAT = float(ortam("FIYAT_BEKLEME_SAAT", "3"))  # aynı coin için tekrar uyarı arası
+COINGECKO_API_KEY = ortam("COINGECKO_API_KEY")
+
+SABAH_MESAJI = ortam("SABAH_MESAJI", "Günaydın bol kazançlar Balinadex ailesi ❤️🔥")
+SABAH_SAATI = ortam("SABAH_SAATI", "10:00")                 # Türkiye saati
+SABAH_TAKVIM = ortam("SABAH_TAKVIM", "1") == "1"            # sabah mesajına günün ABD verilerini ekle
+ABD_VERI_UYARISI = ortam("ABD_VERI_UYARISI", "1") == "1"    # önemli ABD verisinden ~1 saat önce uyar
+ABD_BORSA = ortam("ABD_BORSA", "1") == "1"                  # ABD borsası açılış / kapanış mesajı
+ABD_ENDEKSLER = ortam("ABD_ENDEKSLER", "^GSPC:S&P 500,^IXIC:Nasdaq,^DJI:Dow Jones")
+
+TR_SAAT = timezone(timedelta(hours=3))      # Türkiye (yaz/kış değişmez)
+NY_SAAT = ZoneInfo("America/New_York")      # ABD borsası saati
+TAKVIM_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+TARAYICI_TAM = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+
+KAYNAKLAR = [
+    "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+    "https://cointelegraph.com/rss",
+    "https://www.theblock.co/rss.xml",
+    "https://decrypt.co/feed",
+]
+
+DURUM_DOSYASI = Path(ortam("DURUM_DOSYASI", str(Path(__file__).with_name("durum.json"))))
+TARAYICI = "Mozilla/5.0 (compatible; BalinaDexHaberBot/1.0)"
+
+log = logging.getLogger("haber-bot")
+
+
+# ─────────────────────────────── VERİ ───────────────────────────────
+
+@dataclass
+class Haber:
+    kimlik: str
+    baslik: str
+    ozet: str
+    link: str
+    zaman: float | None
+    puan: int = 0
+
+
+@dataclass
+class Gonderi:
+    haber: Haber
+    baslik: str
+    ozet: str
+    etiketler: list = field(default_factory=list)
+    son_dakika: bool = False
+
+
+# ─────────────────────────────── TEMİZLİK ───────────────────────────────
+
+LINK_RE = re.compile(
+    r"(https?://\S+|www\.\S+|(?:t|telegram)\.me/\S+"
+    r"|\b[\w-]+\.(?:com|io|co|org|net|xyz|news|tv)\b(?:/\S*)?)", re.I)
+# @isim (+ Türkçe ek: @kanal'a, @kanal’dan)
+KULLANICI_ADI_RE = re.compile(
+    r"(?<![\w.@＠])[@＠]([A-Za-z0-9_]{1,64})(?![A-Za-z0-9_])(?:['’][a-zçğıöşüA-ZÇĞİÖŞÜ]+)?")
+POST_SONU_RE = re.compile(r"The post .{0,300}? appeared first on .{0,80}?\.?\s*$", re.I | re.S)
+
+
+def html_temizle(metin):
+    """RSS içindeki HTML etiketlerini ve kalıntıları temizler."""
+    if not metin:
+        return ""
+    metin = re.sub(r"<[^>]+>", " ", metin)
+    metin = html.unescape(metin)
+    metin = POST_SONU_RE.sub("", metin)
+    return re.sub(r"\s+", " ", metin).strip()
+
+
+def _yabanci_var(cumle):
+    if LINK_RE.search(cumle):
+        return True
+    return any(m.group(1).lower() not in IZINLI_KULLANICI_ADLARI for m in KULLANICI_ADI_RE.finditer(cumle))
+
+
+def yabanci_isimleri_temizle(metin):
+    """Başka kanalların @ isimlerini, t.me ve diğer linkleri siler. Sadece izinli @ isimler kalır."""
+    if not metin:
+        return ""
+    # Önce "@X'i takip edin" gibi reklam cümlelerini tamamen at (başka cümle kalıyorsa)
+    cumleler = re.split(r"(?<=[.!?…])\s+", metin.strip())
+    temiz = [c for c in cumleler if not _yabanci_var(c)]
+    if temiz and len(temiz) < len(cumleler):
+        metin = " ".join(temiz)
+    # Kalan isim ve linkleri tek tek sil
+    metin = LINK_RE.sub("", metin)
+    metin = KULLANICI_ADI_RE.sub(
+        lambda m: m.group(0) if m.group(1).lower() in IZINLI_KULLANICI_ADLARI else "", metin
+    )
+    metin = re.sub(r"\(\s*(via|kaynak|source)?\s*:?\s*\)", "", metin, flags=re.I)
+    metin = re.sub(r"\b(via|kaynak|source)\s*:?\s*$", "", metin.strip(), flags=re.I)
+    metin = re.sub(r"[ \t]{2,}", " ", metin)
+    metin = re.sub(r"\s+([.,;:!?])", r"\1", metin)
+    return metin.strip(" -–—|·").strip()
+
+
+def ilk_cumleler(metin, adet=2, sinir=350):
+    cumleler = re.split(r"(?<=[.!?])\s+", metin)
+    sonuc = " ".join(cumleler[:adet]).strip()
+    if len(sonuc) > sinir:
+        sonuc = sonuc[:sinir].rsplit(" ", 1)[0] + "…"
+    return sonuc
+
+
+# ─────────────────────────────── ÖNEM PUANI ───────────────────────────────
+
+def _desen(kelimeler):
+    return [re.compile(r"(?<![a-z0-9])(?:" + k + r")(?![a-z0-9])") for k in kelimeler]
+
+
+GUCLU = _desen([  # +3
+    r"hack(?:s|ed|er|ers)?", r"exploit(?:s|ed)?", r"stolen", r"drain(?:s|ed)?", r"breach(?:es|ed)?",
+    r"bankrupt(?:cy)?", r"insolven(?:t|cy)", r"collaps(?:e|es|ed)", r"approv(?:e|es|ed|al)",
+    r"reject(?:s|ed)?", r"ban(?:s|ned)?", r"arrest(?:s|ed)?", r"charg(?:ed|es)", r"lawsuits?",
+    r"sue(?:s|d)?", r"sec", r"cftc", r"fed", r"fomc", r"federal reserve",
+    r"(?:cut|cuts|hike|hikes|raise|raises|holds?) (?:interest )?rates?", r"rate (?:cut|hike)s?",
+    r"interest rates?", r"all[- ]time highs?", r"record highs?", r"ath", r"crash(?:es|ed)?",
+    r"plung(?:e|es|ed)", r"plummet(?:s|ed)?", r"tumbl(?:e|es|ed)", r"soar(?:s|ed)?",
+    r"surg(?:e|es|ed)", r"skyrocket(?:s|ed)?", r"liquidat(?:ion|ions|ed)", r"delist(?:s|ed|ing)?",
+    r"halt(?:s|ed)?", r"suspend(?:s|ed)?", r"withdrawals?", r"emergency", r"tariffs?",
+    r"executive order", r"strategic (?:bitcoin |crypto )?reserve", r"depeg(?:ged|s)?",
+    r"freez(?:e|es)", r"froze(?:n)?", r"blackrock", r"powell", r"trump",
+    # ABD makro verileri
+    r"cpi", r"inflation", r"ppi", r"pce", r"non-?farm", r"payrolls?", r"jobs report",
+    r"unemployment", r"jobless claims", r"gdp", r"recession", r"rate decision",
+])
+ORTA = _desen([  # +2
+    r"bitcoin", r"btc", r"ethereum", r"ether", r"eth", r"etfs?", r"binance", r"coinbase",
+    r"tether", r"usdt", r"usdc", r"stablecoins?", r"regulat(?:ion|ions|or|ors|ory)", r"solana",
+    r"xrp", r"ripple", r"inflows?", r"outflows?", r"whales?", r"billion",
+    r"\$\d+(?:\.\d+)?\s?(?:b|bn)", r"\$\d{1,3}(?:,\d{3})+", r"\$\d+(?:\.\d+)?\s?k",
+])
+ZAYIF = _desen([  # +1
+    r"million", r"price", r"rall(?:y|ies)", r"drop(?:s|ped)?", r"fall(?:s)?", r"fell", r"rise(?:s)?",
+    r"jump(?:s|ed)?", r"sink(?:s)?", r"slid(?:e|es)?", r"dump(?:s|ed)?", r"pump(?:s|ed)?",
+    r"climb(?:s|ed)?", r"cool(?:s|ed|ing)?",
+])
+CEZA_BUYUK = _desen([  # -4
+    r"opinion", r"sponsored", r"price predictions?", r"predictions?", r"how to", r"guide",
+    r"podcast", r"newsletter", r"what is", r"explained", r"review", r"interview", r"weekly",
+    r"recap", r"this week", r"learn", r"top \d+", r"best", r"quiz", r"press release",
+])
+CEZA_KUCUK = _desen([r"could", r"might", r"analysts?", r"expects?", r"forecasts?", r"predicts?"])  # -2
+
+
+def kelime_puani(metin, cezali=True):
+    m = (metin or "").lower()
+    puan = sum(3 for d in GUCLU if d.search(m))
+    puan += sum(2 for d in ORTA if d.search(m))
+    puan += sum(1 for d in ZAYIF if d.search(m))
+    if cezali:
+        puan -= sum(4 for d in CEZA_BUYUK if d.search(m))
+        puan -= sum(2 for d in CEZA_KUCUK if d.search(m))
+        if "?" in m:
+            puan -= 2
+    return puan
+
+
+def onem_puani(haber):
+    return kelime_puani(haber.baslik) + min(3, kelime_puani(haber.ozet, cezali=False) // 2)
+
+
+ETIKETLER = [
+    (r"bitcoin|btc", "#Bitcoin"), (r"ethereum|ether|eth", "#Ethereum"), (r"solana", "#Solana"),
+    (r"xrp|ripple", "#XRP"), (r"etfs?", "#ETF"), (r"sec", "#SEC"), (r"fed|fomc|powell", "#FED"),
+    (r"binance", "#Binance"), (r"coinbase", "#Coinbase"),
+    (r"tether|usdt|usdc|stablecoins?", "#Stablecoin"), (r"hack(?:ed|er|ers)?|exploit(?:ed)?", "#Hack"),
+]
+
+
+def otomatik_etiketler(haber):
+    m = (haber.baslik + " " + haber.ozet).lower()
+    sonuc = []
+    for desen, etiket in ETIKETLER:
+        if re.search(r"(?<![a-z0-9])(?:" + desen + r")(?![a-z0-9])", m) and etiket not in sonuc:
+            sonuc.append(etiket)
+    return sonuc[:3] or ["#Kripto"]
+
+
+# ─────────────────────────────── BENZER HABER ───────────────────────────────
+
+DOLGU = set("the a an to of in on for as and at by with after from is are its it this that over amid "
+            "into than new says said will be has have was were".split())
+ES_ANLAMLI = {"btc": "bitcoin", "eth": "ethereum", "ether": "ethereum", "sol": "solana"}
+
+
+def kelimeler(baslik):
+    ham = re.findall(r"[a-z0-9$]+", baslik.lower())
+    return sorted({ES_ANLAMLI.get(k, k) for k in ham if k not in DOLGU and len(k) > 1})
+
+
+def benzer_mi(a, b, esik=0.5):
+    a, b = set(a), set(b)
+    if not a or not b:
+        return False
+    return len(a & b) / len(a | b) >= esik
+
+
+# ─────────────────────────────── DURUM DOSYASI ───────────────────────────────
+
+def durum_yukle():
+    if DURUM_DOSYASI.exists():
+        try:
+            veri = json.loads(DURUM_DOSYASI.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            log.warning("durum.json okunamadı, sıfırdan başlanıyor.")
+            veri = {}
+    else:
+        veri = {}
+    veri.setdefault("baslatildi", False)
+    veri.setdefault("gorulen", {})
+    veri.setdefault("gonderilenler", [])
+    veri.setdefault("fiyat_uyarilari", {})
+    veri.setdefault("veri_uyarilari", {})
+    return veri
+
+
+def durum_kaydet(durum):
+    simdi = time.time()
+    durum["gorulen"] = {k: v for k, v in durum["gorulen"].items() if simdi - v < 7 * 86400}
+    durum["gonderilenler"] = [g for g in durum["gonderilenler"] if simdi - g["zaman"] < 48 * 3600][-60:]
+    durum["fiyat_uyarilari"] = {k: v for k, v in durum["fiyat_uyarilari"].items() if simdi - v < 86400}
+    durum["veri_uyarilari"] = {k: v for k, v in durum["veri_uyarilari"].items() if simdi - v < 3 * 86400}
+    DURUM_DOSYASI.write_text(json.dumps(durum, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+
+
+# ─────────────────────────────── HABER ÇEKME ───────────────────────────────
+
+def haberleri_cek():
+    haberler, gorulen_kimlik = [], set()
+    for url in KAYNAKLAR:
+        try:
+            yanit = requests.get(url, headers={"User-Agent": TARAYICI}, timeout=20)
+            yanit.raise_for_status()
+            akis = feedparser.parse(yanit.content)
+        except Exception as hata:  # noqa: BLE001
+            log.warning("Kaynak okunamadı: %s (%s)", url, hata)
+            continue
+        for g in akis.entries[:40]:
+            baslik = html_temizle(g.get("title", ""))
+            if not baslik:
+                continue
+            link = g.get("link", "") or ""
+            ozet = html_temizle(g.get("summary", "") or g.get("description", ""))
+            zt = g.get("published_parsed") or g.get("updated_parsed")
+            zaman = datetime(*zt[:6], tzinfo=timezone.utc).timestamp() if zt else None
+            kimlik = hashlib.sha1((link or baslik).encode("utf-8")).hexdigest()[:16]
+            if kimlik in gorulen_kimlik:
+                continue
+            gorulen_kimlik.add(kimlik)
+            haberler.append(Haber(kimlik, baslik, ozet, link, zaman))
+    log.info("%d haber okundu.", len(haberler))
+    return haberler
+
+
+# ─────────────────────────────── ÇEVİRİ / YAPAY ZEKÂ ───────────────────────────────
+
+def ucretsiz_cevir(metin):
+    if not metin:
+        return ""
+    try:
+        from deep_translator import GoogleTranslator
+        return GoogleTranslator(source="auto", target="tr").translate(metin[:4500]) or None
+    except Exception as hata:  # noqa: BLE001
+        log.warning("Çeviri yapılamadı: %s", hata)
+        return None
+
+
+def kelime_ile_sec(adaylar):
+    """API anahtarı yoksa: anahtar kelime puanıyla seç, ücretsiz çeviriyle Türkçeleştir."""
+    onemliler = sorted([h for h in adaylar if h.puan >= ONEM_ESIGI_KELIME], key=lambda h: -h.puan)
+    onemliler = onemliler[:MAKS_HABER_CALISMA + 3]
+    gonderiler = []
+    for h in onemliler:
+        baslik = ucretsiz_cevir(h.baslik)
+        if not baslik:
+            continue
+        ozet_en = ilk_cumleler(yabanci_isimleri_temizle(h.ozet))
+        ozet = ucretsiz_cevir(ozet_en) if ozet_en else ""
+        if ozet is None:
+            ozet = ""
+        gonderiler.append(Gonderi(h, baslik, ozet, otomatik_etiketler(h), h.puan >= 10))
+    return gonderiler, {h.kimlik for h in adaylar if h.puan < ONEM_ESIGI_KELIME}
+
+
+AI_SISTEM = ("Sen BalinaDex adlı Türkçe kripto para Telegram kanalının haber editörüsün. "
+             "Sadece geçerli JSON döndürürsün, başka hiçbir şey yazmazsın.")
+
+AI_ISTEM = """Aşağıda İngilizce kripto haberleri var. Görevin:
+
+1) Her haberi Türk kripto yatırımcıları için önemine göre 1-10 arası puanla.
+   9-10: piyasayı hemen etkileyen son dakika (büyük borsa hack'i veya iflası, ETF onayı/reddi,
+         FED faiz kararı, büyük regülasyon veya yasak, BTC/ETH'de sert hareket, stablecoin depeg,
+         beklentiden sapan ABD verisi: TÜFE/enflasyon, tarım dışı istihdam, GSYH, PCE).
+   7-8: önemli gelişme (büyük kurumsal alım, önemli dava, büyük ETF giriş/çıkışı, büyük ağ güncellemesi).
+   1-6: sıradan haber, analiz, yorum, fiyat tahmini, rehber, röportaj, reklam veya sponsorlu içerik.
+
+2) Puanı {esik} ve üzeri olan haberler için Türkçe gönderi yaz:
+   - "baslik": en fazla 90 karakter, net ve doğal Türkçe, abartısız.
+   - "ozet": 2-3 cümle, en fazla 320 karakter: ne oldu, önemli rakamlar, neden önemli.
+   - "etiketler": 1-3 hashtag (örn. "#Bitcoin", "#ETF").
+   - "son_dakika": gerçekten acil bir gelişmeyse true, değilse false.
+
+3) KESİN KURALLAR:
+   - Hiçbir haber sitesinin, Telegram/X/YouTube kanalının adını, @kullanıcı adını veya linkini YAZMA.
+     "... sitesine göre", "kaynak:" gibi ifadeler kullanma.
+   - Yatırım tavsiyesi verme, "al" veya "sat" deme.
+   - Rakamları ve isimleri doğru aktar, metinde olmayan bilgi ekleme.
+   - Aynı olayı anlatan birden fazla haber varsa sadece en iyisini seç.
+   - "Son gönderilenler" listesindeki bir olayla aynı olan haberi seçme.
+
+Sadece şu biçimde JSON döndür (önemli haber yoksa boş liste):
+{{"haberler":[{{"id":"...","skor":8,"son_dakika":false,"baslik":"...","ozet":"...","etiketler":["#Bitcoin"]}}]}}
+
+Son gönderilenler:
+{son}
+
+Haberler:
+{haberler}"""
+
+
+def json_cikar(metin):
+    bas, son = metin.find("{"), metin.rfind("}")
+    if bas == -1 or son == -1:
+        raise ValueError("Yanıtta JSON yok")
+    return json.loads(metin[bas:son + 1])
+
+
+def tam_sayi(x):
+    try:
+        return int(float(x))
+    except (TypeError, ValueError):
+        return 0
+
+
+def ai_ile_sec(adaylar, durum, esik=None, on_eleme=True):
+    """API anahtarı varsa: yapay zekâ önem puanlar ve Türkçe gönderiyi yazar."""
+    esik = ONEM_ESIGI_AI if esik is None else esik
+    secilecek = [h for h in adaylar if h.puan >= 1] if on_eleme else list(adaylar)
+    secilecek = sorted(secilecek, key=lambda h: -(h.zaman or 0))[:30]
+    if not secilecek:
+        return [], {h.kimlik for h in adaylar}
+    son = "\n".join("- " + g.get("baslik", "") for g in durum["gonderilenler"][-15:]) or "- (yok)"
+    liste = json.dumps([{"id": h.kimlik, "baslik": yabanci_isimleri_temizle(h.baslik),
+                         "ozet": ilk_cumleler(yabanci_isimleri_temizle(h.ozet), 3, 500)}
+                        for h in secilecek], ensure_ascii=False)
+    yanit = requests.post(
+        "https://api.anthropic.com/v1/messages",
+        headers={"x-api-key": ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01",
+                 "content-type": "application/json"},
+        json={"model": ANTHROPIC_MODEL, "max_tokens": 3000, "system": AI_SISTEM,
+              "messages": [{"role": "user", "content": AI_ISTEM.format(
+                  esik=esik, son=son, haberler=liste)}]},
+        timeout=90,
+    )
+    if yanit.status_code == 404:
+        log.error("Model bulunamadı: ANTHROPIC_MODEL ayarını kontrol et (%s).", ANTHROPIC_MODEL)
+    yanit.raise_for_status()
+    metin = "".join(b.get("text", "") for b in yanit.json().get("content", []) if b.get("type") == "text")
+    veri = json_cikar(metin)
+
+    kimlikten = {h.kimlik: h for h in secilecek}
+    gonderiler = []
+    for k in veri.get("haberler", []):
+        h = kimlikten.get(str(k.get("id")))
+        skor = tam_sayi(k.get("skor"))
+        if not h or skor < esik or not k.get("baslik"):
+            continue
+        h.puan = skor
+        gonderiler.append(Gonderi(h, str(k["baslik"]), str(k.get("ozet", "")),
+                                  [str(e) for e in k.get("etiketler", [])][:3],
+                                  bool(k.get("son_dakika")) or h.puan >= 9))
+    gonderiler.sort(key=lambda g: -g.haber.puan)
+    secilen = {g.haber.kimlik for g in gonderiler}
+    # Yapay zekânın önemsiz bulduğu (ve ön elemeden geçemeyen) haberler görüldü sayılır
+    return gonderiler, {h.kimlik for h in adaylar if h.kimlik not in secilen}
+
+
+# ─────────────────────────────── MESAJ ───────────────────────────────
+
+def yazi(metin):
+    """Telegram HTML için güvenli metin."""
+    return html.escape(metin, quote=False)
+
+
+def etiket_temizle(etiket):
+    e = re.sub(r"[^\wçğıöşüÇĞİÖŞÜ]", "", etiket)
+    return "#" + e if e else ""
+
+
+def mesaj_olustur(g, test=False):
+    baslik = yabanci_isimleri_temizle(g.baslik)
+    ozet = yabanci_isimleri_temizle(g.ozet)
+    etiketler = [etiket_temizle(x) for x in g.etiketler
+                 if not str(x).strip().startswith(("@", "＠")) and not LINK_RE.search(str(x))]
+    etiketler = list(dict.fromkeys(e for e in etiketler if e))
+    satirlar = []
+    if test:
+        satirlar.append("🧪 <i>TEST MESAJI</i>")
+    if g.son_dakika:
+        satirlar += ["🚨 <b>SON DAKİKA</b>", f"<b>{yazi(baslik)}</b>"]
+    else:
+        satirlar.append(f"📰 <b>{yazi(baslik)}</b>")
+    if ozet:
+        satirlar += ["", yazi(ozet)]
+    if etiketler:
+        satirlar += ["", " ".join(etiketler)]
+    if KAYNAK_LINKI_GOSTER and g.haber.link:
+        satirlar += ["", f'<a href="{html.escape(g.haber.link, quote=True)}">Detay</a>']
+    if IMZA:
+        satirlar += ["", yazi(IMZA)]
+    return "\n".join(satirlar)
+
+
+def tr_sayi(x, ondalik=2):
+    s = f"{x:,.{ondalik}f}"
+    return s.replace(",", "§").replace(".", ",").replace("§", ".")
+
+
+def tr_fiyat(p):
+    if p >= 1000:
+        return "$" + tr_sayi(p, 0)
+    if p >= 1:
+        return "$" + tr_sayi(p, 2)
+    return "$" + tr_sayi(p, 4)
+
+
+def tr_yuzde(x):
+    return ("+" if x >= 0 else "-") + "%" + tr_sayi(abs(x), 1)
+
+
+# ─────────────────────────────── TELEGRAM ───────────────────────────────
+
+def telegram_gonder(chat_id, metin, kuru=False):
+    if kuru:
+        print(f"\n──── [{chat_id}] ────\n{metin}\n")
+        return True
+    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
+    for _ in range(3):
+        try:
+            yanit = requests.post(url, json={"chat_id": chat_id, "text": metin, "parse_mode": "HTML",
+                                             "disable_web_page_preview": True}, timeout=20)
+            if yanit.status_code == 429:
+                bekle = yanit.json().get("parameters", {}).get("retry_after", 5)
+                time.sleep(min(int(bekle), 60))
+                continue
+            if yanit.ok and yanit.json().get("ok"):
+                return True
+            log.error("Telegram gönderemedi (%s): %s", chat_id, yanit.text[:300])
+            return False
+        except requests.RequestException as hata:
+            log.warning("Telegram bağlantı hatası: %s", str(hata).replace(TELEGRAM_BOT_TOKEN or "-", "***"))
+            time.sleep(3)
+    return False
+
+
+def haber_hedefleri():
+    return list(dict.fromkeys(x for x in (TELEGRAM_CHAT_ID, TELEGRAM_KANAL) if x))
+
+
+def kisisel_gonder(metin, kuru):
+    if TELEGRAM_CHAT_ID:
+        return telegram_gonder(TELEGRAM_CHAT_ID, metin, kuru)
+    log.info("TELEGRAM_CHAT_ID yok, kişisel mesaj atlanıyor: %s", metin.splitlines()[0])
+    return False
+
+
+# ─────────────────────────────── FİYAT UYARISI ───────────────────────────────
+
+def fiyat_coinleri():
+    sonuc = []
+    for parca in FIYAT_COINLER.split(","):
+        p = [x.strip() for x in parca.split(":") if x.strip()]
+        if len(p) >= 2:
+            esik = float(p[2]) if len(p) >= 3 else FIYAT_ESIGI_YUZDE
+            sonuc.append((p[0], p[1].upper(), esik))
+    return sonuc
+
+
+def fiyat_mesaji(sembol, fiyat, d1, d24):
+    simge, yon = ("🟢📈", "yükseldi") if d1 > 0 else ("🔴📉", "düştü")
+    satirlar = [f"{simge} <b>{sembol} son 1 saatte {tr_yuzde(d1).lstrip('+-')} {yon}</b>", "",
+                f"Fiyat: {tr_fiyat(fiyat)}"]
+    if d24 is not None:
+        satirlar.append(f"24 saatlik değişim: {tr_yuzde(d24)}")
+    satirlar += ["", f"#{sembol} #Kripto"]
+    if IMZA:
+        satirlar += ["", yazi(IMZA)]
+    return "\n".join(satirlar)
+
+
+def kripto_piyasa():
+    """CoinGecko'dan takip edilen coinlerin fiyat ve değişimlerini alır."""
+    coinler = fiyat_coinleri()
+    if not coinler:
+        return []
+    basliklar = {"accept": "application/json", "User-Agent": TARAYICI}
+    if COINGECKO_API_KEY:
+        basliklar["x-cg-demo-api-key"] = COINGECKO_API_KEY
+    try:
+        yanit = requests.get(
+            "https://api.coingecko.com/api/v3/coins/markets",
+            params={"vs_currency": "usd", "ids": ",".join(c[0] for c in coinler),
+                    "price_change_percentage": "1h,24h"},
+            headers=basliklar, timeout=20)
+        yanit.raise_for_status()
+        veri = yanit.json()
+        return veri if isinstance(veri, list) else []
+    except Exception as hata:  # noqa: BLE001
+        log.warning("Fiyatlar alınamadı: %s", hata)
+        return []
+
+
+def fiyat_kontrol(durum, veriler, kuru=False):
+    ayar = {c[0]: c for c in fiyat_coinleri()}
+    simdi, adet = time.time(), 0
+    for v in veriler:
+        c = ayar.get(v.get("id"))
+        d1 = v.get("price_change_percentage_1h_in_currency")
+        fiyat = v.get("current_price")
+        if not c or d1 is None or fiyat is None or abs(d1) < c[2]:
+            continue
+        anahtar = f"{c[0]}:{'yukari' if d1 > 0 else 'asagi'}"
+        if simdi - durum["fiyat_uyarilari"].get(anahtar, 0) < FIYAT_BEKLEME_SAAT * 3600:
+            continue
+        metin = fiyat_mesaji(c[1], fiyat, d1, v.get("price_change_percentage_24h_in_currency"))
+        if any([telegram_gonder(h, metin, kuru) for h in haber_hedefleri()]):
+            durum["fiyat_uyarilari"][anahtar] = simdi
+            adet += 1
+    return adet
+
+
+# ─────────────────────────────── ABD EKONOMİK TAKVİM ───────────────────────────────
+
+VERI_ADLARI = [
+    (r"core cpi m/m", "Çekirdek TÜFE (Aylık)"), (r"core cpi y/y", "Çekirdek TÜFE (Yıllık)"),
+    (r"cpi m/m", "TÜFE (Aylık)"), (r"cpi y/y", "TÜFE (Yıllık)"),
+    (r"core ppi m/m", "Çekirdek ÜFE (Aylık)"), (r"ppi m/m", "ÜFE (Aylık)"),
+    (r"core pce price index m/m", "Çekirdek PCE (Aylık)"), (r"core pce price index y/y", "Çekirdek PCE (Yıllık)"),
+    (r"pce price index m/m", "PCE (Aylık)"), (r"pce price index y/y", "PCE (Yıllık)"),
+    (r"adp non-farm employment change", "ADP Özel Sektör İstihdamı"),
+    (r"non-farm employment change", "Tarım Dışı İstihdam (NFP)"),
+    (r"average hourly earnings m/m", "Ortalama Saatlik Kazançlar (Aylık)"),
+    (r"unemployment rate", "İşsizlik Oranı"), (r"unemployment claims", "Haftalık İşsizlik Başvuruları"),
+    (r"federal funds rate", "FED Faiz Kararı"), (r"fomc statement", "FOMC Bildirisi"),
+    (r"fomc press conference", "FOMC Basın Toplantısı"), (r"fomc meeting minutes", "FOMC Tutanakları"),
+    (r"fomc economic projections", "FOMC Ekonomik Projeksiyonlar"),
+    (r"advance gdp q/q", "GSYH Öncü (Çeyreklik)"), (r"prelim gdp q/q", "GSYH Ön (Çeyreklik)"),
+    (r"final gdp q/q", "GSYH Nihai (Çeyreklik)"),
+    (r"core retail sales m/m", "Çekirdek Perakende Satışlar (Aylık)"), (r"retail sales m/m", "Perakende Satışlar (Aylık)"),
+    (r"ism manufacturing pmi", "ISM İmalat PMI"), (r"ism services pmi", "ISM Hizmet PMI"),
+    (r"jolts job openings", "JOLTS İş İlanları"), (r"cb consumer confidence", "CB Tüketici Güveni"),
+    (r"(?:prelim |revised )?uom consumer sentiment", "Michigan Tüketici Güveni"),
+    (r"empire state manufacturing index", "Empire State İmalat Endeksi"),
+    (r"philly fed manufacturing index", "Philly FED İmalat Endeksi"),
+]
+
+
+def tr_veri_adi(baslik):
+    b = (baslik or "").strip()
+    for desen, ad in VERI_ADLARI:
+        if re.fullmatch(desen, b, re.I):
+            return ad
+    m = re.fullmatch(r"fed chair (.+) speaks", b, re.I)
+    if m:
+        return f"FED Başkanı {m.group(1)} konuşuyor"
+    m = re.fullmatch(r"(.+) speaks", b, re.I)
+    if m:
+        return f"{m.group(1)} konuşuyor"
+    return b
+
+
+def tr_deger(s):
+    s = (s or "").strip()
+    m = re.fullmatch(r"([<>]?)(-?)(\d+(?:\.\d+)?)%", s)
+    if m:
+        return f"{m.group(1)}{m.group(2)}%{m.group(3).replace('.', ',')}"
+    return s.replace(".", ",")
+
+
+def takvim_al(durum):
+    """Bu haftanın önemli (High) ABD verilerini getirir; 6 saat önbellekte tutar."""
+    onbellek = durum.get("takvim") or {}
+    if "olaylar" in onbellek and time.time() - onbellek.get("zaman", 0) < 6 * 3600:
+        return onbellek["olaylar"]
+    try:
+        yanit = requests.get(TAKVIM_URL, headers={"User-Agent": TARAYICI_TAM}, timeout=20)
+        yanit.raise_for_status()
+        veri = yanit.json()
+    except Exception as hata:  # noqa: BLE001
+        log.warning("Ekonomik takvim alınamadı: %s", hata)
+        return onbellek.get("olaylar", [])
+    olaylar = []
+    for o in veri if isinstance(veri, list) else []:
+        if str(o.get("country", "")).upper() != "USD" or str(o.get("impact", "")).lower() != "high":
+            continue
+        try:
+            zaman = datetime.fromisoformat(str(o.get("date"))).timestamp()
+        except ValueError:
+            continue
+        olaylar.append({"baslik": str(o.get("title", "")), "zaman": zaman,
+                        "beklenti": str(o.get("forecast") or ""), "onceki": str(o.get("previous") or "")})
+    olaylar.sort(key=lambda o: o["zaman"])
+    durum["takvim"] = {"zaman": time.time(), "olaylar": olaylar}
+    return olaylar
+
+
+def tr_saat(zaman):
+    return datetime.fromtimestamp(zaman, TR_SAAT).strftime("%H:%M")
+
+
+def veri_mesaji(zaman, grup, test=False):
+    kalan = (zaman - time.time()) / 60
+    satirlar = ["🧪 <i>TEST MESAJI</i>"] if test else []
+    satirlar.append("⏰🇺🇸 <b>ABD VERİSİ YAKLAŞIYOR</b>")
+    if 0 < kalan <= 120:
+        satirlar.append(f"🕒 Saat <b>{tr_saat(zaman)}</b> (TR) • {max(1, round(kalan))} dk kaldı")
+    else:
+        gun = datetime.fromtimestamp(zaman, TR_SAAT).strftime("%d.%m")
+        satirlar.append(f"🕒 {gun} saat <b>{tr_saat(zaman)}</b> (TR)")
+    satirlar.append("")
+    for o in grup[:6]:
+        satirlar.append(f"📊 <b>{yazi(tr_veri_adi(o['baslik']))}</b>")
+        detay = []
+        if o.get("beklenti"):
+            detay.append(f"Beklenti: {yazi(tr_deger(o['beklenti']))}")
+        if o.get("onceki"):
+            detay.append(f"Önceki: {yazi(tr_deger(o['onceki']))}")
+        if detay:
+            satirlar.append("      " + "  •  ".join(detay))
+    satirlar += ["", "⚠️ Açıklama anında piyasada sert hareketler olabilir.", "", "#ABD #Makro #Kripto"]
+    if IMZA:
+        satirlar += ["", yazi(IMZA)]
+    return "\n".join(satirlar)
+
+
+def zamana_gore_grupla(olaylar):
+    gruplar = {}
+    for o in olaylar:
+        gruplar.setdefault(int(o["zaman"]), []).append(o)
+    return sorted(gruplar.items())
+
+
+def abd_veri_uyarisi(durum, kuru=False):
+    simdi = time.time()
+    yakin = [o for o in takvim_al(durum)
+             if 0 < o["zaman"] - simdi <= 65 * 60 and str(int(o["zaman"])) not in durum["veri_uyarilari"]]
+    adet = 0
+    for zaman, grup in zamana_gore_grupla(yakin):
+        if any([telegram_gonder(h, veri_mesaji(zaman, grup), kuru) for h in haber_hedefleri()]):
+            durum["veri_uyarilari"][str(zaman)] = simdi
+            adet += 1
+    return adet
+
+
+# ─────────────────────────────── SABAH MESAJI ───────────────────────────────
+
+def sabah_metni(durum, simdi_tr):
+    satirlar = [yazi(SABAH_MESAJI)]
+    if SABAH_TAKVIM:
+        bugun = [o for o in takvim_al(durum)
+                 if datetime.fromtimestamp(o["zaman"], TR_SAAT).date() == simdi_tr.date()]
+        if bugun:
+            satirlar += ["", "📅 <b>Bugün ABD'de önemli veriler</b>"]
+            for o in bugun[:8]:
+                ek = f" • Beklenti {yazi(tr_deger(o['beklenti']))}" if o.get("beklenti") else ""
+                satirlar.append(f"🕒 {tr_saat(o['zaman'])} • {yazi(tr_veri_adi(o['baslik']))}{ek}")
+            satirlar.append("<i>Saatler Türkiye saatidir.</i>")
+    return "\n".join(satirlar)
+
+
+def sabah_saati(simdi_tr):
+    try:
+        sa, dk = (int(x) for x in SABAH_SAATI.split(":"))
+    except ValueError:
+        sa, dk = 10, 0
+    return simdi_tr.replace(hour=sa, minute=dk, second=0, microsecond=0)
+
+
+def sabah_mesaji(durum, kuru=False):
+    simdi_tr = datetime.now(TR_SAAT)
+    bugun = simdi_tr.strftime("%Y-%m-%d")
+    baslangic = sabah_saati(simdi_tr)
+    if durum.get("sabah_tarih") == bugun or not (baslangic <= simdi_tr < baslangic + timedelta(hours=3)):
+        return 0
+    if any([telegram_gonder(h, sabah_metni(durum, simdi_tr), kuru) for h in haber_hedefleri()]):
+        durum["sabah_tarih"] = bugun
+        return 1
+    return 0
+
+
+# ─────────────────────────────── ABD BORSASI ───────────────────────────────
+
+def abd_endeksleri():
+    sonuc = []
+    for parca in ABD_ENDEKSLER.split(","):
+        if ":" in parca:
+            sembol, ad = parca.split(":", 1)
+            sonuc.append((sembol.strip(), ad.strip()))
+    return sonuc
+
+
+def yahoo_meta(sembol):
+    son_hata = None
+    for sunucu in ("query1", "query2"):
+        try:
+            yanit = requests.get(f"https://{sunucu}.finance.yahoo.com/v8/finance/chart/{quote(sembol)}",
+                                 params={"range": "1d", "interval": "5m"},
+                                 headers={"User-Agent": TARAYICI_TAM, "accept": "application/json"}, timeout=20)
+            yanit.raise_for_status()
+            return yanit.json()["chart"]["result"][0]["meta"]
+        except Exception as hata:  # noqa: BLE001
+            son_hata = hata
+    log.warning("Borsa verisi alınamadı (%s): %s", sembol, son_hata)
+    return None
+
+
+def borsa_verisi():
+    sonuc = []
+    for sembol, ad in abd_endeksleri():
+        meta = yahoo_meta(sembol)
+        if not meta:
+            continue
+        fiyat = meta.get("regularMarketPrice")
+        onceki = meta.get("chartPreviousClose") or meta.get("previousClose")
+        if not fiyat or not onceki:
+            continue
+        donem = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
+        sonuc.append({"ad": ad, "fiyat": float(fiyat), "degisim": (float(fiyat) / float(onceki) - 1) * 100,
+                      "son_islem": meta.get("regularMarketTime") or 0,
+                      "acilis": donem.get("start"), "kapanis": donem.get("end")})
+    return sonuc
+
+
+def _yorum(ort, tur):
+    if tur == "acilis":
+        esikler = [(1, "🚀 Güne güçlü alımlarla başladı"), (0.2, "🟢 Güne alıcılı başladı"),
+                   (-0.2, "➖ Güne yatay başladı"), (-1, "🔴 Güne satıcılı başladı")]
+        son = "🩸 Güne sert satışlarla başladı"
+    else:
+        esikler = [(1.5, "🚀 Güçlü bir yükseliş günü"), (0.3, "📈 Gün alıcılı kapandı"),
+                   (-0.3, "➖ Gün yatay kapandı"), (-1.5, "📉 Gün satıcılı kapandı")]
+        son = "🩸 Sert düşüş günü"
+    for esik, metin in esikler:
+        if (esik > 0 and ort >= esik) or (esik <= 0 and ort > esik):
+            return metin
+    return son
+
+
+def borsa_mesaji(tur, veriler, kripto=None, test=False):
+    ort = sum(v["degisim"] for v in veriler) / len(veriler)
+    satirlar = ["🧪 <i>TEST MESAJI</i>"] if test else []
+    if tur == "acilis":
+        satirlar.append("🇺🇸🔔 <b>ABD BORSALARI AÇILDI</b>")
+    else:
+        satirlar.append("🇺🇸🏁 <b>ABD BORSALARI KAPANDI</b>")
+    genislik = max(len(v["ad"]) for v in veriler)
+    tablo = []
+    for v in veriler:
+        ok = "▲" if v["degisim"] >= 0 else "▼"
+        tablo.append(f"{v['ad']:<{genislik}}  {tr_sayi(v['fiyat'], 2):>10}  {ok} %{tr_sayi(abs(v['degisim']), 2)}")
+    satirlar += ["", "<pre>" + yazi("\n".join(tablo)) + "</pre>", f"<b>{_yorum(ort, tur)}</b>"]
+    if tur == "kapanis":
+        ilk = veriler[0]
+        yon = "yükselişle" if ilk["degisim"] >= 0 else "düşüşle"
+        satirlar.append(f"📊 {yazi(ilk['ad'])} günü <b>%{tr_sayi(abs(ilk['degisim']), 2)} {yon}</b> kapattı.")
+    btc = next((k for k in (kripto or []) if k.get("id") == "bitcoin"), None)
+    if btc and btc.get("current_price"):
+        d24 = btc.get("price_change_percentage_24h_in_currency")
+        ek = f" (24s {tr_yuzde(d24)})" if d24 is not None else ""
+        satirlar += ["", f"₿ Bitcoin: {tr_fiyat(btc['current_price'])}{ek}"]
+    satirlar += ["", "#ABDBorsası #SP500 #Nasdaq"]
+    if IMZA:
+        satirlar += ["", yazi(IMZA)]
+    return "\n".join(satirlar)
+
+
+def abd_borsa(durum, kripto, kuru=False):
+    ny = datetime.now(NY_SAAT)
+    if ny.weekday() >= 5:
+        return 0
+    bugun = ny.strftime("%Y-%m-%d")
+    dakika = ny.hour * 60 + ny.minute
+    acilis_zamani = 9 * 60 + 30 <= dakika < 11 * 60 and durum.get("borsa_acilis") != bugun
+    kapanis_zamani = 13 * 60 <= dakika < 20 * 60 and durum.get("borsa_kapanis") != bugun
+    if not (acilis_zamani or kapanis_zamani):
+        return 0
+    veriler = borsa_verisi()
+    if not veriler:
+        return 0
+    ref = veriler[0]
+    if not ref["acilis"] or datetime.fromtimestamp(ref["acilis"], NY_SAAT).strftime("%Y-%m-%d") != bugun:
+        log.info("Bugün ABD borsası kapalı (tatil).")
+        return 0
+    if ref["son_islem"] < ref["acilis"]:
+        return 0  # henüz işlem başlamadı
+    adet = 0
+    if acilis_zamani:
+        if any([telegram_gonder(h, borsa_mesaji("acilis", veriler, kripto), kuru) for h in haber_hedefleri()]):
+            durum["borsa_acilis"] = bugun
+            adet += 1
+    if kapanis_zamani and ref["kapanis"] and time.time() >= ref["kapanis"] + 60:
+        if any([telegram_gonder(h, borsa_mesaji("kapanis", veriler, kripto), kuru) for h in haber_hedefleri()]):
+            durum["borsa_kapanis"] = bugun
+            adet += 1
+    return adet
+
+
+def zamanli_mesajlar(durum, kuru=False):
+    """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
+    kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA) else []
+    sonuc = {"sabah": 0, "veri": 0, "borsa": 0, "fiyat": 0}
+    for ad, calis in (("sabah", lambda: sabah_mesaji(durum, kuru)),
+                      ("veri", lambda: abd_veri_uyarisi(durum, kuru) if ABD_VERI_UYARISI else 0),
+                      ("borsa", lambda: abd_borsa(durum, kripto, kuru) if ABD_BORSA else 0),
+                      ("fiyat", lambda: fiyat_kontrol(durum, kripto, kuru) if FIYAT_UYARISI else 0)):
+        try:
+            sonuc[ad] = calis()
+        except Exception:  # noqa: BLE001
+            log.exception("%s bölümünde hata (bot çalışmaya devam ediyor)", ad)
+    return sonuc
+
+
+def test_onizlemeleri(durum, kuru=False):
+    """Test modunda yeni mesaj türlerinin görünümünü sadece sana yollar."""
+    simdi_tr = datetime.now(TR_SAAT)
+    kisisel_gonder("🧪 <i>TEST MESAJI</i>\n" + sabah_metni(durum, simdi_tr), kuru)
+    if ABD_BORSA:
+        veriler = borsa_verisi()
+        if veriler:
+            kapandi = veriler[0]["kapanis"] and time.time() >= veriler[0]["kapanis"]
+            kisisel_gonder(borsa_mesaji("kapanis" if kapandi else "acilis", veriler, kripto_piyasa(), test=True), kuru)
+        else:
+            kisisel_gonder("🧪 Borsa verisine şu an ulaşılamadı.", kuru)
+    if ABD_VERI_UYARISI:
+        gelecek = [o for o in takvim_al(durum) if o["zaman"] > time.time()]
+        if gelecek:
+            zaman, grup = zamana_gore_grupla(gelecek)[0]
+            kisisel_gonder(veri_mesaji(zaman, grup, test=True), kuru)
+        else:
+            kisisel_gonder("🧪 Bu hafta kalan önemli ABD verisi yok (veya takvime ulaşılamadı).", kuru)
+
+
+# ─────────────────────────────── ANA AKIŞ ───────────────────────────────
+
+def calistir(kuru=False, test=False):
+    durum = durum_yukle()
+    haberler = haberleri_cek()
+    simdi = time.time()
+    for h in haberler:
+        h.puan = onem_puani(h)
+
+    if test:
+        guncel = [h for h in haberler if not h.zaman or simdi - h.zaman < 24 * 3600] or haberler
+        if not guncel:
+            kisisel_gonder("🧪 Bot çalışıyor ama şu an haber kaynaklarına ulaşılamadı.", kuru)
+            test_onizlemeleri(durum, kuru)
+            return
+        en_iyi = max(guncel, key=lambda h: h.puan)
+        gonderiler = []
+        if ANTHROPIC_API_KEY:
+            try:
+                gonderiler, _ = ai_ile_sec([en_iyi], {"gonderilenler": []}, esik=1, on_eleme=False)
+            except Exception as hata:  # noqa: BLE001
+                log.warning("Yapay zekâ testi başarısız: %s", hata)
+        if not gonderiler:
+            baslik = ucretsiz_cevir(en_iyi.baslik) or en_iyi.baslik
+            ozet = ucretsiz_cevir(ilk_cumleler(en_iyi.ozet)) or ""
+            gonderiler = [Gonderi(en_iyi, baslik, ozet, otomatik_etiketler(en_iyi), en_iyi.puan >= 10)]
+        ok = kisisel_gonder(mesaj_olustur(gonderiler[0], test=True), kuru)
+        log.info("Test mesajı %s.", "gönderildi" if ok else "GÖNDERİLEMEDİ")
+        test_onizlemeleri(durum, kuru)
+        return
+
+    if not durum["baslatildi"]:
+        # İlk çalışma: eski haberlerle kanalı doldurmamak için hepsini görüldü say
+        for h in haberler:
+            durum["gorulen"][h.kimlik] = simdi
+        durum["baslatildi"] = True
+        kisisel_gonder("✅ <b>BalinaDex Haber Botu çalışıyor!</b>\n\nBundan sonra önemli kripto "
+                       "haberleri, ABD verileri, borsa açılış/kapanışı ve sabah mesajı buraya gelecek.", kuru)
+        zamanli_mesajlar(durum, kuru)
+        durum_kaydet(durum)
+        log.info("İlk çalışma tamam: %d haber işaretlendi.", len(haberler))
+        return
+
+    adaylar = []
+    for h in haberler:
+        if h.kimlik in durum["gorulen"]:
+            continue
+        if h.zaman and simdi - h.zaman > MAKS_HABER_YASI_SAAT * 3600:
+            durum["gorulen"][h.kimlik] = simdi
+            continue
+        adaylar.append(h)
+    log.info("%d yeni haber var.", len(adaylar))
+
+    gonderiler, onemsiz = [], set()
+    if adaylar:
+        if ANTHROPIC_API_KEY:
+            try:
+                gonderiler, onemsiz = ai_ile_sec(adaylar, durum)
+            except Exception as hata:  # noqa: BLE001
+                log.warning("Yapay zekâ kullanılamadı, ücretsiz moda geçiliyor: %s", hata)
+                gonderiler, onemsiz = kelime_ile_sec(adaylar)
+        else:
+            gonderiler, onemsiz = kelime_ile_sec(adaylar)
+    for k in onemsiz:
+        durum["gorulen"][k] = simdi
+
+    gonderilen = 0
+    son_kelimeler = [g["kelimeler"] for g in durum["gonderilenler"]]
+    for g in gonderiler:
+        if gonderilen >= MAKS_HABER_CALISMA:
+            break  # kalanlar bir sonraki çalışmada değerlendirilir
+        kel = kelimeler(g.haber.baslik)
+        if any(benzer_mi(kel, s) for s in son_kelimeler):
+            durum["gorulen"][g.haber.kimlik] = simdi
+            log.info("Benzer haber zaten gönderildi, atlandı: %s", g.haber.baslik)
+            continue
+        metin = mesaj_olustur(g)
+        if any([telegram_gonder(hedef, metin, kuru) for hedef in haber_hedefleri()]):
+            durum["gorulen"][g.haber.kimlik] = simdi
+            durum["gonderilenler"].append({"zaman": simdi, "kelimeler": kel,
+                                           "baslik": yabanci_isimleri_temizle(g.baslik)})
+            son_kelimeler.append(kel)
+            gonderilen += 1
+            time.sleep(0 if kuru else 1.5)
+
+    z = zamanli_mesajlar(durum, kuru)
+    durum_kaydet(durum)
+    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah mesajı gönderildi.",
+             gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"])
+
+
+def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    except (AttributeError, ValueError):
+        pass
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+
+    ap = argparse.ArgumentParser(description="BalinaDex Kripto Haber Botu")
+    ap.add_argument("--kuru", action="store_true", help="göndermeden ekrana yaz")
+    ap.add_argument("--test", action="store_true", help="sana bir deneme haberi gönder")
+    ap.add_argument("--dongu", action="store_true", help="sürekli çalış")
+    ap.add_argument("--dakika", type=float, default=10, help="döngü aralığı (dakika)")
+    a = ap.parse_args()
+    test = a.test or ortam("CALISMA_MODU").lower() == "test"   # GitHub'daki "Run workflow" seçimi
+
+    if not a.kuru and not TELEGRAM_BOT_TOKEN:
+        log.error("TELEGRAM_BOT_TOKEN eksik. KURULUM.md dosyasındaki adımlara bak.")
+        sys.exit(1)
+    if not a.kuru and not haber_hedefleri():
+        log.error("TELEGRAM_CHAT_ID veya TELEGRAM_KANAL girilmemiş.")
+        sys.exit(1)
+
+    if a.dongu:
+        while True:
+            try:
+                calistir(kuru=a.kuru)
+            except Exception:  # noqa: BLE001
+                log.exception("Beklenmeyen hata, bir sonraki turda tekrar denenecek.")
+            time.sleep(max(1.0, a.dakika) * 60)
+    else:
+        calistir(kuru=a.kuru, test=test)
+
+
+if __name__ == "__main__":
+    main()

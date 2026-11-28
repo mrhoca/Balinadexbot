@@ -1,0 +1,62 @@
+name: BalinaDex Haber Botu
+
+on:
+  schedule:
+    - cron: "5,35 * * * *"     # 30 dakikada bir (gizli depoda ücretsiz sınırın içinde kalır)
+  workflow_dispatch:            # Actions sekmesinden elle çalıştırmak için
+    inputs:
+      mod:
+        description: "normal = haberleri tara, test = sana deneme mesajı at"
+        type: choice
+        options: [normal, test]
+        default: normal
+
+permissions:
+  contents: write               # durum.json dosyasını kaydetmek için
+
+concurrency:
+  group: haber-bot
+  cancel-in-progress: false
+
+jobs:
+  calistir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Paketleri kur
+        run: pip install -r requirements.txt
+
+      - name: Botu çalıştır
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_KANAL: ${{ secrets.TELEGRAM_KANAL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CALISMA_MODU: ${{ inputs.mod || 'normal' }}
+          # ── İstersen buradan ayarla ──
+          IMZA: "🐋 BalinaDex | @balinadex"
+          ONEM_ESIGI_KELIME: "6"        # yükseltirsen daha az haber gelir
+          ONEM_ESIGI_AI: "7"            # 1-10 (yapay zekâ anahtarı varsa)
+          MAKS_HABER_CALISMA: "4"
+          FIYAT_UYARISI: "1"            # 0 = fiyat uyarılarını kapat
+          SABAH_MESAJI: "Günaydın bol kazançlar Balinadex ailesi ❤️🔥"
+          SABAH_SAATI: "10:00"          # Türkiye saati
+          SABAH_TAKVIM: "1"             # sabah mesajına günün ABD verilerini ekle (0 = ekleme)
+          ABD_VERI_UYARISI: "1"         # önemli ABD verisinden ~1 saat önce uyar
+          ABD_BORSA: "1"                # ABD borsası açılış ve kapanış mesajı
+        run: python bot.py
+
+      - name: Durumu kaydet
+        if: ${{ inputs.mod != 'test' }}
+        run: |
+          git config user.name "haber-bot"
+          git config user.email "haber-bot@users.noreply.github.com"
+          git add durum.json
+          git diff --cached --quiet || (git commit -m "durum güncellendi" && git push)
