@@ -8,7 +8,8 @@ Türkçe olarak Telegram'a gönderir. Ayrıca:
   - BTC, ETH, SOL gibi coinlerde 1 saatte sert hareket olursa uyarı atar,
   - önemli ABD verilerinden (TÜFE, NFP, FED...) önce haber verir,
   - ABD borsalarının açılışını ve kapanışını özel bir tabloyla yollar,
-  - her sabah (TR saatiyle 10:00) günaydın mesajı atar.
+  - her sabah (TR saatiyle 10:00) günaydın mesajı atar,
+  - her pazartesi haftanın önemli gelişmelerini paylaşır.
 
 Mesajlarda başka kanalların @ isimleri, t.me linkleri ve site linkleri
 otomatik olarak silinir. Sadece senin imzan (IMZA) kalır.
@@ -83,6 +84,8 @@ SABAH_TAKVIM = ortam("SABAH_TAKVIM", "1") == "1"            # sabah mesajına g�
 ABD_VERI_UYARISI = ortam("ABD_VERI_UYARISI", "1") == "1"    # önemli ABD verisinden ~1 saat önce uyar
 ABD_BORSA = ortam("ABD_BORSA", "1") == "1"                  # ABD borsası açılış / kapanış mesajı
 ABD_ENDEKSLER = ortam("ABD_ENDEKSLER", "^GSPC:S&P 500,^IXIC:Nasdaq,^DJI:Dow Jones")
+HAFTALIK_OZET = ortam("HAFTALIK_OZET", "1") == "1"          # her pazartesi haftalık gelişmeler
+HAFTALIK_SAAT = ortam("HAFTALIK_SAAT", "11:00")             # pazartesi, Türkiye saati
 
 TR_SAAT = timezone(timedelta(hours=3))      # Türkiye (yaz/kış değişmez)
 NY_SAAT = ZoneInfo("America/New_York")      # ABD borsası saati
@@ -296,7 +299,7 @@ def durum_yukle():
 def durum_kaydet(durum):
     simdi = time.time()
     durum["gorulen"] = {k: v for k, v in durum["gorulen"].items() if simdi - v < 7 * 86400}
-    durum["gonderilenler"] = [g for g in durum["gonderilenler"] if simdi - g["zaman"] < 48 * 3600][-60:]
+    durum["gonderilenler"] = [g for g in durum["gonderilenler"] if simdi - g["zaman"] < 8 * 86400][-250:]
     durum["fiyat_uyarilari"] = {k: v for k, v in durum["fiyat_uyarilari"].items() if simdi - v < 86400}
     durum["veri_uyarilari"] = {k: v for k, v in durum["veri_uyarilari"].items() if simdi - v < 3 * 86400}
     DURUM_DOSYASI.write_text(json.dumps(durum, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
@@ -418,7 +421,8 @@ def ai_ile_sec(adaylar, durum, esik=None, on_eleme=True):
     secilecek = sorted(secilecek, key=lambda h: -(h.zaman or 0))[:30]
     if not secilecek:
         return [], {h.kimlik for h in adaylar}
-    son = "\n".join("- " + g.get("baslik", "") for g in durum["gonderilenler"][-15:]) or "- (yok)"
+    yakin = [g for g in durum["gonderilenler"] if time.time() - g.get("zaman", 0) < 48 * 3600]
+    son = "\n".join("- " + g.get("baslik", "") for g in yakin[-15:]) or "- (yok)"
     liste = json.dumps([{"id": h.kimlik, "baslik": yabanci_isimleri_temizle(h.baslik),
                          "ozet": ilk_cumleler(yabanci_isimleri_temizle(h.ozet), 3, 500)}
                         for h in secilecek], ensure_ascii=False)
@@ -579,7 +583,7 @@ def kripto_piyasa():
         yanit = requests.get(
             "https://api.coingecko.com/api/v3/coins/markets",
             params={"vs_currency": "usd", "ids": ",".join(c[0] for c in coinler),
-                    "price_change_percentage": "1h,24h"},
+                    "price_change_percentage": "1h,24h,7d"},
             headers=basliklar, timeout=20)
         yanit.raise_for_status()
         veri = yanit.json()
@@ -884,11 +888,97 @@ def abd_borsa(durum, kripto, kuru=False):
     return adet
 
 
+# ─────────────────────────────── HAFTALIK ÖZET (PAZARTESİ) ───────────────────────────────
+
+GUNLER = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül",
+         "Ekim", "Kasım", "Aralık"]
+
+
+def tarih_tr(g):
+    return f"{g.day} {AYLAR[g.month - 1]}"
+
+
+def haftalik_metni(durum, simdi_tr, kripto, test=False):
+    pazartesi = (simdi_tr - timedelta(days=simdi_tr.weekday())).date()
+    pazar = pazartesi + timedelta(days=6)
+    simdi = time.time()
+    bolumler = []
+
+    # 1) Bu haftanın önemli ABD verileri
+    olaylar = [o for o in takvim_al(durum)
+               if o["zaman"] >= simdi - 3600
+               and pazartesi <= datetime.fromtimestamp(o["zaman"], TR_SAAT).date() <= pazar]
+    if olaylar:
+        b = ["🇺🇸 <b>Bu hafta ABD'de önemli veriler</b>"]
+        onceki_gun = None
+        for i, o in enumerate(olaylar):
+            if i >= 14:
+                b.append(f"… ve {len(olaylar) - i} veri daha")
+                break
+            d = datetime.fromtimestamp(o["zaman"], TR_SAAT)
+            if d.date() != onceki_gun:
+                b.append(f"<b>{GUNLER[d.weekday()]} {d:%d.%m}</b>")
+                onceki_gun = d.date()
+            ek = f" • Beklenti {yazi(tr_deger(o['beklenti']))}" if o.get("beklenti") else ""
+            b.append(f"🕒 {d:%H:%M} • {yazi(tr_veri_adi(o['baslik']))}{ek}")
+        bolumler.append(b)
+
+    # 2) Geçen haftanın öne çıkan haberleri
+    gecen = [g for g in durum.get("gonderilenler", []) if simdi - g.get("zaman", 0) < 7 * 86400]
+    if gecen:
+        en_iyi = sorted(gecen, key=lambda g: (-g.get("puan", 0), -g.get("zaman", 0)))[:5]
+        bolumler.append(["📰 <b>Geçen haftanın öne çıkanları</b>"] +
+                        [f"• {yazi(g.get('baslik', ''))}" for g in en_iyi if g.get("baslik")])
+
+    # 3) Kripto haftalık performans
+    semboller = {c[0]: c[1] for c in fiyat_coinleri()}
+    satirlar = []
+    for k in kripto or []:
+        d7 = k.get("price_change_percentage_7d_in_currency")
+        if k.get("id") in semboller and d7 is not None and k.get("current_price"):
+            ok = "▲" if d7 >= 0 else "▼"
+            satirlar.append(f"{semboller[k['id']]:<5} {tr_fiyat(k['current_price']):>10}  {ok} %{tr_sayi(abs(d7), 1)}")
+    if satirlar:
+        bolumler.append(["📊 <b>Kripto haftalık performans</b> (7 gün)", "<pre>" + yazi("\n".join(satirlar)) + "</pre>"])
+
+    if not bolumler:
+        return None
+    metin = ["🧪 <i>TEST MESAJI</i>"] if test else []
+    metin += ["🗓️ <b>HAFTANIN ÖNEMLİ GELİŞMELERİ</b>", f"<i>{tarih_tr(pazartesi)} – {tarih_tr(pazar)}</i>"]
+    for b in bolumler:
+        metin += [""] + b
+    metin += ["", "#HaftalıkÖzet #Kripto"]
+    if IMZA:
+        metin += ["", yazi(IMZA)]
+    return "\n".join(metin)
+
+
+def haftalik_ozet(durum, kripto, kuru=False):
+    simdi_tr = datetime.now(TR_SAAT)
+    if simdi_tr.weekday() != 0:
+        return 0
+    bugun = simdi_tr.strftime("%Y-%m-%d")
+    try:
+        sa, dk = (int(x) for x in HAFTALIK_SAAT.split(":"))
+    except ValueError:
+        sa, dk = 11, 0
+    baslangic = simdi_tr.replace(hour=sa, minute=dk, second=0, microsecond=0)
+    if durum.get("haftalik_tarih") == bugun or not (baslangic <= simdi_tr < baslangic + timedelta(hours=4)):
+        return 0
+    metin = haftalik_metni(durum, simdi_tr, kripto)
+    if metin and any([telegram_gonder(h, metin, kuru) for h in haber_hedefleri()]):
+        durum["haftalik_tarih"] = bugun
+        return 1
+    return 0
+
+
 def zamanli_mesajlar(durum, kuru=False):
     """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
-    kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA) else []
-    sonuc = {"sabah": 0, "veri": 0, "borsa": 0, "fiyat": 0}
+    kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA or HAFTALIK_OZET) else []
+    sonuc = {"sabah": 0, "haftalik": 0, "veri": 0, "borsa": 0, "fiyat": 0}
     for ad, calis in (("sabah", lambda: sabah_mesaji(durum, kuru)),
+                      ("haftalik", lambda: haftalik_ozet(durum, kripto, kuru) if HAFTALIK_OZET else 0),
                       ("veri", lambda: abd_veri_uyarisi(durum, kuru) if ABD_VERI_UYARISI else 0),
                       ("borsa", lambda: abd_borsa(durum, kripto, kuru) if ABD_BORSA else 0),
                       ("fiyat", lambda: fiyat_kontrol(durum, kripto, kuru) if FIYAT_UYARISI else 0)):
@@ -903,6 +993,10 @@ def test_onizlemeleri(durum, kuru=False):
     """Test modunda yeni mesaj türlerinin görünümünü sadece sana yollar."""
     simdi_tr = datetime.now(TR_SAAT)
     kisisel_gonder("🧪 <i>TEST MESAJI</i>\n" + sabah_metni(durum, simdi_tr), kuru)
+    if HAFTALIK_OZET:
+        haftalik = haftalik_metni(durum, simdi_tr, kripto_piyasa(), test=True)
+        if haftalik:
+            kisisel_gonder(haftalik, kuru)
     if ABD_BORSA:
         veriler = borsa_verisi()
         if veriler:
@@ -986,7 +1080,7 @@ def calistir(kuru=False, test=False):
         durum["gorulen"][k] = simdi
 
     gonderilen = 0
-    son_kelimeler = [g["kelimeler"] for g in durum["gonderilenler"]]
+    son_kelimeler = [g["kelimeler"] for g in durum["gonderilenler"] if simdi - g["zaman"] < 48 * 3600]
     for g in gonderiler:
         if gonderilen >= MAKS_HABER_CALISMA:
             break  # kalanlar bir sonraki çalışmada değerlendirilir
@@ -998,7 +1092,7 @@ def calistir(kuru=False, test=False):
         metin = mesaj_olustur(g)
         if any([telegram_gonder(hedef, metin, kuru) for hedef in haber_hedefleri()]):
             durum["gorulen"][g.haber.kimlik] = simdi
-            durum["gonderilenler"].append({"zaman": simdi, "kelimeler": kel,
+            durum["gonderilenler"].append({"zaman": simdi, "kelimeler": kel, "puan": g.haber.puan,
                                            "baslik": yabanci_isimleri_temizle(g.baslik)})
             son_kelimeler.append(kel)
             gonderilen += 1
@@ -1006,8 +1100,8 @@ def calistir(kuru=False, test=False):
 
     z = zamanli_mesajlar(durum, kuru)
     durum_kaydet(durum)
-    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah mesajı gönderildi.",
-             gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"])
+    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d haftalık mesaj gönderildi.",
+             gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["haftalik"])
 
 
 def main():

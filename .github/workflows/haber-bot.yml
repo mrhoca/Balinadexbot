@@ -51,6 +51,8 @@ jobs:
           SABAH_TAKVIM: "1"             # sabah mesajına günün ABD verilerini ekle (0 = ekleme)
           ABD_VERI_UYARISI: "1"         # önemli ABD verisinden ~1 saat önce uyar
           ABD_BORSA: "1"                # ABD borsası açılış ve kapanış mesajı
+          HAFTALIK_OZET: "1"            # her pazartesi haftanın önemli gelişmeleri
+          HAFTALIK_SAAT: "11:00"        # pazartesi, Türkiye saati
         run: python bot.py
 
       - name: Durumu kaydet
