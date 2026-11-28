@@ -8,7 +8,7 @@ Türkçe olarak Telegram'a gönderir. Ayrıca:
   - BTC, ETH, SOL gibi coinlerde 1 saatte sert hareket olursa uyarı atar,
   - önemli ABD verilerinden (TÜFE, NFP, FED...) önce haber verir,
   - ABD borsalarının açılışını ve kapanışını özel bir tabloyla yollar,
-  - her sabah (TR saatiyle 10:00) günaydın mesajı atar,
+  - her sabah (TR saatiyle 10:00) günaydın mesajı, her akşam 20:00'de takip mesajı atar,
   - her pazartesi haftanın önemli gelişmelerini paylaşır,
   - her gün BTC, ETH, SOL için destek/direnç ve trend grafiği çizip yollar.
 
@@ -82,6 +82,10 @@ COINGECKO_API_KEY = ortam("COINGECKO_API_KEY")
 SABAH_MESAJI = ortam("SABAH_MESAJI", "Günaydın bol kazançlar Balinadex ailesi ❤️🔥")
 SABAH_SAATI = ortam("SABAH_SAATI", "10:00")                 # Türkiye saati
 SABAH_TAKVIM = ortam("SABAH_TAKVIM", "1") == "1"            # sabah mesajına günün ABD verilerini ekle
+AKSAM_MESAJI = ortam("AKSAM_MESAJI", "Bizi takip ederek destek olursanız seviniriz❤️\n\n"
+                     "https://m.youtube.com/@BalinaDex\n\nhttps://www.instagram.com/balinadex\n\n"
+                     "https://tiktok.com/@balinadex")
+AKSAM_SAATI = ortam("AKSAM_SAATI", "20:00")                 # Türkiye saati (boş/0 = kapalı)
 ABD_VERI_UYARISI = ortam("ABD_VERI_UYARISI", "1") == "1"    # önemli ABD verisinden ~1 saat önce uyar
 ABD_BORSA = ortam("ABD_BORSA", "1") == "1"                  # ABD borsası açılış / kapanış mesajı
 ABD_ENDEKSLER = ortam("ABD_ENDEKSLER", "^GSPC:S&P 500,^IXIC:Nasdaq,^DJI:Dow Jones")
@@ -776,6 +780,25 @@ def sabah_mesaji(durum, kuru=False):
     return 0
 
 
+def aksam_mesaji(durum, kuru=False):
+    """Her akşam takip/destek mesajı (sosyal medya linkleriyle)."""
+    if not AKSAM_MESAJI or AKSAM_SAATI in ("", "0"):
+        return 0
+    simdi_tr = datetime.now(TR_SAAT)
+    bugun = simdi_tr.strftime("%Y-%m-%d")
+    try:
+        sa, dk = (int(x) for x in AKSAM_SAATI.split(":"))
+    except ValueError:
+        sa, dk = 20, 0
+    baslangic = simdi_tr.replace(hour=sa, minute=dk, second=0, microsecond=0)
+    if durum.get("aksam_tarih") == bugun or not (baslangic <= simdi_tr < baslangic + timedelta(hours=3)):
+        return 0
+    if any([telegram_gonder(h, yazi(AKSAM_MESAJI), kuru) for h in haber_hedefleri()]):
+        durum["aksam_tarih"] = bugun
+        return 1
+    return 0
+
+
 # ─────────────────────────────── ABD BORSASI ───────────────────────────────
 
 def abd_endeksleri():
@@ -1086,8 +1109,9 @@ def gunluk_analiz(durum, kuru=False):
 def zamanli_mesajlar(durum, kuru=False):
     """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
     kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA or HAFTALIK_OZET) else []
-    sonuc = {"sabah": 0, "haftalik": 0, "analiz": 0, "veri": 0, "borsa": 0, "fiyat": 0}
+    sonuc = {"sabah": 0, "aksam": 0, "haftalik": 0, "analiz": 0, "veri": 0, "borsa": 0, "fiyat": 0}
     for ad, calis in (("sabah", lambda: sabah_mesaji(durum, kuru)),
+                      ("aksam", lambda: aksam_mesaji(durum, kuru)),
                       ("analiz", lambda: gunluk_analiz(durum, kuru) if ANALIZ else 0),
                       ("haftalik", lambda: haftalik_ozet(durum, kripto, kuru) if HAFTALIK_OZET else 0),
                       ("veri", lambda: abd_veri_uyarisi(durum, kuru) if ABD_VERI_UYARISI else 0),
@@ -1104,6 +1128,8 @@ def test_onizlemeleri(durum, kuru=False):
     """Test modunda yeni mesaj türlerinin görünümünü sadece sana yollar."""
     simdi_tr = datetime.now(TR_SAAT)
     kisisel_gonder("🧪 <i>TEST MESAJI</i>\n" + sabah_metni(durum, simdi_tr), kuru)
+    if AKSAM_MESAJI and AKSAM_SAATI not in ("", "0"):
+        kisisel_gonder("🧪 <i>TEST MESAJI</i>\n" + yazi(AKSAM_MESAJI), kuru)
     if HAFTALIK_OZET:
         haftalik = haftalik_metni(durum, simdi_tr, kripto_piyasa(), test=True)
         if haftalik:
@@ -1217,8 +1243,9 @@ def calistir(kuru=False, test=False):
 
     z = zamanli_mesajlar(durum, kuru)
     durum_kaydet(durum)
-    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d haftalık, %d analiz gönderildi.",
-             gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["haftalik"], z["analiz"])
+    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d akşam, %d haftalık, "
+             "%d analiz gönderildi.", gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["aksam"],
+             z["haftalik"], z["analiz"])
 
 
 def main():

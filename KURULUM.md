@@ -6,6 +6,7 @@ Bot ne yapar:
 - Haberi **Türkçe** olarak Telegram'dan sana (ve istersen @balinadex kanalına) yollar.
 - BTC, ETH, SOL, XRP, BNB, DOGE'de 1 saatte sert hareket olursa fiyat uyarısı atar.
 - **Her sabah 10:00 (TR):** "Günaydın bol kazançlar Balinadex ailesi ❤️🔥" + o gün açıklanacak önemli ABD verileri.
+- **Her akşam 20:00 (TR):** "Bizi takip ederek destek olursanız seviniriz❤️" + YouTube, Instagram ve TikTok linkleri.
 - **ABD verileri:** TÜFE, NFP, FED faiz kararı, GSYH, PCE gibi önemli verilerden yaklaşık 1 saat önce beklenti ve önceki değerle uyarı atar.
 - **Her pazartesi 11:00 (TR):** "Haftanın önemli gelişmeleri": bu haftanın ABD verileri (gün gün), geçen haftanın öne çıkan haberleri ve kripto haftalık performans tablosu.
 - **Her gün 10:30 (TR):** BTC, ETH ve SOL için 4 saatlik grafik: destek/direnç bölgeleri, trend çizgileri ve trend bulutu, üzerinde BalinaDex yazısıyla. Üç grafik tek gönderide albüm olarak gider, altında seviyelerin yazılı özeti olur.
@@ -63,6 +64,7 @@ Depoda **Settings → Secrets and variables → Actions → New repository secre
 - `IMZA`: Mesajların altındaki imza.
 - `SABAH_MESAJI` / `SABAH_SAATI`: Sabah mesajının metni ve saati (Türkiye saati).
 - `SABAH_TAKVIM`: `0` yaparsan sabah mesajına ABD verileri eklenmez.
+- `AKSAM_MESAJI` / `AKSAM_SAATI`: Akşam takip mesajının metni ve saati (`0` = kapalı).
 - `ABD_VERI_UYARISI`, `ABD_BORSA`, `HAFTALIK_OZET`: `0` yaparsan o özellik kapanır.
 - `HAFTALIK_SAAT`: Pazartesi özetinin saati (Türkiye saati).
 - `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI`: Günlük grafiklerin açık/kapalı durumu, hangi coinler (BTC, ETH, SOL, XRP, DOGE) ve saati.

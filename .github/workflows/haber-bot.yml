@@ -49,6 +49,15 @@ jobs:
           SABAH_MESAJI: "Günaydın bol kazançlar Balinadex ailesi ❤️🔥"
           SABAH_SAATI: "10:00"          # Türkiye saati
           SABAH_TAKVIM: "1"             # sabah mesajına günün ABD verilerini ekle (0 = ekleme)
+          AKSAM_SAATI: "20:00"          # her akşam takip mesajı, Türkiye saati (0 = kapalı)
+          AKSAM_MESAJI: |
+            Bizi takip ederek destek olursanız seviniriz❤️
+
+            https://m.youtube.com/@BalinaDex
+
+            https://www.instagram.com/balinadex
+
+            https://tiktok.com/@balinadex
           ABD_VERI_UYARISI: "1"         # önemli ABD verisinden ~1 saat önce uyar
           ABD_BORSA: "1"                # ABD borsası açılış ve kapanış mesajı
           HAFTALIK_OZET: "1"            # her pazartesi haftanın önemli gelişmeleri
