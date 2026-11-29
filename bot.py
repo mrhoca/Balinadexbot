@@ -522,6 +522,9 @@ def tr_yuzde(x):
 
 # ─────────────────────────────── TELEGRAM ───────────────────────────────
 
+KANAL_HATALARI = []   # bu çalışmada kanala gönderilemeyen mesajların Telegram hata açıklamaları
+
+
 def telegram_gonder(chat_id, metin, kuru=False):
     if kuru:
         print(f"\n──── [{chat_id}] ────\n{metin}\n")
@@ -538,6 +541,11 @@ def telegram_gonder(chat_id, metin, kuru=False):
             if yanit.ok and yanit.json().get("ok"):
                 return True
             log.error("Telegram gönderemedi (%s): %s", chat_id, yanit.text[:300])
+            if chat_id == TELEGRAM_KANAL:
+                try:
+                    KANAL_HATALARI.append(yanit.json().get("description", yanit.text[:200]))
+                except ValueError:
+                    KANAL_HATALARI.append(yanit.text[:200])
             return False
         except requests.RequestException as hata:
             log.warning("Telegram bağlantı hatası: %s", str(hata).replace(TELEGRAM_BOT_TOKEN or "-", "***"))
@@ -547,6 +555,62 @@ def telegram_gonder(chat_id, metin, kuru=False):
 
 def haber_hedefleri():
     return list(dict.fromkeys(x for x in (TELEGRAM_CHAT_ID, TELEGRAM_KANAL) if x))
+
+
+def kanal_ipucu(aciklama):
+    a = (aciklama or "").lower()
+    if "not found" in a:
+        return ("Telegram bu kanalı bulamıyor. TELEGRAM_KANAL değeri kanalın kullanıcı adı olmalı (örn. @balinadex). "
+                "Kanal gizliyse (kullanıcı adı yoksa) kanal ID'si gerekir. Bot kanala eklenmiş olmalı.")
+    if "rights" in a or "forbidden" in a or "not a member" in a or "admin" in a:
+        return ("Bot kanalda yönetici değil ya da mesaj gönderme izni kapalı. Kanal → Yöneticiler → botu seç → "
+                "'Mesaj gönderme' iznini aç.")
+    return "Kanal ayarlarını ve TELEGRAM_KANAL değerini kontrol et."
+
+
+def kanal_kontrol():
+    """Kanala mesaj atmadan, botun kanala yazıp yazamayacağını Telegram'a sorar."""
+    if not TELEGRAM_KANAL:
+        return ("⚠️ <b>Kanal kontrolü:</b> TELEGRAM_KANAL şifresi boş, bu yüzden mesajlar sadece sana geliyor. "
+                "GitHub → Settings → Secrets → Actions kısmına TELEGRAM_KANAL adıyla kanalın kullanıcı adını "
+                "(örn. @balinadex) ekle.")
+    taban = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/"
+    try:
+        ben = requests.get(taban + "getMe", timeout=20).json()["result"]
+        sohbet = requests.get(taban + "getChat", params={"chat_id": TELEGRAM_KANAL}, timeout=20).json()
+        if not sohbet.get("ok"):
+            return (f"❌ <b>Kanal kontrolü:</b> {yazi(TELEGRAM_KANAL)} bulunamadı "
+                    f"(Telegram: {yazi(sohbet.get('description', '?'))}).\n{yazi(kanal_ipucu('not found'))}")
+        bilgi = sohbet["result"]
+        ad = bilgi.get("title") or bilgi.get("username") or TELEGRAM_KANAL
+        if bilgi.get("type") == "private":
+            return (f"❌ <b>Kanal kontrolü:</b> {yazi(TELEGRAM_KANAL)} bir kanal değil, kişisel hesap. "
+                    "TELEGRAM_KANAL'a kanalın kullanıcı adını yazmalısın.")
+        uye = requests.get(taban + "getChatMember", params={"chat_id": TELEGRAM_KANAL, "user_id": ben["id"]},
+                           timeout=20).json()
+        durum = (uye.get("result") or {}).get("status")
+        if bilgi.get("type") == "channel":
+            if durum != "administrator":
+                return (f"❌ <b>Kanal kontrolü:</b> @{yazi(ben.get('username', 'bot'))} \"{yazi(ad)}\" kanalında "
+                        f"yönetici değil.\n{yazi(kanal_ipucu('rights'))}")
+            if not uye["result"].get("can_post_messages"):
+                return (f"❌ <b>Kanal kontrolü:</b> Bot \"{yazi(ad)}\" kanalında yönetici ama "
+                        "'Mesaj gönderme' izni kapalı. Kanal → Yöneticiler → botu seç → izni aç.")
+        elif durum not in ("member", "administrator", "creator"):
+            return f"❌ <b>Kanal kontrolü:</b> Bot \"{yazi(ad)}\" grubunda üye değil. Botu gruba ekle."
+        return f"✅ <b>Kanal kontrolü:</b> Bot \"{yazi(ad)}\" kanalına mesaj atabiliyor."
+    except Exception as hata:  # noqa: BLE001
+        return f"⚠️ <b>Kanal kontrolü yapılamadı:</b> {yazi(str(hata).replace(TELEGRAM_BOT_TOKEN or '-', '***'))}"
+
+
+def kanal_hata_bildirimi(durum, kuru=False):
+    """Kanala gönderim başarısızsa sana günde bir kez sebebini yazar."""
+    bugun = datetime.now(TR_SAAT).strftime("%Y-%m-%d")
+    if not KANAL_HATALARI or durum.get("kanal_hata_tarih") == bugun:
+        return
+    son = KANAL_HATALARI[-1]
+    if kisisel_gonder(f"⚠️ <b>Mesaj kanala gönderilemedi</b>\nTelegram: {yazi(son)}\n\n{yazi(kanal_ipucu(son))}", kuru):
+        durum["kanal_hata_tarih"] = bugun
 
 
 def kisisel_gonder(metin, kuru):
@@ -1075,6 +1139,11 @@ def telegram_album(chat_id, resimler, aciklama, kuru=False):
         if yanit.ok and yanit.json().get("ok"):
             return True
         log.error("Telegram grafik gönderemedi (%s): %s", chat_id, yanit.text[:300])
+        if chat_id == TELEGRAM_KANAL:
+            try:
+                KANAL_HATALARI.append(yanit.json().get("description", yanit.text[:200]))
+            except ValueError:
+                KANAL_HATALARI.append(yanit.text[:200])
     except requests.RequestException as hata:
         log.warning("Telegram bağlantı hatası: %s", str(hata).replace(TELEGRAM_BOT_TOKEN or "-", "***"))
     return False
@@ -1170,6 +1239,7 @@ def calistir(kuru=False, test=False):
         if not guncel:
             kisisel_gonder("🧪 Bot çalışıyor ama şu an haber kaynaklarına ulaşılamadı.", kuru)
             test_onizlemeleri(durum, kuru)
+            kisisel_gonder(kanal_kontrol(), kuru)
             return
         en_iyi = max(guncel, key=lambda h: h.puan)
         gonderiler = []
@@ -1185,6 +1255,7 @@ def calistir(kuru=False, test=False):
         ok = kisisel_gonder(mesaj_olustur(gonderiler[0], test=True), kuru)
         log.info("Test mesajı %s.", "gönderildi" if ok else "GÖNDERİLEMEDİ")
         test_onizlemeleri(durum, kuru)
+        kisisel_gonder(kanal_kontrol(), kuru)
         return
 
     if not durum["baslatildi"]:
@@ -1242,6 +1313,7 @@ def calistir(kuru=False, test=False):
             time.sleep(0 if kuru else 1.5)
 
     z = zamanli_mesajlar(durum, kuru)
+    kanal_hata_bildirimi(durum, kuru)
     durum_kaydet(durum)
     log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d akşam, %d haftalık, "
              "%d analiz gönderildi.", gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["aksam"],
