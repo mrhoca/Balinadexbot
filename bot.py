@@ -89,6 +89,7 @@ AKSAM_SAATI = ortam("AKSAM_SAATI", "20:00")                 # Türkiye saati (bo
 ABD_VERI_UYARISI = ortam("ABD_VERI_UYARISI", "1") == "1"    # önemli ABD verisinden ~1 saat önce uyar
 ABD_BORSA = ortam("ABD_BORSA", "1") == "1"                  # ABD borsası açılış / kapanış mesajı
 ABD_ENDEKSLER = ortam("ABD_ENDEKSLER", "^GSPC:S&P 500,^IXIC:Nasdaq,^DJI:Dow Jones")
+ABD_ACILIS_TAM = ortam("ABD_ACILIS_TAM", "1") == "1"        # açılış mesajını ayrı zamanlamayla tam saatinde at
 HAFTALIK_OZET = ortam("HAFTALIK_OZET", "1") == "1"          # her pazartesi haftalık gelişmeler
 HAFTALIK_SAAT = ortam("HAFTALIK_SAAT", "11:00")             # pazartesi, Türkiye saati
 ANALIZ = ortam("ANALIZ", "1") == "1"                        # günlük teknik analiz grafikleri
@@ -959,7 +960,11 @@ def abd_borsa(durum, kripto, kuru=False):
         return 0
     bugun = ny.strftime("%Y-%m-%d")
     dakika = ny.hour * 60 + ny.minute
-    acilis_zamani = 9 * 60 + 30 <= dakika < 11 * 60 and durum.get("borsa_acilis") != bugun
+    # Açılış mesajını normalde ayrı zamanlama (--abd-acilis) tam saatinde atar.
+    # Normal çalışma sadece o atılmadıysa, 20 dakika sonra yedek olarak devreye girer.
+    acilis_baslangic = 9 * 60 + 30 + (20 if ABD_ACILIS_TAM else 0)
+    acilis_zamani = (acilis_baslangic <= dakika < 11 * 60 and durum.get("borsa_acilis") != bugun
+                     and acilis_kaydi() != bugun)
     kapanis_zamani = 13 * 60 <= dakika < 20 * 60 and durum.get("borsa_kapanis") != bugun
     if not (acilis_zamani or kapanis_zamani):
         return 0
@@ -1177,6 +1182,58 @@ def gunluk_analiz(durum, kuru=False):
     return 0
 
 
+ACILIS_DOSYASI = DURUM_DOSYASI.with_name("acilis_gonderildi.txt")
+
+
+def acilis_kaydi():
+    try:
+        return ACILIS_DOSYASI.read_text(encoding="utf-8").strip()
+    except OSError:
+        return ""
+
+
+def abd_acilis_tam(kuru=False):
+    """ABD borsası açılışını bekler ve mesajı açılış dakikasında yollar (ayrı GitHub zamanlaması)."""
+    ny = datetime.now(NY_SAAT)
+    bugun = ny.strftime("%Y-%m-%d")
+    if ny.weekday() >= 5:
+        log.info("Hafta sonu, ABD borsası kapalı.")
+        return 0
+    if acilis_kaydi() == bugun:
+        log.info("Bugünün açılış mesajı zaten gönderilmiş.")
+        return 0
+    acilis = ny.replace(hour=9, minute=30, second=0, microsecond=0)
+    kalan = (acilis - ny).total_seconds()
+    if not -15 * 60 < kalan <= 40 * 60:
+        log.info("Açılış saati bu zamanlamaya denk gelmiyor (yaz/kış saati), çıkılıyor.")
+        return 0
+    # Tatil kontrolü (beklemeden önce)
+    on = borsa_verisi()
+    if on and on[0]["acilis"] and datetime.fromtimestamp(on[0]["acilis"], NY_SAAT).strftime("%Y-%m-%d") != bugun:
+        log.info("Bugün ABD borsası kapalı (tatil).")
+        return 0
+    if kalan > 0:
+        log.info("Açılışa %d saniye var, bekleniyor.", kalan)
+        time.sleep(kalan + 45)   # ilk fiyatlar oluşsun diye 45 sn sonra
+    for _ in range(20):          # ~5 dakika boyunca veriyi dene
+        veriler = borsa_verisi()
+        if veriler:
+            ref = veriler[0]
+            if ref["acilis"] and datetime.fromtimestamp(ref["acilis"], NY_SAAT).strftime("%Y-%m-%d") != bugun:
+                log.info("Bugün ABD borsası kapalı (tatil).")
+                return 0
+            if ref["son_islem"] >= (ref["acilis"] or 0):
+                metin = borsa_mesaji("acilis", veriler, kripto_piyasa())
+                if any([telegram_gonder(h, metin, kuru) for h in haber_hedefleri()]):
+                    ACILIS_DOSYASI.write_text(bugun, encoding="utf-8")
+                    log.info("ABD açılış mesajı gönderildi.")
+                    return 1
+                return 0
+        time.sleep(15)
+    log.warning("Açılış verisi alınamadı, mesaj gönderilmedi.")
+    return 0
+
+
 def zamanli_mesajlar(durum, kuru=False):
     """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
     kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA or HAFTALIK_OZET) else []
@@ -1335,6 +1392,7 @@ def main():
     ap.add_argument("--test", action="store_true", help="sana bir deneme haberi gönder")
     ap.add_argument("--dongu", action="store_true", help="sürekli çalış")
     ap.add_argument("--dakika", type=float, default=10, help="döngü aralığı (dakika)")
+    ap.add_argument("--abd-acilis", action="store_true", help="ABD borsa açılışını bekleyip mesaj at")
     a = ap.parse_args()
     test = a.test or ortam("CALISMA_MODU").lower() == "test"   # GitHub'daki "Run workflow" seçimi
 
@@ -1344,6 +1402,10 @@ def main():
     if not a.kuru and not haber_hedefleri():
         log.error("TELEGRAM_CHAT_ID veya TELEGRAM_KANAL girilmemiş.")
         sys.exit(1)
+
+    if a.abd_acilis:
+        abd_acilis_tam(kuru=a.kuru)
+        return
 
     if a.dongu:
         while True:

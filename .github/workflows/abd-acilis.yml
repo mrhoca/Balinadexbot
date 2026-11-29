@@ -1,0 +1,47 @@
+name: ABD Borsa Açılışı
+
+on:
+  schedule:
+    - cron: "20 13 * * 1-5"    # ABD yaz saati: açılış 13:30 UTC (TR 16:30)
+    - cron: "20 14 * * 1-5"    # ABD kış saati: açılış 14:30 UTC (TR 17:30)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: abd-acilis
+  cancel-in-progress: false
+
+jobs:
+  acilis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Paketleri kur
+        run: pip install -r requirements.txt
+
+      - name: Açılışı bekle ve mesajı gönder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_KANAL: ${{ secrets.TELEGRAM_KANAL }}
+          IMZA: "🐋 BalinaDex | @balinadex"
+        run: python bot.py --abd-acilis
+
+      - name: Kaydet
+        run: |
+          if [ -f acilis_gonderildi.txt ] && [ -n "$(git status --porcelain acilis_gonderildi.txt)" ]; then
+            git config user.name "haber-bot"
+            git config user.email "haber-bot@users.noreply.github.com"
+            git add acilis_gonderildi.txt
+            git commit -m "ABD açılış mesajı gönderildi"
+            for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          fi
