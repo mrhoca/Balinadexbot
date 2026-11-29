@@ -9,6 +9,7 @@
   "043a2bf5f6f78168": 1795894228.8236098,
   "06407f506773a874": 1795894228.8236098,
   "06b5c9c1c54a5a7a": 1795894228.8236098,
+  "06d8862e289779d6": 1795942384.1301966,
   "08cf4c604dedaf14": 1795894228.8236098,
   "101a6c5bdb2500fc": 1795894228.8236098,
   "18cc7d794fa18423": 1795894228.8236098,
@@ -122,19 +123,25 @@
  "takvim": {
   "olaylar": [
    {
-    "baslik": "Core PCE Price Index m/m",
+    "baslik": "Average Hourly Earnings m/m",
     "beklenti": "0.3%",
-    "onceki": "0.3%",
-    "zaman": 1795613400.0
+    "onceki": "0.4%",
+    "zaman": 1796391000.0
    },
    {
-    "baslik": "Prelim GDP q/q",
-    "beklenti": "3.5%",
-    "onceki": "3.4%",
-    "zaman": 1795613400.0
+    "baslik": "Non-Farm Employment Change",
+    "beklenti": "92K",
+    "onceki": "165K",
+    "zaman": 1796391000.0
+   },
+   {
+    "baslik": "Unemployment Rate",
+    "beklenti": "4.1%",
+    "onceki": "4.1%",
+    "zaman": 1796391000.0
    }
   ],
-  "zaman": 1795917203.200125
+  "zaman": 1795942384.4821677
  },
  "veri_uyarilari": {}
 }
