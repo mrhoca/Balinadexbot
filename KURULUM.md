@@ -1,7 +1,7 @@
 # BalinaDex Haber Botu: Kurulum
 
 Bot ne yapar:
-- CoinDesk, Cointelegraph, The Block ve Decrypt'i 30 dakikada bir tarar.
+- CoinDesk, Cointelegraph, The Block ve Decrypt'i 10 dakikada bir tarar.
 - Sadece **önemli** haberleri seçer: hack, ETF kararı, FED, regülasyon, sert düşüş/yükseliş, borsa sorunları gibi.
 - Haberi **Türkçe** olarak Telegram'dan sana (ve istersen @balinadex kanalına) yollar.
 - BTC, ETH, SOL, XRP, BNB, DOGE'de 1 saatte sert hareket olursa fiyat uyarısı atar.
@@ -52,7 +52,7 @@ Depoda **Settings → Secrets and variables → Actions → New repository secre
 1. Depoda **Actions** sekmesi → solda **BalinaDex Haber Botu** → **Run workflow** → mod: **test** → Run.
    Telegram'a 🧪 TEST mesajları gelir: bir haber, sabah mesajı, borsa tablosu ve sıradaki ABD verisi. Böylece görünümü görürsün (kanala gitmez).
 2. Sonra bir kez **mod: normal** ile çalıştır. Sana "✅ Bot çalışıyor" mesajı gelir.
-3. Bitti. Artık bot 30 dakikada bir kendisi çalışır.
+3. Bitti. Artık bot 10 dakikada bir kendisi çalışır.
 
 ---
 
@@ -70,7 +70,7 @@ Depoda **Settings → Secrets and variables → Actions → New repository secre
 - `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI`: Günlük grafiklerin açık/kapalı durumu, hangi coinler (BTC, ETH, SOL, XRP, DOGE) ve saati.
 
 Not: ABD verisinin **sonucu** (açıklanan rakam), kripto sitelerinde haber olunca haber filtresinden geçip gelir.
-Bot 30 dakikada bir çalıştığı için mesajlar birkaç dakika geç gelebilir (örn. sabah mesajı 10:05-10:20 arası).
+Bot 10 dakikada bir çalıştığı için mesajlar birkaç dakika geç gelebilir (örn. sabah mesajı 10:05 civarı).
 
 ## Sorun olursa
 - **Mesaj gelmiyor:** Botuna Start'a bastın mı? Token ve ID doğru mu? Actions sekmesinde kırmızı çarpıya tıklayıp hata satırına bak.

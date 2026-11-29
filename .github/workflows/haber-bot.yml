@@ -2,7 +2,7 @@ name: BalinaDex Haber Botu
 
 on:
   schedule:
-    - cron: "5,35 * * * *"     # 30 dakikada bir (gizli depoda ücretsiz sınırın içinde kalır)
+    - cron: "5,15,25,35,45,55 * * * *"   # 10 dakikada bir (public depoda süre sınırı yok)
   workflow_dispatch:            # Actions sekmesinden elle çalıştırmak için
     inputs:
       mod:
