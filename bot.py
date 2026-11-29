@@ -94,7 +94,7 @@ HAFTALIK_SAAT = ortam("HAFTALIK_SAAT", "11:00")             # pazartesi, Türkiy
 ANALIZ = ortam("ANALIZ", "1") == "1"                        # günlük teknik analiz grafikleri
 ANALIZ_COINLER = ortam("ANALIZ_COINLER", "BTC,ETH,SOL")
 ANALIZ_SAATI = ortam("ANALIZ_SAATI", "10:30")               # her gün, Türkiye saati
-ANALIZ_NOTU = ortam("ANALIZ_NOTU", "Otomatik teknik analizdir.")
+HASHTAG = ortam("HASHTAG", "0") == "1"                     # Telegram mesajlarına hashtag ekle (varsayılan: hayır)
 
 TR_SAAT = timezone(timedelta(hours=3))      # Türkiye (yaz/kış değişmez)
 NY_SAAT = ZoneInfo("America/New_York")      # ABD borsası saati
@@ -474,6 +474,11 @@ def yazi(metin):
     return html.escape(metin, quote=False)
 
 
+def etiket_satiri(metin):
+    """HASHTAG açıksa mesajın sonuna eklenecek hashtag satırı."""
+    return ["", metin] if HASHTAG and metin else []
+
+
 def etiket_temizle(etiket):
     e = re.sub(r"[^\wçğıöşüÇĞİÖŞÜ]", "", etiket)
     return "#" + e if e else ""
@@ -494,8 +499,7 @@ def mesaj_olustur(g, test=False):
         satirlar.append(f"📰 <b>{yazi(baslik)}</b>")
     if ozet:
         satirlar += ["", yazi(ozet)]
-    if etiketler:
-        satirlar += ["", " ".join(etiketler)]
+    satirlar += etiket_satiri(" ".join(etiketler))
     if KAYNAK_LINKI_GOSTER and g.haber.link:
         satirlar += ["", f'<a href="{html.escape(g.haber.link, quote=True)}">Detay</a>']
     if IMZA:
@@ -638,7 +642,7 @@ def fiyat_mesaji(sembol, fiyat, d1, d24):
                 f"Fiyat: {tr_fiyat(fiyat)}"]
     if d24 is not None:
         satirlar.append(f"24 saatlik değişim: {tr_yuzde(d24)}")
-    satirlar += ["", f"#{sembol} #Kripto"]
+    satirlar += etiket_satiri(f"#{sembol} #Kripto")
     if IMZA:
         satirlar += ["", yazi(IMZA)]
     return "\n".join(satirlar)
@@ -783,7 +787,7 @@ def veri_mesaji(zaman, grup, test=False):
             detay.append(f"Önceki: {yazi(tr_deger(o['onceki']))}")
         if detay:
             satirlar.append("      " + "  •  ".join(detay))
-    satirlar += ["", "⚠️ Açıklama anında piyasada sert hareketler olabilir.", "", "#ABD #Makro #Kripto"]
+    satirlar += ["", "⚠️ Açıklama anında piyasada sert hareketler olabilir."] + etiket_satiri("#ABD #Makro #Kripto")
     if IMZA:
         satirlar += ["", yazi(IMZA)]
     return "\n".join(satirlar)
@@ -943,7 +947,7 @@ def borsa_mesaji(tur, veriler, kripto=None, test=False):
         d24 = btc.get("price_change_percentage_24h_in_currency")
         ek = f" (24s {tr_yuzde(d24)})" if d24 is not None else ""
         satirlar += ["", f"₿ Bitcoin: {tr_fiyat(btc['current_price'])}{ek}"]
-    satirlar += ["", "#ABDBorsası #SP500 #Nasdaq"]
+    satirlar += etiket_satiri("#ABDBorsası #SP500 #Nasdaq")
     if IMZA:
         satirlar += ["", yazi(IMZA)]
     return "\n".join(satirlar)
@@ -1040,7 +1044,7 @@ def haftalik_metni(durum, simdi_tr, kripto, test=False):
     metin += ["🗓️ <b>HAFTANIN ÖNEMLİ GELİŞMELERİ</b>", f"<i>{tarih_tr(pazartesi)} – {tarih_tr(pazar)}</i>"]
     for b in bolumler:
         metin += [""] + b
-    metin += ["", "#HaftalıkÖzet #Kripto"]
+    metin += etiket_satiri("#HaftalıkÖzet #Kripto")
     if IMZA:
         metin += ["", yazi(IMZA)]
     return "\n".join(metin)
@@ -1085,28 +1089,22 @@ def analizleri_hazirla():
     return sonuclar
 
 
-def analiz_aciklamasi(sonuclar, simdi_tr, test=False, detay=True):
+def analiz_aciklamasi(r, simdi_tr, test=False):
+    """Tek coin için kısa grafik açıklaması."""
     satirlar = ["🧪 <i>TEST MESAJI</i>"] if test else []
-    satirlar += ["📊 <b>GÜNLÜK TEKNİK ANALİZ</b>",
-                 f"<i>{simdi_tr.day} {AYLAR[simdi_tr.month - 1]} • 4 saatlik grafikler</i>"]
-    for r in sonuclar:
-        satirlar += ["", f"<b>{COIN_SIMGE.get(r['sembol'], '•')} {r['sembol']}</b> {tr_fiyat(r['fiyat'])} "
-                         f"(24s {tr_yuzde(r['degisim24'])}) • {EGILIM_YAZI[r['egilim']]}"]
-        if r["direnc"]:
-            satirlar.append("🟥 Direnç: " + " / ".join(tr_fiyat(x) for x in r["direnc"]))
-        if r["destek"]:
-            satirlar.append("🟦 Destek: " + " / ".join(tr_fiyat(x) for x in r["destek"]))
-        if detay:
-            trend = []
-            if r["trend_destek"]:
-                trend.append(f"trend desteği {tr_fiyat(r['trend_destek']['son'])}")
-            if r["trend_direnc"]:
-                trend.append(f"trend direnci {tr_fiyat(r['trend_direnc']['son'])}")
-            if trend:
-                satirlar.append("📐 " + (" • ".join(trend)).capitalize())
-    if ANALIZ_NOTU:
-        satirlar += ["", f"<i>{yazi(ANALIZ_NOTU)}</i>"]
-    satirlar += ["", " ".join(f"#{r['sembol']}" for r in sonuclar) + " #TeknikAnaliz"]
+    satirlar.append(f"{COIN_SIMGE.get(r['sembol'], '📊')} <b>{r['sembol']} Günlük Analiz</b> • "
+                    f"{simdi_tr.day} {AYLAR[simdi_tr.month - 1]}")
+    satirlar.append(f"Fiyat: {tr_fiyat(r['fiyat'])} (24s {tr_yuzde(r['degisim24'])})")
+    satirlar.append(EGILIM_YAZI[r["egilim"]])
+    if r["direnc"]:
+        satirlar.append("🟥 Direnç: " + " / ".join(tr_fiyat(x) for x in r["direnc"]))
+    if r["destek"]:
+        satirlar.append("🟦 Destek: " + " / ".join(tr_fiyat(x) for x in r["destek"]))
+    if r["trend_destek"]:
+        satirlar.append(f"📐 Trend desteği: {tr_fiyat(r['trend_destek']['son'])}")
+    if r["trend_direnc"]:
+        satirlar.append(f"📐 Trend direnci: {tr_fiyat(r['trend_direnc']['son'])}")
+    satirlar += etiket_satiri(f"#{r['sembol']} #TeknikAnaliz")
     if IMZA:
         satirlar += ["", yazi(IMZA)]
     return "\n".join(satirlar)
@@ -1117,7 +1115,7 @@ def gorunen_uzunluk(metin):
 
 
 def telegram_album(chat_id, resimler, aciklama, kuru=False):
-    """Grafikleri tek gönderide albüm olarak yollar (açıklama ilk resmin altında)."""
+    """Resim(ler)i açıklamayla yollar: tek resim ayrı gönderi, birden fazlası albüm."""
     if kuru:
         for ad, veri in resimler:
             Path(f"analiz_{ad}.png").write_bytes(veri)
@@ -1150,12 +1148,16 @@ def telegram_album(chat_id, resimler, aciklama, kuru=False):
 
 
 def analiz_gonder(hedefler, sonuclar, test=False, kuru=False):
+    """Her coinin grafiğini kendi kısa açıklamasıyla ayrı gönderi olarak yollar."""
     simdi_tr = datetime.now(TR_SAAT)
-    aciklama = analiz_aciklamasi(sonuclar, simdi_tr, test)
-    if gorunen_uzunluk(aciklama) > 1024:   # Telegram resim açıklaması sınırı
-        aciklama = analiz_aciklamasi(sonuclar, simdi_tr, test, detay=False)
-    resimler = [(r["sembol"], r["resim"]) for r in sonuclar]
-    return any([telegram_album(h, resimler, aciklama, kuru) for h in hedefler])
+    basarili = False
+    for k, r in enumerate(sonuclar):
+        if k:
+            time.sleep(0 if kuru else 2)
+        aciklama = analiz_aciklamasi(r, simdi_tr, test)
+        if any([telegram_album(h, [(r["sembol"], r["resim"])], aciklama, kuru) for h in hedefler]):
+            basarili = True
+    return basarili
 
 
 def gunluk_analiz(durum, kuru=False):

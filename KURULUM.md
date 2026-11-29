@@ -9,9 +9,9 @@ Bot ne yapar:
 - **Her akşam 20:00 (TR):** "Bizi takip ederek destek olursanız seviniriz❤️" + YouTube, Instagram ve TikTok linkleri.
 - **ABD verileri:** TÜFE, NFP, FED faiz kararı, GSYH, PCE gibi önemli verilerden yaklaşık 1 saat önce beklenti ve önceki değerle uyarı atar.
 - **Her pazartesi 11:00 (TR):** "Haftanın önemli gelişmeleri": bu haftanın ABD verileri (gün gün), geçen haftanın öne çıkan haberleri ve kripto haftalık performans tablosu.
-- **Her gün 10:30 (TR):** BTC, ETH ve SOL için 4 saatlik grafik: destek/direnç bölgeleri, trend çizgileri ve trend bulutu, üzerinde BalinaDex yazısıyla. Üç grafik tek gönderide albüm olarak gider, altında seviyelerin yazılı özeti olur.
+- **Her gün 10:30 (TR):** BTC, ETH ve SOL için 4 saatlik grafik: destek/direnç bölgeleri, trend çizgileri ve trend bulutu, üzerinde BalinaDex yazısıyla. Her coin ayrı gönderi olarak, altında kısa seviye özetiyle gider.
 - **ABD borsası:** Açılışta ve kapanışta S&P 500, Nasdaq, Dow Jones için özel tablolu mesaj (yüzde değişim + yorum + Bitcoin fiyatı). Hafta sonu ve tatillerde atmaz.
-- Mesajlarda **başka kanalların @ isimleri, t.me linkleri ve site linkleri otomatik silinir**. Sadece senin imzan kalır: `🐋 BalinaDex | @balinadex`
+- Mesajlarda **başka kanalların @ isimleri, t.me linkleri ve site linkleri otomatik silinir**. Sadece senin imzan kalır: `🐋 BalinaDex | @balinadex`. Telegram mesajlarında hashtag kullanılmaz (`HASHTAG: "1"` ile açılabilir).
 
 Ücretsiz çalışır. İstersen sonradan yapay zekâ anahtarı ekleyip daha akıcı Türkçe alabilirsin.
 
