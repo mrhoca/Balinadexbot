@@ -151,6 +151,24 @@
    ],
    "puan": 6,
    "zaman": 1796148059.5353413
+  },
+  {
+   "baslik": "Binance, 6,4 milyar dolarlık hack olayıyla bağlantılı mahkeme kararlarıyla binlerce Bitcoin adresini incelemeye aldı",
+   "kelimeler": [
+    "$6",
+    "addresses",
+    "billion",
+    "binance",
+    "bitcoin",
+    "court",
+    "dusts",
+    "hack",
+    "orders",
+    "thousands",
+    "tied"
+   ],
+   "puan": 11,
+   "zaman": 1796151660.0997038
   }
  ],
  "gorulen": {
@@ -383,6 +401,7 @@
   "e24c0276f337796f": 1796139850.5723848,
   "e551f60712bdd9bb": 1795894228.8236098,
   "e9295fae8e41ca56": 1796041629.3829243,
+  "e9773758f43812ab": 1796151660.0997038,
   "ec44643b65c71a1b": 1796143275.5788915,
   "ec46fa9b480f244c": 1795894228.8236098,
   "ecd071d41db5c7f3": 1796047003.4660487,
