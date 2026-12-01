@@ -285,7 +285,9 @@ def benzer_mi(a, b, esik=0.5):
     a, b = set(a), set(b)
     if not a or not b:
         return False
-    return len(a & b) / len(a | b) >= esik
+    ortak = len(a & b)
+    # ya genel benzerlik yüksek, ya da kısa başlığın büyük kısmı diğerinde geçiyor
+    return ortak / len(a | b) >= esik or (ortak >= 4 and ortak / min(len(a), len(b)) >= 0.6)
 
 
 # ─────────────────────────────── DURUM DOSYASI ───────────────────────────────
