@@ -54,6 +54,7 @@ TELEGRAM_CHAT_ID = ortam("TELEGRAM_CHAT_ID")          # senin kişisel Telegram 
 TELEGRAM_KANAL = ortam("TELEGRAM_KANAL")              # örn. @balinadex (boşsa kanala atılmaz)
 ANTHROPIC_API_KEY = ortam("ANTHROPIC_API_KEY")        # isteğe bağlı: daha akıcı Türkçe
 ANTHROPIC_MODEL = ortam("ANTHROPIC_MODEL", "claude-haiku-5-5")
+MYMEMORY_EPOSTA = ortam("MYMEMORY_EPOSTA")                  # isteğe bağlı: yedek çevirinin günlük kotasını artırır
 
 IMZA = ortam("IMZA", "🐋 BalinaDex | @balinadex")
 # Mesajda kalmasına izin verilen @ isimleri (gerisi silinir)
@@ -346,14 +347,45 @@ def haberleri_cek():
 
 # ─────────────────────────────── ÇEVİRİ / YAPAY ZEKÂ ───────────────────────────────
 
+CEVIRI_DURUMU = {"google_kapali": False}
+
+
+def _google_cevir(metin):
+    from deep_translator import GoogleTranslator
+    return GoogleTranslator(source="auto", target="tr").translate(metin[:4500])
+
+
+def _mymemory_cevir(metin):
+    params = {"q": metin[:480], "langpair": "en|tr"}
+    if MYMEMORY_EPOSTA:
+        params["de"] = MYMEMORY_EPOSTA
+    yanit = requests.get("https://api.mymemory.translated.net/get", params=params,
+                         headers={"User-Agent": TARAYICI}, timeout=20)
+    yanit.raise_for_status()
+    js = yanit.json()
+    ceviri = html.unescape(str((js.get("responseData") or {}).get("translatedText") or ""))
+    if tam_sayi(js.get("responseStatus")) != 200 or not ceviri or "MYMEMORY WARNING" in ceviri.upper():
+        raise ValueError(js.get("responseDetails") or ceviri or "boş yanıt")
+    return ceviri
+
+
 def ucretsiz_cevir(metin):
+    """Önce Google, olmazsa MyMemory ile çevirir. İkisi de olmazsa None (İngilizce haber gönderilmez)."""
     if not metin:
         return ""
+    if not CEVIRI_DURUMU["google_kapali"]:
+        try:
+            sonuc = _google_cevir(metin)
+            if sonuc:
+                return sonuc
+        except Exception as hata:  # noqa: BLE001
+            log.warning("Google çeviri olmadı, yedek çeviriye geçiliyor: %s", str(hata)[:120])
+            if "too many requests" in str(hata).lower():
+                CEVIRI_DURUMU["google_kapali"] = True   # bu çalışmada tekrar deneme
     try:
-        from deep_translator import GoogleTranslator
-        return GoogleTranslator(source="auto", target="tr").translate(metin[:4500]) or None
+        return _mymemory_cevir(metin)
     except Exception as hata:  # noqa: BLE001
-        log.warning("Çeviri yapılamadı: %s", hata)
+        log.warning("Yedek çeviri de olmadı: %s", str(hata)[:160])
         return None
 
 
@@ -716,6 +748,12 @@ VERI_ADLARI = [
 ]
 
 
+# Takvimde "yüksek" işaretli olmasa da her zaman takip edilen ABD verileri
+ONEMLI_VERI_RE = re.compile(
+    r"\b(cpi|ppi|pce|gdp|non-farm|unemployment|jolts|ism (manufacturing|services)|retail sales|"
+    r"federal funds|fomc|fed chair|consumer confidence|consumer sentiment)\b", re.I)
+
+
 def tr_veri_adi(baslik):
     b = (baslik or "").strip()
     for desen, ad in VERI_ADLARI:
@@ -741,6 +779,8 @@ def tr_deger(s):
 def takvim_al(durum):
     """Bu haftanın önemli (High) ABD verilerini getirir; 6 saat önbellekte tutar."""
     onbellek = durum.get("takvim") or {}
+    if onbellek.get("surum") != 2:
+        onbellek = {}
     if "olaylar" in onbellek and time.time() - onbellek.get("zaman", 0) < 6 * 3600:
         return onbellek["olaylar"]
     try:
@@ -752,7 +792,9 @@ def takvim_al(durum):
         return onbellek.get("olaylar", [])
     olaylar = []
     for o in veri if isinstance(veri, list) else []:
-        if str(o.get("country", "")).upper() != "USD" or str(o.get("impact", "")).lower() != "high":
+        if str(o.get("country", "")).upper() != "USD":
+            continue
+        if str(o.get("impact", "")).lower() != "high" and not ONEMLI_VERI_RE.search(str(o.get("title", ""))):
             continue
         try:
             zaman = datetime.fromisoformat(str(o.get("date"))).timestamp()
@@ -761,7 +803,7 @@ def takvim_al(durum):
         olaylar.append({"baslik": str(o.get("title", "")), "zaman": zaman,
                         "beklenti": str(o.get("forecast") or ""), "onceki": str(o.get("previous") or "")})
     olaylar.sort(key=lambda o: o["zaman"])
-    durum["takvim"] = {"zaman": time.time(), "olaylar": olaylar}
+    durum["takvim"] = {"zaman": time.time(), "olaylar": olaylar, "surum": 2}
     return olaylar
 
 
