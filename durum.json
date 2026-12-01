@@ -204,6 +204,23 @@
    ],
    "puan": 8,
    "zaman": 1796164247.9256213
+  },
+  {
+   "baslik": "ABD Senatosu komitesi, Trump'ın SEC adaylarını nihai onay için onayladı",
+   "kelimeler": [
+    "committee",
+    "confirmation",
+    "final",
+    "off",
+    "picks",
+    "sec",
+    "senate",
+    "signs",
+    "trump",
+    "way"
+   ],
+   "puan": 6,
+   "zaman": 1796164332.1399465
   }
  ],
  "gorulen": {
@@ -220,6 +237,7 @@
   "08a384c8dc41ab18": 1796128406.1036294,
   "08cf4c604dedaf14": 1795894228.8236098,
   "09aade0949b88290": 1796059666.5554614,
+  "0a4300d79733a1af": 1796164332.1399465,
   "0aa60e46066031d3": 1796074101.740886,
   "0bb01f95a88b6c7a": 1796110240.0066757,
   "101a6c5bdb2500fc": 1795894228.8236098,
