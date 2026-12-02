@@ -238,6 +238,26 @@
    ],
    "puan": 6,
    "zaman": 1796181637.9161134
+  },
+  {
+   "baslik": "Bitcoin ETF'leri Kasım ayında rekor düzeyde 6,2 milyar dolar kaybetti, Fidelity Hyperliquid Fund trust'ı doğruladı ve daha fazlası",
+   "kelimeler": [
+    "$6",
+    "billion",
+    "bitcoin",
+    "bleed",
+    "confirms",
+    "etfs",
+    "fidelity",
+    "fund",
+    "hyperliquid",
+    "more",
+    "november",
+    "record",
+    "trust"
+   ],
+   "puan": 9,
+   "zaman": 1796188839.0911148
   }
  ],
  "gorulen": {
@@ -387,6 +407,7 @@
   "8858b120a94f347d": 1796041629.3829243,
   "893a578879fa7b5d": 1795894228.8236098,
   "898e3c1f8e9537d5": 1795894228.8236098,
+  "8aaf4f45b27360fa": 1796188839.0911148,
   "8adadee4146720b1": 1795904457.4614263,
   "8b45bf427a8f0c64": 1796015931.1120853,
   "8d07aa67b8b5cbdd": 1796181637.9161134,
@@ -469,6 +490,7 @@
   "cf3d72bdc47664cf": 1796055535.029046,
   "cf8a29a279bf691b": 1795894228.8236098,
   "d034f336c2a58183": 1796139850.5723848,
+  "d08e81546cbda9f6": 1796188839.0911148,
   "d12dc6d90fd6c9b3": 1795894228.8236098,
   "d20049a72aa2d474": 1795972592.0402381,
   "d201d0e00535975f": 1796047003.4660487,
