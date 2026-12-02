@@ -364,6 +364,24 @@
    ],
    "puan": 8,
    "zaman": 1796217042.5704672
+  },
+  {
+   "baslik": "Trump ile bağlantılı USD1'in yöneticisi, Binance hacker'ının cüzdanından 28 milyon dolar çıkardı",
+   "kelimeler": [
+    "$28",
+    "administrator",
+    "binance",
+    "hacker",
+    "linked",
+    "million",
+    "moves",
+    "out",
+    "trump",
+    "usd1",
+    "wallet"
+   ],
+   "puan": 9,
+   "zaman": 1796219437.615924
   }
  ],
  "gorulen": {
@@ -452,6 +470,7 @@
   "4355b7984f8eb0f9": 1795894228.8236098,
   "443d3039e4a7c7eb": 1796209836.9544823,
   "44f0623b0785288e": 1796187038.956861,
+  "453aa31ec13e5175": 1796219437.615924,
   "4655f2966ead6c51": 1795894228.8236098,
   "46d72ba719e1e856": 1795894228.8236098,
   "471b7dec27a6578f": 1795894228.8236098,
@@ -497,6 +516,7 @@
   "6e431443e35d183e": 1795894228.8236098,
   "6e6225f8e361aa44": 1795894228.8236098,
   "6ef728f80e1690e6": 1796055535.029046,
+  "6f4682fc82bd84be": 1796219437.615924,
   "70252589c060642b": 1795894228.8236098,
   "71233c6b6736e7e1": 1796148059.5353413,
   "71fba814aea64646": 1796195438.3521616,
@@ -1290,9 +1310,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796218844.3576055,
-   "ilk:bitget": 1796218844.3576055,
-   "ilk:okx": 1796218844.3576055,
+   "ilk:binance": 1796219441.9609232,
+   "ilk:bitget": 1796219441.9609232,
+   "ilk:okx": 1796219441.9609232,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
