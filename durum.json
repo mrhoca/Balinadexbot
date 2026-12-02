@@ -520,6 +520,25 @@
    ],
    "puan": 7,
    "zaman": 1796239253.5500855
+  },
+  {
+   "baslik": "CryptoQuant, talep zayıf kalırsa Bitcoin fiyatının 50.000 $'a kadar düşebileceğini söylüyor",
+   "kelimeler": [
+    "$50",
+    "000",
+    "bitcoin",
+    "could",
+    "cryptoquant",
+    "demand",
+    "fall",
+    "if",
+    "price",
+    "stays",
+    "toward",
+    "weak"
+   ],
+   "puan": 7,
+   "zaman": 1796240441.3021274
   }
  ],
  "gorulen": {
@@ -829,6 +848,7 @@
   "f5ba222be897bbf1": 1795894228.8236098,
   "f5f37008975b6f0b": 1796139850.5723848,
   "f7dd2298f7836caa": 1796067784.6762633,
+  "f8097d7ecb1ffeb0": 1796240441.3021274,
   "f82c94ac88a7ccc8": 1796231440.0394838,
   "f95e047d3967ee18": 1796217042.5704672,
   "fb576b1a7c2adaf5": 1796101676.704858,
@@ -1471,9 +1491,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796239859.569561,
-   "ilk:bitget": 1796239859.569561,
-   "ilk:okx": 1796239859.569561,
+   "ilk:binance": 1796240446.703692,
+   "ilk:bitget": 1796240446.703692,
+   "ilk:okx": 1796240446.703692,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
