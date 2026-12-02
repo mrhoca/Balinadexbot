@@ -420,6 +420,24 @@
    ],
    "puan": 7,
    "zaman": 1796230860.6437716
+  },
+  {
+   "baslik": "Aşırı Korku Devam Ederken ve Fed Faiz Artırımı Yaklaşırken Bitcoin 60.000 $'ın Altına Düştü",
+   "kelimeler": [
+    "$60k",
+    "below",
+    "bitcoin",
+    "extreme",
+    "fear",
+    "fed",
+    "hike",
+    "looms",
+    "persists",
+    "rate",
+    "slips"
+   ],
+   "puan": 12,
+   "zaman": 1796231440.0394838
   }
  ],
  "gorulen": {
@@ -717,9 +735,11 @@
   "f0444da2e9b0960e": 1795894228.8236098,
   "f0682bc9746bee1a": 1796213436.436634,
   "f19ed46fc354dc05": 1796230242.770786,
+  "f24995bad13abdc5": 1796231440.0394838,
   "f5ba222be897bbf1": 1795894228.8236098,
   "f5f37008975b6f0b": 1796139850.5723848,
   "f7dd2298f7836caa": 1796067784.6762633,
+  "f82c94ac88a7ccc8": 1796231440.0394838,
   "f95e047d3967ee18": 1796217042.5704672,
   "fb576b1a7c2adaf5": 1796101676.704858,
   "fc9fe829ca485193": 1795969422.7876835,
@@ -1361,9 +1381,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796230865.6201384,
-   "ilk:bitget": 1796230865.6201384,
-   "ilk:okx": 1796230865.6201384,
+   "ilk:binance": 1796231446.2456949,
+   "ilk:bitget": 1796231446.2456949,
+   "ilk:okx": 1796231446.2456949,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
