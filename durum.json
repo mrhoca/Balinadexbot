@@ -487,6 +487,23 @@
    ],
    "puan": 11,
    "zaman": 1796234459.8785832
+  },
+  {
+   "baslik": "Neden Trump'ın Kripto Kurallarını Sağlama Alabilecek SEC Adayları İçin Zaman Daralıyor?",
+   "kelimeler": [
+    "cement",
+    "clock",
+    "could",
+    "crypto",
+    "picks",
+    "rules",
+    "sec",
+    "ticking",
+    "trump",
+    "why"
+   ],
+   "puan": 7,
+   "zaman": 1796236842.3319993
   }
  ],
  "gorulen": {
@@ -664,6 +681,7 @@
   "8aaf4f45b27360fa": 1796188839.0911148,
   "8adadee4146720b1": 1795904457.4614263,
   "8b45bf427a8f0c64": 1796015931.1120853,
+  "8cd1d09a3c8de8a2": 1796236842.3319993,
   "8d07aa67b8b5cbdd": 1796181637.9161134,
   "8d71a0d901ca150f": 1795960298.5687323,
   "8dc1f076e45c0302": 1795894228.8236098,
@@ -1434,9 +1452,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796236257.9876199,
-   "ilk:bitget": 1796236257.9876199,
-   "ilk:okx": 1796236257.9876199,
+   "ilk:binance": 1796236848.6287742,
+   "ilk:bitget": 1796236848.6287742,
+   "ilk:okx": 1796236848.6287742,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
