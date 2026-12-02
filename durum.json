@@ -295,6 +295,22 @@
    ],
    "puan": 9,
    "zaman": 1796200843.4202602
+  },
+  {
+   "baslik": "Müfettiş Kongre'ye OCC'nin World Liberty'nin 1 ABD Doları Sabit Fiyatından Ayrılmasını \"İnceleyeceğini\" Söyledi",
+   "kelimeler": [
+    "comptroller",
+    "congress",
+    "depeg",
+    "liberty",
+    "look",
+    "occ",
+    "tells",
+    "usd1",
+    "world"
+   ],
+   "puan": 6,
+   "zaman": 1796209264.454423
   }
  ],
  "gorulen": {
@@ -497,6 +513,7 @@
   "b0de5bbe674a478c": 1796082166.1017454,
   "b0f219b7c8846d21": 1796067784.6762633,
   "b1c251037c1f3532": 1796047003.4660487,
+  "b6126972e863fbb4": 1796209264.454423,
   "b6930b38d3e483c1": 1795894228.8236098,
   "b85d1add0a843679": 1795894228.8236098,
   "b8d85c3d430c0d62": 1796055535.029046,
@@ -1209,9 +1226,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796208645.7276618,
-   "ilk:bitget": 1796208645.7276618,
-   "ilk:okx": 1796208645.7276618,
+   "ilk:binance": 1796209270.919862,
+   "ilk:bitget": 1796209270.919862,
+   "ilk:okx": 1796209270.919862,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
