@@ -311,6 +311,23 @@
    ],
    "puan": 6,
    "zaman": 1796209264.454423
+  },
+  {
+   "baslik": "Bitcoin spot işlem hacmi Kasım ayında %46'ya kadar yükseldi: CryptoQuant verileri",
+   "kelimeler": [
+    "46",
+    "bitcoin",
+    "cryptoquant",
+    "data",
+    "november",
+    "spot",
+    "surged",
+    "trading",
+    "up",
+    "volume"
+   ],
+   "puan": 8,
+   "zaman": 1796209836.9544823
   }
  ],
  "gorulen": {
@@ -396,6 +413,7 @@
   "4264cfab7221969a": 1796128406.1036294,
   "433c39d1da5c4387": 1796063526.057506,
   "4355b7984f8eb0f9": 1795894228.8236098,
+  "443d3039e4a7c7eb": 1796209836.9544823,
   "44f0623b0785288e": 1796187038.956861,
   "4655f2966ead6c51": 1795894228.8236098,
   "46d72ba719e1e856": 1795894228.8236098,
@@ -1226,9 +1244,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796209270.919862,
-   "ilk:bitget": 1796209270.919862,
-   "ilk:okx": 1796209270.919862,
+   "ilk:binance": 1796209843.022488,
+   "ilk:bitget": 1796209843.022488,
+   "ilk:okx": 1796209843.022488,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
