@@ -7,6 +7,7 @@ Bot ne yapar:
 - BTC, ETH, SOL, XRP, BNB, DOGE'de 1 saatte sert hareket olursa fiyat uyarısı atar.
 - **Her sabah 10:00 (TR):** "Günaydın bol kazançlar Balinadex ailesi ❤️🔥" + o gün açıklanacak önemli ABD verileri.
 - **Her akşam 20:00 (TR):** "Bizi takip ederek destek olursanız seviniriz❤️" + YouTube, Instagram ve TikTok linkleri.
+- **Listeleme ve delist duyuruları:** Binance, OKX, Bitget yeni coin listeleme duyuruları, Binance delist duyuruları; Coinbase, BtcTurk ve Paribu'da yeni coin işleme açılınca anında mesaj.
 - **ABD verileri:** TÜFE, NFP, FED faiz kararı, GSYH, PCE gibi önemli verilerden yaklaşık 1 saat önce beklenti ve önceki değerle uyarı atar.
 - **Her pazartesi 11:00 (TR):** "Haftanın önemli gelişmeleri": bu haftanın ABD verileri (gün gün), geçen haftanın öne çıkan haberleri ve kripto haftalık performans tablosu.
 - **Her gün 10:30 (TR):** BTC, ETH ve SOL için 4 saatlik grafik: destek/direnç bölgeleri, trend çizgileri ve trend bulutu, üzerinde BalinaDex yazısıyla. Her coin ayrı gönderi olarak, altında kısa seviye özetiyle gider.
@@ -67,6 +68,7 @@ Depoda **Settings → Secrets and variables → Actions → New repository secre
 - `AKSAM_MESAJI` / `AKSAM_SAATI`: Akşam takip mesajının metni ve saati (`0` = kapalı).
 - `ABD_VERI_UYARISI`, `ABD_BORSA`, `HAFTALIK_OZET`: `0` yaparsan o özellik kapanır.
 - `HAFTALIK_SAAT`: Pazartesi özetinin saati (Türkiye saati).
+- `LISTELEME` / `LISTELEME_BORSALAR`: Listeleme takibini aç/kapat ve hangi borsalar (binance, okx, bitget, kucoin, coinbase, btcturk, paribu).
 - `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI`: Günlük grafiklerin açık/kapalı durumu, hangi coinler (BTC, ETH, SOL, XRP, DOGE) ve saati.
 
 Not: ABD verisinin **sonucu** (açıklanan rakam), kripto sitelerinde haber olunca haber filtresinden geçip gelir.

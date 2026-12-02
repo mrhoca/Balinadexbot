@@ -10,7 +10,8 @@ Türkçe olarak Telegram'a gönderir. Ayrıca:
   - ABD borsalarının açılışını ve kapanışını özel bir tabloyla yollar,
   - her sabah (TR saatiyle 10:00) günaydın mesajı, her akşam 20:00'de takip mesajı atar,
   - her pazartesi haftanın önemli gelişmelerini paylaşır,
-  - her gün BTC, ETH, SOL için destek/direnç ve trend grafiği çizip yollar.
+  - her gün BTC, ETH, SOL için destek/direnç ve trend grafiği çizip yollar,
+  - borsaların yeni coin listeleme ve delist duyurularını anında paylaşır.
 
 Mesajlarda başka kanalların @ isimleri, t.me linkleri ve site linkleri
 otomatik olarak silinir. Sadece senin imzan (IMZA) kalır.
@@ -96,6 +97,8 @@ HAFTALIK_SAAT = ortam("HAFTALIK_SAAT", "11:00")             # pazartesi, Türkiy
 ANALIZ = ortam("ANALIZ", "1") == "1"                        # günlük teknik analiz grafikleri
 ANALIZ_COINLER = ortam("ANALIZ_COINLER", "BTC,ETH,SOL")
 ANALIZ_SAATI = ortam("ANALIZ_SAATI", "10:30")               # her gün, Türkiye saati
+LISTELEME = ortam("LISTELEME", "1") == "1"                  # borsa listeleme / delist duyuruları
+LISTELEME_BORSALAR = ortam("LISTELEME_BORSALAR", "binance,okx,bitget,coinbase,btcturk,paribu")
 HASHTAG = ortam("HASHTAG", "0") == "1"                     # Telegram mesajlarına hashtag ekle (varsayılan: hayır)
 
 TR_SAAT = timezone(timedelta(hours=3))      # Türkiye (yaz/kış değişmez)
@@ -1278,11 +1281,25 @@ def abd_acilis_tam(kuru=False):
     return 0
 
 
+def listeleme_kontrol(durum, kuru=False):
+    """Borsalardaki yeni listeleme ve delist duyurularını yollar."""
+    import listeleme
+    borsalar = [b.strip().lower() for b in LISTELEME_BORSALAR.split(",") if b.strip()]
+    adet = 0
+    for _kimlik, metin, isaretle in listeleme.yeni_listelemeler(durum, borsalar, cevir=ucretsiz_cevir, imza=IMZA):
+        if any([telegram_gonder(h, metin, kuru) for h in haber_hedefleri()]):
+            isaretle()
+            adet += 1
+            time.sleep(0 if kuru else 1)
+    return adet
+
+
 def zamanli_mesajlar(durum, kuru=False):
     """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
     kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA or HAFTALIK_OZET) else []
-    sonuc = {"sabah": 0, "aksam": 0, "haftalik": 0, "analiz": 0, "veri": 0, "borsa": 0, "fiyat": 0}
-    for ad, calis in (("sabah", lambda: sabah_mesaji(durum, kuru)),
+    sonuc = {"sabah": 0, "aksam": 0, "haftalik": 0, "analiz": 0, "veri": 0, "borsa": 0, "fiyat": 0, "listeleme": 0}
+    for ad, calis in (("listeleme", lambda: listeleme_kontrol(durum, kuru) if LISTELEME else 0),
+                      ("sabah", lambda: sabah_mesaji(durum, kuru)),
                       ("aksam", lambda: aksam_mesaji(durum, kuru)),
                       ("analiz", lambda: gunluk_analiz(durum, kuru) if ANALIZ else 0),
                       ("haftalik", lambda: haftalik_ozet(durum, kripto, kuru) if HAFTALIK_OZET else 0),
@@ -1306,6 +1323,17 @@ def test_onizlemeleri(durum, kuru=False):
         haftalik = haftalik_metni(durum, simdi_tr, kripto_piyasa(), test=True)
         if haftalik:
             kisisel_gonder(haftalik, kuru)
+    if LISTELEME:
+        try:
+            import listeleme
+            ornek = next(((b, t) for _, b, _z in listeleme.binance_duyurulari(48)
+                          if (t := listeleme.tur_belirle(b))), None)
+            if ornek:
+                metin = listeleme.duyuru_mesaji("Binance", ornek[1], ornek[0], ucretsiz_cevir, IMZA)
+                if metin:
+                    kisisel_gonder("🧪 <i>TEST MESAJI (son Binance listelemesi)</i>\n" + metin, kuru)
+        except Exception as hata:  # noqa: BLE001
+            log.warning("Listeleme önizlemesi yapılamadı: %s", hata)
     if ANALIZ and TELEGRAM_CHAT_ID:
         sonuclar = analizleri_hazirla()
         if sonuclar:
@@ -1418,9 +1446,9 @@ def calistir(kuru=False, test=False):
     z = zamanli_mesajlar(durum, kuru)
     kanal_hata_bildirimi(durum, kuru)
     durum_kaydet(durum)
-    log.info("Bitti: %d haber, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d akşam, %d haftalık, "
-             "%d analiz gönderildi.", gonderilen, z["fiyat"], z["veri"], z["borsa"], z["sabah"], z["aksam"],
-             z["haftalik"], z["analiz"])
+    log.info("Bitti: %d haber, %d listeleme, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d akşam, %d haftalık, "
+             "%d analiz gönderildi.", gonderilen, z["listeleme"], z["fiyat"], z["veri"], z["borsa"], z["sabah"],
+             z["aksam"], z["haftalik"], z["analiz"])
 
 
 def main():
