@@ -1,0 +1,36 @@
+name: Kaynak testi (geçici)
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Borsa duyuru kaynaklarını dene
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36", "Accept": "application/json"}
+          K = {
+            "binance_cms": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&pageNo=1&pageSize=8&catalogId=48",
+            "binance_info": "https://www.binance.info/bapi/composite/v1/public/cms/article/list/query?type=1&pageNo=1&pageSize=8&catalogId=48",
+            "okx": "https://www.okx.com/api/v5/support/announcements?annType=announcements-new-listings",
+            "bybit": "https://api.bybit.com/v5/announcements/index?locale=en-US&type=new_crypto&limit=8",
+            "upbit": "https://api-manager.upbit.com/api/v1/announcements?os=web&page=1&per_page=8&category=trade",
+            "bitget": "https://api.bitget.com/api/v2/public/annoucements?language=en_US&annType=coin_listings",
+            "kucoin": "https://api.kucoin.com/api/v3/announcements?annType=new-listings&lang=en_US&pageSize=8",
+            "coinbase_products": "https://api.exchange.coinbase.com/products",
+            "binance_vision": "https://data-api.binance.vision/api/v3/exchangeInfo?permissions=SPOT",
+            "btcturk": "https://api.btcturk.com/api/v2/server/exchangeinfo",
+            "paribu": "https://www.paribu.com/ticker",
+            "mexc_symbols": "https://api.mexc.com/api/v3/defaultSymbols",
+          }
+          for ad, url in K.items():
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20)
+                  veri = r.read()
+                  print(f"=== {ad}: {r.status} {len(veri)} bayt")
+                  print(veri[:700].decode("utf-8", "replace").replace("\n", " "))
+              except Exception as e:
+                  print(f"=== {ad}: HATA {str(e)[:150]}")
+          PY
