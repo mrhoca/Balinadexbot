@@ -504,6 +504,22 @@
    ],
    "puan": 7,
    "zaman": 1796236842.3319993
+  },
+  {
+   "baslik": "Bernie Sanders Yapay Zekâyı \"Ulusal Acil Durum\" Olarak Niteledi, Süper Zekânın Yasaklanmasını Talep Etti",
+   "kelimeler": [
+    "ai",
+    "ban",
+    "bernie",
+    "calls",
+    "demands",
+    "emergency",
+    "national",
+    "sanders",
+    "superintelligence"
+   ],
+   "puan": 7,
+   "zaman": 1796239253.5500855
   }
  ],
  "gorulen": {
@@ -513,6 +529,7 @@
   "048bee184f557757": 1796148059.5353413,
   "0501c120ab519950": 1796074101.740886,
   "05cb5b356bc79b4f": 1796041629.3829243,
+  "05ddc0030fcf179e": 1796239253.5500855,
   "06407f506773a874": 1795894228.8236098,
   "06b5c9c1c54a5a7a": 1795894228.8236098,
   "06d8862e289779d6": 1795942384.1301966,
@@ -794,8 +811,10 @@
   "e24c0276f337796f": 1796139850.5723848,
   "e42ed20995ab81d1": 1796163637.4476187,
   "e551f60712bdd9bb": 1795894228.8236098,
+  "e789d178c98e79d1": 1796239253.5500855,
   "e9295fae8e41ca56": 1796041629.3829243,
   "e9773758f43812ab": 1796151660.0997038,
+  "ea6d0ed04aa53dd3": 1796239253.5500855,
   "ec44643b65c71a1b": 1796143275.5788915,
   "ec46fa9b480f244c": 1795894228.8236098,
   "ecd071d41db5c7f3": 1796047003.4660487,
@@ -1452,9 +1471,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796238646.278462,
-   "ilk:bitget": 1796238646.278462,
-   "ilk:okx": 1796238062.107819,
+   "ilk:binance": 1796239260.8543944,
+   "ilk:bitget": 1796239260.8543944,
+   "ilk:okx": 1796239260.8543944,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
