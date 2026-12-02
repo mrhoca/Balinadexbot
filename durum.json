@@ -1,5 +1,5 @@
 {
- "aksam_tarih": "2026-12-01",
+ "aksam_tarih": "2026-12-02",
  "analiz_tarih": "2026-12-02",
  "baslatildi": true,
  "borsa_acilis": "2026-12-01",
@@ -399,6 +399,27 @@
    ],
    "puan": 10,
    "zaman": 1796224243.181357
+  },
+  {
+   "baslik": "Binance CEO'su Teng, 6,3 milyar dolarlık Kuzey Kore saldırısı için özür diledi, güvenlik fonu takvimini belirsiz bıraktı",
+   "kelimeler": [
+    "$6",
+    "apologizes",
+    "billion",
+    "binance",
+    "ceo",
+    "fund",
+    "hack",
+    "korea",
+    "leaves",
+    "north",
+    "open",
+    "safety",
+    "teng",
+    "timeline"
+   ],
+   "puan": 7,
+   "zaman": 1796230860.6437716
   }
  ],
  "gorulen": {
@@ -495,6 +516,7 @@
   "471b7dec27a6578f": 1795894228.8236098,
   "4751a0046c300a1a": 1796047003.4660487,
   "48e81f6caab228d3": 1795894228.8236098,
+  "4ade2db7a09fec56": 1796230860.6437716,
   "4b2c934570ffa2cb": 1795894228.8236098,
   "4c0397f804b97f23": 1796223044.4828227,
   "4dcec03cd14de5c5": 1796059666.5554614,
@@ -1339,9 +1361,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796230243.2297554,
-   "ilk:bitget": 1796230243.2297554,
-   "ilk:okx": 1796230243.2297554,
+   "ilk:binance": 1796230865.6201384,
+   "ilk:bitget": 1796230865.6201384,
+   "ilk:okx": 1796230865.6201384,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
