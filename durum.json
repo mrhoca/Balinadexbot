@@ -553,6 +553,23 @@
    ],
    "puan": 9,
    "zaman": 1796243933.5487084
+  },
+  {
+   "baslik": "Bitcoin, enflasyon düşene kadar 60.000$-90.000$ aralığında kalabilir: CoinShares",
+   "kelimeler": [
+    "$60k",
+    "$90k",
+    "bitcoin",
+    "coinshares",
+    "eases",
+    "inflation",
+    "may",
+    "range",
+    "stay",
+    "until"
+   ],
+   "puan": 9,
+   "zaman": 1796249438.9511738
   }
  ],
  "gorulen": {
@@ -871,6 +888,7 @@
   "f24995bad13abdc5": 1796231440.0394838,
   "f5ba222be897bbf1": 1795894228.8236098,
   "f5f37008975b6f0b": 1796139850.5723848,
+  "f6a72cef1cf7b606": 1796249438.9511738,
   "f7dd2298f7836caa": 1796067784.6762633,
   "f8097d7ecb1ffeb0": 1796240441.3021274,
   "f8118b7ad155dcde": 1796248239.5932443,
@@ -1516,9 +1534,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796248860.9357905,
-   "ilk:bitget": 1796248860.9357905,
-   "ilk:okx": 1796248860.9357905,
+   "ilk:binance": 1796249446.1207826,
+   "ilk:bitget": 1796249446.1207826,
+   "ilk:okx": 1796249446.1207826,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -1844,7 +1862,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1796227267.1270783
+  "zaman": 1796249449.0960984
  },
  "veri_uyarilari": {
   "1796217300": 1796213440.232258
