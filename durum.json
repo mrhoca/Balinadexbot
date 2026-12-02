@@ -455,6 +455,25 @@
    ],
    "puan": 7,
    "zaman": 1796232042.0040333
+  },
+  {
+   "baslik": "Size Tebligat Var: Binance, Bitcoin Dust Kullanarak Hacker'lara Mahkeme Emirleri Gönderiyor",
+   "kelimeler": [
+    "been",
+    "binance",
+    "bitcoin",
+    "court",
+    "dust",
+    "hackers",
+    "orders",
+    "sends",
+    "served",
+    "using",
+    "ve",
+    "you"
+   ],
+   "puan": 10,
+   "zaman": 1796233235.4917295
   }
  ],
  "gorulen": {
@@ -679,6 +698,7 @@
   "b0de5bbe674a478c": 1796082166.1017454,
   "b0f219b7c8846d21": 1796067784.6762633,
   "b1c251037c1f3532": 1796047003.4660487,
+  "b298b730f083ef27": 1796233235.4917295,
   "b6126972e863fbb4": 1796209264.454423,
   "b6930b38d3e483c1": 1795894228.8236098,
   "b85d1add0a843679": 1795894228.8236098,
@@ -1399,9 +1419,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796232651.900676,
-   "ilk:bitget": 1796232651.900676,
-   "ilk:okx": 1796232651.900676,
+   "ilk:binance": 1796233242.161538,
+   "ilk:bitget": 1796233242.161538,
+   "ilk:okx": 1796233242.161538,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
