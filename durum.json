@@ -382,6 +382,23 @@
    ],
    "puan": 9,
    "zaman": 1796219437.615924
+  },
+  {
+   "baslik": "ÖZEL HABER: THORChain, 1,5 milyar dolarlık Bybit hack'inden sonra Ether ticaretini nasıl yeniden açtı?",
+   "kelimeler": [
+    "$1",
+    "5b",
+    "bybit",
+    "ethereum",
+    "exclusive",
+    "hack",
+    "how",
+    "reopened",
+    "thorchain",
+    "trading"
+   ],
+   "puan": 10,
+   "zaman": 1796224243.181357
   }
  ],
  "gorulen": {
@@ -432,6 +449,7 @@
   "230fc238c75c3fcb": 1796110240.0066757,
   "247a28f77186a0da": 1795894228.8236098,
   "2500788edc894b14": 1796143275.5788915,
+  "25d418a2b9a3c40e": 1796224243.181357,
   "27d732ac7af08535": 1796101676.704858,
   "2897f238dd23a30d": 1796207452.197167,
   "28a67bcff7b2a97f": 1796059666.5554614,
@@ -1315,9 +1333,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796223667.2070987,
-   "ilk:bitget": 1796223667.2070987,
-   "ilk:okx": 1796223667.2070987,
+   "ilk:binance": 1796224251.768642,
+   "ilk:bitget": 1796224251.768642,
+   "ilk:okx": 1796224251.768642,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
