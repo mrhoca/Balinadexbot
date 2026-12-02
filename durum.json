@@ -438,6 +438,23 @@
    ],
    "puan": 12,
    "zaman": 1796231440.0394838
+  },
+  {
+   "baslik": "Nvidia çip tartışması hisse senetlerini olumsuz etkilerken Bitcoin 60.000 $'ın daha da altına düştü",
+   "kelimeler": [
+    "$60k",
+    "below",
+    "bitcoin",
+    "chip",
+    "controversy",
+    "drops",
+    "further",
+    "nvidia",
+    "stocks",
+    "weighs"
+   ],
+   "puan": 7,
+   "zaman": 1796232042.0040333
   }
  ],
  "gorulen": {
@@ -497,6 +514,7 @@
   "29719403055bf913": 1796078555.6223962,
   "29e5f575adb06347": 1796161838.1809404,
   "2ac96f07e578ddb4": 1796037277.3388247,
+  "2b85300efa3aeb5c": 1796232042.0040333,
   "2bf08572bba24ddd": 1795894228.8236098,
   "2c1e0d72d1905a74": 1796082166.1017454,
   "2dbd1e66e50bc434": 1796164247.9256213,
@@ -1381,9 +1399,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796231446.2456949,
-   "ilk:bitget": 1796231446.2456949,
-   "ilk:okx": 1796231446.2456949,
+   "ilk:binance": 1796232048.4017324,
+   "ilk:bitget": 1796232048.4017324,
+   "ilk:okx": 1796232048.4017324,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
