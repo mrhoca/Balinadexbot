@@ -539,6 +539,20 @@
    ],
    "puan": 7,
    "zaman": 1796240441.3021274
+  },
+  {
+   "baslik": "Coinbase, stabil coin ödülleri davasını neden Fed'e taşıdı?",
+   "kelimeler": [
+    "case",
+    "coinbase",
+    "fed",
+    "rewards",
+    "stablecoin",
+    "took",
+    "why"
+   ],
+   "puan": 9,
+   "zaman": 1796243933.5487084
   }
  ],
  "gorulen": {
@@ -562,9 +576,11 @@
   "0b478f3d8d668bfe": 1796241663.5682583,
   "0bb01f95a88b6c7a": 1796110240.0066757,
   "0e18c90fe9c61627": 1796195438.3521616,
+  "0e4638778c9a84c8": 1796243933.5487084,
   "101a6c5bdb2500fc": 1795894228.8236098,
   "1134560857db5cb3": 1796041629.3829243,
   "12fa1ee17929bf96": 1796136336.9498732,
+  "13096b3bec7a1796": 1796243933.5487084,
   "131e820fc767d4b9": 1796139850.5723848,
   "1347d54bbc8e2515": 1796196041.0072534,
   "1532c4cb6069bf84": 1796063526.057506,
@@ -1495,9 +1511,9 @@
    "bitget:12560603902134": 1796208607.8216798,
    "bitget:12560603902138": 1796208607.8216798,
    "bitget:12560603902179": 1796208607.8216798,
-   "ilk:binance": 1796243469.0258396,
-   "ilk:bitget": 1796243469.0258396,
-   "ilk:okx": 1796243469.0258396,
+   "ilk:binance": 1796243939.159603,
+   "ilk:bitget": 1796243939.159603,
+   "ilk:okx": 1796243939.159603,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
