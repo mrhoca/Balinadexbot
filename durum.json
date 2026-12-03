@@ -829,6 +829,22 @@
    ],
    "puan": 7,
    "zaman": 1796321438.585059
+  },
+  {
+   "baslik": "Bitcoin Çakılırken Zcash Yükseliyor; Kuantum Güvenliğine Yönelik Güncelleme Birkaç Hafta İçinde Geliyor",
+   "kelimeler": [
+    "bitcoin",
+    "crashes",
+    "due",
+    "pumps",
+    "quantum",
+    "safe",
+    "upgrade",
+    "weeks",
+    "zcash"
+   ],
+   "puan": 8,
+   "zaman": 1796330441.053054
   }
  ],
  "gorulen": {
@@ -974,6 +990,7 @@
   "572dd60bd5fdea1c": 1796212704.4153204,
   "5858a8ef8cae984f": 1795894228.8236098,
   "58793a856ad1357a": 1795894228.8236098,
+  "58b29ccfc4540552": 1796330441.053054,
   "59970acdf4966bf7": 1796311852.1880815,
   "5a38d8f75fb36eca": 1796120093.48044,
   "5ab3129c3bac2428": 1796246442.4788697,
@@ -1869,9 +1886,9 @@
    "bitget:12560603902241": 1796293815.1579716,
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
-   "ilk:binance": 1796329850.3450937,
-   "ilk:bitget": 1796329850.3450937,
-   "ilk:okx": 1796329850.3450937,
+   "ilk:binance": 1796330447.2760253,
+   "ilk:bitget": 1796330447.2760253,
+   "ilk:okx": 1796330447.2760253,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
