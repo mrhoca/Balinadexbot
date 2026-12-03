@@ -735,6 +735,24 @@
    ],
    "puan": 11,
    "zaman": 1796301053.0150168
+  },
+  {
+   "baslik": "Sabah Bülteni: NSA, Artık Kuantum Sonrası Kriptonun Gerekli Olduğu Uyarısında Bulunurken Bitcoin Düşüyor",
+   "kelimeler": [
+    "bitcoin",
+    "crypto",
+    "minute",
+    "morning",
+    "needed",
+    "now",
+    "nsa",
+    "plummets",
+    "post",
+    "quantum",
+    "warns"
+   ],
+   "puan": 6,
+   "zaman": 1796304038.1665397
   }
  ],
  "gorulen": {
@@ -917,6 +935,7 @@
   "7c4c0f4cf79f40d3": 1795894228.8236098,
   "7c83d1c71fa5df91": 1796139850.5723848,
   "7cc7ab96ed30fcdd": 1796055535.029046,
+  "7d24cdd2147e016c": 1796304038.1665397,
   "7f7b9c3a8a05212b": 1795894228.8236098,
   "803c49d65133baa3": 1796128406.1036294,
   "804eac7ea06ec41d": 1795982776.51416,
@@ -1740,9 +1759,9 @@
    "bitget:12560603902236": 1796284873.1124349,
    "bitget:12560603902241": 1796293815.1579716,
    "bitget:12560603902242": 1796290837.1252308,
-   "ilk:binance": 1796303442.1517663,
-   "ilk:bitget": 1796303442.1517663,
-   "ilk:okx": 1796303442.1517663,
+   "ilk:binance": 1796304044.8032436,
+   "ilk:bitget": 1796304044.8032436,
+   "ilk:okx": 1796304044.8032436,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
