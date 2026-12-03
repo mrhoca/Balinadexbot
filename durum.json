@@ -812,6 +812,23 @@
    ],
    "puan": 8,
    "zaman": 1796320862.3895915
+  },
+  {
+   "baslik": "Trump Media, satış baskılarının teminatı etkilediği Bitcoin kredisi şartlarını açıkladı",
+   "kelimeler": [
+    "bitcoin",
+    "collateral",
+    "loan",
+    "media",
+    "off",
+    "pressures",
+    "reveals",
+    "sell",
+    "terms",
+    "trump"
+   ],
+   "puan": 7,
+   "zaman": 1796321438.585059
   }
  ],
  "gorulen": {
@@ -1059,6 +1076,7 @@
   "9d957103bc4a7088": 1796059666.5554614,
   "9db96cefb66fc209": 1796215238.6269855,
   "9fff2ec8716d270a": 1796227263.2885792,
+  "a058fce04f153b99": 1796321438.585059,
   "a0a808f9ff043df5": 1796218844.119555,
   "a0d9f0bf5421bf54": 1796287237.7803347,
   "a1453651896f8848": 1796306465.103402,
@@ -1145,6 +1163,7 @@
   "d488600f3f742f89": 1796037277.3388247,
   "d71b3686e5dea730": 1795894228.8236098,
   "d7a719d0f5c45092": 1796248239.5932443,
+  "d9687ed63876b4ff": 1796321438.585059,
   "da36bf67e31c48a3": 1796101676.704858,
   "da51f2da58eae8dc": 1795894228.8236098,
   "dad1349a43578192": 1796143275.5788915,
@@ -1842,9 +1861,9 @@
    "bitget:12560603902236": 1796284873.1124349,
    "bitget:12560603902241": 1796293815.1579716,
    "bitget:12560603902242": 1796290837.1252308,
-   "ilk:binance": 1796320872.112568,
-   "ilk:bitget": 1796320872.112568,
-   "ilk:okx": 1796320872.112568,
+   "ilk:binance": 1796321448.913355,
+   "ilk:bitget": 1796321448.913355,
+   "ilk:okx": 1796321448.913355,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
