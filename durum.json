@@ -647,6 +647,22 @@
    ],
    "puan": 7,
    "zaman": 1796281258.4587452
+  },
+  {
+   "baslik": "NSA'in kuantum güvenliği konusunda iyileştirme çağrısı yapmasının ardından Bitcoin 56.000 $'ın altına düştü",
+   "kelimeler": [
+    "$56k",
+    "below",
+    "bitcoin",
+    "breaks",
+    "nsa",
+    "quantum",
+    "security",
+    "upgrade",
+    "urges"
+   ],
+   "puan": 7,
+   "zaman": 1796287237.7803347
   }
  ],
  "gorulen": {
@@ -866,6 +882,7 @@
   "9db96cefb66fc209": 1796215238.6269855,
   "9fff2ec8716d270a": 1796227263.2885792,
   "a0a808f9ff043df5": 1796218844.119555,
+  "a0d9f0bf5421bf54": 1796287237.7803347,
   "a4973aba0a639dcb": 1796188238.4379199,
   "a4b5ccb84181c602": 1796225456.7335365,
   "a5161740d5e9d238": 1795894228.8236098,
@@ -1628,9 +1645,9 @@
    "bitget:12560603902219": 1796258439.2562938,
    "bitget:12560603902226": 1796269840.730702,
    "bitget:12560603902236": 1796284873.1124349,
-   "ilk:binance": 1796286651.1023324,
-   "ilk:bitget": 1796286651.1023324,
-   "ilk:okx": 1796286651.1023324,
+   "ilk:binance": 1796287244.4842932,
+   "ilk:bitget": 1796287244.4842932,
+   "ilk:okx": 1796287244.4842932,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
