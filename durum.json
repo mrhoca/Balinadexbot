@@ -701,6 +701,23 @@
    ],
    "puan": 7,
    "zaman": 1796293801.1250648
+  },
+  {
+   "baslik": "Bitcoin, kuantum ve yapay zekâ güvenliğiyle ilgili endişeler nedeniyle 28 ayın en düşük seviyesi olan 52.000 $'a geriledi",
+   "kelimeler": [
+    "$52k",
+    "28",
+    "ai",
+    "bitcoin",
+    "falls",
+    "fears",
+    "low",
+    "month",
+    "quantum",
+    "security"
+   ],
+   "puan": 6,
+   "zaman": 1796299840.1994057
   }
  ],
  "gorulen": {
@@ -1015,6 +1032,7 @@
   "da36bf67e31c48a3": 1796101676.704858,
   "da51f2da58eae8dc": 1795894228.8236098,
   "dad1349a43578192": 1796143275.5788915,
+  "dbe8d4680c04dbcd": 1796299840.1994057,
   "dc5658eb878e674a": 1795894228.8236098,
   "ddca042e0332e4e4": 1795989038.0305684,
   "deb9f554732c5994": 1795894228.8236098,
@@ -1702,9 +1720,9 @@
    "bitget:12560603902236": 1796284873.1124349,
    "bitget:12560603902241": 1796293815.1579716,
    "bitget:12560603902242": 1796290837.1252308,
-   "ilk:binance": 1796299262.108031,
-   "ilk:bitget": 1796299262.108031,
-   "ilk:okx": 1796299262.108031,
+   "ilk:binance": 1796299845.6793625,
+   "ilk:bitget": 1796299845.6793625,
+   "ilk:okx": 1796299845.6793625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
