@@ -1,93 +1,124 @@
-# BalinaDex Haber Botu: Kurulum
+# BalinaDex Bot: Kurulum Rehberi
 
-Bot ne yapar:
-- CoinDesk, Cointelegraph, The Block ve Decrypt'i 10 dakikada bir tarar.
-- Sadece **önemli** haberleri seçer: hack, ETF kararı, FED, regülasyon, sert düşüş/yükseliş, borsa sorunları gibi.
-- Haberi **Türkçe** olarak Telegram'dan sana (ve istersen @balinadex kanalına) yollar.
-- BTC, ETH, SOL, XRP, BNB, DOGE'de 1 saatte sert hareket olursa fiyat uyarısı atar.
-- **Her sabah 10:00 (TR):** "Günaydın bol kazançlar Balinadex ailesi ❤️🔥" + o gün açıklanacak önemli ABD verileri.
-- **Her akşam 20:00 (TR):** "Bizi takip ederek destek olursanız seviniriz❤️" + YouTube, Instagram ve TikTok linkleri.
-- **Listeleme ve delist duyuruları:** Binance, OKX, Bitget yeni coin listeleme duyuruları, Binance delist duyuruları; Coinbase, BtcTurk ve Paribu'da yeni coin işleme açılınca anında mesaj.
-- **ABD verileri:** TÜFE, NFP, FED faiz kararı, GSYH, PCE gibi önemli verilerden yaklaşık 1 saat önce beklenti ve önceki değerle uyarı atar.
-- **Her pazartesi 11:00 (TR):** "Haftanın önemli gelişmeleri": bu haftanın ABD verileri (gün gün), geçen haftanın öne çıkan haberleri ve kripto haftalık performans tablosu.
-- **Her gün 10:30 (TR):** BTC, ETH ve SOL için 4 saatlik grafik: destek/direnç bölgeleri, trend çizgileri ve trend bulutu, üzerinde BalinaDex yazısıyla. Her coin ayrı gönderi olarak, altında kısa seviye özetiyle gider.
-- **Her akşam 19:00 (TR):** BTC, ETH ve son 24 saatin en hareketli 2 altcoini için grafik; her birinin altında seviyeleri anlatan kısa, doğal bir yorum.
-- **ABD borsası:** Açılış mesajı tam açılış dakikasında gider (TR saatiyle kışın 17:30, yazın 16:30; ilk fiyatlar oluşsun diye ~45 sn sonra). Bunu ayrı bir zamanlama (`abd-acilis.yml`) yapar. Kapanışta da S&P 500, Nasdaq, Dow Jones için tablolu mesaj gider. Hafta sonu ve tatillerde atmaz.
-- Mesajlarda **başka kanalların @ isimleri, t.me linkleri ve site linkleri otomatik silinir**. Sadece senin imzan kalır: `🐋 BalinaDex | @balinadex`. Telegram mesajlarında hashtag kullanılmaz (`HASHTAG: "1"` ile açılabilir).
-
-Ücretsiz çalışır. İstersen sonradan yapay zekâ anahtarı ekleyip daha akıcı Türkçe alabilirsin.
+Bu paket BalinaDex Telegram botunun tamamıdır. Sıfırdan kurmak için aşağıdaki adımları sırayla yap.
+Şifreler (token'lar) bu pakette **yoktur**, onları kurulumda kendin gireceksin.
 
 ---
 
-## 1) Telegram botunu oluştur (2 dk)
-1. Telegram'da **@BotFather**'ı aç → `/newbot` yaz.
-2. Bota bir isim ver (örn. `BalinaDex Haber`), sonra `bot` ile biten bir kullanıcı adı (örn. `balinadex_haber_bot`).
-3. BotFather sana bir **token** verir (`123456789:AA...` gibi). Bunu kopyala, kimseyle paylaşma.
-4. Kendi botunu aç ve **Başlat (Start)** butonuna bas. (Basmazsan bot sana yazamaz.)
+## Bot neler yapıyor?
 
-## 2) Telegram ID'ni öğren
-- **@userinfobot**'a herhangi bir mesaj at. Sana `Id: 123456789` gibi bir sayı verir. Bu senin `TELEGRAM_CHAT_ID`'n.
-
-## 3) (İsteğe bağlı) @balinadex kanalına da göndersin
-- Kanal ayarları → Yöneticiler → Yönetici ekle → botunu seç → **Mesaj gönderme** izni açık olsun.
-- İlk başta sadece kendine gelsin, beğenirsen kanalı ekle. Önerim bu.
-
-## 4) GitHub'a yükle
-1. github.com'da hesap aç → sağ üstte **+** → **New repository**.
-2. İsim: `balinadex-haber-botu` → **Private** seç → **Create repository**.
-3. **Add file → Upload files** ile `bot.py` ve `requirements.txt` dosyalarını yükle → **Commit changes**.
-4. **Add file → Create new file** → dosya adı kutusuna aynen şunu yaz:
-   `.github/workflows/haber-bot.yml`
-   İçine `haber-bot.yml` dosyasının içeriğini yapıştır → **Commit changes**.
-
-## 5) Şifreleri (Secrets) ekle
-Depoda **Settings → Secrets and variables → Actions → New repository secret**:
-
-| İsim | Değer |
+| Ne | Ne zaman (Türkiye saati) |
 |---|---|
-| `TELEGRAM_BOT_TOKEN` | BotFather'dan aldığın token |
-| `TELEGRAM_CHAT_ID` | @userinfobot'un verdiği sayı |
-| `TELEGRAM_KANAL` | `@balinadex` (kanala da gitsin istersen, yoksa ekleme) |
-| `ANTHROPIC_API_KEY` | İsteğe bağlı: daha akıcı Türkçe ve daha akıllı haber seçimi için |
+| Önemli kripto haberleri (Türkçe) | Anında, 10 dakikada bir kontrol |
+| Borsa listeleme / delist duyuruları (Binance, OKX, Bitget, Coinbase, BtcTurk, Paribu) | Anında |
+| Sert fiyat hareketi uyarısı (BTC, ETH, SOL, XRP, BNB, DOGE) | 1 saatte sert hareket olunca |
+| Günaydın mesajı + günün ABD verileri | Her gün 10:00 |
+| BTC, ETH, SOL grafik analizi (tek tek) | Her gün 10:30 |
+| Haftanın önemli gelişmeleri | Her pazartesi 11:00 |
+| ABD borsası açılışı (tablolu) | Açılış dakikasında (kışın 17:30, yazın 16:30) |
+| Önemli ABD verisi uyarısı (TÜFE, NFP, FED...) | Veriden ~1 saat önce |
+| BTC, ETH + en hareketli 2 altcoin analizi, kısa yorumlu | Her gün 19:00 |
+| Takip mesajı (YouTube, Instagram, TikTok linkleri) | Her gün 20:00 |
+| ABD borsası kapanışı | Kapanıştan sonra (gece) |
 
-## 6) Dene ve başlat
-1. Depoda **Actions** sekmesi → solda **BalinaDex Haber Botu** → **Run workflow** → mod: **test** → Run.
-   Telegram'a 🧪 TEST mesajları gelir: bir haber, sabah mesajı, borsa tablosu ve sıradaki ABD verisi. Böylece görünümü görürsün (kanala gitmez).
-2. Sonra bir kez **mod: normal** ile çalıştır. Sana "✅ Bot çalışıyor" mesajı gelir.
-3. Bitti. Artık bot 10 dakikada bir kendisi çalışır.
+Mesajlarda başka kanalların @ isimleri ve linkleri otomatik silinir, hashtag kullanılmaz.
+Sadece imza kalır: `🐋 BalinaDex | @balinadex`
+
+---
+
+## 1) Telegram botu
+
+1. Telegram'da **@BotFather** → `/newbot` → isim ver → `bot` ile biten kullanıcı adı ver.
+2. Verilen **token**'ı kaydet (`123456789:AA...`). Kimseyle paylaşma.
+3. Kendi botunu aç ve **Başlat**'a bas.
+4. **@userinfobot**'a yaz, verdiği **Id** numarası senin `TELEGRAM_CHAT_ID`'n.
+5. Kanal için: Kanal → Yöneticiler → botu ekle → **Mesaj gönderme** izni açık olsun.
+
+## 2) GitHub deposu
+
+1. github.com → **New repository** → isim ver → **Public** seç (public depoda GitHub süre sınırı yok) → oluştur.
+2. Bu paketteki dosyaları yükle. `.github/workflows/` klasöründeki iki dosya (`haber-bot.yml`, `abd-acilis.yml`)
+   bu klasör yolunda durmalı. Telefondan: **Add file → Create new file** → dosya adına
+   `.github/workflows/haber-bot.yml` yaz ve içeriği yapıştır (diğeri için de aynısı).
+3. GitHub ayarlarında **Settings → Emails → "Keep my email addresses private"** açık olsun.
+
+## 3) Şifreler (Secrets)
+
+Depo → **Settings → Secrets and variables → Actions → New repository secret**.
+Adları kopyala-yapıştır yap (Türkçe klavyede "I" harfi "İ" olabiliyor).
+
+| Name | Secret |
+|---|---|
+| `TELEGRAM_BOT_TOKEN` | BotFather'ın verdiği token |
+| `TELEGRAM_CHAT_ID` | @userinfobot'un verdiği sayı |
+| `TELEGRAM_KANAL` | Kanalın kullanıcı adı, örn. `@balinadex` |
+| `ANTHROPIC_API_KEY` | İsteğe bağlı: daha akıcı Türkçe haber için |
+| `MYMEMORY_EPOSTA` | İsteğe bağlı: yedek çevirinin günlük kotasını artırır |
+
+## 4) Zamanında çalışması için cron-job.org
+
+GitHub'ın kendi zamanlayıcısı çok gecikiyor. Bu yüzden ücretsiz cron-job.org servisi botu dakikası dakikasına çalıştırır.
+
+**a) GitHub anahtarı:** https://github.com/settings/personal-access-tokens/new
+- Token name: `cron-job`
+- Repository access: **Only select repositories** → bot deposu
+- Permissions → **Actions: Read and write** (başka izin verme)
+- **Generate token** → `github_pat_...` kodunu kaydet.
+
+**b) cron-job.org:** https://console.cron-job.org → **Create cronjob** → en altta **IMPORT FROM CURL**.
+Aşağıdaki satırlarda `KODUN` yerine anahtarı, `KULLANICI/DEPO` yerine deponu (örn. `mrhoca/Balinadexbot`) yaz.
+
+Haberler (zamanlama: **Every 10 minutes**):
+```
+curl -X POST -H "Authorization: Bearer KODUN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"ref":"main","inputs":{"mod":"normal"}}' https://api.github.com/repos/KULLANICI/DEPO/actions/workflows/haber-bot.yml/dispatches
+```
+
+Borsa açılışı (zamanlama: **Every hour**):
+```
+curl -X POST -H "Authorization: Bearer KODUN" -H "Accept: application/vnd.github+json" -H "Content-Type: application/json" -d '{"ref":"main"}' https://api.github.com/repos/KULLANICI/DEPO/actions/workflows/abd-acilis.yml/dispatches
+```
+
+## 5) Test
+
+Depo → **Actions** → **BalinaDex Haber Botu** → **Run workflow** → mod: **test**.
+Sana özelden örnek mesajlar gelir (kanala gitmez). En sondaki **Kanal kontrolü** mesajı ✅ diyorsa kurulum tamam.
+"Test" seçimi kalıcı değildir; bot kendi çalışırken hep normal modda çalışır.
 
 ---
 
 ## Ayarlar
-`haber-bot.yml` içindeki `# İstersen buradan ayarla` bölümünden değiştirebilirsin:
-- `ONEM_ESIGI_KELIME`: Çok haber geliyorsa 7-8 yap, az geliyorsa 5 yap.
-- `ONEM_ESIGI_AI`: Yapay zekâ anahtarı varsa aynı mantık (1-10).
-- `FIYAT_UYARISI`: `0` yaparsan fiyat uyarıları kapanır.
-- `IMZA`: Mesajların altındaki imza.
-- `SABAH_MESAJI` / `SABAH_SAATI`: Sabah mesajının metni ve saati (Türkiye saati).
-- `SABAH_TAKVIM`: `0` yaparsan sabah mesajına ABD verileri eklenmez.
-- `AKSAM_MESAJI` / `AKSAM_SAATI`: Akşam takip mesajının metni ve saati (`0` = kapalı).
-- `ABD_VERI_UYARISI`, `ABD_BORSA`, `HAFTALIK_OZET`: `0` yaparsan o özellik kapanır.
-- `HAFTALIK_SAAT`: Pazartesi özetinin saati (Türkiye saati).
-- `LISTELEME` / `LISTELEME_BORSALAR`: Listeleme takibini aç/kapat ve hangi borsalar (binance, okx, bitget, kucoin, coinbase, btcturk, paribu).
-- `ANALIZ_AKSAM`, `ANALIZ_AKSAM_SAATI`: Akşam analizini aç/kapat ve saati.
-- `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI`: Günlük grafiklerin açık/kapalı durumu, hangi coinler (BTC, ETH, SOL, XRP, DOGE) ve saati.
 
-Not: ABD verisinin **sonucu** (açıklanan rakam), kripto sitelerinde haber olunca haber filtresinden geçip gelir.
-Bot 10 dakikada bir çalıştığı için mesajlar birkaç dakika geç gelebilir (örn. sabah mesajı 10:05 civarı).
+`.github/workflows/haber-bot.yml` içindeki `# İstersen buradan ayarla` bölümünden değiştirilir:
 
-## Sorun olursa
-- **Mesaj gelmiyor:** Botuna Start'a bastın mı? Token ve ID doğru mu? Actions sekmesinde kırmızı çarpıya tıklayıp hata satırına bak.
-- **"Permission denied" / push hatası:** Settings → Actions → General → Workflow permissions → **Read and write permissions** seç.
-- **Kanala gitmiyor:** Bot kanalda yönetici mi, mesaj gönderme izni var mı?
-- GitHub zamanlanmış çalışmaları bazen birkaç dakika geciktirir, bu normal.
+| Ayar | Ne işe yarar |
+|---|---|
+| `IMZA` | Mesajların altındaki imza |
+| `ONEM_ESIGI_KELIME` | Haber seçiciliği: büyük sayı = daha az haber |
+| `FIYAT_UYARISI` | `0` = fiyat uyarıları kapalı |
+| `SABAH_MESAJI`, `SABAH_SAATI`, `SABAH_TAKVIM` | Günaydın mesajı, saati, ABD verileri eklensin mi |
+| `AKSAM_MESAJI`, `AKSAM_SAATI` | Akşam takip mesajı ve saati (`0` = kapalı) |
+| `ABD_VERI_UYARISI`, `ABD_BORSA` | ABD veri uyarıları ve borsa mesajları |
+| `HAFTALIK_OZET`, `HAFTALIK_SAAT` | Pazartesi özeti ve saati |
+| `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI` | Sabah grafik analizi, coinler, saat |
+| `ANALIZ_AKSAM`, `ANALIZ_AKSAM_SAATI` | Akşam analizi (BTC, ETH + 2 hareketli altcoin) |
+| `LISTELEME`, `LISTELEME_BORSALAR` | Listeleme takibi ve borsalar (binance, okx, bitget, kucoin, coinbase, btcturk, paribu) |
+| `HASHTAG` | `1` = mesajlara hashtag ekle |
 
-## Bilgisayarda çalıştırmak (isteğe bağlı)
-```
-pip install -r requirements.txt
-set TELEGRAM_BOT_TOKEN=...        (Mac/Linux: export TELEGRAM_BOT_TOKEN=...)
-set TELEGRAM_CHAT_ID=...
-python bot.py --kuru              # göndermeden ekrana yazar
-python bot.py --test              # sana deneme mesajı atar
-python bot.py --dongu --dakika 10 # 10 dakikada bir sürekli çalışır
-```
+## Sorun giderme
+
+- **Mesaj gelmiyor:** Botuna Başlat'a bastın mı? Token ve ID doğru mu? Actions sekmesinde kırmızı çarpıya tıklayıp hata satırına bak.
+- **Kanala gitmiyor:** Test modundaki "Kanal kontrolü" mesajı sebebini yazar. Bot ayrıca kanala gönderemezse sana özelden bildirir.
+- **Mesajlar geç geliyor:** cron-job.org'daki iki işin açık olduğundan emin ol.
+- **Push / izin hatası:** Settings → Actions → General → Workflow permissions → **Read and write permissions**.
+
+## Dosyalar
+
+| Dosya | Ne |
+|---|---|
+| `bot.py` | Ana bot: haberler, zamanlı mesajlar, Telegram gönderimi |
+| `analiz.py` | Grafik çizimi, destek/direnç, trend çizgileri, akşam yorumları |
+| `listeleme.py` | Borsa listeleme ve delist takibi |
+| `requirements.txt` | Gerekli Python paketleri |
+| `.github/workflows/haber-bot.yml` | Ana zamanlama ve ayarlar |
+| `.github/workflows/abd-acilis.yml` | ABD borsa açılış mesajı |
+| `durum.json` | Botun hafızası (kurulumda yoktur, bot kendisi oluşturur) |
