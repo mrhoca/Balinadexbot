@@ -627,6 +627,26 @@
    ],
    "puan": 6,
    "zaman": 1796277659.463782
+  },
+  {
+   "baslik": "Trump Media, 883,5 milyon dolarlık borcunu ödemek için Coinbase ve 'dan 450 milyon dolar borç aldı: başvuru",
+   "kelimeler": [
+    "$450",
+    "$883",
+    "blockchain",
+    "borrowed",
+    "coinbase",
+    "com",
+    "debt",
+    "filing",
+    "media",
+    "million",
+    "off",
+    "pay",
+    "trump"
+   ],
+   "puan": 7,
+   "zaman": 1796281258.4587452
   }
  ],
  "gorulen": {
@@ -959,6 +979,7 @@
   "f8097d7ecb1ffeb0": 1796240441.3021274,
   "f8118b7ad155dcde": 1796248239.5932443,
   "f82c94ac88a7ccc8": 1796231440.0394838,
+  "f9517e3f4250b540": 1796281258.4587452,
   "f95e047d3967ee18": 1796217042.5704672,
   "faabb0317bf28eb6": 1796280652.1556034,
   "fb576b1a7c2adaf5": 1796101676.704858,
@@ -1605,9 +1626,9 @@
    "bitget:12560603902179": 1796208607.8216798,
    "bitget:12560603902219": 1796258439.2562938,
    "bitget:12560603902226": 1796269840.730702,
-   "ilk:binance": 1796280652.3074017,
-   "ilk:bitget": 1796280652.3074017,
-   "ilk:okx": 1796280652.3074017,
+   "ilk:binance": 1796281264.2161796,
+   "ilk:bitget": 1796281264.2161796,
+   "ilk:okx": 1796281264.2161796,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -1862,7 +1883,7 @@
    "ZRX"
   ]
  },
- "sabah_tarih": "2026-12-02",
+ "sabah_tarih": "2026-12-03",
  "takvim": {
   "olaylar": [
    {
