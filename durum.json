@@ -1,5 +1,5 @@
 {
- "aksam_tarih": "2026-12-02",
+ "aksam_tarih": "2026-12-03",
  "analiz_tarih": "2026-12-03",
  "baslatildi": true,
  "borsa_acilis": "2026-12-01",
@@ -773,6 +773,23 @@
    ],
    "puan": 10,
    "zaman": 1796309444.8394287
+  },
+  {
+   "baslik": "Bitcoin İki Yılın En Düşük Seviyesine Geriledi: Bunun Nedeni Sadece Yapay Zekâ ve Kuantum Korkuları Değil",
+   "kelimeler": [
+    "ai",
+    "bitcoin",
+    "crashes",
+    "fears",
+    "just",
+    "low",
+    "not",
+    "quantum",
+    "two",
+    "year"
+   ],
+   "puan": 7,
+   "zaman": 1796317257.856517
   }
  ],
  "gorulen": {
@@ -905,6 +922,7 @@
   "539f08d68fd999ff": 1796074101.740886,
   "541b921bae731626": 1796148059.5353413,
   "548c221165da48f0": 1796143275.5788915,
+  "54e7846cf76098b6": 1796317257.856517,
   "55759c869e099db6": 1795994729.305372,
   "559f6e86deab4cdb": 1796037277.3388247,
   "5647983348780ce7": 1796157049.6694126,
@@ -1797,9 +1815,9 @@
    "bitget:12560603902236": 1796284873.1124349,
    "bitget:12560603902241": 1796293815.1579716,
    "bitget:12560603902242": 1796290837.1252308,
-   "ilk:binance": 1796316643.9055545,
-   "ilk:bitget": 1796316643.9055545,
-   "ilk:okx": 1796316643.9055545,
+   "ilk:binance": 1796317264.1543438,
+   "ilk:bitget": 1796317264.1543438,
+   "ilk:okx": 1796317264.1543438,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
