@@ -589,6 +589,25 @@
    ],
    "puan": 6,
    "zaman": 1796275241.2993083
+  },
+  {
+   "baslik": "FED'in 50 baz puanlık faiz artırımı söylentileri yeniden gündeme gelirken Bitcoin 58.000 $ seviyesinin altına düştü",
+   "kelimeler": [
+    "$58",
+    "000",
+    "50",
+    "basis",
+    "bitcoin",
+    "falls",
+    "fed",
+    "hike",
+    "point",
+    "resurfaces",
+    "talk",
+    "under"
+   ],
+   "puan": 8,
+   "zaman": 1796277038.6023657
   }
  ],
  "gorulen": {
@@ -891,6 +910,8 @@
   "dc5658eb878e674a": 1795894228.8236098,
   "ddca042e0332e4e4": 1795989038.0305684,
   "deb9f554732c5994": 1795894228.8236098,
+  "dfbce8f7660f9eeb": 1796277038.6023657,
+  "dff2a03d95844336": 1796277038.6023657,
   "e0c22ea3a6aa8323": 1796067784.6762633,
   "e24c0276f337796f": 1796139850.5723848,
   "e42ed20995ab81d1": 1796163637.4476187,
@@ -1562,9 +1583,9 @@
    "bitget:12560603902179": 1796208607.8216798,
    "bitget:12560603902219": 1796258439.2562938,
    "bitget:12560603902226": 1796269840.730702,
-   "ilk:binance": 1796276437.909094,
-   "ilk:bitget": 1796276437.909094,
-   "ilk:okx": 1796276437.909094,
+   "ilk:binance": 1796277043.9222832,
+   "ilk:bitget": 1796277043.9222832,
+   "ilk:okx": 1796277043.9222832,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
