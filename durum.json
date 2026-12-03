@@ -608,6 +608,25 @@
    ],
    "puan": 8,
    "zaman": 1796277038.6023657
+  },
+  {
+   "baslik": "CryptoQuant, Bitcoin'in 50.000 $'a düşeceği uyarısında bulundu, OCC World Liberty'nin USD1'ini incelemeyi planlıyor ve daha fazlası",
+   "kelimeler": [
+    "$50",
+    "000",
+    "bitcoin",
+    "cryptoquant",
+    "examine",
+    "liberty",
+    "more",
+    "occ",
+    "plans",
+    "usd1",
+    "warns",
+    "world"
+   ],
+   "puan": 6,
+   "zaman": 1796277659.463782
   }
  ],
  "gorulen": {
@@ -918,6 +937,7 @@
   "e551f60712bdd9bb": 1795894228.8236098,
   "e789d178c98e79d1": 1796239253.5500855,
   "e9295fae8e41ca56": 1796041629.3829243,
+  "e967e1b789e96cf4": 1796277659.463782,
   "e9773758f43812ab": 1796151660.0997038,
   "ea6d0ed04aa53dd3": 1796239253.5500855,
   "ec28fafbb9eb7b20": 1796269255.0475934,
@@ -1571,6 +1591,7 @@
    "binance:291438": 1796208607.8216798,
    "binance:291462": 1796208607.8216798,
    "binance:291483": 1796208607.8216798,
+   "binance:291546": 1796277664.5320897,
    "bitget:12560603902024": 1796208607.8216798,
    "bitget:12560603902028": 1796208607.8216798,
    "bitget:12560603902033": 1796208607.8216798,
@@ -1583,9 +1604,9 @@
    "bitget:12560603902179": 1796208607.8216798,
    "bitget:12560603902219": 1796258439.2562938,
    "bitget:12560603902226": 1796269840.730702,
-   "ilk:binance": 1796277043.9222832,
-   "ilk:bitget": 1796277043.9222832,
-   "ilk:okx": 1796277043.9222832,
+   "ilk:binance": 1796277664.5320897,
+   "ilk:bitget": 1796277664.5320897,
+   "ilk:okx": 1796277664.5320897,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
