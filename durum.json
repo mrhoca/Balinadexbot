@@ -753,6 +753,25 @@
    ],
    "puan": 6,
    "zaman": 1796304038.1665397
+  },
+  {
+   "baslik": "Strateji, Bitcoin 2023'ten bu yana ilk kez gerçekleşen fiyata ulaşınca Coinbase hisseleri düştü",
+   "kelimeler": [
+    "2023",
+    "bitcoin",
+    "coinbase",
+    "first",
+    "hits",
+    "plunge",
+    "price",
+    "realized",
+    "shares",
+    "since",
+    "strategy",
+    "time"
+   ],
+   "puan": 10,
+   "zaman": 1796309444.8394287
   }
  ],
  "gorulen": {
@@ -810,6 +829,7 @@
   "219d4c577e851dea": 1795894228.8236098,
   "21bc7205e2be507b": 1796136336.9498732,
   "230fc238c75c3fcb": 1796110240.0066757,
+  "2329947413746730": 1796309444.8394287,
   "247a28f77186a0da": 1795894228.8236098,
   "2500788edc894b14": 1796143275.5788915,
   "25d418a2b9a3c40e": 1796224243.181357,
@@ -1768,9 +1788,9 @@
    "bitget:12560603902236": 1796284873.1124349,
    "bitget:12560603902241": 1796293815.1579716,
    "bitget:12560603902242": 1796290837.1252308,
-   "ilk:binance": 1796308840.9919448,
-   "ilk:bitget": 1796308840.9919448,
-   "ilk:okx": 1796308840.9919448,
+   "ilk:binance": 1796309452.2885566,
+   "ilk:bitget": 1796309452.2885566,
+   "ilk:okx": 1796309452.2885566,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
