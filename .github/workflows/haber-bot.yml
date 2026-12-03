@@ -67,6 +67,8 @@ jobs:
           ANALIZ: "1"                   # günlük destek/direnç grafikleri
           ANALIZ_COINLER: "BTC,ETH,SOL"
           ANALIZ_SAATI: "10:30"         # her gün, Türkiye saati
+          ANALIZ_AKSAM: "1"             # akşam analizi: BTC, ETH + en hareketli 2 altcoin, kısa yorumlu
+          ANALIZ_AKSAM_SAATI: "19:00"   # Türkiye saati
         run: python bot.py
 
       - name: Durumu kaydet

@@ -10,7 +10,8 @@ Türkçe olarak Telegram'a gönderir. Ayrıca:
   - ABD borsalarının açılışını ve kapanışını özel bir tabloyla yollar,
   - her sabah (TR saatiyle 10:00) günaydın mesajı, her akşam 20:00'de takip mesajı atar,
   - her pazartesi haftanın önemli gelişmelerini paylaşır,
-  - her gün BTC, ETH, SOL için destek/direnç ve trend grafiği çizip yollar,
+  - her gün 10:30'da BTC, ETH, SOL; 19:00'da BTC, ETH ve günün en hareketli 2 altcoini için
+    destek/direnç ve trend grafiği çizip (akşamları kısa yorumla) yollar,
   - borsaların yeni coin listeleme ve delist duyurularını anında paylaşır.
 
 Mesajlarda başka kanalların @ isimleri, t.me linkleri ve site linkleri
@@ -97,6 +98,9 @@ HAFTALIK_SAAT = ortam("HAFTALIK_SAAT", "11:00")             # pazartesi, Türkiy
 ANALIZ = ortam("ANALIZ", "1") == "1"                        # günlük teknik analiz grafikleri
 ANALIZ_COINLER = ortam("ANALIZ_COINLER", "BTC,ETH,SOL")
 ANALIZ_SAATI = ortam("ANALIZ_SAATI", "10:30")               # her gün, Türkiye saati
+ANALIZ_AKSAM = ortam("ANALIZ_AKSAM", "1") == "1"            # akşam analizi: BTC, ETH + hareketli altcoinler
+ANALIZ_AKSAM_SAATI = ortam("ANALIZ_AKSAM_SAATI", "19:00")   # Türkiye saati
+ANALIZ_AKSAM_ALT_ADET = int(ortam("ANALIZ_AKSAM_ALT_ADET", "2"))
 LISTELEME = ortam("LISTELEME", "1") == "1"                  # borsa listeleme / delist duyuruları
 LISTELEME_BORSALAR = ortam("LISTELEME_BORSALAR", "binance,okx,bitget,coinbase,btcturk,paribu")
 HASHTAG = ortam("HASHTAG", "0") == "1"                     # Telegram mesajlarına hashtag ekle (varsayılan: hayır)
@@ -1124,13 +1128,43 @@ def haftalik_ozet(durum, kripto, kuru=False):
 # ─────────────────────────────── GÜNLÜK TEKNİK ANALİZ ───────────────────────────────
 
 COIN_SIMGE = {"BTC": "₿", "ETH": "Ξ", "SOL": "◎", "XRP": "✕", "DOGE": "Ð"}
+# Akşam analizi için altcoin adayları (CoinGecko kimliği → sembol)
+ALT_ADAYLAR = {"solana": "SOL", "ripple": "XRP", "dogecoin": "DOGE", "cardano": "ADA", "avalanche-2": "AVAX",
+               "chainlink": "LINK", "polkadot": "DOT", "litecoin": "LTC", "sui": "SUI", "tron": "TRX",
+               "stellar": "XLM", "uniswap": "UNI", "near": "NEAR", "bitcoin-cash": "BCH", "aave": "AAVE",
+               "aptos": "APT", "arbitrum": "ARB", "optimism": "OP"}
 EGILIM_YAZI = {"yukselis": "🟢 Yükseliş eğilimi", "dusus": "🔴 Düşüş eğilimi", "yatay": "⚪ Yatay / kararsız"}
 
 
-def analizleri_hazirla():
+def hareketli_altcoinler():
+    """Son 24 saatte en çok hareket eden altcoinleri (en hareketliden başlayarak) döndürür."""
+    basliklar = {"accept": "application/json", "User-Agent": TARAYICI}
+    if COINGECKO_API_KEY:
+        basliklar["x-cg-demo-api-key"] = COINGECKO_API_KEY
+    try:
+        yanit = requests.get("https://api.coingecko.com/api/v3/coins/markets",
+                             params={"vs_currency": "usd", "ids": ",".join(ALT_ADAYLAR)},
+                             headers=basliklar, timeout=20)
+        yanit.raise_for_status()
+        veri = [v for v in yanit.json() if v.get("price_change_percentage_24h") is not None]
+        veri.sort(key=lambda v: -abs(v["price_change_percentage_24h"]))
+        return [ALT_ADAYLAR[v["id"]] for v in veri if v.get("id") in ALT_ADAYLAR]
+    except Exception as hata:  # noqa: BLE001
+        log.warning("Hareketli altcoinler alınamadı, sırayla seçiliyor: %s", hata)
+        liste = list(ALT_ADAYLAR.values())
+        gun = datetime.now(TR_SAAT).timetuple().tm_yday
+        return liste[gun % len(liste):] + liste[:gun % len(liste)]
+
+
+def analizleri_hazirla(semboller=None, en_fazla=None):
+    """Verilen coinlerin analizini yapar; en_fazla verilirse o kadar başarılı sonuçta durur."""
     import analiz  # grafik kütüphanesi sadece gerektiğinde yüklenir
     sonuclar = []
-    for sembol in [x.strip().upper() for x in ANALIZ_COINLER.split(",") if x.strip()]:
+    if semboller is None:
+        semboller = [x.strip().upper() for x in ANALIZ_COINLER.split(",") if x.strip()]
+    for sembol in semboller:
+        if en_fazla is not None and len(sonuclar) >= en_fazla:
+            break
         try:
             r = analiz.analiz_et(sembol)
         except Exception:  # noqa: BLE001
@@ -1199,14 +1233,35 @@ def telegram_album(chat_id, resimler, aciklama, kuru=False):
     return False
 
 
-def analiz_gonder(hedefler, sonuclar, test=False, kuru=False):
-    """Her coinin grafiğini kendi kısa açıklamasıyla ayrı gönderi olarak yollar."""
+def aksam_analiz_aciklamasi(r, simdi_tr, test=False):
+    """Akşam analizi: kısa, doğal bir yorum + seviyeler."""
+    import analiz
+    satirlar = ["🧪 <i>TEST MESAJI</i>"] if test else []
+    satirlar.append(f"🌙 {COIN_SIMGE.get(r['sembol'], '📊')} <b>{r['sembol']} Akşam Analizi</b>")
+    satirlar.append(f"Fiyat: {tr_fiyat(r['fiyat'])} (24s {tr_yuzde(r['degisim24'])})")
+    satirlar += ["", yazi(analiz.yorum_yaz(r, simdi_tr.strftime("%Y-%m-%d")))]
+    seviye = []
+    if r["direnc"]:
+        seviye.append("🟥 Direnç: " + " / ".join(tr_fiyat(x) for x in r["direnc"]))
+    if r["destek"]:
+        seviye.append("🟦 Destek: " + " / ".join(tr_fiyat(x) for x in r["destek"]))
+    if seviye:
+        satirlar += [""] + seviye
+    satirlar += etiket_satiri(f"#{r['sembol']} #TeknikAnaliz")
+    if IMZA:
+        satirlar += ["", yazi(IMZA)]
+    return "\n".join(satirlar)
+
+
+def analiz_gonder(hedefler, sonuclar, test=False, kuru=False, aciklama_fn=None):
+    """Her coinin grafiğini kendi açıklamasıyla ayrı gönderi olarak yollar."""
     simdi_tr = datetime.now(TR_SAAT)
+    aciklama_fn = aciklama_fn or analiz_aciklamasi
     basarili = False
     for k, r in enumerate(sonuclar):
         if k:
             time.sleep(0 if kuru else 2)
-        aciklama = analiz_aciklamasi(r, simdi_tr, test)
+        aciklama = aciklama_fn(r, simdi_tr, test)
         if any([telegram_album(h, [(r["sembol"], r["resim"])], aciklama, kuru) for h in hedefler]):
             basarili = True
     return basarili
@@ -1225,6 +1280,29 @@ def gunluk_analiz(durum, kuru=False):
     sonuclar = analizleri_hazirla()
     if sonuclar and analiz_gonder(haber_hedefleri(), sonuclar, kuru=kuru):
         durum["analiz_tarih"] = bugun
+        return 1
+    return 0
+
+
+def aksam_analizleri():
+    sonuclar = analizleri_hazirla(["BTC", "ETH"])
+    alt = [s for s in hareketli_altcoinler() if s not in ("BTC", "ETH")]
+    return sonuclar + analizleri_hazirla(alt, en_fazla=ANALIZ_AKSAM_ALT_ADET)
+
+
+def aksam_analiz(durum, kuru=False):
+    simdi_tr = datetime.now(TR_SAAT)
+    bugun = simdi_tr.strftime("%Y-%m-%d")
+    try:
+        sa, dk = (int(x) for x in ANALIZ_AKSAM_SAATI.split(":"))
+    except ValueError:
+        sa, dk = 19, 0
+    baslangic = simdi_tr.replace(hour=sa, minute=dk, second=0, microsecond=0)
+    if durum.get("aksam_analiz_tarih") == bugun or not (baslangic <= simdi_tr < baslangic + timedelta(hours=2)):
+        return 0
+    sonuclar = aksam_analizleri()
+    if sonuclar and analiz_gonder(haber_hedefleri(), sonuclar, kuru=kuru, aciklama_fn=aksam_analiz_aciklamasi):
+        durum["aksam_analiz_tarih"] = bugun
         return 1
     return 0
 
@@ -1297,11 +1375,13 @@ def listeleme_kontrol(durum, kuru=False):
 def zamanli_mesajlar(durum, kuru=False):
     """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
     kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA or HAFTALIK_OZET) else []
-    sonuc = {"sabah": 0, "aksam": 0, "haftalik": 0, "analiz": 0, "veri": 0, "borsa": 0, "fiyat": 0, "listeleme": 0}
+    sonuc = {"sabah": 0, "aksam": 0, "haftalik": 0, "analiz": 0, "aksam_analiz": 0, "veri": 0, "borsa": 0,
+             "fiyat": 0, "listeleme": 0}
     for ad, calis in (("listeleme", lambda: listeleme_kontrol(durum, kuru) if LISTELEME else 0),
                       ("sabah", lambda: sabah_mesaji(durum, kuru)),
                       ("aksam", lambda: aksam_mesaji(durum, kuru)),
                       ("analiz", lambda: gunluk_analiz(durum, kuru) if ANALIZ else 0),
+                      ("aksam_analiz", lambda: aksam_analiz(durum, kuru) if ANALIZ_AKSAM else 0),
                       ("haftalik", lambda: haftalik_ozet(durum, kripto, kuru) if HAFTALIK_OZET else 0),
                       ("veri", lambda: abd_veri_uyarisi(durum, kuru) if ABD_VERI_UYARISI else 0),
                       ("borsa", lambda: abd_borsa(durum, kripto, kuru) if ABD_BORSA else 0),
@@ -1334,6 +1414,10 @@ def test_onizlemeleri(durum, kuru=False):
                     kisisel_gonder("🧪 <i>TEST MESAJI (son Binance listelemesi)</i>\n" + metin, kuru)
         except Exception as hata:  # noqa: BLE001
             log.warning("Listeleme önizlemesi yapılamadı: %s", hata)
+    if ANALIZ_AKSAM and TELEGRAM_CHAT_ID:
+        alt = analizleri_hazirla([s for s in hareketli_altcoinler() if s not in ("BTC", "ETH")], en_fazla=1)
+        if alt:
+            analiz_gonder([TELEGRAM_CHAT_ID], alt, test=True, kuru=kuru, aciklama_fn=aksam_analiz_aciklamasi)
     if ANALIZ and TELEGRAM_CHAT_ID:
         sonuclar = analizleri_hazirla()
         if sonuclar:
@@ -1447,8 +1531,8 @@ def calistir(kuru=False, test=False):
     kanal_hata_bildirimi(durum, kuru)
     durum_kaydet(durum)
     log.info("Bitti: %d haber, %d listeleme, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d akşam, %d haftalık, "
-             "%d analiz gönderildi.", gonderilen, z["listeleme"], z["fiyat"], z["veri"], z["borsa"], z["sabah"],
-             z["aksam"], z["haftalik"], z["analiz"])
+             "%d+%d analiz gönderildi.", gonderilen, z["listeleme"], z["fiyat"], z["veri"], z["borsa"], z["sabah"],
+             z["aksam"], z["haftalik"], z["analiz"], z["aksam_analiz"])
 
 
 def main():

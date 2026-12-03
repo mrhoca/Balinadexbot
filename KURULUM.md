@@ -11,6 +11,7 @@ Bot ne yapar:
 - **ABD verileri:** TÜFE, NFP, FED faiz kararı, GSYH, PCE gibi önemli verilerden yaklaşık 1 saat önce beklenti ve önceki değerle uyarı atar.
 - **Her pazartesi 11:00 (TR):** "Haftanın önemli gelişmeleri": bu haftanın ABD verileri (gün gün), geçen haftanın öne çıkan haberleri ve kripto haftalık performans tablosu.
 - **Her gün 10:30 (TR):** BTC, ETH ve SOL için 4 saatlik grafik: destek/direnç bölgeleri, trend çizgileri ve trend bulutu, üzerinde BalinaDex yazısıyla. Her coin ayrı gönderi olarak, altında kısa seviye özetiyle gider.
+- **Her akşam 19:00 (TR):** BTC, ETH ve son 24 saatin en hareketli 2 altcoini için grafik; her birinin altında seviyeleri anlatan kısa, doğal bir yorum.
 - **ABD borsası:** Açılış mesajı tam açılış dakikasında gider (TR saatiyle kışın 17:30, yazın 16:30; ilk fiyatlar oluşsun diye ~45 sn sonra). Bunu ayrı bir zamanlama (`abd-acilis.yml`) yapar. Kapanışta da S&P 500, Nasdaq, Dow Jones için tablolu mesaj gider. Hafta sonu ve tatillerde atmaz.
 - Mesajlarda **başka kanalların @ isimleri, t.me linkleri ve site linkleri otomatik silinir**. Sadece senin imzan kalır: `🐋 BalinaDex | @balinadex`. Telegram mesajlarında hashtag kullanılmaz (`HASHTAG: "1"` ile açılabilir).
 
@@ -69,6 +70,7 @@ Depoda **Settings → Secrets and variables → Actions → New repository secre
 - `ABD_VERI_UYARISI`, `ABD_BORSA`, `HAFTALIK_OZET`: `0` yaparsan o özellik kapanır.
 - `HAFTALIK_SAAT`: Pazartesi özetinin saati (Türkiye saati).
 - `LISTELEME` / `LISTELEME_BORSALAR`: Listeleme takibini aç/kapat ve hangi borsalar (binance, okx, bitget, kucoin, coinbase, btcturk, paribu).
+- `ANALIZ_AKSAM`, `ANALIZ_AKSAM_SAATI`: Akşam analizini aç/kapat ve saati.
 - `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI`: Günlük grafiklerin açık/kapalı durumu, hangi coinler (BTC, ETH, SOL, XRP, DOGE) ve saati.
 
 Not: ABD verisinin **sonucu** (açıklanan rakam), kripto sitelerinde haber olunca haber filtresinden geçip gelir.

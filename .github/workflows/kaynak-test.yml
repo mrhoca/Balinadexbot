@@ -1,0 +1,27 @@
+name: Altcoin veri testi (geçici)
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Altcoin grafik verisi
+        run: |
+          python3 - <<'PY'
+          import analiz, logging
+          logging.basicConfig(level=logging.WARNING)
+          for s in ["SOL","XRP","DOGE","ADA","AVAX","LINK","DOT","LTC","SUI","TRX","XLM","UNI","NEAR","BCH","AAVE","APT","ARB","OP"]:
+              v = analiz.mumlari_al(s)
+              print(s, "OK" if v is not None else "YOK", len(v) if v is not None else 0)
+          import bot; print("hareketli:", bot.hareketli_altcoinler()[:5])
+          r = analiz.analiz_et("ADA"); print("ADA yorum:", analiz.yorum_yaz(r, "x") if r else "-")
+          PY

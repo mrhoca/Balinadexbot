@@ -28,8 +28,11 @@ log = logging.getLogger("haber-bot")
 TR_SAAT = timezone(timedelta(hours=3))
 TARAYICI = "Mozilla/5.0 (compatible; BalinaDexHaberBot/1.0)"
 
-KRAKEN_CIFT = {"BTC": "XBTUSD", "ETH": "ETHUSD", "SOL": "SOLUSD", "XRP": "XRPUSD", "DOGE": "XDGUSD"}
-BITSTAMP_CIFT = {"BTC": "btcusd", "ETH": "ethusd", "SOL": "solusd", "XRP": "xrpusd", "DOGE": "dogeusd"}
+KRAKEN_CIFT = {"BTC": "XBTUSD", "ETH": "ETHUSD", "SOL": "SOLUSD", "XRP": "XRPUSD", "DOGE": "XDGUSD",
+               "ADA": "ADAUSD", "AVAX": "AVAXUSD", "LINK": "LINKUSD", "DOT": "DOTUSD", "LTC": "LTCUSD",
+               "SUI": "SUIUSD", "TRX": "TRXUSD", "XLM": "XLMUSD", "UNI": "UNIUSD", "NEAR": "NEARUSD",
+               "BCH": "BCHUSD", "AAVE": "AAVEUSD", "APT": "APTUSD", "ARB": "ARBUSD", "OP": "OPUSD"}
+BITSTAMP_CIFT = {k: k.lower() + "usd" for k in KRAKEN_CIFT}
 
 RENK = {
     "arka_ust": "#0B2E4D", "arka_alt": "#020C17", "kenar": "#03121F",
@@ -341,6 +344,100 @@ def ciz(sembol, veri, s, gorunen=120, sag_bosluk=24, aralik_ad="4 saatlik"):
     fig.savefig(tampon, format="png", facecolor=fig.get_facecolor())
     plt.close(fig)
     return tampon.getvalue()
+
+
+# ─────────────────────────────── DOĞAL YORUM ───────────────────────────────
+# Coin adına ek getirmeyen kalıplar kullanılır ("BTC grafiğinde", "BTC tarafında"),
+# böylece hangi coin olursa olsun Türkçe doğru kalır.
+
+def _yuzde(x):
+    return "%" + tr_sayi(abs(x), 1)
+
+
+def yorum_yaz(r, tohum=""):
+    import random
+    rnd = random.Random(f"{tohum}-{r['sembol']}")
+    S, d, f = r["sembol"], r["degisim24"], r["fiyat"]
+    R, D = r["direnc"], r["destek"]
+    cumleler = []
+
+    # 1) Genel görünüm
+    if r["egilim"] == "yukselis":
+        secenek = ([f"{S} tarafında alıcılar kontrolü elinde tutuyor, son 24 saatte {_yuzde(d)} yükseliş var.",
+                    f"{S} günü pozitif geçiriyor; fiyat 24 saatte {_yuzde(d)} artı yazdı.",
+                    f"{S} grafiğinde yükseliş yapısı güçlü, son 24 saatteki artış {_yuzde(d)}."]
+                   if d > 1.5 else
+                   [f"{S} grafiğinde ana yön yukarı, ancak bugün {_yuzde(d)} geri çekilme yaşandı.",
+                    f"{S} yükseliş trendinde ama son 24 saatte {_yuzde(d)} kâr satışı gördü."]
+                   if d < -1.5 else
+                   [f"{S} yükseliş yapısını koruyor ama bugün hareket sakin.",
+                    f"{S} grafiğinde trend hâlâ yukarı yönlü, momentum ise biraz yavaşladı.",
+                    f"{S} için tablo olumlu, fakat alıcılar bugün acele etmiyor."])
+    elif r["egilim"] == "dusus":
+        secenek = ([f"{S} tarafında satış baskısı sürüyor, son 24 saatte {_yuzde(d)} kayıp var.",
+                    f"{S} günü ezik geçiriyor; fiyat 24 saatte {_yuzde(d)} geriledi.",
+                    f"{S} grafiğinde satıcılar ağır basıyor, düşüş {_yuzde(d)} seviyesinde."]
+                   if d < -1.5 else
+                   [f"{S} son 24 saatte {_yuzde(d)} toparlandı ama genel eğilim hâlâ aşağı yönlü.",
+                    f"{S} tarafında {_yuzde(d)} tepki yükselişi var, fakat düşüş trendi henüz kırılmadı."]
+                   if d > 1.5 else
+                   [f"{S} düşüş eğiliminden henüz çıkabilmiş değil.",
+                    f"{S} grafiğinde baskı devam ediyor ama satışlar biraz yavaşladı.",
+                    f"{S} için kısa vadeli görünüm hâlâ zayıf."])
+    elif abs(d) > 3:
+        secenek = [f"{S} 24 saatte {_yuzde(d)} {'yükseldi' if d > 0 else 'geriledi'} ama grafikte net bir trend oluşmuş değil.",
+                   f"{S} tarafında bugün sert bir hareket var ({'+' if d > 0 else '-'}{_yuzde(d)}), yön ise hâlâ netleşmedi."]
+    else:
+        secenek = [f"{S} bir süredir dar bir bantta sıkışmış durumda.",
+                   f"{S} tarafında yön arayışı devam ediyor, ne alıcı ne satıcı net üstünlük kurabildi.",
+                   f"{S} grafiği kararsız; fiyat belirgin bir yön çizemiyor."]
+    cumleler.append(rnd.choice(secenek))
+
+    # 2) Seviyeler
+    r_uzak = (R[0] / f - 1) * 100 if R else None
+    d_uzak = (1 - D[0] / f) * 100 if D else None
+    if R and r_uzak < 2:
+        devam = (f"burayı hacimli geçerse sıradaki durak {fiyat_yaz(R[1])} olur." if len(R) > 1
+                 else "burayı geçerse yukarıda ciddi bir engel kalmıyor.")
+        cumleler.append(rnd.choice([f"Fiyat {fiyat_yaz(R[0])} direncine dayanmış durumda; {devam}",
+                                    f"{fiyat_yaz(R[0])} seviyesi şu an ilk engel; {devam}"]))
+    elif D and d_uzak < 2:
+        devam = (f"altında kapanış gelirse {fiyat_yaz(D[1])} bölgesine kadar geri çekilme görülebilir."
+                 if len(D) > 1 else "altında kapanış gelirse satışlar hızlanabilir.")
+        cumleler.append(rnd.choice([f"{fiyat_yaz(D[0])} desteği kritik; {devam}",
+                                    f"Gözler {fiyat_yaz(D[0])} desteğinde; {devam}"]))
+    elif R and D:
+        cumleler.append(rnd.choice([
+            f"Yukarıda {fiyat_yaz(R[0])}, aşağıda {fiyat_yaz(D[0])} ana seviyeler; hangi taraf kırılırsa yön de netleşir.",
+            f"Fiyat {fiyat_yaz(D[0])} ile {fiyat_yaz(R[0])} arasında; bu aralığın dışına çıkış önemli olacak.",
+            f"{fiyat_yaz(R[0])} direnci ile {fiyat_yaz(D[0])} desteği arasındaki sıkışmayı izliyoruz."]))
+    elif R:
+        cumleler.append(f"İlk direnç {fiyat_yaz(R[0])}; aşağıda yakın bir destek görünmüyor, dikkatli olmak lazım.")
+    elif D:
+        cumleler.append(f"Yukarıda yakın bir direnç yok, fiyat zirve bölgesinde; ilk destek {fiyat_yaz(D[0])}.")
+
+    # 3) Trend çizgisi (varsa)
+    td, tr_ = r.get("trend_destek"), r.get("trend_direnc")
+    secim = rnd.random()
+    if td and (secim < 0.6 or not tr_):
+        ad = "yükselen trend desteği" if td["m"] > 0 else "kanalın alt çizgisi"
+        cumleler.append(rnd.choice([
+            f"Grafikteki {ad} {fiyat_yaz(td['son'])} civarından geçiyor, bu çizgi korundukça yapı bozulmaz.",
+            f"{ad.capitalize()} {fiyat_yaz(td['son'])} civarında, burası ilk savunma hattı."]))
+    elif tr_ and secim < 0.9:
+        if tr_["m"] < 0:
+            cumleler.append(rnd.choice([
+                f"Düşen trend çizgisi {fiyat_yaz(tr_['son'])} seviyesinde; bu aşılmadan rahatlama zor.",
+                f"{fiyat_yaz(tr_['son'])} civarındaki düşen trend çizgisi hâlâ fiyatı baskılıyor."]))
+        else:
+            cumleler.append(f"Yükselen kanalın üst çizgisi {fiyat_yaz(tr_['son'])} civarında, orada kâr satışı gelebilir.")
+
+    # 4) Kapanış (bazen)
+    if rnd.random() < 0.5:
+        cumleler.append(rnd.choice(["Acele etmeden seviyeleri takip etmekte fayda var.",
+                                    "Kapanışlara göre durumu yeniden değerlendireceğiz.",
+                                    "Hacimle gelen kırılım beklemek daha sağlıklı olur."]))
+    return " ".join(cumleler)
 
 
 def analiz_et(sembol, veri=None):
