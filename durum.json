@@ -718,6 +718,23 @@
    ],
    "puan": 6,
    "zaman": 1796299840.1994057
+  },
+  {
+   "baslik": "Kripto para konusunda yeni uyarılar yapılırken ve tasfiyeler 2 milyar doları aşarken Bitcoin %15 düştü",
+   "kelimeler": [
+    "$2",
+    "15",
+    "billion",
+    "bitcoin",
+    "cryptography",
+    "liquidations",
+    "plunges",
+    "renewed",
+    "top",
+    "warnings"
+   ],
+   "puan": 11,
+   "zaman": 1796301053.0150168
   }
  ],
  "gorulen": {
@@ -800,6 +817,7 @@
   "36428395beb98aa7": 1796011127.805152,
   "369141119c2ed5d9": 1796208041.7495604,
   "36c2edc4d8fa9338": 1796047003.4660487,
+  "370f087b539e40ab": 1796301053.0150168,
   "377df4bfa50c12c1": 1795894228.8236098,
   "3784e54368040810": 1795894228.8236098,
   "386ee25aa5c7f8d8": 1796164839.6030366,
@@ -1721,9 +1739,9 @@
    "bitget:12560603902236": 1796284873.1124349,
    "bitget:12560603902241": 1796293815.1579716,
    "bitget:12560603902242": 1796290837.1252308,
-   "ilk:binance": 1796300438.8556385,
-   "ilk:bitget": 1796300438.8556385,
-   "ilk:okx": 1796300438.8556385,
+   "ilk:binance": 1796301058.6720552,
+   "ilk:bitget": 1796301058.6720552,
+   "ilk:okx": 1796301058.6720552,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -1743,7 +1761,27 @@
    "okx:https://www.okx.com/en-us/help/okx-will-launch-irys-usd-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-will-launch-mega-usd-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-will-launch-pros-usd-for-spot-trading": 1796208607.8216798,
-   "okx:https://www.okx.com/en-us/help/okx-will-launch-re-usd-for-spot-trading": 1796208607.8216798
+   "okx:https://www.okx.com/en-us/help/okx-will-launch-re-usd-for-spot-trading": 1796208607.8216798,
+   "okx:https://www.okx.com/help/okx-to-enable-margin-trading-simple-earn-and-flexible-loan-for-xcrcl-xmstr": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-brkbusd-equity-x-perps": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-exchange-os-perpetual-futures-for-ptspy": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-exchange-os-trading-pairs-for-ptspy": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-jctusd-x-perp": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-perpetual-future-for-janction-crypto": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-agpu-djt-kweb-and-amdl": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-ilmn-dis-bili-and-li": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-soxx-xlf-and-sspc": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-tradfi-perpetual-futures-for-tencent-meituan-kuaishou-and-jd": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-ttwousd-equity-x-perps": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xminimax-xzhongji-and-more-for-spot-trading": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xnvo-xpanw-and-more-for-spot-trading": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xant": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xavgo": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xbrkb-and-xmsft": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xtsm-xlly-and-xjnj": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xttwo": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-list-xant-for-spot-trading-and-convert-ant-pre-ipo-futures": 1796301058.6720552,
+   "okx:https://www.okx.com/help/okx-to-support-zeta-crypto-migration": 1796301058.6720552
   },
   "paribu": [
    "0G",
@@ -2052,6 +2090,7 @@
   "zaman": 1796293246.0439363
  },
  "veri_uyarilari": {
-  "1796217300": 1796213440.232258
+  "1796217300": 1796213440.232258,
+  "1796304600": 1796301061.7936194
  }
 }
