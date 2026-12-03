@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # her zaman en güncel kaydı oku (çift gönderimi önler)
 
       - uses: actions/setup-python@v5
         with:
@@ -73,4 +75,7 @@ jobs:
           git config user.name "haber-bot"
           git config user.email "haber-bot@users.noreply.github.com"
           git add durum.json
-          git diff --cached --quiet || (git commit -m "durum güncellendi" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "durum güncellendi"
+            for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          fi
