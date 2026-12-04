@@ -15,6 +15,9 @@ Bu paket BalinaDex Telegram botunun tamamıdır. Sıfırdan kurmak için aşağ�
 | Günaydın mesajı + günün ABD verileri | Her gün 10:00 |
 | BTC, ETH, SOL grafik analizi (tek tek) | Her gün 10:30 |
 | Haftanın önemli gelişmeleri | Her pazartesi 11:00 |
+| Borsa İstanbul açılışı: BIST 100/30, gram ve ons altın, dolar/TL, euro/TL | İş günleri 10:15 |
+| Borsa İstanbul kapanışı (aynı tablo) | İş günleri 18:20 |
+| YouTube'a yüklenen yeni video / Shorts duyurusu | Yüklendikten sonraki ~10 dakika içinde |
 | ABD borsası açılışı (tablolu) | Açılış dakikasında (kışın 17:30, yazın 16:30) |
 | Önemli ABD verisi uyarısı (TÜFE, NFP, FED...) | Veriden ~1 saat önce |
 | BTC, ETH + en hareketli 2 altcoin analizi, kısa yorumlu | Her gün 19:00 |
@@ -102,6 +105,8 @@ Sana özelden örnek mesajlar gelir (kanala gitmez). En sondaki **Kanal kontrol�
 | `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI` | Sabah grafik analizi, coinler, saat |
 | `ANALIZ_AKSAM`, `ANALIZ_AKSAM_SAATI` | Akşam analizi (BTC, ETH + 2 hareketli altcoin) |
 | `LISTELEME`, `LISTELEME_BORSALAR` | Listeleme takibi ve borsalar (binance, okx, bitget, kucoin, coinbase, btcturk, paribu) |
+| `TR_PIYASA` | Borsa İstanbul + altın + döviz mesajları (`0` = kapalı) |
+| `YOUTUBE_KANAL` | Yeni videosu duyurulacak YouTube kanalı, örn. `@BalinaDex` (`0` = kapalı) |
 | `HASHTAG` | `1` = mesajlara hashtag ekle |
 
 ## Sorun giderme
@@ -118,6 +123,8 @@ Sana özelden örnek mesajlar gelir (kanala gitmez). En sondaki **Kanal kontrol�
 | `bot.py` | Ana bot: haberler, zamanlı mesajlar, Telegram gönderimi |
 | `analiz.py` | Grafik çizimi, destek/direnç, trend çizgileri, akşam yorumları |
 | `listeleme.py` | Borsa listeleme ve delist takibi |
+| `piyasa_tr.py` | Borsa İstanbul, altın ve döviz tablosu |
+| `youtube.py` | YouTube yeni video takibi |
 | `requirements.txt` | Gerekli Python paketleri |
 | `.github/workflows/haber-bot.yml` | Ana zamanlama ve ayarlar |
 | `.github/workflows/abd-acilis.yml` | ABD borsa açılış mesajı |

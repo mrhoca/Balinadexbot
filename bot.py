@@ -12,7 +12,9 @@ Türkçe olarak Telegram'a gönderir. Ayrıca:
   - her pazartesi haftanın önemli gelişmelerini paylaşır,
   - her gün 10:30'da BTC, ETH, SOL; 19:00'da BTC, ETH ve günün en hareketli 2 altcoini için
     destek/direnç ve trend grafiği çizip (akşamları kısa yorumla) yollar,
-  - borsaların yeni coin listeleme ve delist duyurularını anında paylaşır.
+  - borsaların yeni coin listeleme ve delist duyurularını anında paylaşır,
+  - Borsa İstanbul açılış/kapanışında BIST, altın ve döviz tablosu yollar,
+  - YouTube kanalına yeni video yüklenince duyurur.
 
 Mesajlarda başka kanalların @ isimleri, t.me linkleri ve site linkleri
 otomatik olarak silinir. Sadece senin imzan (IMZA) kalır.
@@ -103,6 +105,12 @@ ANALIZ_AKSAM_SAATI = ortam("ANALIZ_AKSAM_SAATI", "19:00")   # Türkiye saati
 ANALIZ_AKSAM_ALT_ADET = int(ortam("ANALIZ_AKSAM_ALT_ADET", "2"))
 LISTELEME = ortam("LISTELEME", "1") == "1"                  # borsa listeleme / delist duyuruları
 LISTELEME_BORSALAR = ortam("LISTELEME_BORSALAR", "binance,okx,bitget,coinbase,btcturk,paribu")
+TR_PIYASA = ortam("TR_PIYASA", "1") == "1"                  # Borsa İstanbul + altın + döviz mesajları
+TR_ACILIS_SAATI = ortam("TR_ACILIS_SAATI", "10:15")         # BIST açılış mesajı (Türkiye saati)
+TR_KAPANIS_SAATI = ortam("TR_KAPANIS_SAATI", "18:20")       # BIST kapanış mesajı (Türkiye saati)
+YOUTUBE_KANAL = ortam("YOUTUBE_KANAL", "@BalinaDex")        # yeni video duyurusu ("0" = kapalı)
+if YOUTUBE_KANAL.lower() in ("0", "-", "kapali", "kapalı"):
+    YOUTUBE_KANAL = ""
 HASHTAG = ortam("HASHTAG", "0") == "1"                     # Telegram mesajlarına hashtag ekle (varsayılan: hayır)
 
 TR_SAAT = timezone(timedelta(hours=3))      # Türkiye (yaz/kış değişmez)
@@ -571,7 +579,7 @@ def tr_yuzde(x):
 KANAL_HATALARI = []   # bu çalışmada kanala gönderilemeyen mesajların Telegram hata açıklamaları
 
 
-def telegram_gonder(chat_id, metin, kuru=False):
+def telegram_gonder(chat_id, metin, kuru=False, onizleme=False):
     if kuru:
         print(f"\n──── [{chat_id}] ────\n{metin}\n")
         return True
@@ -579,7 +587,7 @@ def telegram_gonder(chat_id, metin, kuru=False):
     for _ in range(3):
         try:
             yanit = requests.post(url, json={"chat_id": chat_id, "text": metin, "parse_mode": "HTML",
-                                             "disable_web_page_preview": True}, timeout=20)
+                                             "disable_web_page_preview": not onizleme}, timeout=20)
             if yanit.status_code == 429:
                 bekle = yanit.json().get("parameters", {}).get("retry_after", 5)
                 time.sleep(min(int(bekle), 60))
@@ -1372,12 +1380,65 @@ def listeleme_kontrol(durum, kuru=False):
     return adet
 
 
+def _saat(metin, varsayilan):
+    try:
+        sa, dk = (int(x) for x in metin.split(":"))
+        return sa * 60 + dk
+    except ValueError:
+        return varsayilan
+
+
+def turkiye_piyasa(durum, kuru=False):
+    """Borsa İstanbul açılış ve kapanışında altın + döviz tablosu."""
+    import piyasa_tr
+    simdi_tr = datetime.now(TR_SAAT)
+    if simdi_tr.weekday() >= 5:
+        return 0
+    bugun = simdi_tr.strftime("%Y-%m-%d")
+    dakika = simdi_tr.hour * 60 + simdi_tr.minute
+    acilis_dk, kapanis_dk = _saat(TR_ACILIS_SAATI, 615), _saat(TR_KAPANIS_SAATI, 1100)
+    acilis_zamani = acilis_dk <= dakika < acilis_dk + 120 and durum.get("bist_acilis") != bugun
+    kapanis_zamani = kapanis_dk <= dakika < kapanis_dk + 180 and durum.get("bist_kapanis") != bugun
+    if not (acilis_zamani or kapanis_zamani):
+        return 0
+    v = piyasa_tr.veriler()
+    if not v or not v["acilis"]:
+        return 0
+    if piyasa_tr.tr_tarih(v["acilis"]) != bugun:
+        log.info("Bugün Borsa İstanbul kapalı (tatil).")
+        return 0
+    bugun_10 = simdi_tr.replace(hour=10, minute=0, second=0, microsecond=0).timestamp()
+    adet = 0
+    if acilis_zamani and v["son_islem"] >= bugun_10:
+        if any([telegram_gonder(h, piyasa_tr.mesaj("acilis", v, IMZA), kuru) for h in haber_hedefleri()]):
+            durum["bist_acilis"] = bugun
+            adet += 1
+    if kapanis_zamani and v["kapanis"] and v["son_islem"] >= v["kapanis"] - 60:
+        if any([telegram_gonder(h, piyasa_tr.mesaj("kapanis", v, IMZA), kuru) for h in haber_hedefleri()]):
+            durum["bist_kapanis"] = bugun
+            adet += 1
+    return adet
+
+
+def youtube_kontrol(durum, kuru=False):
+    """YouTube kanalına yeni video yüklenince kanala duyurur."""
+    import youtube
+    adet = 0
+    for video, isaretle in youtube.yeni_videolar(durum, YOUTUBE_KANAL):
+        if any([telegram_gonder(h, youtube.mesaj(video, IMZA), kuru, onizleme=True) for h in haber_hedefleri()]):
+            isaretle()
+            adet += 1
+    return adet
+
+
 def zamanli_mesajlar(durum, kuru=False):
     """Sabah mesajı, ABD verisi uyarısı, borsa açılış/kapanış ve fiyat uyarıları."""
     kripto = kripto_piyasa() if (FIYAT_UYARISI or ABD_BORSA or HAFTALIK_OZET) else []
     sonuc = {"sabah": 0, "aksam": 0, "haftalik": 0, "analiz": 0, "aksam_analiz": 0, "veri": 0, "borsa": 0,
-             "fiyat": 0, "listeleme": 0}
+             "fiyat": 0, "listeleme": 0, "bist": 0, "youtube": 0}
     for ad, calis in (("listeleme", lambda: listeleme_kontrol(durum, kuru) if LISTELEME else 0),
+                      ("youtube", lambda: youtube_kontrol(durum, kuru) if YOUTUBE_KANAL else 0),
+                      ("bist", lambda: turkiye_piyasa(durum, kuru) if TR_PIYASA else 0),
                       ("sabah", lambda: sabah_mesaji(durum, kuru)),
                       ("aksam", lambda: aksam_mesaji(durum, kuru)),
                       ("analiz", lambda: gunluk_analiz(durum, kuru) if ANALIZ else 0),
@@ -1403,6 +1464,22 @@ def test_onizlemeleri(durum, kuru=False):
         haftalik = haftalik_metni(durum, simdi_tr, kripto_piyasa(), test=True)
         if haftalik:
             kisisel_gonder(haftalik, kuru)
+    if TR_PIYASA:
+        try:
+            import piyasa_tr
+            v = piyasa_tr.veriler()
+            if v:
+                kisisel_gonder(piyasa_tr.mesaj("kapanis", v, IMZA, test=True), kuru)
+        except Exception as hata:  # noqa: BLE001
+            log.warning("BIST önizlemesi yapılamadı: %s", hata)
+    if YOUTUBE_KANAL and TELEGRAM_CHAT_ID:
+        try:
+            import youtube
+            liste = youtube.videolar(youtube.kanal_id_bul(YOUTUBE_KANAL))
+            if liste:
+                telegram_gonder(TELEGRAM_CHAT_ID, youtube.mesaj(liste[0], IMZA, test=True), kuru, onizleme=True)
+        except Exception as hata:  # noqa: BLE001
+            log.warning("YouTube önizlemesi yapılamadı: %s", hata)
     if LISTELEME:
         try:
             import listeleme
@@ -1530,6 +1607,7 @@ def calistir(kuru=False, test=False):
     z = zamanli_mesajlar(durum, kuru)
     kanal_hata_bildirimi(durum, kuru)
     durum_kaydet(durum)
+    log.info("YouTube: %d, BIST/altın: %d mesaj.", z["youtube"], z["bist"])
     log.info("Bitti: %d haber, %d listeleme, %d fiyat, %d ABD verisi, %d borsa, %d sabah, %d akşam, %d haftalık, "
              "%d+%d analiz gönderildi.", gonderilen, z["listeleme"], z["fiyat"], z["veri"], z["borsa"], z["sabah"],
              z["aksam"], z["haftalik"], z["analiz"], z["aksam_analiz"])
