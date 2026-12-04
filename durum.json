@@ -5,7 +5,14 @@
  "baslatildi": true,
  "borsa_acilis": "2026-12-01",
  "borsa_kapanis": "2026-12-04",
- "fiyat_uyarilari": {},
+ "fiyat_uyarilari": {
+  "binancecoin:asagi": 1796425268.566432,
+  "bitcoin:asagi": 1796425268.566432,
+  "dogecoin:asagi": 1796425268.566432,
+  "ethereum:asagi": 1796425268.566432,
+  "ripple:asagi": 1796425268.566432,
+  "solana:asagi": 1796425268.566432
+ },
  "gonderilenler": [
   {
    "baslik": "Ripple'ın dolara sabitlenmiş stabil kripto parası, Trump ile bağlantılı benzerini geride bırakarak 280 milyon dolarlık bir farka ulaştı",
@@ -1055,6 +1062,25 @@
    ],
    "puan": 7,
    "zaman": 1796422836.7605984
+  },
+  {
+   "baslik": "BTC 48.000 $'a gerilerken Twenty One Capital, Metaplanet'i geçerek en büyük ikinci Bitcoin rezervine sahip şirket oldu",
+   "kelimeler": [
+    "$48",
+    "000",
+    "bitcoin",
+    "capital",
+    "largest",
+    "leapfrogs",
+    "metaplanet",
+    "one",
+    "second",
+    "sinks",
+    "treasury",
+    "twenty"
+   ],
+   "puan": 8,
+   "zaman": 1796425261.189856
   }
  ],
  "gorulen": {
@@ -1191,6 +1217,7 @@
   "4264cfab7221969a": 1796128406.1036294,
   "426fa7750765de17": 1796392871.3421433,
   "430818fac7dc4999": 1796358037.5968206,
+  "43357809d2756a3e": 1796425261.189856,
   "433c39d1da5c4387": 1796063526.057506,
   "4355b7984f8eb0f9": 1795894228.8236098,
   "437fed5c6393e851": 1796367042.6322954,
@@ -1246,6 +1273,7 @@
   "5de6c585870effa8": 1796157636.6214356,
   "5ecab7d6b805d16e": 1796218844.119555,
   "5f5e3e76ec2a7bf0": 1796230242.770786,
+  "5f6562c9442a130f": 1796425261.189856,
   "602fd88e124e1ca3": 1796199653.1548593,
   "60d70c9f709d70a9": 1796143275.5788915,
   "621f31b024451723": 1796316044.6688263,
@@ -2169,9 +2197,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796424636.1146476,
-   "ilk:bitget": 1796424636.1146476,
-   "ilk:okx": 1796424636.1146476,
+   "ilk:binance": 1796425266.2295985,
+   "ilk:bitget": 1796425266.2295985,
+   "ilk:okx": 1796425266.2295985,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
