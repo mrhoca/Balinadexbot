@@ -963,6 +963,27 @@
    ],
    "puan": 7,
    "zaman": 1796410239.8398528
+  },
+  {
+   "baslik": "Bitcoin, likidasyonların 1 milyar doları aşmasıyla Şubat 2024'ten bu yana ilk kez 49.000 doların altına düştü",
+   "kelimeler": [
+    "$1",
+    "$49",
+    "000",
+    "2024",
+    "billion",
+    "bitcoin",
+    "falls",
+    "february",
+    "first",
+    "liquidations",
+    "since",
+    "time",
+    "top",
+    "under"
+   ],
+   "puan": 13,
+   "zaman": 1796412039.5118322
   }
  ],
  "gorulen": {
@@ -1272,6 +1293,7 @@
   "a9fab5b6637c7662": 1796094173.3696866,
   "aabfe6aaa686a3c1": 1796208041.7495604,
   "aadb1a15fc309016": 1796314239.7947702,
+  "ac7713f21ddd0ce6": 1796412039.5118322,
   "ac8d036ed28674b0": 1796283052.2010903,
   "ad86c626ea296495": 1795894228.8236098,
   "add194d221f4de37": 1796320862.3895915,
@@ -2063,9 +2085,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796411442.233733,
-   "ilk:bitget": 1796411442.233733,
-   "ilk:okx": 1796411442.233733,
+   "ilk:binance": 1796412044.9568214,
+   "ilk:bitget": 1796412044.9568214,
+   "ilk:okx": 1796412044.9568214,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
