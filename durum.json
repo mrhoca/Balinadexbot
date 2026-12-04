@@ -945,6 +945,24 @@
    ],
    "puan": 7,
    "zaman": 1796407838.1723297
+  },
+  {
+   "baslik": "Kripto Korkusu Rekor Düzeyde Düşerken Bitcoin 50.000 $'ın Altına Düştü: Sırada Ne Var?",
+   "kelimeler": [
+    "$50k",
+    "below",
+    "bitcoin",
+    "crashes",
+    "crypto",
+    "fear",
+    "hits",
+    "low",
+    "next",
+    "record",
+    "what"
+   ],
+   "puan": 7,
+   "zaman": 1796410239.8398528
   }
  ],
  "gorulen": {
@@ -1207,6 +1225,7 @@
   "8ef577ee64c1be9e": 1796297452.1103168,
   "8f7497cdef2c9571": 1796067784.6762633,
   "9005d095b8f5e6d4": 1796136336.9498732,
+  "928d192134844c98": 1796410239.8398528,
   "935db40fb0f350d9": 1796136336.9498732,
   "9372165543e3d315": 1796120093.48044,
   "938f16be009de1ec": 1796059666.5554614,
@@ -2044,9 +2063,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796409791.1307986,
-   "ilk:bitget": 1796409791.1307986,
-   "ilk:okx": 1796409791.1307986,
+   "ilk:binance": 1796410246.289764,
+   "ilk:bitget": 1796410246.289764,
+   "ilk:okx": 1796410246.289764,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
