@@ -1019,6 +1019,24 @@
    ],
    "puan": 10,
    "zaman": 1796416255.9145007
+  },
+  {
+   "baslik": "Bitcoin Tahmini Kredi Tasfiye Seviyelerini Aştığı İçin Trump Media Zarar Görebilir",
+   "kelimeler": [
+    "bitcoin",
+    "breaches",
+    "could",
+    "estimated",
+    "get",
+    "levels",
+    "liquidation",
+    "loan",
+    "media",
+    "rekt",
+    "trump"
+   ],
+   "puan": 12,
+   "zaman": 1796422244.8959968
   }
  ],
  "gorulen": {
@@ -1391,6 +1409,7 @@
   "c46d7a54a351a4e8": 1796136336.9498732,
   "c49a7ea55a664d4f": 1795991650.3366272,
   "c49adc8bd8693a12": 1796082166.1017454,
+  "c4d1c3235ce14e38": 1796422244.8959968,
   "c57a40a7ca59eb8b": 1796051267.5062346,
   "c61b161ad9b08486": 1796290257.562268,
   "c6a836821dbacd49": 1795894228.8236098,
@@ -2131,9 +2150,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796421728.7180314,
-   "ilk:bitget": 1796421728.7180314,
-   "ilk:okx": 1796421728.7180314,
+   "ilk:binance": 1796422250.444253,
+   "ilk:bitget": 1796422250.444253,
+   "ilk:okx": 1796422250.444253,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
