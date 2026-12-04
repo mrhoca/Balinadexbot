@@ -4,7 +4,7 @@
  "analiz_tarih": "2026-12-04",
  "baslatildi": true,
  "borsa_acilis": "2026-12-01",
- "borsa_kapanis": "2026-12-03",
+ "borsa_kapanis": "2026-12-04",
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
@@ -2127,9 +2127,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796417439.2517898,
-   "ilk:bitget": 1796417439.2517898,
-   "ilk:okx": 1796417439.2517898,
+   "ilk:binance": 1796418074.1607277,
+   "ilk:bitget": 1796418074.1607277,
+   "ilk:okx": 1796418074.1607277,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
