@@ -860,6 +860,24 @@
    ],
    "puan": 8,
    "zaman": 1796382064.3144329
+  },
+  {
+   "baslik": "Bitcoin ETF'leri, \"gelmiş geçmiş en büyük teslimiyet gününde\" hacimdeki artışla birlikte 716 milyon dolar kaybetti",
+   "kelimeler": [
+    "$716",
+    "bitcoin",
+    "capitulation",
+    "day",
+    "etfs",
+    "ever",
+    "largest",
+    "million",
+    "shed",
+    "spikes",
+    "volume"
+   ],
+   "puan": 8,
+   "zaman": 1796384438.752995
   }
  ],
  "gorulen": {
@@ -1223,6 +1241,7 @@
   "d3c6e946e02ea19d": 1795894228.8236098,
   "d488600f3f742f89": 1796037277.3388247,
   "d71b3686e5dea730": 1795894228.8236098,
+  "d787c9296bef8603": 1796384438.752995,
   "d7a719d0f5c45092": 1796248239.5932443,
   "d9687ed63876b4ff": 1796321438.585059,
   "d96bc9e38b0e626b": 1796381192.528398,
@@ -1931,9 +1950,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796383854.432354,
-   "ilk:bitget": 1796383854.432354,
-   "ilk:okx": 1796383854.432354,
+   "ilk:binance": 1796384445.5544546,
+   "ilk:bitget": 1796384445.5544546,
+   "ilk:okx": 1796384445.5544546,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
