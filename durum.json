@@ -844,6 +844,22 @@
    ],
    "puan": 8,
    "zaman": 1796330441.053054
+  },
+  {
+   "baslik": "Geliştiriciler Ocak ayında kuantum \"teklifleri\" vereceklerini taahhüt ederken Bitcoin'in fiyatı 50.000 $'a ulaştı",
+   "kelimeler": [
+    "$50k",
+    "bitcoin",
+    "developers",
+    "january",
+    "pledge",
+    "price",
+    "proposals",
+    "quantum",
+    "tags"
+   ],
+   "puan": 8,
+   "zaman": 1796382064.3144329
   }
  ],
  "gorulen": {
@@ -958,6 +974,7 @@
   "3f2c948653b39264": 1795894228.8236098,
   "3fd47d47470a72a1": 1796059666.5554614,
   "3feac5eb963c0ddc": 1796051267.5062346,
+  "401ef496a940a570": 1796382064.3144329,
   "40ed4bed44401f6e": 1795894228.8236098,
   "4141f8aec4c07eec": 1796234459.8785832,
   "4264cfab7221969a": 1796128406.1036294,
@@ -981,6 +998,7 @@
   "4e177e293dc76e02": 1795894228.8236098,
   "4f10ad1f1c6ce9f0": 1796345456.2805734,
   "4f5298cb40cd2102": 1796055535.029046,
+  "4f638bd45c841042": 1796382064.3144329,
   "4f8eabd04c2e228d": 1796082166.1017454,
   "4ff74dbbccd96ef2": 1795894228.8236098,
   "500eecbf2c9f9590": 1796241040.7361183,
@@ -1143,6 +1161,7 @@
   "b0f219b7c8846d21": 1796067784.6762633,
   "b1c251037c1f3532": 1796047003.4660487,
   "b298b730f083ef27": 1796233235.4917295,
+  "b4026374ce823d59": 1796382064.3144329,
   "b6126972e863fbb4": 1796209264.454423,
   "b6930b38d3e483c1": 1795894228.8236098,
   "b85d1add0a843679": 1795894228.8236098,
@@ -1910,9 +1929,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796381437.7342944,
-   "ilk:bitget": 1796381437.7342944,
-   "ilk:okx": 1796381437.7342944,
+   "ilk:binance": 1796382070.5495138,
+   "ilk:bitget": 1796382070.5495138,
+   "ilk:okx": 1796382070.5495138,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
