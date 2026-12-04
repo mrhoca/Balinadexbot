@@ -5,9 +5,7 @@
  "baslatildi": true,
  "borsa_acilis": "2026-12-01",
  "borsa_kapanis": "2026-12-03",
- "fiyat_uyarilari": {
-  "bitcoin:yukari": 1796314242.8357093
- },
+ "fiyat_uyarilari": {},
  "gonderilenler": [
   {
    "baslik": "Ripple'ın dolara sabitlenmiş stabil kripto parası, Trump ile bağlantılı benzerini geride bırakarak 280 milyon dolarlık bir farka ulaştı",
@@ -960,6 +958,7 @@
   "201a8598655310f3": 1795894228.8236098,
   "20417f6289218e0b": 1796101676.704858,
   "2080d81b4589b8d9": 1796386838.8947682,
+  "209221454a45f195": 1796400657.1098273,
   "20a21b3a6daea920": 1795894228.8236098,
   "2131d4eae239416d": 1795894228.8236098,
   "2173375fb9339074": 1796306465.103402,
@@ -1981,9 +1980,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796400065.486062,
-   "ilk:bitget": 1796400065.486062,
-   "ilk:okx": 1796400065.486062,
+   "ilk:binance": 1796400657.3849866,
+   "ilk:bitget": 1796400657.3849866,
+   "ilk:okx": 1796400657.3849866,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
