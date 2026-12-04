@@ -1037,6 +1037,24 @@
    ],
    "puan": 12,
    "zaman": 1796422244.8959968
+  },
+  {
+   "baslik": "Strategy'nin MSTR hisseleri, gerçekleşmemiş Bitcoin zararları 23 milyar dolara yaklaşırken düşmeye devam ediyor",
+   "kelimeler": [
+    "$23",
+    "billion",
+    "bitcoin",
+    "continues",
+    "fall",
+    "losses",
+    "mstr",
+    "near",
+    "stock",
+    "strategy",
+    "unrealized"
+   ],
+   "puan": 7,
+   "zaman": 1796422836.7605984
   }
  ],
  "gorulen": {
@@ -1487,6 +1505,7 @@
   "f5af080bde8c534b": 1796399439.8562315,
   "f5ba222be897bbf1": 1795894228.8236098,
   "f5f37008975b6f0b": 1796139850.5723848,
+  "f68f815fefa6f361": 1796422836.7605984,
   "f6a72cef1cf7b606": 1796249438.9511738,
   "f7ad07d9be7700b3": 1796401244.0674796,
   "f7dd2298f7836caa": 1796067784.6762633,
@@ -2150,9 +2169,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796422250.444253,
-   "ilk:bitget": 1796422250.444253,
-   "ilk:okx": 1796422250.444253,
+   "ilk:binance": 1796422842.2355416,
+   "ilk:bitget": 1796422842.2355416,
+   "ilk:okx": 1796422842.2355416,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
