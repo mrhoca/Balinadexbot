@@ -2131,9 +2131,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796421667.5833814,
-   "ilk:bitget": 1796421667.5833814,
-   "ilk:okx": 1796421667.5833814,
+   "ilk:binance": 1796421728.7180314,
+   "ilk:bitget": 1796421728.7180314,
+   "ilk:okx": 1796421728.7180314,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -2487,5 +2487,27 @@
   "1796310000": 1796306467.7586722,
   "1796391000": 1796387450.8205078,
   "1796396400": 1796392875.7161496
+ },
+ "youtube": {
+  "baslatildi": true,
+  "gorulen": {
+   "0Agvi9LPAG0": 1796421730.542205,
+   "0gkzBEjJBfM": 1796421730.5422041,
+   "5eRZ4E9D_qw": 1796421730.542203,
+   "AhFCthNr-rA": 1796421730.5422032,
+   "EYA_o6xm9Ko": 1796421730.542204,
+   "LtnSZdgvQ2U": 1796421730.542201,
+   "Lyil5vsDxX8": 1796421730.5422034,
+   "Qc2gQQ4C3lM": 1796421730.5422037,
+   "T3X0nIpMX2A": 1796421730.5422027,
+   "UuRZXi0pT0w": 1796421730.542204,
+   "YjWZkh91aBY": 1796421730.5422049,
+   "eigiiKAKWXE": 1796421730.5422049,
+   "jOg5F-zPrMo": 1796421730.5422025,
+   "vh7pRlPPYTg": 1796421730.5422046,
+   "vy-_V4TpOJE": 1796421730.5422044
+  },
+  "kanal": "@BalinaDex",
+  "kanal_id": "UCgyw8S7Y_n5HssYTrjmv6bQ"
  }
 }
