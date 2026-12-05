@@ -9,7 +9,8 @@ Bu paket BalinaDex Telegram botunun tamamıdır. Sıfırdan kurmak için aşağ�
 
 | Ne | Ne zaman (Türkiye saati) |
 |---|---|
-| Önemli kripto haberleri (Türkçe, tek cümle özet) | Anında; günde en fazla 8, aralarında en az 45 dk (son dakika hariç), aynı konu tekrar edilmez |
+| Önemli kripto haberleri (Türkçe, tek cümle özet) | Anında; günde en fazla 8, aralarında en az 45 dk, aynı konu tekrar edilmez |
+| Kritik haberler: hack, borsa kapanması, saldırı, savaş, ABD verileri (TÜFE, NFP, FED) | Her zaman anında, günlük sınır ve bekleme olmadan (🚨 SON DAKİKA) |
 | Borsa listeleme / delist duyuruları (Binance, OKX, Bitget, Coinbase, BtcTurk, Paribu) | Anında |
 | Sert fiyat hareketi uyarısı (sadece BTC ve ETH, tek mesaj) | 1 saatte sert hareket olunca |
 | Günaydın mesajı + günün ABD verileri | Her gün 10:00 |

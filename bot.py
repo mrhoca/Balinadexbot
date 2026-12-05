@@ -230,6 +230,10 @@ GUCLU = _desen([  # +3
     r"halt(?:s|ed)?", r"suspend(?:s|ed)?", r"withdrawals?", r"emergency", r"tariffs?",
     r"executive order", r"strategic (?:bitcoin |crypto )?reserve", r"depeg(?:ged|s)?",
     r"freez(?:e|es)", r"froze(?:n)?", r"blackrock", r"powell", r"trump",
+    # savaş, saldırı, kapanma
+    r"war", r"invasion", r"invades?", r"missiles?", r"airstrikes?", r"military", r"attacks?", r"attacked",
+    r"explosions?", r"terror(?:ism|ist)?", r"nuclear", r"sanctions?", r"shut(?:s|ting)? down", r"shutdown",
+    r"closure", r"clos(?:es|ing) (?:its )?(?:doors|operations)",
     # ABD makro verileri
     r"cpi", r"inflation", r"ppi", r"pce", r"non-?farm", r"payrolls?", r"jobs report",
     r"unemployment", r"jobless claims", r"gdp", r"recession", r"rate decision",
@@ -300,6 +304,22 @@ ES_ANLAMLI = {"btc": "bitcoin", "eth": "ethereum", "ether": "ethereum", "sol": "
 def kelimeler(baslik):
     ham = re.findall(r"[a-z0-9$]+", baslik.lower())
     return sorted({ES_ANLAMLI.get(k, k) for k in ham if k not in DOLGU and len(k) > 1})
+
+
+# Günlük sınırı ve bekleme süresini beklemeden giden kritik konular
+KRITIK_RE = re.compile(
+    r"\b(hack(?:s|ed|er|ers)?|exploit(?:ed)?|stolen|drain(?:s|ed)?|breach(?:ed)?|bankrupt(?:cy)?|insolven(?:t|cy)|"
+    r"collaps(?:e|es|ed)|shut(?:s|ting)? down|shutdown|closure|(?:halts?|suspends?|freez(?:e|es)|pauses?) withdrawals|"
+    r"depeg(?:ged|s)?|war|invasion|invades?|missiles?|airstrikes?|military|attacks?|attacked|explosions?|"
+    r"terror(?:ism|ist)?|nuclear|sanctions?|emergency|cpi|inflation|non-?farm|payrolls|jobs report|"
+    r"unemployment rate|rate (?:cut|hike|decision)|(?:cuts|hikes|holds) (?:interest )?rates|fomc)\b", re.I)
+
+
+KRITIK_ESIK = int(ortam("KRITIK_ESIK", "6"))   # kritik konularda daha düşük puan yeterli (ör. ABD verisi)
+
+
+def kritik_mi(haber):
+    return haber.puan >= SON_DAKIKA_PUAN or (haber.puan >= KRITIK_ESIK and bool(KRITIK_RE.search(haber.baslik)))
 
 
 FIYAT_HAREKETI_RE = re.compile(
@@ -449,7 +469,8 @@ def ucretsiz_cevir(metin):
 
 def kelime_ile_sec(adaylar):
     """API anahtarı yoksa: anahtar kelime puanıyla seç, ücretsiz çeviriyle Türkçeleştir."""
-    onemliler = sorted([h for h in adaylar if h.puan >= ONEM_ESIGI_KELIME], key=lambda h: -h.puan)
+    secilen = [h for h in adaylar if h.puan >= ONEM_ESIGI_KELIME or kritik_mi(h)]
+    onemliler = sorted(secilen, key=lambda h: (not kritik_mi(h), -h.puan))
     onemliler = onemliler[:MAKS_HABER_CALISMA + 3]
     gonderiler = []
     for h in onemliler:
@@ -461,7 +482,7 @@ def kelime_ile_sec(adaylar):
         if ozet is None:
             ozet = ""
         gonderiler.append(Gonderi(h, baslik, ozet, otomatik_etiketler(h), h.puan >= 10))
-    return gonderiler, {h.kimlik for h in adaylar if h.puan < ONEM_ESIGI_KELIME}
+    return gonderiler, {h.kimlik for h in adaylar if h not in secilen}
 
 
 AI_SISTEM = ("Sen BalinaDex adlı Türkçe kripto para Telegram kanalının haber editörüsün. "
@@ -1669,12 +1690,20 @@ def calistir(kuru=False, test=False):
     bugun_bas = datetime.now(TR_SAAT).replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
     bugunku = [g for g in durum["gonderilenler"] if g["zaman"] >= bugun_bas]
     son_gonderim = max((g["zaman"] for g in durum["gonderilenler"]), default=0)
+    kritik_adet = 0
     for g in gonderiler:
-        if gonderilen >= MAKS_HABER_CALISMA or len(bugunku) >= GUNLUK_MAKS_HABER:
-            break  # kalanlar sonraki çalışmada değerlendirilir (6 saatten eskiyse elenir)
-        son_dakika = g.haber.puan >= SON_DAKIKA_PUAN
-        if not son_dakika and simdi - son_gonderim < HABER_ARALIK_DK * 60:
-            break  # iki haber arası bekleme süresi dolmadı
+        kritik = kritik_mi(g.haber)
+        if kritik:
+            if kritik_adet >= 3:
+                continue
+            g.son_dakika = True
+        else:
+            # normal haberler: çalışma ve günlük sınır, iki haber arası bekleme
+            if gonderilen >= MAKS_HABER_CALISMA or len(bugunku) >= GUNLUK_MAKS_HABER:
+                continue  # sonraki çalışmada tekrar değerlendirilir (6 saatten eskiyse elenir)
+            if simdi - son_gonderim < HABER_ARALIK_DK * 60:
+                continue
+        son_dakika = kritik
         kel = kelimeler(g.haber.baslik)
         varlik = varliklar(g.haber.baslik)
         fiyat_haberi = fiyat_haberi_mi(g.haber.baslik)
@@ -1682,10 +1711,12 @@ def calistir(kuru=False, test=False):
         neden = None
         if any(benzer_mi(kel, s) for s in son_kelimeler):
             neden = "benzer haber"
-        elif fiyat_haberi and any(x.get("fiyat_haberi") and simdi - x["zaman"] < 6 * 3600 for x in yakin):
+        elif not son_dakika and fiyat_haberi and any(x.get("fiyat_haberi") and simdi - x["zaman"] < 6 * 3600
+                                                     for x in yakin):
             neden = "son 6 saatte fiyat hareketi haberi zaten var"
-        elif varlik and any(set(varlik) & set(x.get("varliklar", [])) for x in yakin) and not son_dakika:
-            neden = "aynı konu son 12 saatte işlendi"
+        elif varlik and any(set(varlik) & set(x.get("varliklar", [])) for x in yakin
+                            if not son_dakika or simdi - x["zaman"] < 3 * 3600):
+            neden = "aynı konu yakın zamanda işlendi"
         if neden:
             durum["gorulen"][g.haber.kimlik] = simdi
             log.info("Haber atlandı (%s): %s", neden, g.haber.baslik)
@@ -1700,6 +1731,7 @@ def calistir(kuru=False, test=False):
             son_gonderim = simdi
             son_kelimeler.append(kel)
             gonderilen += 1
+            kritik_adet += 1 if kritik else 0
             time.sleep(0 if kuru else 1.5)
 
     z = zamanli_mesajlar(durum, kuru)
