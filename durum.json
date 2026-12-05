@@ -1,10 +1,13 @@
 {
  "aksam_analiz": {
-  "altlar": [],
+  "altlar": [
+   "DOGE"
+  ],
   "tarih": "2026-12-05",
   "yapilan": [
    "780",
-   "960"
+   "960",
+   "1140"
   ]
  },
  "aksam_analiz_tarih": "2026-12-04",
@@ -2282,9 +2285,9 @@
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
    "bitget:12560603902367": 1796453435.1279984,
-   "ilk:binance": 1796485847.230647,
-   "ilk:bitget": 1796485847.230647,
-   "ilk:okx": 1796485847.230647,
+   "ilk:binance": 1796486457.415972,
+   "ilk:bitget": 1796486457.415972,
+   "ilk:okx": 1796486457.415972,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
