@@ -1081,6 +1081,42 @@
    ],
    "puan": 8,
    "zaman": 1796425261.189856
+  },
+  {
+   "baslik": "Saklama şirketi Anchorage, SEC kayıtlarına rağmen Trump Media'nın Bitcoin saklama şirketi olmadığını söylüyor",
+   "kelimeler": [
+    "anchorage",
+    "bitcoin",
+    "custodian",
+    "custody",
+    "despite",
+    "filings",
+    "firm",
+    "media",
+    "never",
+    "sec",
+    "trump"
+   ],
+   "puan": 8,
+   "zaman": 1796428862.81116
+  },
+  {
+   "baslik": "Trump Media'nın Bitcoin teminatlı 200 milyon dolarlık kredisi için teminat tamamlama çağrısı aldığı bildiriliyor",
+   "kelimeler": [
+    "$200",
+    "backed",
+    "bitcoin",
+    "call",
+    "hit",
+    "loan",
+    "margin",
+    "media",
+    "million",
+    "reportedly",
+    "trump"
+   ],
+   "puan": 6,
+   "zaman": 1796428862.81116
   }
  ],
  "gorulen": {
@@ -1104,8 +1140,10 @@
   "08a384c8dc41ab18": 1796128406.1036294,
   "08c4e02b07908736": 1796332837.7477534,
   "08cf4c604dedaf14": 1795894228.8236098,
+  "08dc1f7b0b84a134": 1796428862.81116,
   "0940400b6b66900e": 1796311242.8853078,
   "09aade0949b88290": 1796059666.5554614,
+  "0a3f29972a29b21b": 1796428862.81116,
   "0a4300d79733a1af": 1796164332.1399465,
   "0aa53900ca3197da": 1796377581.1633892,
   "0aa60e46066031d3": 1796074101.740886,
@@ -2198,9 +2236,9 @@
    "bitget:12560603902242": 1796290837.1252308,
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
-   "ilk:binance": 1796428245.6312852,
-   "ilk:bitget": 1796428245.6312852,
-   "ilk:okx": 1796428245.6312852,
+   "ilk:binance": 1796428872.0258403,
+   "ilk:bitget": 1796428872.0258403,
+   "ilk:okx": 1796428872.0258403,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
