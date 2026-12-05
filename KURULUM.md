@@ -9,9 +9,9 @@ Bu paket BalinaDex Telegram botunun tamamıdır. Sıfırdan kurmak için aşağ�
 
 | Ne | Ne zaman (Türkiye saati) |
 |---|---|
-| Önemli kripto haberleri (Türkçe) | Anında, 10 dakikada bir kontrol |
+| Önemli kripto haberleri (Türkçe, tek cümle özet) | Anında; günde en fazla 8, aralarında en az 45 dk (son dakika hariç), aynı konu tekrar edilmez |
 | Borsa listeleme / delist duyuruları (Binance, OKX, Bitget, Coinbase, BtcTurk, Paribu) | Anında |
-| Sert fiyat hareketi uyarısı (BTC, ETH, SOL, XRP, BNB, DOGE) | 1 saatte sert hareket olunca |
+| Sert fiyat hareketi uyarısı (sadece BTC ve ETH, tek mesaj) | 1 saatte sert hareket olunca |
 | Günaydın mesajı + günün ABD verileri | Her gün 10:00 |
 | BTC, ETH, SOL grafik analizi (tek tek) | Her gün 10:30 |
 | Haftanın önemli gelişmeleri | Her pazartesi 11:00 |
@@ -20,7 +20,7 @@ Bu paket BalinaDex Telegram botunun tamamıdır. Sıfırdan kurmak için aşağ�
 | YouTube'a yüklenen yeni video / Shorts duyurusu | Yüklendikten sonraki ~10 dakika içinde |
 | ABD borsası açılışı (tablolu) | Açılış dakikasında (kışın 17:30, yazın 16:30) |
 | Önemli ABD verisi uyarısı (TÜFE, NFP, FED...) | Veriden ~1 saat önce |
-| BTC, ETH + en hareketli 2 altcoin analizi, kısa yorumlu | Her gün 19:00 |
+| Kısa yorumlu analizler: BTC, ETH, en hareketli 2 altcoin | 13:00 BTC, 16:00 ETH, 19:00 ve 22:00 altcoin |
 | Takip mesajı (YouTube, Instagram, TikTok linkleri) | Her gün 20:00 |
 | ABD borsası kapanışı | Kapanıştan sonra (gece) |
 
@@ -103,7 +103,8 @@ Sana özelden örnek mesajlar gelir (kanala gitmez). En sondaki **Kanal kontrol�
 | `ABD_VERI_UYARISI`, `ABD_BORSA` | ABD veri uyarıları ve borsa mesajları |
 | `HAFTALIK_OZET`, `HAFTALIK_SAAT` | Pazartesi özeti ve saati |
 | `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI` | Sabah grafik analizi, coinler, saat |
-| `ANALIZ_AKSAM`, `ANALIZ_AKSAM_SAATI` | Akşam analizi (BTC, ETH + 2 hareketli altcoin) |
+| `ANALIZ_AKSAM`, `ANALIZ_AKSAM_PLAN` | Gün içi analizler: `saat=coin` listesi, `ALT` = en hareketli altcoin |
+| `GUNLUK_MAKS_HABER`, `HABER_ARALIK_DK` | Günlük haber sınırı ve iki haber arası bekleme |
 | `LISTELEME`, `LISTELEME_BORSALAR` | Listeleme takibi ve borsalar (binance, okx, bitget, kucoin, coinbase, btcturk, paribu) |
 | `TR_PIYASA` | Borsa İstanbul + altın + döviz mesajları (`0` = kapalı) |
 | `YOUTUBE_KANAL` | Yeni videosu duyurulacak YouTube kanalı, örn. `@BalinaDex` (`0` = kapalı) |

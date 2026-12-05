@@ -44,9 +44,11 @@ jobs:
           CALISMA_MODU: ${{ inputs.mod || 'normal' }}
           # ── İstersen buradan ayarla ──
           IMZA: "🐋 BalinaDex | @balinadex"
-          ONEM_ESIGI_KELIME: "6"        # yükseltirsen daha az haber gelir
-          ONEM_ESIGI_AI: "7"            # 1-10 (yapay zekâ anahtarı varsa)
-          MAKS_HABER_CALISMA: "4"
+          ONEM_ESIGI_KELIME: "8"        # yükseltirsen daha az haber gelir
+          ONEM_ESIGI_AI: "8"            # 1-10 (yapay zekâ anahtarı varsa)
+          MAKS_HABER_CALISMA: "2"
+          GUNLUK_MAKS_HABER: "8"        # bir günde en fazla haber
+          HABER_ARALIK_DK: "45"         # iki haber arası en az dakika (son dakika hariç)
           FIYAT_UYARISI: "1"            # 0 = fiyat uyarılarını kapat
           SABAH_MESAJI: "Günaydın bol kazançlar Balinadex ailesi ❤️🔥"
           SABAH_SAATI: "10:00"          # Türkiye saati
@@ -67,8 +69,8 @@ jobs:
           ANALIZ: "1"                   # günlük destek/direnç grafikleri
           ANALIZ_COINLER: "BTC,ETH,SOL"
           ANALIZ_SAATI: "10:30"         # her gün, Türkiye saati
-          ANALIZ_AKSAM: "1"             # akşam analizi: BTC, ETH + en hareketli 2 altcoin, kısa yorumlu
-          ANALIZ_AKSAM_SAATI: "19:00"   # Türkiye saati
+          ANALIZ_AKSAM: "1"             # gün içi analizler, kısa yorumlu (ALT = o an en hareketli altcoin)
+          ANALIZ_AKSAM_PLAN: "13:00=BTC,16:00=ETH,19:00=ALT,22:00=ALT"
           TR_PIYASA: "1"                # Borsa İstanbul açılış/kapanışında BIST + altın + döviz tablosu
           YOUTUBE_KANAL: "@BalinaDex"   # yeni video duyurusu ("0" = kapalı)
         run: python bot.py

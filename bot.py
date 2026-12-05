@@ -10,8 +10,8 @@ Türkçe olarak Telegram'a gönderir. Ayrıca:
   - ABD borsalarının açılışını ve kapanışını özel bir tabloyla yollar,
   - her sabah (TR saatiyle 10:00) günaydın mesajı, her akşam 20:00'de takip mesajı atar,
   - her pazartesi haftanın önemli gelişmelerini paylaşır,
-  - her gün 10:30'da BTC, ETH, SOL; 19:00'da BTC, ETH ve günün en hareketli 2 altcoini için
-    destek/direnç ve trend grafiği çizip (akşamları kısa yorumla) yollar,
+  - her gün 10:30'da BTC, ETH, SOL; ayrıca 13:00 BTC, 16:00 ETH, 19:00 ve 22:00'de günün en
+    hareketli altcoinleri için destek/direnç grafiği (kısa yorumla) yollar,
   - borsaların yeni coin listeleme ve delist duyurularını anında paylaşır,
   - Borsa İstanbul açılış/kapanışında BIST, altın ve döviz tablosu yollar,
   - YouTube kanalına yeni video yüklenince duyurur.
@@ -69,17 +69,19 @@ IZINLI_KULLANICI_ADLARI = {
 }
 KAYNAK_LINKI_GOSTER = ortam("KAYNAK_LINKI_GOSTER", "0") == "1"   # varsayılan: kapalı
 
-ONEM_ESIGI_AI = int(ortam("ONEM_ESIGI_AI", "7"))           # yapay zekâ puanı (1-10)
-ONEM_ESIGI_KELIME = int(ortam("ONEM_ESIGI_KELIME", "6"))   # anahtar kelime puanı
-MAKS_HABER_CALISMA = int(ortam("MAKS_HABER_CALISMA", "4")) # bir çalışmada en fazla haber
+ONEM_ESIGI_AI = int(ortam("ONEM_ESIGI_AI", "8"))           # yapay zekâ puanı (1-10)
+ONEM_ESIGI_KELIME = int(ortam("ONEM_ESIGI_KELIME", "8"))   # anahtar kelime puanı
+MAKS_HABER_CALISMA = int(ortam("MAKS_HABER_CALISMA", "2")) # bir çalışmada en fazla haber
+GUNLUK_MAKS_HABER = int(ortam("GUNLUK_MAKS_HABER", "8"))   # bir günde en fazla haber
+HABER_ARALIK_DK = int(ortam("HABER_ARALIK_DK", "45"))      # iki haber arası en az dakika
+SON_DAKIKA_PUAN = int(ortam("SON_DAKIKA_PUAN", "12"))      # bu puan ve üstü aralık beklemez
 MAKS_HABER_YASI_SAAT = float(ortam("MAKS_HABER_YASI_SAAT", "6"))
 
 FIYAT_UYARISI = ortam("FIYAT_UYARISI", "1") == "1"
 # coingecko_id:SEMBOL:eşik_yüzde  (eşik yazılmazsa FIYAT_ESIGI_YUZDE kullanılır)
-FIYAT_COINLER = ortam(
-    "FIYAT_COINLER",
-    "bitcoin:BTC:3,ethereum:ETH:4,solana:SOL:5,ripple:XRP:5,binancecoin:BNB:4,dogecoin:DOGE:6",
-)
+FIYAT_COINLER = ortam("FIYAT_COINLER", "bitcoin:BTC:3,ethereum:ETH:4")   # fiyat uyarısı verilecek coinler
+TAKIP_COINLER = ortam("TAKIP_COINLER",                                     # haftalık tablo vb. için
+                      "bitcoin:BTC,ethereum:ETH,solana:SOL,ripple:XRP,binancecoin:BNB,dogecoin:DOGE")
 FIYAT_ESIGI_YUZDE = float(ortam("FIYAT_ESIGI_YUZDE", "3"))
 FIYAT_BEKLEME_SAAT = float(ortam("FIYAT_BEKLEME_SAAT", "3"))  # aynı coin için tekrar uyarı arası
 COINGECKO_API_KEY = ortam("COINGECKO_API_KEY")
@@ -100,8 +102,9 @@ HAFTALIK_SAAT = ortam("HAFTALIK_SAAT", "11:00")             # pazartesi, Türkiy
 ANALIZ = ortam("ANALIZ", "1") == "1"                        # günlük teknik analiz grafikleri
 ANALIZ_COINLER = ortam("ANALIZ_COINLER", "BTC,ETH,SOL")
 ANALIZ_SAATI = ortam("ANALIZ_SAATI", "10:30")               # her gün, Türkiye saati
-ANALIZ_AKSAM = ortam("ANALIZ_AKSAM", "1") == "1"            # akşam analizi: BTC, ETH + hareketli altcoinler
-ANALIZ_AKSAM_SAATI = ortam("ANALIZ_AKSAM_SAATI", "19:00")   # Türkiye saati
+ANALIZ_AKSAM = ortam("ANALIZ_AKSAM", "1") == "1"            # gün içi analizler: BTC, ETH + hareketli altcoinler
+# saat=coin (Türkiye saati); ALT = o an en hareketli altcoin. Her saatte tek analiz gider.
+ANALIZ_AKSAM_PLAN = ortam("ANALIZ_AKSAM_PLAN", "13:00=BTC,16:00=ETH,19:00=ALT,22:00=ALT")
 ANALIZ_AKSAM_ALT_ADET = int(ortam("ANALIZ_AKSAM_ALT_ADET", "2"))
 LISTELEME = ortam("LISTELEME", "1") == "1"                  # borsa listeleme / delist duyuruları
 LISTELEME_BORSALAR = ortam("LISTELEME_BORSALAR", "binance,okx,bitget,coinbase,btcturk,paribu")
@@ -247,7 +250,10 @@ CEZA_BUYUK = _desen([  # -4
     r"podcast", r"newsletter", r"what is", r"explained", r"review", r"interview", r"weekly",
     r"recap", r"this week", r"learn", r"top \d+", r"best", r"quiz", r"press release",
 ])
-CEZA_KUCUK = _desen([r"could", r"might", r"analysts?", r"expects?", r"forecasts?", r"predicts?"])  # -2
+CEZA_BUYUK += _desen([r"briefing", r"daybook", r"what'?s next", r"here'?s why", r"sports?", r"betting",
+                      r"prediction markets?", r"podcasts?", r"week ahead", r"morning"])
+CEZA_KUCUK = _desen([r"could", r"might", r"analysts?", r"expects?", r"forecasts?", r"predicts?",
+                     r"shares?", r"stocks?", r"says", r"report(?:s|edly)?"])  # -2
 
 
 def kelime_puani(metin, cezali=True):
@@ -294,6 +300,41 @@ ES_ANLAMLI = {"btc": "bitcoin", "eth": "ethereum", "ether": "ethereum", "sol": "
 def kelimeler(baslik):
     ham = re.findall(r"[a-z0-9$]+", baslik.lower())
     return sorted({ES_ANLAMLI.get(k, k) for k in ham if k not in DOLGU and len(k) > 1})
+
+
+FIYAT_HAREKETI_RE = re.compile(
+    r"\b(bitcoin|btc|ether|eth|crypto market|kripto)\b.*\b(falls?|fell|drops?|slides?|slumps?|tumbles?|plunges?|"
+    r"sinks?|rises?|jumps?|surges?|rall(?:y|ies)|climbs?|soars?|below|above|lowest|highest|crash(?:es)?|"
+    r"rebounds?|recovers?)\b|\b(falls?|drops?|slides?|tumbles?|plunges?|sinks?|rises?|jumps?|surges?|"
+    r"below|above)\b.*\b(bitcoin|btc|ether|eth)\b", re.I)
+VARLIK_DOLGU = {"bitcoin", "btc", "ether", "eth", "ethereum", "crypto", "cryptocurrency", "bitcoin's", "us", "u.s.",
+                "the", "a", "an", "as", "in", "on", "after", "amid", "with", "for", "new", "why", "how", "what", "this",
+                "these", "here's", "etf", "etfs", "first", "record", "price", "market", "markets", "will", "says",
+                "here", "breaking", "morning", "briefing", "exclusive", "analysis", "opinion", "update", "live",
+                "report", "watch", "is", "are", "it", "its", "to", "of", "and", "or", "by", "from", "at", "january",
+                "february", "march", "april", "may", "june", "july", "august", "september", "october", "november",
+                "december", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"}
+# Tek başına çok genel olan isimler (farklı konularda sık geçer); tekrar kontrolünde sayılmaz
+GENEL_VARLIK = {"sec", "cftc", "fed", "fomc", "trump", "white house", "congress", "senate", "treasury", "nasdaq",
+                "wall street", "asia", "europe", "china", "japan", "korea"}
+
+
+def fiyat_haberi_mi(baslik):
+    return bool(FIYAT_HAREKETI_RE.search(baslik or ""))
+
+
+def varliklar(baslik):
+    """Başlıktaki özel isimler (Trump Media, BlackRock, Strategy...)."""
+    kelimeler_ = re.findall(r"(?<![\w$])[A-Za-z][\w'.&-]*", baslik or "")
+    sonuc, grup = set(), []
+    for k in kelimeler_ + ["."]:
+        if k[:1].isupper() and k.lower() not in VARLIK_DOLGU and len(k) > 1:
+            grup.append(k.lower())
+        else:
+            if grup:
+                sonuc.add(" ".join(grup))
+            grup = []
+    return sorted(v for v in sonuc if v not in GENEL_VARLIK)
 
 
 def benzer_mi(a, b, esik=0.5):
@@ -415,7 +456,7 @@ def kelime_ile_sec(adaylar):
         baslik = ucretsiz_cevir(h.baslik)
         if not baslik:
             continue
-        ozet_en = ilk_cumleler(yabanci_isimleri_temizle(h.ozet))
+        ozet_en = ilk_cumleler(yabanci_isimleri_temizle(h.ozet), 1, 170)
         ozet = ucretsiz_cevir(ozet_en) if ozet_en else ""
         if ozet is None:
             ozet = ""
@@ -437,7 +478,7 @@ AI_ISTEM = """Aşağıda İngilizce kripto haberleri var. Görevin:
 
 2) Puanı {esik} ve üzeri olan haberler için Türkçe gönderi yaz:
    - "baslik": en fazla 90 karakter, net ve doğal Türkçe, abartısız.
-   - "ozet": 2-3 cümle, en fazla 320 karakter: ne oldu, önemli rakamlar, neden önemli.
+   - "ozet": TEK kısa cümle, en fazla 160 karakter: ne oldu ve neden önemli. Gereksiz detay yok.
    - "etiketler": 1-3 hashtag (örn. "#Bitcoin", "#ETF").
    - "son_dakika": gerçekten acil bir gelişmeyse true, değilse false.
 
@@ -676,9 +717,9 @@ def kisisel_gonder(metin, kuru):
 
 # ─────────────────────────────── FİYAT UYARISI ───────────────────────────────
 
-def fiyat_coinleri():
+def fiyat_coinleri(liste=None):
     sonuc = []
-    for parca in FIYAT_COINLER.split(","):
+    for parca in (FIYAT_COINLER if liste is None else liste).split(","):
         p = [x.strip() for x in parca.split(":") if x.strip()]
         if len(p) >= 2:
             esik = float(p[2]) if len(p) >= 3 else FIYAT_ESIGI_YUZDE
@@ -700,7 +741,7 @@ def fiyat_mesaji(sembol, fiyat, d1, d24):
 
 def kripto_piyasa():
     """CoinGecko'dan takip edilen coinlerin fiyat ve değişimlerini alır."""
-    coinler = fiyat_coinleri()
+    coinler = list({c[0]: c for c in fiyat_coinleri() + fiyat_coinleri(TAKIP_COINLER)}.values())
     if not coinler:
         return []
     basliklar = {"accept": "application/json", "User-Agent": TARAYICI}
@@ -720,9 +761,23 @@ def kripto_piyasa():
         return []
 
 
+def toplu_fiyat_mesaji(liste):
+    """Aynı anda birden fazla coin sert hareket ederse tek mesaj."""
+    dusus = all(d1 < 0 for _, _, d1, _ in liste)
+    satirlar = [("🔴📉 <b>Kripto piyasasında sert düşüş</b>" if dusus else
+                 "🟢📈 <b>Kripto piyasasında sert yükseliş</b>" if all(d1 > 0 for _, _, d1, _ in liste) else
+                 "⚡ <b>Kripto piyasasında sert hareket</b>"), ""]
+    for sembol, fiyat, d1, d24 in liste:
+        yon = "yükseldi" if d1 > 0 else "düştü"
+        satirlar.append(f"{sembol} son 1 saatte {tr_yuzde(d1).lstrip('+-')} {yon} → {tr_fiyat(fiyat)}")
+    if IMZA:
+        satirlar += ["", yazi(IMZA)]
+    return "\n".join(satirlar)
+
+
 def fiyat_kontrol(durum, veriler, kuru=False):
     ayar = {c[0]: c for c in fiyat_coinleri()}
-    simdi, adet = time.time(), 0
+    simdi, tetik = time.time(), []
     for v in veriler:
         c = ayar.get(v.get("id"))
         d1 = v.get("price_change_percentage_1h_in_currency")
@@ -732,11 +787,19 @@ def fiyat_kontrol(durum, veriler, kuru=False):
         anahtar = f"{c[0]}:{'yukari' if d1 > 0 else 'asagi'}"
         if simdi - durum["fiyat_uyarilari"].get(anahtar, 0) < FIYAT_BEKLEME_SAAT * 3600:
             continue
-        metin = fiyat_mesaji(c[1], fiyat, d1, v.get("price_change_percentage_24h_in_currency"))
-        if any([telegram_gonder(h, metin, kuru) for h in haber_hedefleri()]):
-            durum["fiyat_uyarilari"][anahtar] = simdi
-            adet += 1
-    return adet
+        tetik.append((anahtar, c[1], fiyat, d1, v.get("price_change_percentage_24h_in_currency")))
+    if not tetik:
+        return 0
+    if len(tetik) == 1:
+        _, sembol, fiyat, d1, d24 = tetik[0]
+        metin = fiyat_mesaji(sembol, fiyat, d1, d24)
+    else:
+        metin = toplu_fiyat_mesaji([(t[1], t[2], t[3], t[4]) for t in tetik])
+    if any([telegram_gonder(h, metin, kuru) for h in haber_hedefleri()]):
+        for t in tetik:
+            durum["fiyat_uyarilari"][t[0]] = simdi
+        return 1
+    return 0
 
 
 # ─────────────────────────────── ABD EKONOMİK TAKVİM ───────────────────────────────
@@ -1092,7 +1155,7 @@ def haftalik_metni(durum, simdi_tr, kripto, test=False):
                         [f"• {yazi(g.get('baslik', ''))}" for g in en_iyi if g.get("baslik")])
 
     # 3) Kripto haftalık performans
-    semboller = {c[0]: c[1] for c in fiyat_coinleri()}
+    semboller = {c[0]: c[1] for c in fiyat_coinleri(TAKIP_COINLER)}
     satirlar = []
     for k in kripto or []:
         d7 = k.get("price_change_percentage_7d_in_currency")
@@ -1245,7 +1308,9 @@ def aksam_analiz_aciklamasi(r, simdi_tr, test=False):
     """Akşam analizi: kısa, doğal bir yorum + seviyeler."""
     import analiz
     satirlar = ["🧪 <i>TEST MESAJI</i>"] if test else []
-    satirlar.append(f"🌙 {COIN_SIMGE.get(r['sembol'], '📊')} <b>{r['sembol']} Akşam Analizi</b>")
+    ad, simge = (("Gün İçi Analizi", "🕐") if simdi_tr.hour < 17 else
+                 ("Akşam Analizi", "🌙") if simdi_tr.hour < 21 else ("Gece Analizi", "🌌"))
+    satirlar.append(f"{simge} {COIN_SIMGE.get(r['sembol'], '📊')} <b>{r['sembol']} {ad}</b>")
     satirlar.append(f"Fiyat: {tr_fiyat(r['fiyat'])} (24s {tr_yuzde(r['degisim24'])})")
     satirlar += ["", yazi(analiz.yorum_yaz(r, simdi_tr.strftime("%Y-%m-%d")))]
     seviye = []
@@ -1292,26 +1357,40 @@ def gunluk_analiz(durum, kuru=False):
     return 0
 
 
-def aksam_analizleri():
-    sonuclar = analizleri_hazirla(["BTC", "ETH"])
-    alt = [s for s in hareketli_altcoinler() if s not in ("BTC", "ETH")]
-    return sonuclar + analizleri_hazirla(alt, en_fazla=ANALIZ_AKSAM_ALT_ADET)
+def aksam_plan():
+    plan = []
+    for parca in ANALIZ_AKSAM_PLAN.split(","):
+        if "=" in parca:
+            saat, coin = parca.split("=", 1)
+            dk = _saat(saat.strip(), None)
+            if dk is not None and coin.strip():
+                plan.append((dk, coin.strip().upper()))
+    return sorted(plan)
 
 
 def aksam_analiz(durum, kuru=False):
+    """Gün içine yayılmış analizler: her plan saatinde tek coin (çalışma başına en fazla bir gönderi)."""
     simdi_tr = datetime.now(TR_SAAT)
     bugun = simdi_tr.strftime("%Y-%m-%d")
-    try:
-        sa, dk = (int(x) for x in ANALIZ_AKSAM_SAATI.split(":"))
-    except ValueError:
-        sa, dk = 19, 0
-    baslangic = simdi_tr.replace(hour=sa, minute=dk, second=0, microsecond=0)
-    if durum.get("aksam_analiz_tarih") == bugun or not (baslangic <= simdi_tr < baslangic + timedelta(hours=2)):
-        return 0
-    sonuclar = aksam_analizleri()
-    if sonuclar and analiz_gonder(haber_hedefleri(), sonuclar, kuru=kuru, aciklama_fn=aksam_analiz_aciklamasi):
-        durum["aksam_analiz_tarih"] = bugun
-        return 1
+    kayit = durum.get("aksam_analiz") or {}
+    if kayit.get("tarih") != bugun:
+        kayit = {"tarih": bugun, "yapilan": [], "altlar": []}
+    durum["aksam_analiz"] = kayit
+    dakika = simdi_tr.hour * 60 + simdi_tr.minute
+    for dk, coin in aksam_plan():
+        anahtar = f"{dk}"
+        if anahtar in kayit["yapilan"] or not (dk <= dakika < dk + 90):
+            continue
+        if coin == "ALT":
+            adaylar = [x for x in hareketli_altcoinler() if x not in ("BTC", "ETH") and x not in kayit["altlar"]]
+            sonuclar = analizleri_hazirla(adaylar, en_fazla=1)
+        else:
+            sonuclar = analizleri_hazirla([coin])
+        if sonuclar and analiz_gonder(haber_hedefleri(), sonuclar, kuru=kuru, aciklama_fn=aksam_analiz_aciklamasi):
+            kayit["yapilan"].append(anahtar)
+            if coin == "ALT":
+                kayit["altlar"].append(sonuclar[0]["sembol"])
+            return 1
     return 0
 
 
@@ -1587,19 +1666,38 @@ def calistir(kuru=False, test=False):
 
     gonderilen = 0
     son_kelimeler = [g["kelimeler"] for g in durum["gonderilenler"] if simdi - g["zaman"] < 48 * 3600]
+    bugun_bas = datetime.now(TR_SAAT).replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
+    bugunku = [g for g in durum["gonderilenler"] if g["zaman"] >= bugun_bas]
+    son_gonderim = max((g["zaman"] for g in durum["gonderilenler"]), default=0)
     for g in gonderiler:
-        if gonderilen >= MAKS_HABER_CALISMA:
-            break  # kalanlar bir sonraki çalışmada değerlendirilir
+        if gonderilen >= MAKS_HABER_CALISMA or len(bugunku) >= GUNLUK_MAKS_HABER:
+            break  # kalanlar sonraki çalışmada değerlendirilir (6 saatten eskiyse elenir)
+        son_dakika = g.haber.puan >= SON_DAKIKA_PUAN
+        if not son_dakika and simdi - son_gonderim < HABER_ARALIK_DK * 60:
+            break  # iki haber arası bekleme süresi dolmadı
         kel = kelimeler(g.haber.baslik)
+        varlik = varliklar(g.haber.baslik)
+        fiyat_haberi = fiyat_haberi_mi(g.haber.baslik)
+        yakin = [x for x in durum["gonderilenler"] if simdi - x["zaman"] < 12 * 3600]
+        neden = None
         if any(benzer_mi(kel, s) for s in son_kelimeler):
+            neden = "benzer haber"
+        elif fiyat_haberi and any(x.get("fiyat_haberi") and simdi - x["zaman"] < 6 * 3600 for x in yakin):
+            neden = "son 6 saatte fiyat hareketi haberi zaten var"
+        elif varlik and any(set(varlik) & set(x.get("varliklar", [])) for x in yakin) and not son_dakika:
+            neden = "aynı konu son 12 saatte işlendi"
+        if neden:
             durum["gorulen"][g.haber.kimlik] = simdi
-            log.info("Benzer haber zaten gönderildi, atlandı: %s", g.haber.baslik)
+            log.info("Haber atlandı (%s): %s", neden, g.haber.baslik)
             continue
         metin = mesaj_olustur(g)
         if any([telegram_gonder(hedef, metin, kuru) for hedef in haber_hedefleri()]):
             durum["gorulen"][g.haber.kimlik] = simdi
-            durum["gonderilenler"].append({"zaman": simdi, "kelimeler": kel, "puan": g.haber.puan,
-                                           "baslik": yabanci_isimleri_temizle(g.baslik)})
+            kayit = {"zaman": simdi, "kelimeler": kel, "puan": g.haber.puan, "varliklar": varlik,
+                     "fiyat_haberi": fiyat_haberi, "baslik": yabanci_isimleri_temizle(g.baslik)}
+            durum["gonderilenler"].append(kayit)
+            bugunku.append(kayit)
+            son_gonderim = simdi
             son_kelimeler.append(kel)
             gonderilen += 1
             time.sleep(0 if kuru else 1.5)
