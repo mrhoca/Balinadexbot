@@ -11,12 +11,8 @@
  "borsa_acilis": "2026-12-01",
  "borsa_kapanis": "2026-12-04",
  "fiyat_uyarilari": {
-  "binancecoin:asagi": 1796425268.566432,
   "bitcoin:asagi": 1796475660.6646523,
-  "dogecoin:asagi": 1796425268.566432,
-  "ethereum:asagi": 1796475660.6646523,
-  "ripple:asagi": 1796425268.566432,
-  "solana:asagi": 1796425268.566432
+  "ethereum:asagi": 1796475660.6646523
  },
  "gonderilenler": [
   {
@@ -2175,9 +2171,9 @@
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
    "bitget:12560603902367": 1796453435.1279984,
-   "ilk:binance": 1796511657.4188168,
-   "ilk:bitget": 1796511657.4188168,
-   "ilk:okx": 1796511657.4188168,
+   "ilk:binance": 1796512240.3480906,
+   "ilk:bitget": 1796512240.3480906,
+   "ilk:okx": 1796512240.3480906,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -2525,7 +2521,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1796490071.5377471
+  "zaman": 1796512243.449104
  },
  "veri_uyarilari": {
   "1796304600": 1796301061.7936194,
