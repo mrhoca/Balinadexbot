@@ -2173,9 +2173,9 @@
    "bitget:12560603902280": 1796323843.5877664,
    "bitget:12560603902290": 1796359476.875042,
    "bitget:12560603902367": 1796453435.1279984,
-   "ilk:binance": 1796556042.3019626,
-   "ilk:bitget": 1796556042.3019626,
-   "ilk:okx": 1796556042.3019626,
+   "ilk:binance": 1796556645.0660822,
+   "ilk:bitget": 1796556645.0660822,
+   "ilk:okx": 1796556645.0660822,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -2456,74 +2456,86 @@
  "takvim": {
   "olaylar": [
    {
-    "baslik": "ISM Manufacturing PMI",
-    "beklenti": "55.0",
-    "onceki": "55.5",
-    "zaman": 1796137200.0
+    "baslik": "Federal Funds Rate",
+    "beklenti": "4.25%",
+    "onceki": "4.00%",
+    "zaman": 1796842800.0
    },
    {
-    "baslik": "JOLTS Job Openings",
-    "beklenti": "7.44M",
-    "onceki": "7.52M",
-    "zaman": 1796137200.0
-   },
-   {
-    "baslik": "FOMC Member Bowman Speaks",
+    "baslik": "FOMC Economic Projections",
     "beklenti": "",
     "onceki": "",
-    "zaman": 1796137200.0
+    "zaman": 1796842800.0
    },
    {
-    "baslik": "ISM Manufacturing Prices",
-    "beklenti": "71.4",
-    "onceki": "75.2",
-    "zaman": 1796137200.0
+    "baslik": "FOMC Statement",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1796842800.0
    },
    {
-    "baslik": "ADP Non-Farm Employment Change",
-    "beklenti": "80K",
-    "onceki": "86K",
-    "zaman": 1796217300.0
+    "baslik": "FOMC Press Conference",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1796844600.0
+   },
+   {
+    "baslik": "Core CPI m/m",
+    "beklenti": "0.2%",
+    "onceki": "0.3%",
+    "zaman": 1796909400.0
+   },
+   {
+    "baslik": "Core CPI y/y",
+    "beklenti": "2.9%",
+    "onceki": "2.6%",
+    "zaman": 1796909400.0
+   },
+   {
+    "baslik": "CPI m/m",
+    "beklenti": "-0.1%",
+    "onceki": "0.4%",
+    "zaman": 1796909400.0
+   },
+   {
+    "baslik": "CPI y/y",
+    "beklenti": "3.7%",
+    "onceki": "3.7%",
+    "zaman": 1796909400.0
    },
    {
     "baslik": "Unemployment Claims",
-    "beklenti": "192K",
-    "onceki": "189K",
-    "zaman": 1796304600.0
+    "beklenti": "193K",
+    "onceki": "181K",
+    "zaman": 1796909400.0
    },
    {
-    "baslik": "ISM Services PMI",
-    "beklenti": "54.6",
-    "onceki": "54.5",
-    "zaman": 1796310000.0
+    "baslik": "FOMC Member Barkin Speaks",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1797000000.0
    },
    {
-    "baslik": "Average Hourly Earnings m/m",
-    "beklenti": "0.3%",
-    "onceki": "0.4%",
-    "zaman": 1796391000.0
+    "baslik": "FOMC Member Goolsbee Speaks",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1797000000.0
    },
    {
-    "baslik": "Non-Farm Employment Change",
-    "beklenti": "92K",
-    "onceki": "165K",
-    "zaman": 1796391000.0
+    "baslik": "FOMC Member Waller Speaks",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1797015600.0
    },
    {
-    "baslik": "Unemployment Rate",
-    "beklenti": "4.1%",
-    "onceki": "4.1%",
-    "zaman": 1796391000.0
-   },
-   {
-    "baslik": "Prelim UoM Consumer Sentiment",
-    "beklenti": "53.4",
-    "onceki": "51.0",
-    "zaman": 1796396400.0
+    "baslik": "FOMC Member Cook Speaks",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1797016500.0
    }
   ],
   "surum": 2,
-  "zaman": 1796534445.1976607
+  "zaman": 1796556647.3037667
  },
  "veri_uyarilari": {
   "1796304600": 1796301061.7936194,
