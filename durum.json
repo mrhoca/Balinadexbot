@@ -1238,6 +1238,29 @@
     "tesla"
    ],
    "zaman": 1796664043.0552917
+  },
+  {
+   "baslik": "Nestlé, Hacker'ların 80 Milyon Dolarlık Bitcoin veya Monero Talebinde Bulunduğu Güvenlik İhlalini Araştırıyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$80",
+    "bitcoin",
+    "breach",
+    "demand",
+    "hackers",
+    "million",
+    "monero",
+    "nestl",
+    "or",
+    "probes"
+   ],
+   "puan": 12,
+   "varliklar": [
+    "hackers demand million",
+    "monero",
+    "nestlé probes breach"
+   ],
+   "zaman": 1796672123.0681946
   }
  ],
  "gorulen": {
@@ -1455,6 +1478,7 @@
   "8c6c897f6bbf1e61": 1796490639.9007509,
   "8cd1d09a3c8de8a2": 1796236842.3319993,
   "8d07aa67b8b5cbdd": 1796181637.9161134,
+  "8d2f759798896a10": 1796672123.0681946,
   "8e2bfda309657f4f": 1796288456.412563,
   "8ef577ee64c1be9e": 1796297452.1103168,
   "8f7497cdef2c9571": 1796067784.6762633,
@@ -1601,6 +1625,7 @@
   "f68f815fefa6f361": 1796422836.7605984,
   "f6a72cef1cf7b606": 1796249438.9511738,
   "f7ad07d9be7700b3": 1796401244.0674796,
+  "f7b2ca8b56b30967": 1796672123.0681946,
   "f7dd2298f7836caa": 1796067784.6762633,
   "f7e086b7f02950c8": 1796307040.0291576,
   "f8097d7ecb1ffeb0": 1796240441.3021274,
@@ -2277,9 +2302,9 @@
    "bitget:12560603902492": 1796633443.19908,
    "bitget:12560603902496": 1796636988.3470953,
    "bitget:12560603902534": 1796665239.3167367,
-   "ilk:binance": 1796670641.173999,
-   "ilk:bitget": 1796670641.173999,
-   "ilk:okx": 1796670641.173999,
+   "ilk:binance": 1796672128.9627604,
+   "ilk:bitget": 1796672128.9627604,
+   "ilk:okx": 1796672128.9627604,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
