@@ -414,6 +414,26 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1796653878.719499
+  },
+  {
+   "baslik": "Hazine nakit dengesi 27,2 milyar TL fazla verdi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "27",
+    "denge",
+    "fazla",
+    "hazin",
+    "milya",
+    "nakit",
+    "tl",
+    "verdi"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1796655061.6458921
   }
  ],
  "gorulen": {
@@ -471,6 +491,7 @@
   "20e75eb67c035efa": 1796642472.890659,
   "21b2396e8c2f1805": 1796642472.890659,
   "22d92aac8c0185f2": 1796642472.890659,
+  "22f0fbc77f742774": 1796655061.6458921,
   "237ca04d95d57800": 1796642472.890659,
   "2423fc4539a93fa5": 1796642472.890659,
   "2496486b0a102c84": 1796642472.890659,
