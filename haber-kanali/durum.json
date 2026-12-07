@@ -106,9 +106,111 @@
     "smarter web"
    ],
    "zaman": 1796644266.6074345
+  },
+  {
+   "baslik": "Dolar, Fed ve önemli enflasyon verileri öncesinde yükselişe geçiyor. Borsa endişelenmeli mi?",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ahead",
+    "breaking",
+    "data",
+    "dollar",
+    "fed",
+    "inflation",
+    "key",
+    "market",
+    "out",
+    "should",
+    "stock",
+    "worry"
+   ],
+   "kokler": [
+    "borsa",
+    "dolar",
+    "endiş",
+    "enfla",
+    "fed",
+    "geçiy",
+    "veril",
+    "yükse",
+    "önces",
+    "öneml"
+   ],
+   "kritik": true,
+   "puan": 9,
+   "varliklar": [
+    "should"
+   ],
+   "zaman": 1796645475.9925268
+  },
+  {
+   "baslik": "Nagel: AMB'nin faiz artırması sürpriz olmamalı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "amb",
+    "artır",
+    "faiz",
+    "nagel",
+    "nin",
+    "olmam",
+    "sürpr"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "amb"
+   ],
+   "zaman": 1796645475.9925268
+  },
+  {
+   "baslik": "Birleşik Krallık'taki Smarter Web Şirketi, Coinbase Kredisini Geri Ödemek İçin Bitcoin'inin Dörtte Birinden Fazlasını Sattı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "bitcoin",
+    "coinbase",
+    "company",
+    "loan",
+    "quarter",
+    "repay",
+    "sells",
+    "smarter",
+    "uk",
+    "web"
+   ],
+   "kokler": [
+    "birin",
+    "birle",
+    "bitco",
+    "coinb",
+    "dörtt",
+    "fazla",
+    "geri",
+    "inin",
+    "krall",
+    "kredi",
+    "sattı",
+    "smart",
+    "taki",
+    "web",
+    "ödeme",
+    "şirke"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "quarter",
+    "repay coinbase loan",
+    "uk's smarter web company sells over"
+   ],
+   "zaman": 1796645475.9925268
   }
  ],
  "gorulen": {
+  "020326a8ab91cd94": 1796645475.9925268,
   "02d65ac20e4b9535": 1796642472.890659,
   "03526ec75a5f1efa": 1796642472.890659,
   "037cb2e8bea1d67d": 1796642472.890659,
@@ -254,6 +356,7 @@
   "69651a50660ce2cc": 1796642472.890659,
   "69685201613739cb": 1796642472.890659,
   "6a8f5f437645e51b": 1796642472.890659,
+  "6a93b76fdddc9714": 1796645475.9925268,
   "6b4e1bc2f2219d03": 1796642472.890659,
   "6bfa2b7f26c9cf5e": 1796642472.890659,
   "6c06190969d18970": 1796642472.890659,
@@ -302,6 +405,7 @@
   "90899eb27b8da9c1": 1796642472.890659,
   "928d192134844c98": 1796642472.890659,
   "935b5f916ef36e3d": 1796643082.0367868,
+  "936733e5e21484b9": 1796645475.9925268,
   "938723e11d201a3a": 1796642472.890659,
   "93913e9175683a23": 1796642472.890659,
   "953d3a1fe8e9bf3c": 1796642472.890659,
@@ -322,6 +426,7 @@
   "a318032bd2dee101": 1796642472.890659,
   "a32d52d75e136c4b": 1796642472.890659,
   "a487ccb8d94c8378": 1796642472.890659,
+  "a7509e10e775483e": 1796645475.9925268,
   "a865acc389f65a8c": 1796642472.890659,
   "a893735ae003ad16": 1796642472.890659,
   "a8d6054bb192e528": 1796642472.890659,
@@ -382,7 +487,9 @@
   "d42ca342f8b49528": 1796642472.890659,
   "d520d2dd387aa27a": 1796642472.890659,
   "d5336c891cd2c978": 1796642472.890659,
+  "d56150626f6d91a8": 1796645475.9925268,
   "d5f4aa30f9425f52": 1796642472.890659,
+  "d66ce19891f34288": 1796645475.9925268,
   "d88456e504428613": 1796642472.890659,
   "d950a1db65c521c0": 1796642472.890659,
   "d9687ed63876b4ff": 1796642472.890659,
@@ -399,6 +506,7 @@
   "df65d9e305244a0c": 1796642472.890659,
   "e1f675628259b1cd": 1796642472.890659,
   "e39bf56333befc9d": 1796642472.890659,
+  "e43ef4fc61c2c7c5": 1796645475.9925268,
   "e52bfee541698ea7": 1796642472.890659,
   "e6daa59a63ff8b5b": 1796642472.890659,
   "e784cbd34a922fcb": 1796642472.890659,
@@ -416,6 +524,7 @@
   "f35b0fb3b465321f": 1796642472.890659,
   "f3cebf9bb4d1386e": 1796642472.890659,
   "f42229e7688c89f3": 1796642472.890659,
+  "f4da1b44b03d11c3": 1796645475.9925268,
   "f57509c3f373acf0": 1796642472.890659,
   "f5984cee798b2802": 1796643082.0367868,
   "f5af080bde8c534b": 1796642472.890659,
