@@ -594,6 +594,48 @@
     "lg energy solution"
    ],
    "zaman": 1796662891.8327546
+  },
+  {
+   "baslik": "Kripto Piyasasında Korku Tüm Zamanların En Yüksek Seviyesine Ulaşırken Bitcoin Sıçrama Hareketi Gösteriyor: En Kötü Dönem Geride Kaldı mı?",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "all",
+    "bitcoin",
+    "bounces",
+    "crypto",
+    "fear",
+    "high",
+    "hits",
+    "market",
+    "time",
+    "worst"
+   ],
+   "kokler": [
+    "bitco",
+    "dönem",
+    "gerid",
+    "göste",
+    "harek",
+    "kaldı",
+    "korku",
+    "kript",
+    "kötü",
+    "piyas",
+    "seviy",
+    "sıçra",
+    "ulaşı",
+    "yükse",
+    "zaman"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "bounces",
+    "fear hits all-time high",
+    "worst over"
+   ],
+   "zaman": 1796664079.3490243
   }
  ],
  "gorulen": {
@@ -894,6 +936,7 @@
   "bbc851e6d215851a": 1796642472.890659,
   "bc360135ca73f949": 1796642472.890659,
   "bc828bbcd8870233": 1796642472.890659,
+  "bd6a4debf4afb046": 1796664079.3490243,
   "bd98d2c9e7365797": 1796642472.890659,
   "be239022ec8e672f": 1796642472.890659,
   "be3b0962b36f67df": 1796642472.890659,
