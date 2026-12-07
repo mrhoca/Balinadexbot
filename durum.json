@@ -2272,9 +2272,9 @@
    "bitget:12560603902492": 1796633443.19908,
    "bitget:12560603902496": 1796636988.3470953,
    "bitget:12560603902534": 1796665239.3167367,
-   "ilk:binance": 1796665239.3167367,
-   "ilk:bitget": 1796665239.3167367,
-   "ilk:okx": 1796665239.3167367,
+   "ilk:binance": 1796665852.6371217,
+   "ilk:bitget": 1796665852.6371217,
+   "ilk:okx": 1796665852.6371217,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -2604,7 +2604,7 @@
    },
    {
     "baslik": "Unemployment Claims",
-    "beklenti": "193K",
+    "beklenti": "191K",
     "onceki": "181K",
     "zaman": 1796909400.0
    },
@@ -2634,7 +2634,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1796643642.2622728
+  "zaman": 1796665855.3115041
  },
  "veri_uyarilari": {},
  "youtube": {
