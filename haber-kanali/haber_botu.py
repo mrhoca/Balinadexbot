@@ -201,7 +201,7 @@ GUCLU = _desen([  # +3
     r"halt(?:s|ed)?", r"suspend(?:s|ed)?", r"withdrawals?", r"emergency", r"tariffs?",
     r"executive order", r"strategic (?:bitcoin |crypto )?reserve", r"depeg(?:ged|s)?",
     r"freez(?:e|es)", r"froze(?:n)?", r"blackrock", r"powell", r"trump",
-    r"war", r"invasion", r"invades?", r"missiles?", r"airstrikes?", r"military", r"attacks?", r"attacked",
+    r"war", r"invasion", r"invades?", r"missiles?", r"airstrikes?", r"attacks?", r"attacked",
     r"explosions?", r"terror(?:ism|ist)?", r"nuclear", r"sanctions?", r"shut(?:s|ting)? down", r"shutdown",
     r"closure", r"clos(?:es|ing) (?:its )?(?:doors|operations)", r"opec\+?", r"default(?:s|ed)?",
     r"cpi", r"inflation", r"ppi", r"pce", r"non-?farm", r"payrolls?", r"jobs report",
@@ -227,7 +227,8 @@ CEZA_BUYUK = _desen([  # -4
     r"briefing", r"daybook", r"what'?s next", r"here'?s why", r"sports?", r"betting",
     r"prediction markets?", r"week ahead", r"morning", r"cramer", r"stocks making", r"biggest moves",
     r"live updates?", r"personal finance", r"retire(?:ment|es)?", r"credit cards?", r"mortgage",
-    r"deals?", r"sale", r"coupon", r"gift", r"holiday shopping", r"watch", r"video",
+    r"deals?", r"sale", r"coupon", r"gift", r"holiday shopping", r"watch", r"video", r"things to know",
+    r"what to know", r"\d+ things", r"\d+ reasons", r"here'?s what", r"explainer", r"sponsor(?:ed)?",
 ])
 CEZA_KUCUK = _desen([r"could", r"might", r"analysts?", r"expects?", r"forecasts?", r"predicts?",
                      r"says", r"report(?:s|edly)?"])  # -2
@@ -322,12 +323,16 @@ def esik(haber):
 KRITIK_RE = re.compile(
     r"\b(hack(?:s|ed|er|ers)?|exploit(?:ed)?|stolen|drain(?:s|ed)?|breach(?:ed)?|bankrupt(?:cy)?|insolven(?:t|cy)|"
     r"collaps(?:e|es|ed)|shut(?:s|ting)? down|shutdown|closure|(?:halts?|suspends?|freez(?:e|es)|pauses?) withdrawals|"
-    r"depeg(?:ged|s)?|war|invasion|invades?|missiles?|airstrikes?|military|attacks?|attacked|explosions?|"
-    r"terror(?:ism|ist)?|nuclear|sanctions?|emergency|cpi|inflation|non-?farm|payrolls|jobs report|"
-    r"unemployment rate|rate (?:cut|hike|decision)|(?:cuts|hikes|holds) (?:interest )?rates|fomc)\b", re.I)
+    r"depeg(?:ged|s)?|(?<!trade )(?<!price )(?<!tariff )(?<!currency )war|invasion|invades?|airstrikes?|"
+    r"(?:missile|drone|rocket|terror(?:ist)?) (?:strikes?|attacks?)|(?:fires?|fired|launch(?:es|ed)?) missiles?|"
+    r"missiles? (?:hit|hits|strike|struck)|attack(?:s|ed)? on|explosions?|nuclear (?:strike|attack|test)|"
+    r"(?:new|sweeping|imposes?) sanctions|emergency|cpi|inflation (?:data|report|rate|rises|falls|cools|jumps|eases)|"
+    r"non-?farm|payrolls|jobs report|unemployment rate|rate (?:cut|hike|decision)|"
+    r"(?:cuts|hikes|holds|raises|lowers) (?:interest )?rates|fomc)\b", re.I)
 KRITIK_TR_RE = re.compile(
     r"(?<![a-zçğıöşü])(politika faiz|faiz karar|faiz indirim|faiz artır|faizi (?:sabit|indir|artır)|"
-    r"yıllık enflasyon|aylık enflasyon|enflasyon (?:rakam|veri|oran)|tüfe|tarım dışı istihdam|savaş|saldırı|füze|"
+    r"yıllık enflasyon|aylık enflasyon|enflasyon (?:rakam|veri|oran)|tüfe|tarım dışı istihdam|"
+    r"(?<!ticaret )(?<!kur )(?<!fiyat )savaş|füzeli|füze saldırı|hava saldırı|terör saldırı|saldırı düzenle|"
     r"işgal|bombardıman|terör|nükleer|yaptırım|iflas|konkordato|hack|siber saldırı|çöktü|çöküş|kapatıldı|"
     r"askıya al|olağanüstü)")
 
@@ -545,9 +550,11 @@ def turkce_metin(haber):
     ozet_ham = ilk_cumleler(yabanci_isimleri_temizle(haber.ozet), 1, 170)
     if haber.dil == "tr":
         # özet başlığı tekrar ediyorsa gösterme
-        if ozet_ham and benzer_mi(kokler(ozet_ham), kokler(haber.baslik), 0.6):
+        if ozet_ham and benzer_mi(kokler(ozet_ham), kokler(haber.baslik), 0.45):
             ozet_ham = ""
         return haber.baslik, ozet_ham
+    if ozet_ham and benzer_mi(kelimeler(ozet_ham), kelimeler(haber.baslik), 0.4):
+        ozet_ham = ""   # özet başlığı tekrar ediyor
     baslik = ucretsiz_cevir(yabanci_isimleri_temizle(haber.baslik))
     if not baslik:
         return None
@@ -787,6 +794,11 @@ def calistir(kuru=False, test=False):
         test_calistir(haberler, durum, kuru)
         return
 
+    if kuru:   # ayar yaparken: son 6 saatin haberleri ve puanları
+        son6 = sorted((h for h in haberler if h.zaman and simdi - h.zaman < 6 * 3600), key=lambda h: -h.puan)
+        for h in son6[:70]:
+            log.info("  puan [%s %3d%s] %s", h.dil, h.puan, " K" if kritik_mi(h) else "", h.baslik[:120])
+
     if not durum["baslatildi"]:
         # İlk çalışma: 1 saatten eski haberlerle kanalı doldurma
         for h in haberler:
@@ -812,6 +824,17 @@ def calistir(kuru=False, test=False):
         log.info("  aday [%s %d%s] %s", h.dil, h.puan, " KRİTİK" if kritik_mi(h) else "", h.baslik[:110])
 
     simdi_tr = datetime.now(TR_SAAT)
+    if durum.get("kanal_hata") and not kuru:
+        # Son seferde kanala yazılamadı: bot hâlâ yönetici değilse çeviri harcamadan bekle
+        sonuc = kanal_kontrol()
+        if not sonuc.startswith("✅"):
+            log.warning("Haber kanalına hâlâ yazılamıyor, bu tur atlandı: %s", re.sub(r"<[^>]+>", "", sonuc)[:200])
+            KANAL_HATALARI.append(re.sub(r"<[^>]+>", "", sonuc))
+            kanal_hata_bildirimi(durum, kuru)
+            durum_kaydet(durum)
+            return
+        durum.pop("kanal_hata", None)
+        log.info("Haber kanalına erişim tamam.")
     sessiz = sessiz_mi(simdi_tr)
     bugun_bas = simdi_tr.replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
     bugunku_normal = [g for g in durum["gonderilenler"] if g["zaman"] >= bugun_bas and not g.get("kritik")]
@@ -847,6 +870,8 @@ def calistir(kuru=False, test=False):
             log.info("Atlandı (%s): %s", neden, h.baslik[:110])
             continue
 
+        if KANAL_HATALARI:
+            break   # kanala yazılamıyor; çeviri harcama
         metin = turkce_metin(h)
         if not metin:
             log.info("Çeviri olmadı, sonra denenecek: %s", h.baslik[:110])
@@ -875,6 +900,8 @@ def calistir(kuru=False, test=False):
 
     sabah = gunluk_mesaj(durum, "sabah_tarih", SABAH_SAATI, SABAH_MESAJI, kuru, simdi_tr)
     gece = gunluk_mesaj(durum, "gece_tarih", GECE_SAATI, GECE_MESAJI, kuru, simdi_tr)
+    if KANAL_HATALARI:
+        durum["kanal_hata"] = simdi
     kanal_hata_bildirimi(durum, kuru)
     durum_kaydet(durum)
     log.info("Bitti: %d haber (%d kritik), %d sabah, %d gece mesajı. Bugün toplam normal haber: %d%s",
