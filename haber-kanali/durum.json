@@ -636,9 +636,52 @@
     "worst over"
    ],
    "zaman": 1796664079.3490243
+  },
+  {
+   "baslik": "SpaceX birleşme görüşmelerinin sona ermesinin ardından Tesla hisseleri düşerken Bitcoin 50 bin doların altında seyrediyor",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$50k",
+    "below",
+    "bitcoin",
+    "collapse",
+    "hovers",
+    "merger",
+    "slides",
+    "spacex",
+    "stock",
+    "talks",
+    "tesla"
+   ],
+   "kokler": [
+    "50",
+    "altın",
+    "ardın",
+    "bin",
+    "birle",
+    "bitco",
+    "dolar",
+    "düşer",
+    "ermes",
+    "görüş",
+    "hisse",
+    "seyre",
+    "sona",
+    "space",
+    "tesla"
+   ],
+   "kritik": true,
+   "puan": 11,
+   "varliklar": [
+    "spacex",
+    "tesla"
+   ],
+   "zaman": 1796664676.8186707
   }
  ],
  "gorulen": {
+  "01f7e6efbbfdc0db": 1796664676.8186707,
   "020326a8ab91cd94": 1796645475.9925268,
   "02d65ac20e4b9535": 1796642472.890659,
   "03526ec75a5f1efa": 1796642472.890659,
@@ -815,6 +858,7 @@
   "660a65664809af48": 1796642472.890659,
   "661ed97d03fb9a9a": 1796642472.890659,
   "68711dd19b4162c8": 1796642472.890659,
+  "69449a0944693b34": 1796664676.8186707,
   "69651a50660ce2cc": 1796642472.890659,
   "69685201613739cb": 1796642472.890659,
   "6a8f5f437645e51b": 1796642472.890659,
@@ -850,6 +894,7 @@
   "7f5dc44621567e6a": 1796642472.890659,
   "801db043b99c5aa9": 1796642472.890659,
   "80f7ba8f064cd410": 1796642472.890659,
+  "80f85752da0019ab": 1796664676.8186707,
   "8146439015c97d8d": 1796651461.8450751,
   "823e5253497701f5": 1796642472.890659,
   "82de118f0e0e279d": 1796642472.890659,
