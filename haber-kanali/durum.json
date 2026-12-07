@@ -722,6 +722,41 @@
     "quantum crash"
    ],
    "zaman": 1796665265.15937
+  },
+  {
+   "baslik": "BlackRock, Coinbase ve Galaxy, Bitcoin Kuantum Savunma Planını Destekliyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "behind",
+    "bitcoin",
+    "blackrock",
+    "coinbase",
+    "defense",
+    "galaxy",
+    "plan",
+    "quantum",
+    "throw",
+    "weight"
+   ],
+   "kokler": [
+    "bitco",
+    "black",
+    "coinb",
+    "deste",
+    "galax",
+    "kuant",
+    "planı",
+    "savun"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "blackrock coinbase",
+    "galaxy throw weight behind",
+    "quantum defense plan"
+   ],
+   "zaman": 1796666488.982663
   }
  ],
  "gorulen": {
@@ -1074,6 +1109,7 @@
   "d950a1db65c521c0": 1796642472.890659,
   "d9687ed63876b4ff": 1796642472.890659,
   "da41d30d7efc3711": 1796642472.890659,
+  "da6a1415ee08a95b": 1796666488.982663,
   "da7803caa523f1cc": 1796665265.15937,
   "dab4eaf52ee8aae8": 1796643082.0367868,
   "db10e49027143b07": 1796642472.890659,
