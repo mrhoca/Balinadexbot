@@ -299,6 +299,8 @@ TR_CEZA_KUCUK = _tr_desen([r"olabilir", r"bekleniyor", r"beklenti", r"analist", 
                           r"^(?:almanya|fransa|ingiltere|italya|ispanya|japonya|güney kore|hindistan|kanada|"
                           r"avustralya|brezilya|meksika|arjantin|polonya|hollanda|belçika|isveç|norveç|yunanistan|"
                           r"avusturya|isviçre|rusya|ukrayna|macaristan|romanya|bulgaristan|endonezya|pakistan|"
+                          r"güney afrika|nijerya|kenya|vietnam|tayland|filipinler|malezya|şili|kolombiya|peru|"
+                          r"portekiz|irlanda|danimarka|finlandiya|çekya|yeni zelanda|singapur|tayvan|"
                           r"mısır|suudi arabistan|iran|irak|azerbaycan|kazakistan|özbekistan)\w*['’]?\w* "])  # -2
 
 
@@ -329,7 +331,7 @@ def esik(haber):
 # ─────────────────────────────── KRİTİK HABER ───────────────────────────────
 
 KRITIK_RE = re.compile(
-    r"\b(hack(?:s|ed|er|ers)?|exploit(?:ed)?|stolen|drain(?:s|ed)?|breach(?:ed)?|bankrupt(?:cy)?|insolven(?:t|cy)|"
+    r"\b(bankrupt(?:cy)?|insolven(?:t|cy)|"
     r"collaps(?:e|es|ed)|shut(?:s|ting)? down|shutdown|closure|(?:halts?|suspends?|freez(?:e|es)|pauses?) withdrawals|"
     r"depeg(?:ged|s)?|(?<!trade )(?<!price )(?<!tariff )(?<!currency )war|invasion|invades?|airstrikes?|"
     r"(?:missile|drone|rocket|terror(?:ist)?) (?:strikes?|attacks?)|(?:fires?|fired|launch(?:es|ed)?) missiles?|"
@@ -341,16 +343,27 @@ KRITIK_TR_RE = re.compile(
     r"(?<![a-zçğıöşü])(politika faiz|faiz karar|faiz indirim|faiz artır|faizi (?:sabit|indir|artır)|"
     r"yıllık enflasyon|aylık enflasyon|enflasyon (?:rakam|veri|oran)|tüfe|tarım dışı istihdam|"
     r"(?<!ticaret )(?<!kur )(?<!fiyat )savaş|füzeli|füze saldırı|hava saldırı|terör saldırı|saldırı düzenle|"
-    r"işgal|bombardıman|terör saldırı|nükleer (?:saldırı|test)|iflas|konkordato|hack|siber saldırı|çöktü|çöküş|kapatıldı|"
+    r"işgal|bombardıman|terör saldırı|nükleer (?:saldırı|test)|iflas|konkordato|çöktü|çöküş|kapatıldı|"
     r"askıya al|olağanüstü)")
+
+
+# Hack/siber saldırı sadece kripto, borsa veya banka ile ilgiliyse son dakika sayılır
+HACK_RE = re.compile(r"(?<![a-zçğıöşü])(hack|exploit|stolen|drain|breach|siber saldırı|siber saldırıya|çalındı)")
+KRIPTO_BAGLAM_RE = re.compile(r"(?<![a-zçğıöşü])(crypto|bitcoin|btc|ether|eth\b|exchange|defi|protocol|token|wallet|"
+                              r"bridge|stablecoin|binance|coinbase|bybit|okx|kripto|borsa|banka|cüzdan)")
 
 
 def kritik_mi(haber):
     if haber.puan >= SON_DAKIKA_PUAN:
         return True
-    desen = KRITIK_TR_RE if haber.dil == "tr" else KRITIK_RE
-    metin = tr_kucuk(haber.baslik) if haber.dil == "tr" else haber.baslik
-    return haber.puan >= KRITIK_ESIK and bool(desen.search(metin))
+    if haber.puan < KRITIK_ESIK:
+        return False
+    metin = tr_kucuk(haber.baslik)
+    if HACK_RE.search(metin) and KRIPTO_BAGLAM_RE.search(metin):
+        return True
+    if haber.dil == "tr":
+        return bool(KRITIK_TR_RE.search(metin))
+    return bool(KRITIK_RE.search(haber.baslik))
 
 
 # ─────────────────────────────── TEKRAR KONTROLÜ ───────────────────────────────
