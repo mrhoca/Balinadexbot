@@ -1,16 +1,8 @@
 {
  "aksam_analiz": {
-  "altlar": [
-   "ARB",
-   "NEAR"
-  ],
-  "tarih": "2026-12-07",
-  "yapilan": [
-   "780",
-   "960",
-   "1140",
-   "1320"
-  ]
+  "altlar": [],
+  "tarih": "2026-12-08",
+  "yapilan": []
  },
  "aksam_analiz_tarih": "2026-12-04",
  "aksam_tarih": "2026-12-07",
@@ -19,7 +11,7 @@
  "bist_acilis": "2026-12-07",
  "bist_kapanis": "2026-12-07",
  "borsa_acilis": "2026-12-01",
- "borsa_kapanis": "2026-12-04",
+ "borsa_kapanis": "2026-12-07",
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
@@ -1280,6 +1272,29 @@
     "blackrock fidelity"
    ],
    "zaman": 1796674245.3087497
+  },
+  {
+   "baslik": "Binance, Yapay Zekâ ve Kuantum Güvenliği Endişeleri Arasında 15 Milyar Dolarlık Bitcoin'i Yeni Cüzdanlara Aktarıyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$15",
+    "ai",
+    "billion",
+    "binance",
+    "bitcoin",
+    "fears",
+    "moves",
+    "quantum",
+    "security",
+    "wallets"
+   ],
+   "puan": 8,
+   "varliklar": [
+    "ai quantum security fears",
+    "binance moves billion",
+    "wallets"
+   ],
+   "zaman": 1796677261.1646502
   }
  ],
  "gorulen": {
@@ -1313,6 +1328,7 @@
   "0f0703a693d8a037": 1796326840.4676366,
   "0f25b973d5180718": 1796382637.4971738,
   "11ada4761656106d": 1796392871.3421433,
+  "12f8846de669c780": 1796677261.1646502,
   "12fa1ee17929bf96": 1796136336.9498732,
   "13096b3bec7a1796": 1796243933.5487084,
   "131e820fc767d4b9": 1796139850.5723848,
@@ -2318,9 +2334,9 @@
    "bitget:12560603902496": 1796636988.3470953,
    "bitget:12560603902534": 1796665239.3167367,
    "bitget:12560603902536": 1796672437.940467,
-   "ilk:binance": 1796676643.4778533,
-   "ilk:bitget": 1796676643.4778533,
-   "ilk:okx": 1796676643.4778533,
+   "ilk:binance": 1796677266.6477141,
+   "ilk:bitget": 1796677266.6477141,
+   "ilk:okx": 1796677266.6477141,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
