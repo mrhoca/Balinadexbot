@@ -1144,6 +1144,26 @@
     "trump media"
    ],
    "zaman": 1796435435.3669333
+  },
+  {
+   "baslik": "Bitcoin ETF varlıkları, kuantum ve yapay zekâ korkusu nedeniyle bir haftada %21 düştü",
+   "fiyat_haberi": true,
+   "kelimeler": [
+    "21",
+    "ai",
+    "assets",
+    "bitcoin",
+    "etf",
+    "plunge",
+    "quantum",
+    "scare",
+    "week"
+   ],
+   "puan": 10,
+   "varliklar": [
+    "ai"
+   ],
+   "zaman": 1796633437.5617924
   }
  ],
  "gorulen": {
@@ -1464,6 +1484,7 @@
   "d267e67506f94807": 1796220061.0970929,
   "d488600f3f742f89": 1796037277.3388247,
   "d520d2dd387aa27a": 1796543436.487851,
+  "d5336c891cd2c978": 1796633437.5617924,
   "d787c9296bef8603": 1796384438.752995,
   "d7a719d0f5c45092": 1796248239.5932443,
   "d7b7c78dacda5fea": 1796487638.0912075,
@@ -2182,9 +2203,10 @@
    "bitget:12560603902463": 1796622039.9829361,
    "bitget:12560603902486": 1796625635.8577821,
    "bitget:12560603902490": 1796629839.96327,
-   "ilk:binance": 1796632839.8978486,
-   "ilk:bitget": 1796632839.8978486,
-   "ilk:okx": 1796632839.8978486,
+   "bitget:12560603902492": 1796633443.19908,
+   "ilk:binance": 1796633443.19908,
+   "ilk:bitget": 1796633443.19908,
+   "ilk:okx": 1796633443.19908,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
