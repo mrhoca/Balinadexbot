@@ -678,6 +678,50 @@
     "tesla"
    ],
    "zaman": 1796664676.8186707
+  },
+  {
+   "baslik": "\"Ateşle, Hazır Ol, Nişan Al\": Tom Lee, Kuantum Çöküşü Sırasında Ethereum'daki Düşüşten Yararlanarak Alım Yaptı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "aim",
+    "buys",
+    "crash",
+    "dip",
+    "ethereum",
+    "fire",
+    "lee",
+    "quantum",
+    "ready",
+    "through",
+    "tom"
+   ],
+   "kokler": [
+    "al",
+    "alım",
+    "ateşl",
+    "daki",
+    "düşüş",
+    "ether",
+    "hazır",
+    "kuant",
+    "lee",
+    "nişan",
+    "ol",
+    "sıras",
+    "tom",
+    "yaptı",
+    "yarar",
+    "çöküş"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "dip through",
+    "fire ready aim' tom lee buys",
+    "quantum crash"
+   ],
+   "zaman": 1796665265.15937
   }
  ],
  "gorulen": {
@@ -781,6 +825,7 @@
   "3ed65919341d9f67": 1796642472.890659,
   "3fa66f0b8c9953a2": 1796642472.890659,
   "400d20e94308a07c": 1796642472.890659,
+  "408072e28ad2e3e1": 1796665265.15937,
   "414d18b6af0fc3d6": 1796653261.5021439,
   "41a6dcc1e37c7c07": 1796642472.890659,
   "41acb1447e5ca0e5": 1796663073.2767816,
@@ -1029,6 +1074,7 @@
   "d950a1db65c521c0": 1796642472.890659,
   "d9687ed63876b4ff": 1796642472.890659,
   "da41d30d7efc3711": 1796642472.890659,
+  "da7803caa523f1cc": 1796665265.15937,
   "dab4eaf52ee8aae8": 1796643082.0367868,
   "db10e49027143b07": 1796642472.890659,
   "dc611c8016043d91": 1796642472.890659,
@@ -1070,6 +1116,7 @@
   "f57509c3f373acf0": 1796642472.890659,
   "f5984cee798b2802": 1796643082.0367868,
   "f5af080bde8c534b": 1796642472.890659,
+  "f5efadba4ae0ff4c": 1796665265.15937,
   "f68f815fefa6f361": 1796642472.890659,
   "f7687682adf00539": 1796642472.890659,
   "f9056aad8ceb8cb1": 1796663073.2767816,
