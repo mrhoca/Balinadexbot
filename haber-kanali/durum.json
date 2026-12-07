@@ -434,6 +434,44 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1796655061.6458921
+  },
+  {
+   "baslik": "Kuantum tehdidine maruz kalan Bitcoin arzı, ilk madencilerin 714 milyon dolar hareket ettirmesiyle %3,7 azaldı",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$714m",
+    "bitcoin",
+    "early",
+    "exposed",
+    "falls",
+    "miner",
+    "moves",
+    "quantum",
+    "supply"
+   ],
+   "kokler": [
+    "714",
+    "arzı",
+    "azald",
+    "bitco",
+    "dolar",
+    "ettir",
+    "harek",
+    "ilk",
+    "kalan",
+    "kuant",
+    "maden",
+    "maruz",
+    "milyo",
+    "tehdi"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "quantum-exposed"
+   ],
+   "zaman": 1796656270.026813
   }
  ],
  "gorulen": {
@@ -727,6 +765,7 @@
   "c45043d28c263e24": 1796642472.890659,
   "c456cbf7111064b3": 1796642472.890659,
   "c4d1c3235ce14e38": 1796642472.890659,
+  "c5ca711740181d11": 1796656270.026813,
   "c5d027e542060d7b": 1796648495.311048,
   "c61b161ad9b08486": 1796642472.890659,
   "c656709704a5cea5": 1796642472.890659,
