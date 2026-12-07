@@ -1213,6 +1213,29 @@
     "strategy"
    ],
    "zaman": 1796660439.8567817
+  },
+  {
+   "baslik": "SpaceX birleşme görüşmelerinin sona ermesinin ardından Tesla hisseleri düşerken Bitcoin 50 bin doların altında seyrediyor",
+   "fiyat_haberi": true,
+   "kelimeler": [
+    "$50k",
+    "below",
+    "bitcoin",
+    "collapse",
+    "hovers",
+    "merger",
+    "slides",
+    "spacex",
+    "stock",
+    "talks",
+    "tesla"
+   ],
+   "puan": 7,
+   "varliklar": [
+    "spacex",
+    "tesla"
+   ],
+   "zaman": 1796664043.0552917
   }
  ],
  "gorulen": {
@@ -1385,6 +1408,7 @@
   "67fb4d2368320760": 1796212704.4153204,
   "6847d4f7bea44d80": 1796241663.5682583,
   "68711dd19b4162c8": 1796640041.3104768,
+  "69449a0944693b34": 1796664043.0552917,
   "69690fd7ea2abfe3": 1796136336.9498732,
   "69cf5ad0a782261e": 1796143275.5788915,
   "6b0540230d0fa213": 1796139850.5723848,
@@ -2255,9 +2279,9 @@
    "bitget:12560603902490": 1796629839.96327,
    "bitget:12560603902492": 1796633443.19908,
    "bitget:12560603902496": 1796636988.3470953,
-   "ilk:binance": 1796663437.5531394,
-   "ilk:bitget": 1796663437.5531394,
-   "ilk:okx": 1796663437.5531394,
+   "ilk:binance": 1796664048.3744216,
+   "ilk:bitget": 1796664048.3744216,
+   "ilk:okx": 1796664048.3744216,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
