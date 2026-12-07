@@ -1295,6 +1295,24 @@
     "wallets"
    ],
    "zaman": 1796677261.1646502
+  },
+  {
+   "baslik": "Yatırımcılar kuantum risklerini ve Fed kararını değerlendirirken Bitcoin yeniden yükselişe geçti",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "bitcoin",
+    "decision",
+    "fed",
+    "ground",
+    "investors",
+    "quantum",
+    "regains",
+    "risks",
+    "weigh"
+   ],
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1796680239.8121796
   }
  ],
  "gorulen": {
@@ -1550,6 +1568,7 @@
   "a557843c428e27ce": 1796404839.7763538,
   "a62e110b40db9d4e": 1796215238.6269855,
   "a79ca36e798e82da": 1796649613.182424,
+  "a8f88e5d259aede4": 1796680239.8121796,
   "a9fab5b6637c7662": 1796094173.3696866,
   "aabfe6aaa686a3c1": 1796208041.7495604,
   "aadb1a15fc309016": 1796314239.7947702,
@@ -2333,9 +2352,9 @@
    "bitget:12560603902496": 1796636988.3470953,
    "bitget:12560603902534": 1796665239.3167367,
    "bitget:12560603902536": 1796672437.940467,
-   "ilk:binance": 1796679654.430592,
-   "ilk:bitget": 1796679654.430592,
-   "ilk:okx": 1796679654.430592,
+   "ilk:binance": 1796680245.8178947,
+   "ilk:bitget": 1796680245.8178947,
+   "ilk:okx": 1796680245.8178947,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
