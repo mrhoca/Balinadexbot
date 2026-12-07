@@ -219,6 +219,7 @@ ZAYIF = _desen([  # +1
     r"million", r"price", r"rall(?:y|ies)", r"drop(?:s|ped)?", r"fall(?:s)?", r"fell", r"rise(?:s)?",
     r"jump(?:s|ed)?", r"sink(?:s)?", r"slid(?:e|es)?", r"dump(?:s|ed)?", r"pump(?:s|ed)?",
     r"climb(?:s|ed)?", r"cool(?:s|ed|ing)?", r"stocks?", r"markets?", r"economy", r"economic",
+    r"rebound(?:s|ed)?", r"recover(?:s|ed|y)?", r"(?:past|above|below|tops?|breaks?|reclaims?) \$\d",
 ])
 CEZA_BUYUK = _desen([  # -4
     r"opinion", r"sponsored", r"price predictions?", r"predictions?", r"how to", r"guide",
@@ -229,6 +230,7 @@ CEZA_BUYUK = _desen([  # -4
     r"live updates?", r"personal finance", r"retire(?:ment|es)?", r"credit cards?", r"mortgage",
     r"deals?", r"sale", r"coupon", r"gift", r"holiday shopping", r"watch", r"video", r"things to know",
     r"what to know", r"\d+ things", r"\d+ reasons", r"here'?s what", r"explainer", r"sponsor(?:ed)?",
+    r"mansion", r"condo", r"hollywood", r"celebrit(?:y|ies)", r"kanye", r"taylor swift",
 ])
 CEZA_KUCUK = _desen([r"could", r"might", r"analysts?", r"expects?", r"forecasts?", r"predicts?",
                      r"says", r"report(?:s|edly)?"])  # -2
@@ -274,7 +276,7 @@ TR_ORTA = _tr_desen([  # +2
 ])
 TR_ZAYIF = _tr_desen([  # +1
     r"yüksel", r"düş", r"geril", r"arttı", r"artış", r"değer kazan", r"değer kaybet", r"aştı", r"kırdı",
-    r"piyasa", r"endeks", r"hisse", r"milyon", r"veri", r"açıklandı",
+    r"piyasa", r"endeks", r"hisse", r"milyon", r"veri", r"açıklandı", r"toparlan",
 ])
 TR_CEZA_BUYUK = _tr_desen([  # -4
     r"köşe yazı", r"röportaj", r"ziyaret", r"fuar", r"tören", r"ödül", r"kampanya", r"sponsor", r"reklam",
@@ -288,7 +290,8 @@ TR_RUTIN = _tr_desen([  # -3: her gün tekrarlanan piyasa haberleri
     r"güne .{0,40}başla", r"günü .{0,40}tamamla", r"haftaya .{0,40}başla", r"haftayı .{0,40}tamamla",
     r"seviyesinde", r"işlem görüyor", r"yatay seyr", r"ilk yarı", r"öğle", r"serbest piyasada",
     r"kapalıçarşı", r"güncel", r"fiyatları bugün", r"canlı", r"piyasalarda bugün", r"güne nasıl",
-    r"gün ortası", r"yükselişle başla", r"düşüşle başla", r"kapanış", r"açılış",
+    r"gün ortası", r"yükselişle başla", r"düşüşle başla", r"kapanış", r"açılış", r"son durum",
+    r"bugün ne kadar", r"fiyatları …", r"\d+ (?:ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık) \d{4}",
 ])
 TR_CEZA_KUCUK = _tr_desen([r"olabilir", r"bekleniyor", r"beklenti", r"analist", r"değerlendir",
                           r"açıklama yaptı", r"konuştu", r"yorumla"])  # -2
