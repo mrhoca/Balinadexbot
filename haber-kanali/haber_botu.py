@@ -275,8 +275,8 @@ TR_ORTA = _tr_desen([  # +2
     r"nasdaq", r"s&p", r"dow jones", r"emtia", r"\d+ bin dolar", r"swap", r"kur korumalı", r"etf",
 ])
 TR_ZAYIF = _tr_desen([  # +1
-    r"yüksel", r"düş", r"geril", r"arttı", r"artış", r"değer kazan", r"değer kaybet", r"aştı", r"kırdı",
-    r"piyasa", r"endeks", r"hisse", r"milyon", r"veri", r"açıklandı", r"toparlan",
+    r"yüksel", r"düş(?!ük)", r"geril", r"arttı", r"artış", r"değer kazan", r"değer kaybet", r"aştı", r"kırdı",
+    r"piyasa", r"endeks", r"hisse", r"milyon", r"veri", r"açıklandı", r"toparlan", r"yüzde \d",
 ])
 TR_CEZA_BUYUK = _tr_desen([  # -4
     r"köşe yazı", r"röportaj", r"ziyaret", r"fuar", r"tören", r"ödül", r"kampanya", r"sponsor", r"reklam",
@@ -294,7 +294,12 @@ TR_RUTIN = _tr_desen([  # -3: her gün tekrarlanan piyasa haberleri
     r"bugün ne kadar", r"fiyatları …", r"\d+ (?:ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık) \d{4}",
 ])
 TR_CEZA_KUCUK = _tr_desen([r"olabilir", r"bekleniyor", r"beklenti", r"analist", r"değerlendir",
-                          r"açıklama yaptı", r"konuştu", r"yorumla"])  # -2
+                          r"açıklama yaptı", r"konuştu", r"yorumla", r"planlıyor", r"hazırlanıyor",
+                          # piyasaları az etkileyen başka ülke iç haberleri
+                          r"^(?:almanya|fransa|ingiltere|italya|ispanya|japonya|güney kore|hindistan|kanada|"
+                          r"avustralya|brezilya|meksika|arjantin|polonya|hollanda|belçika|isveç|norveç|yunanistan|"
+                          r"avusturya|isviçre|rusya|ukrayna|macaristan|romanya|bulgaristan|endonezya|pakistan|"
+                          r"mısır|suudi arabistan|iran|irak|azerbaycan|kazakistan|özbekistan)\w*['’]?\w* "])  # -2
 
 
 def tr_kelime_puani(metin, cezali=True):
@@ -336,7 +341,7 @@ KRITIK_TR_RE = re.compile(
     r"(?<![a-zçğıöşü])(politika faiz|faiz karar|faiz indirim|faiz artır|faizi (?:sabit|indir|artır)|"
     r"yıllık enflasyon|aylık enflasyon|enflasyon (?:rakam|veri|oran)|tüfe|tarım dışı istihdam|"
     r"(?<!ticaret )(?<!kur )(?<!fiyat )savaş|füzeli|füze saldırı|hava saldırı|terör saldırı|saldırı düzenle|"
-    r"işgal|bombardıman|terör|nükleer|yaptırım|iflas|konkordato|hack|siber saldırı|çöktü|çöküş|kapatıldı|"
+    r"işgal|bombardıman|terör saldırı|nükleer (?:saldırı|test)|iflas|konkordato|hack|siber saldırı|çöktü|çöküş|kapatıldı|"
     r"askıya al|olağanüstü)")
 
 
