@@ -1261,6 +1261,25 @@
     "nestlé probes breach"
    ],
    "zaman": 1796672123.0681946
+  },
+  {
+   "baslik": "BlackRock ve Fidelity, Bitcoin'i kuantum saldırılarından koruma planını destekliyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "attacks",
+    "back",
+    "bitcoin",
+    "blackrock",
+    "fidelity",
+    "plan",
+    "quantum",
+    "shield"
+   ],
+   "puan": 9,
+   "varliklar": [
+    "blackrock fidelity"
+   ],
+   "zaman": 1796674245.3087497
   }
  ],
  "gorulen": {
@@ -1325,6 +1344,7 @@
   "2173375fb9339074": 1796306465.103402,
   "21bc7205e2be507b": 1796136336.9498732,
   "230fc238c75c3fcb": 1796110240.0066757,
+  "2328f5bfc3d8481e": 1796674245.3087497,
   "2329947413746730": 1796309444.8394287,
   "24b14885fb6993ca": 1796406045.7496831,
   "24b8ee026737c999": 1796318859.8475814,
@@ -2297,9 +2317,9 @@
    "bitget:12560603902496": 1796636988.3470953,
    "bitget:12560603902534": 1796665239.3167367,
    "bitget:12560603902536": 1796672437.940467,
-   "ilk:binance": 1796673661.507149,
-   "ilk:bitget": 1796673661.507149,
-   "ilk:okx": 1796673661.507149,
+   "ilk:binance": 1796674251.4284904,
+   "ilk:bitget": 1796674251.4284904,
+   "ilk:okx": 1796674251.4284904,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
