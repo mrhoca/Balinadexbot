@@ -889,6 +889,46 @@
     "ftx"
    ],
    "zaman": 1796673691.2779484
+  },
+  {
+   "baslik": "Binance, Yapay Zekâ ve Kuantum Güvenliği Endişeleri Arasında 15 Milyar Dolarlık Bitcoin'i Yeni Cüzdanlara Aktarıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$15",
+    "ai",
+    "billion",
+    "binance",
+    "bitcoin",
+    "fears",
+    "moves",
+    "quantum",
+    "security",
+    "wallets"
+   ],
+   "kokler": [
+    "15",
+    "aktar",
+    "arası",
+    "binan",
+    "bitco",
+    "cüzda",
+    "dolar",
+    "endiş",
+    "güven",
+    "kuant",
+    "milya",
+    "yapay",
+    "zek"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "ai quantum security fears",
+    "binance moves billion",
+    "wallets"
+   ],
+   "zaman": 1796675683.5376914
   }
  ],
  "gorulen": {
@@ -924,6 +964,7 @@
   "10196f4d5359474f": 1796642472.890659,
   "10cabc2bf965fdab": 1796642472.890659,
   "1133814d0164ba5f": 1796642472.890659,
+  "12f8846de669c780": 1796675683.5376914,
   "12fad47065427db6": 1796642472.890659,
   "1348ce2b516bb1a0": 1796642472.890659,
   "1378d28890b09aa8": 1796642472.890659,
