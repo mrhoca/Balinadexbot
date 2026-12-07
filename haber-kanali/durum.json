@@ -472,6 +472,48 @@
     "quantum-exposed"
    ],
    "zaman": 1796656270.026813
+  },
+  {
+   "baslik": "FED toplantısı sonrası herhangi bir düşüşte alım yapın: Analiste göre piyasa, merkez bankasının işini çoktan yaptı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "already",
+    "analyst",
+    "any",
+    "bank",
+    "buy",
+    "central",
+    "dip",
+    "done",
+    "fed",
+    "following",
+    "job",
+    "market",
+    "meeting"
+   ],
+   "kokler": [
+    "alım",
+    "anali",
+    "banka",
+    "düşüş",
+    "fed",
+    "herha",
+    "işini",
+    "merke",
+    "piyas",
+    "sonra",
+    "topla",
+    "yaptı",
+    "yapın",
+    "çokta"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "buy"
+   ],
+   "zaman": 1796659295.2168036
   }
  ],
  "gorulen": {
@@ -557,6 +599,7 @@
   "35d227ecd3354873": 1796642472.890659,
   "36735d049a16a57d": 1796642472.890659,
   "38020a63a64689b9": 1796644890.310552,
+  "382d1842b310f149": 1796659295.2168036,
   "39e19ebc8fa0852e": 1796642472.890659,
   "3a599d3ea8f147d9": 1796642472.890659,
   "3b27b3679f23f833": 1796642472.890659,
@@ -589,6 +632,7 @@
   "473948531d4c2b01": 1796642472.890659,
   "48638c74dabaf83b": 1796642472.890659,
   "486ff6b4adfdbaf5": 1796649070.0585654,
+  "48cb4552a85bcdb3": 1796659295.2168036,
   "4997a5fc61213cbd": 1796643667.3755524,
   "4a39e36d49c6f0ff": 1796642472.890659,
   "4a679af428b9d0b6": 1796642472.890659,
