@@ -796,6 +796,27 @@
     "ihracatımızı"
    ],
    "zaman": 1796668864.1835623
+  },
+  {
+   "baslik": "İran savaşının ABD'li hanelere maliyeti 2.340 dolara yükseldi",
+   "dil": "tr",
+   "fiyat_grubu": "doviz",
+   "kelimeler": [],
+   "kokler": [
+    "340",
+    "abd",
+    "dolar",
+    "hanel",
+    "iran",
+    "li",
+    "maliy",
+    "savaş",
+    "yükse"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1796669946.7416048
   }
  ],
  "gorulen": {
@@ -1135,6 +1156,7 @@
   "c8c6182ee7788ff5": 1796642472.890659,
   "c99691570f684176": 1796642472.890659,
   "ca47f1e58267918c": 1796642472.890659,
+  "ca8c172ef7fb09fc": 1796669946.7416048,
   "caf745943efe8566": 1796642472.890659,
   "cafc5465970a7d20": 1796642472.890659,
   "cb8cdc83537e0e36": 1796642472.890659,
