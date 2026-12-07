@@ -929,6 +929,45 @@
     "wallets"
    ],
    "zaman": 1796675683.5376914
+  },
+  {
+   "baslik": "Fed'in yaklaşan faiz artırımı işin kolay kısmı. Bundan sonraki süreç daha zor olacak",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "comes",
+    "easy",
+    "fed",
+    "harder",
+    "increase",
+    "interest",
+    "looming",
+    "next",
+    "part",
+    "rate",
+    "what"
+   ],
+   "kokler": [
+    "artır",
+    "bunda",
+    "faiz",
+    "fed",
+    "in",
+    "işin",
+    "kolay",
+    "kısmı",
+    "olaca",
+    "sonra",
+    "süreç",
+    "yakla",
+    "zor"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "fed's"
+   ],
+   "zaman": 1796676668.21487
   }
  ],
  "gorulen": {
@@ -1004,6 +1043,7 @@
   "25a6458dc08281e7": 1796642472.890659,
   "27479bbb88ee5600": 1796642472.890659,
   "27d5cb337d6152c2": 1796642472.890659,
+  "280c6fb59196ae67": 1796676668.21487,
   "28a1c8c3af9ed436": 1796661670.8436193,
   "28c0d66ded7f1afd": 1796642472.890659,
   "29a06a740d3adaf2": 1796642472.890659,
@@ -1027,6 +1067,7 @@
   "382d1842b310f149": 1796659295.2168036,
   "39e19ebc8fa0852e": 1796642472.890659,
   "3a599d3ea8f147d9": 1796642472.890659,
+  "3b0dd53541f37a8c": 1796676668.21487,
   "3b27b3679f23f833": 1796642472.890659,
   "3b3d5b13c695b290": 1796652682.16787,
   "3bbd4827384133a7": 1796642472.890659,
