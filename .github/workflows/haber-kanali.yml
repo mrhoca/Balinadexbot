@@ -1,0 +1,82 @@
+name: BalinaDex Haber Kanalı (@balinadexhaber)
+
+# Ana BalinaDex botundan ayrı çalışır; BalinaDex kanalına hiçbir şey göndermez.
+on:
+  workflow_run:                 # ana bot her çalıştıktan hemen sonra bu da çalışır (~10 dakikada bir)
+    workflows: ["BalinaDex Haber Botu"]
+    types: [completed]
+  schedule:
+    - cron: "2,32 * * * *"      # yedek tetikleme
+  workflow_dispatch:            # Actions sekmesinden elle çalıştırmak için
+    inputs:
+      mod:
+        description: "normal = haberleri tara, test = sana deneme mesajı at, kuru = sadece kayda yaz"
+        type: choice
+        options: [normal, test, kuru]
+        default: normal
+
+permissions:
+  contents: write               # haber-kanali/durum.json dosyasını kaydetmek için
+
+concurrency:
+  group: haber-kanali
+  cancel-in-progress: false
+
+jobs:
+  calistir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: haber-kanali/requirements.txt
+
+      - name: Paketleri kur
+        run: pip install -r haber-kanali/requirements.txt
+
+      - name: Botu çalıştır
+        working-directory: haber-kanali
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MYMEMORY_EPOSTA: ${{ secrets.MYMEMORY_EPOSTA }}
+          CALISMA_MODU: ${{ inputs.mod || 'normal' }}
+          # ── İstersen buradan ayarla ──
+          TELEGRAM_KANAL: "@balinadexhaber"
+          IMZA: "🐋 BalinaDex Haber | @balinadexhaber"
+          GUNLUK_MAKS_HABER: "25"       # bir günde en fazla haber (son dakika hariç), gün içine yayılır
+          HABER_ARALIK_DK: "15"         # iki haber arası en az dakika (son dakika hariç)
+          ONEM_ESIGI_TR: "6"            # yükseltirsen daha az haber gelir
+          ONEM_ESIGI_EN: "6"
+          SESSIZ_SAATLER: "00:00-07:00" # bu saatlerde sadece son dakika haberleri (0 = kapalı)
+          SABAH_SAATI: "09:00"          # Türkiye saati
+          SABAH_MESAJI: |
+            ☀️ Günaydın Balinadex ailesi, bol kazançlı bir gün dileriz ❤️🔥
+
+            📢 @Balinadex kanalımıza katılın
+            🛠 Ücretsiz trade araçları için: Balinadex.com
+          GECE_SAATI: "22:00"           # Türkiye saati
+          GECE_MESAJI: |
+            🌙 İyi geceler Balinadex ailesi, yarın görüşmek üzere ❤️
+
+            📢 @Balinadex kanalımıza katılın
+            🛠 Ücretsiz trade araçları için: Balinadex.com
+        run: |
+          if [ "$CALISMA_MODU" = "kuru" ]; then python haber_botu.py --kuru; else python haber_botu.py; fi
+
+      - name: Durumu kaydet
+        if: ${{ inputs.mod != 'test' && inputs.mod != 'kuru' }}
+        run: |
+          git config user.name "haber-kanali-bot"
+          git config user.email "haber-kanali-bot@users.noreply.github.com"
+          git add haber-kanali/durum.json
+          if ! git diff --cached --quiet; then
+            git commit -m "haber kanalı durumu güncellendi"
+            for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          fi
