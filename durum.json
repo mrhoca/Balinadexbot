@@ -1387,6 +1387,24 @@
     "usdt"
    ],
    "zaman": 1796741440.650361
+  },
+  {
+   "baslik": "Bitcoin, yatırımcılar Fed'in faiz oranlarıyla ilgili tutumunu beklerken 47 bin dolar civarında konsolide oluyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$47k",
+    "await",
+    "bitcoin",
+    "consolidates",
+    "fed",
+    "near",
+    "rates",
+    "tone",
+    "traders"
+   ],
+   "puan": 10,
+   "varliklar": [],
+   "zaman": 1796749858.2763684
   }
  ],
  "gorulen": {
@@ -1575,6 +1593,7 @@
   "7d46a19398c48262": 1796418640.3393614,
   "7e210d205e568ff2": 1796566238.247143,
   "7e442898978c6130": 1796479835.8849814,
+  "818ef68b4c464b41": 1796749858.2763684,
   "8282061033a3acb1": 1796736040.7207754,
   "82da24a294ca7981": 1796710847.0479424,
   "860c9bc1c43e887e": 1796317840.1931603,
@@ -2416,9 +2435,9 @@
    "bitget:12560603902613": 1796727039.5344608,
    "bitget:12560603902622": 1796742063.9500463,
    "bitget:12560603902624": 1796747469.7583134,
-   "ilk:binance": 1796749280.2168112,
-   "ilk:bitget": 1796749280.2168112,
-   "ilk:okx": 1796749280.2168112,
+   "ilk:binance": 1796749863.9172306,
+   "ilk:bitget": 1796749863.9172306,
+   "ilk:okx": 1796749863.9172306,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
