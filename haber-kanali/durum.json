@@ -1286,6 +1286,48 @@
     "fidelity"
    ],
    "zaman": 1796719876.1996071
+  },
+  {
+   "baslik": "Trump, hükümetin kapanması halinde yurtdışındaki askerleri geri çekmekle ve Ukrayna'ya yapılan yardımları kesmekle tehdit ediyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "aid",
+    "cut",
+    "down",
+    "government",
+    "if",
+    "overseas",
+    "pull",
+    "shuts",
+    "threatens",
+    "troops",
+    "trump",
+    "ukraine"
+   ],
+   "kokler": [
+    "asker",
+    "ediyo",
+    "geri",
+    "halin",
+    "hüküm",
+    "kapan",
+    "kesme",
+    "tehdi",
+    "trump",
+    "ukray",
+    "ya",
+    "yapıl",
+    "yardı",
+    "yurtd",
+    "çekme"
+   ],
+   "kritik": true,
+   "puan": 9,
+   "varliklar": [
+    "ukraine"
+   ],
+   "zaman": 1796724090.0385656
   }
  ],
  "gorulen": {
@@ -1394,6 +1436,7 @@
   "3143fbb39e40b6f4": 1796642472.890659,
   "32111e52c6a5ed45": 1796642472.890659,
   "334c3a6b56858299": 1796642472.890659,
+  "344577be55a4064d": 1796724090.0385656,
   "344b9681f53cc562": 1796642472.890659,
   "35460b7c3efec4a0": 1796642472.890659,
   "355e72a9134b5d32": 1796642472.890659,
@@ -1782,6 +1825,7 @@
   "e35dbd0b92552724": 1796716884.10156,
   "e39045fc0c6a7c75": 1796660488.103422,
   "e39bf56333befc9d": 1796642472.890659,
+  "e3e6c2921ad0f127": 1796724090.0385656,
   "e43ef4fc61c2c7c5": 1796645475.9925268,
   "e49c093a3008da67": 1796650283.2110114,
   "e52bfee541698ea7": 1796642472.890659,
