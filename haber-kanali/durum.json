@@ -968,6 +968,40 @@
     "fed's"
    ],
    "zaman": 1796676668.21487
+  },
+  {
+   "baslik": "ABD Dışişleri Bakanlığı'nın ödeme sistemi hack'lendi ve kapatıldı: NBC",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "department",
+    "down",
+    "hacked",
+    "nbc",
+    "payment",
+    "shut",
+    "state",
+    "system"
+   ],
+   "kokler": [
+    "abd",
+    "bakan",
+    "dışiş",
+    "hack",
+    "kapat",
+    "lendi",
+    "nbc",
+    "nın",
+    "siste",
+    "ödeme"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [
+    "nbc",
+    "state department"
+   ],
+   "zaman": 1796697661.5960555
   }
  ],
  "gorulen": {
@@ -983,6 +1017,7 @@
   "0498093f95b4c244": 1796642472.890659,
   "05085311e6d92889": 1796642472.890659,
   "0513c52f0355105c": 1796642472.890659,
+  "05c6dadd2a682a4c": 1796697661.5960555,
   "065e4b7e4dfed9d0": 1796642472.890659,
   "065fb8023089da44": 1796642472.890659,
   "06c3c1e5b9208332": 1796642472.890659,
@@ -997,6 +1032,7 @@
   "0ca050dadab55dde": 1796654478.3493056,
   "0cb2296209228519": 1796642472.890659,
   "0cdabb83f2b06203": 1796672857.1205168,
+  "0d35d7656a2bbed8": 1796697661.5960555,
   "0e30fdaa29e45e9c": 1796642472.890659,
   "0f0703a693d8a037": 1796642472.890659,
   "0fda5ed0e911f738": 1796642472.890659,
