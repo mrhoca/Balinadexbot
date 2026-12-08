@@ -1,16 +1,8 @@
 {
  "aksam_analiz": {
-  "altlar": [
-   "AAVE",
-   "NEAR"
-  ],
-  "tarih": "2026-12-08",
-  "yapilan": [
-   "780",
-   "960",
-   "1140",
-   "1320"
-  ]
+  "altlar": [],
+  "tarih": "2026-12-09",
+  "yapilan": []
  },
  "aksam_analiz_tarih": "2026-12-04",
  "aksam_tarih": "2026-12-08",
@@ -19,7 +11,7 @@
  "bist_acilis": "2026-12-08",
  "bist_kapanis": "2026-12-08",
  "borsa_acilis": "2026-12-01",
- "borsa_kapanis": "2026-12-07",
+ "borsa_kapanis": "2026-12-08",
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
@@ -1574,7 +1566,6 @@
   "7209b4e3257df254": 1796716238.1018724,
   "7530bbfb64b17b81": 1796753461.2823944,
   "75ee1370b5295c51": 1796739041.5745623,
-  "7677c5f0e38ac7fe": 1796158859.4768615,
   "770038017757e637": 1796322654.5161273,
   "7741cf1aa748121a": 1796314847.4938214,
   "77e889e00695b735": 1796724641.4980187,
@@ -2434,9 +2425,9 @@
    "bitget:12560603902613": 1796727039.5344608,
    "bitget:12560603902622": 1796742063.9500463,
    "bitget:12560603902624": 1796747469.7583134,
-   "ilk:binance": 1796763043.8826628,
-   "ilk:bitget": 1796763043.8826628,
-   "ilk:okx": 1796763043.8826628,
+   "ilk:binance": 1796763661.639315,
+   "ilk:bitget": 1796763661.639315,
+   "ilk:okx": 1796763661.639315,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
