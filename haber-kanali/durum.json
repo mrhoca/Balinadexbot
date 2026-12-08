@@ -1328,6 +1328,47 @@
     "ukraine"
    ],
    "zaman": 1796724090.0385656
+  },
+  {
+   "baslik": "Jack Dorsey Destekli Bitcoin Cüzdanı Bitkey, Nakliye Ortağının Veri İhlaline Uğraması Sonucu Etkilendi",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "backed",
+    "bitcoin",
+    "bitkey",
+    "breach",
+    "data",
+    "dorsey",
+    "hit",
+    "jack",
+    "partner",
+    "shipping",
+    "wallet"
+   ],
+   "kokler": [
+    "bitco",
+    "bitke",
+    "cüzda",
+    "deste",
+    "dorse",
+    "etkil",
+    "ihlal",
+    "jack",
+    "nakli",
+    "ortağ",
+    "sonuc",
+    "uğram",
+    "veri"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "jack dorsey-backed",
+    "shipping partner data breach",
+    "wallet bitkey hit"
+   ],
+   "zaman": 1796727708.4781954
   }
  ],
  "gorulen": {
@@ -1681,6 +1722,7 @@
   "9dfa8801972f6a9c": 1796642472.890659,
   "9e8bd37849be77e6": 1796642472.890659,
   "9ff4c3234d52ce3c": 1796713870.6315494,
+  "a058a0c03e33a8ba": 1796727708.4781954,
   "a09f6f8c9a024b1a": 1796722865.5388741,
   "a0ce2bf549efeb0b": 1796642472.890659,
   "a0ea1b7997c67e6a": 1796719276.873117,
@@ -1707,6 +1749,7 @@
   "ab0fafc53504f8b3": 1796655486.6156852,
   "ab31356438b0468e": 1796642472.890659,
   "ab3a7869c59a8a30": 1796642472.890659,
+  "abbc28a732ae10ca": 1796727708.4781954,
   "abc34e212fae875c": 1796683437.005301,
   "ac7713f21ddd0ce6": 1796642472.890659,
   "ad4d015b4e9ec164": 1796642472.890659,
@@ -1832,6 +1875,7 @@
   "e04225120991f60f": 1796694663.8040452,
   "e1f675628259b1cd": 1796642472.890659,
   "e21090eec7039312": 1796710284.1788576,
+  "e3051351a50897f0": 1796727708.4781954,
   "e35dbd0b92552724": 1796716884.10156,
   "e39045fc0c6a7c75": 1796660488.103422,
   "e39bf56333befc9d": 1796642472.890659,
