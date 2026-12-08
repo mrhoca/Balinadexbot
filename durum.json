@@ -1339,6 +1339,27 @@
     "wallet bitkey hit"
    ],
    "zaman": 1796727666.0541177
+  },
+  {
+   "baslik": "AB, Yeni Rusya Yaptırımları Paketinde KuCoin'e Yönelik Yasak Öneriyor: Haber",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "ban",
+    "eu",
+    "kucoin",
+    "package",
+    "proposes",
+    "report",
+    "russia",
+    "sanctions"
+   ],
+   "puan": 7,
+   "varliklar": [
+    "eu proposes ban",
+    "kucoin",
+    "russia sanctions package"
+   ],
+   "zaman": 1796731261.176458
   }
  ],
  "gorulen": {
@@ -1485,6 +1506,7 @@
   "59970acdf4966bf7": 1796311852.1880815,
   "5ab3129c3bac2428": 1796246442.4788697,
   "5b441a4f312cff75": 1796369450.6115305,
+  "5cf75c7ec2d20a00": 1796731261.176458,
   "5db3fb8a7c1cbd4b": 1796220061.0970929,
   "5de6c585870effa8": 1796157636.6214356,
   "5ecab7d6b805d16e": 1796218844.119555,
@@ -2387,9 +2409,9 @@
    "bitget:12560603902588": 1796706059.790267,
    "bitget:12560603902589": 1796709035.673352,
    "bitget:12560603902613": 1796727039.5344608,
-   "ilk:binance": 1796730644.1891882,
-   "ilk:bitget": 1796730644.1891882,
-   "ilk:okx": 1796730644.1891882,
+   "ilk:binance": 1796731267.0926158,
+   "ilk:bitget": 1796731267.0926158,
+   "ilk:okx": 1796731267.0926158,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -2749,7 +2771,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1796709660.1549492
+  "zaman": 1796731270.0701122
  },
  "veri_uyarilari": {},
  "youtube": {
