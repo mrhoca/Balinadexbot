@@ -1418,6 +1418,40 @@
     "nvidia-linked"
    ],
    "zaman": 1796728267.5689058
+  },
+  {
+   "baslik": "AB, Yeni Rusya Yaptırım Paketinde KuCoin'e Yasak Getirmeyi Öneriyor: Haber",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ban",
+    "eu",
+    "kucoin",
+    "package",
+    "proposes",
+    "report",
+    "russia",
+    "sanctions"
+   ],
+   "kokler": [
+    "ab",
+    "getir",
+    "haber",
+    "kucoi",
+    "paket",
+    "rusya",
+    "yaptı",
+    "yasak",
+    "öneri"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "eu proposes ban",
+    "kucoin",
+    "russia sanctions package"
+   ],
+   "zaman": 1796731298.0187423
   }
  ],
  "gorulen": {
@@ -1635,6 +1669,7 @@
   "59528f35552c493f": 1796642472.890659,
   "5ab3129c3bac2428": 1796642472.890659,
   "5c15eeaf52f338d9": 1796642472.890659,
+  "5cf75c7ec2d20a00": 1796731298.0187423,
   "5d01801cf3b6bc82": 1796646060.9628642,
   "5d28a5ddaa2745f4": 1796642472.890659,
   "5e353cb19790aa4a": 1796642472.890659,
@@ -1781,6 +1816,7 @@
   "a09f6f8c9a024b1a": 1796722865.5388741,
   "a0ce2bf549efeb0b": 1796642472.890659,
   "a0ea1b7997c67e6a": 1796719276.873117,
+  "a1101611ee7f10c2": 1796731298.0187423,
   "a13a890175e05bc2": 1796654447.0132298,
   "a1453651896f8848": 1796642472.890659,
   "a270d582db3f503a": 1796728267.5689058,
