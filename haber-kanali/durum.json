@@ -1705,6 +1705,28 @@
     "usdt"
    ],
    "zaman": 1796741475.578511
+  },
+  {
+   "baslik": "Altın ETF'lerinde para girişi serisi sona erdi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "altın",
+    "erdi",
+    "etf",
+    "giriş",
+    "lerin",
+    "para",
+    "seris",
+    "sona"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "etf"
+   ],
+   "zaman": 1796743271.6425414
   }
  ],
  "gorulen": {
@@ -2021,6 +2043,7 @@
   "7924c557324f7913": 1796642472.890659,
   "797aaa9ac056108d": 1796642472.890659,
   "7bb6537c79807774": 1796642472.890659,
+  "7bef2fce4d59056e": 1796743271.6425414,
   "7d24cdd2147e016c": 1796642472.890659,
   "7d2cd04001bd1cf9": 1796740285.570446,
   "7d46a19398c48262": 1796642472.890659,
