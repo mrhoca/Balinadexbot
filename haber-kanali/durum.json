@@ -1081,6 +1081,53 @@
     "istanbul"
    ],
    "zaman": 1796710284.1788576
+  },
+  {
+   "baslik": "Musk, Bitcoin sahiplerinin kuantum tehditleri konusunda panik yapmasına gerek olmadığını söylüyor, BlackRock ve diğerleri Bitcoin'in güvenlik hamlesini destekliyor ve daha fazlası",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "back",
+    "bitcoin",
+    "blackrock",
+    "holders",
+    "more",
+    "musk",
+    "needn",
+    "others",
+    "panic",
+    "push",
+    "quantum",
+    "security",
+    "threats"
+   ],
+   "kokler": [
+    "bitco",
+    "black",
+    "deste",
+    "diğer",
+    "fazla",
+    "gerek",
+    "güven",
+    "hamle",
+    "in",
+    "konus",
+    "kuant",
+    "musk",
+    "olmad",
+    "panik",
+    "sahip",
+    "söylü",
+    "tehdi",
+    "yapma"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "blackrock",
+    "musk"
+   ],
+   "zaman": 1796711481.5505147
   }
  ],
  "gorulen": {
@@ -1319,6 +1366,7 @@
   "6fc4e4cb3b9d42ea": 1796658069.1806092,
   "7025de684deded1d": 1796642472.890659,
   "70381af399f2e052": 1796692870.586237,
+  "70515d0555a49009": 1796711481.5505147,
   "713238fcf2772cdb": 1796670671.1002598,
   "71553d06cc6c0c33": 1796642472.890659,
   "71e595fa50e01336": 1796642472.890659,
@@ -1348,9 +1396,11 @@
   "80f85752da0019ab": 1796664676.8186707,
   "8146439015c97d8d": 1796651461.8450751,
   "823e5253497701f5": 1796642472.890659,
+  "82da24a294ca7981": 1796711481.5505147,
   "82de118f0e0e279d": 1796642472.890659,
   "82f24df9f2a03821": 1796642472.890659,
   "82f5e93810a44202": 1796642472.890659,
+  "83d5bfd4e5a160c8": 1796711481.5505147,
   "83eca87dd65192e2": 1796642472.890659,
   "85004016105c8289": 1796653878.719499,
   "8527fa868cc61fdb": 1796642472.890659,
@@ -1434,6 +1484,7 @@
   "b63fba4f5dfce8e4": 1796694663.8040452,
   "b64045e585893dd8": 1796642472.890659,
   "b683c6e631bbff33": 1796667666.2369761,
+  "b6eb0fd3b24bfc3a": 1796711481.5505147,
   "b70d0fda92c2f96f": 1796642472.890659,
   "b74a5271bb4ac993": 1796642472.890659,
   "b834e8270d2aa880": 1796649070.0585654,
