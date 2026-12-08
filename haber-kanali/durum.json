@@ -1488,6 +1488,57 @@
    "puan": 9,
    "varliklar": [],
    "zaman": 1796733080.7363055
+  },
+  {
+   "baslik": "SpaceX görüşmeleri sona ererken Tesla'nın piyasa değeri 168 milyar dolar azaldı. Değer hisseleri, büyüme hisselerini rekor bir farkla geçme yolunda ilerliyor.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$168",
+    "beat",
+    "billion",
+    "ended",
+    "growth",
+    "margin",
+    "market",
+    "pace",
+    "record",
+    "shed",
+    "spacex",
+    "stocks",
+    "talks",
+    "tesla",
+    "value"
+   ],
+   "kokler": [
+    "168",
+    "azald",
+    "büyüm",
+    "değer",
+    "dolar",
+    "ererk",
+    "farkl",
+    "geçme",
+    "görüş",
+    "hisse",
+    "ilerl",
+    "milya",
+    "nın",
+    "piyas",
+    "rekor",
+    "sona",
+    "space",
+    "tesla",
+    "yolun"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "spacex",
+    "tesla",
+    "value"
+   ],
+   "zaman": 1796734267.0042489
   }
  ],
  "gorulen": {
@@ -1703,6 +1754,7 @@
   "58c315d32281c0b3": 1796703666.9965901,
   "58dd7314efd0f699": 1796642472.890659,
   "59528f35552c493f": 1796642472.890659,
+  "5a78499fcb571816": 1796734267.0042489,
   "5ab3129c3bac2428": 1796642472.890659,
   "5c15eeaf52f338d9": 1796642472.890659,
   "5cf75c7ec2d20a00": 1796731298.0187423,
@@ -1715,6 +1767,7 @@
   "5f799b2773f4dd4b": 1796642472.890659,
   "5f7cf27e901bcaae": 1796658496.6343749,
   "6035f23e58ebc40a": 1796728267.5689058,
+  "60731fd3ac2e722f": 1796734267.0042489,
   "60a70a123a07cbc5": 1796715661.2926981,
   "615403b4146db1d3": 1796642472.890659,
   "619e02a95c024e58": 1796642472.890659,
