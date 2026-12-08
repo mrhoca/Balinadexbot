@@ -1002,6 +1002,43 @@
     "state department"
    ],
    "zaman": 1796697661.5960555
+  },
+  {
+   "baslik": "Avustralya, Çin için casusluk yapması amacıyla özel dedektif tuttuğu iddia edilen kişiyi suçladı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "allegedly",
+    "australia",
+    "charges",
+    "china",
+    "hired",
+    "investigator",
+    "man",
+    "private",
+    "spy",
+    "who"
+   ],
+   "kokler": [
+    "amacı",
+    "avust",
+    "casus",
+    "dedek",
+    "edile",
+    "iddia",
+    "kişiy",
+    "suçla",
+    "tuttu",
+    "yapma",
+    "çin",
+    "özel"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "australia"
+   ],
+   "zaman": 1796703072.0073075
   }
  ],
  "gorulen": {
@@ -1012,6 +1049,7 @@
   "03526ec75a5f1efa": 1796642472.890659,
   "037cb2e8bea1d67d": 1796642472.890659,
   "038108b4124a0ee1": 1796658496.6343749,
+  "03be0814c77dd0e6": 1796703072.0073075,
   "043549a482c6e670": 1796642472.890659,
   "043a2bf5f6f78168": 1796642472.890659,
   "0498093f95b4c244": 1796642472.890659,
