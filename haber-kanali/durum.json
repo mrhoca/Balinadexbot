@@ -1665,6 +1665,46 @@
     "trafigura"
    ],
    "zaman": 1796740867.2991865
+  },
+  {
+   "baslik": "Tether'in yatırım planları doğrultusunda Ethena, Bitcoin, Ether ve altına karşılık USDT borç verecek",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "against",
+    "bitcoin",
+    "ethena",
+    "ethereum",
+    "gold",
+    "investment",
+    "lend",
+    "plans",
+    "tether",
+    "usdt"
+   ],
+   "kokler": [
+    "altın",
+    "bitco",
+    "borç",
+    "doğru",
+    "ethen",
+    "ether",
+    "in",
+    "karşı",
+    "planl",
+    "tethe",
+    "usdt",
+    "verec",
+    "yatır"
+   ],
+   "kritik": false,
+   "puan": 12,
+   "varliklar": [
+    "ethena",
+    "tether",
+    "usdt"
+   ],
+   "zaman": 1796741475.578511
   }
  ],
  "gorulen": {
@@ -1728,6 +1768,7 @@
   "1637ec1f9fd76116": 1796714476.8767905,
   "166a8a53b46777b8": 1796728267.5689058,
   "16a3fd395f1e02ab": 1796642472.890659,
+  "16fa77879ac8014f": 1796741475.578511,
   "170d79ee29ad1376": 1796715661.2926981,
   "180be8237369b7ac": 1796668864.1835623,
   "183a455647a3df07": 1796642472.890659,
