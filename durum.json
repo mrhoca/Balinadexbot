@@ -1523,6 +1523,31 @@
     "two days"
    ],
    "zaman": 1796824239.052306
+  },
+  {
+   "baslik": "Ethereum Vakfı ve Bitmine, kuantum korkularının Ethereum'u \"savaş moduna\" sokması üzerine DC Policy Group'u destekliyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "back",
+    "bitmine",
+    "dc",
+    "ethereum",
+    "fears",
+    "foundation",
+    "group",
+    "mode",
+    "policy",
+    "put",
+    "quantum",
+    "war"
+   ],
+   "puan": 6,
+   "varliklar": [
+    "bitmine",
+    "dc",
+    "foundation"
+   ],
+   "zaman": 1796824860.4446008
   }
  ],
  "gorulen": {
@@ -1661,7 +1686,6 @@
   "5acc94bf7ea83840": 1796796059.1629684,
   "5b441a4f312cff75": 1796369450.6115305,
   "5cf75c7ec2d20a00": 1796731261.176458,
-  "5db3fb8a7c1cbd4b": 1796220061.0970929,
   "5f0b07371bdf7782": 1796489438.194401,
   "5f5e3e76ec2a7bf0": 1796230242.770786,
   "5f6562c9442a130f": 1796425261.189856,
@@ -1677,6 +1701,7 @@
   "6c0a6be31716a9fc": 1796275241.2993083,
   "6cd52277806417bf": 1796305838.6997387,
   "6d873e0e9df8ff3a": 1796380250.066867,
+  "6ebd41a2b1438641": 1796824860.4446008,
   "6fc4e4cb3b9d42ea": 1796658045.130562,
   "70378e80ebdf709a": 1796768436.1620584,
   "70381af399f2e052": 1796692841.772323,
@@ -1795,7 +1820,6 @@
   "cd308209977b9106": 1796403662.8393762,
   "cf6d4ce7423fb59a": 1796810457.8673778,
   "d18e2df4820da9c6": 1796289641.2527533,
-  "d267e67506f94807": 1796220061.0970929,
   "d520d2dd387aa27a": 1796543436.487851,
   "d5336c891cd2c978": 1796633437.5617924,
   "d787c9296bef8603": 1796384438.752995,
@@ -2543,9 +2567,9 @@
    "bitget:12560603902684": 1796791240.7430987,
    "bitget:12560603902685": 1796795468.1283593,
    "bitget:12560603902690": 1796798445.1038656,
-   "ilk:binance": 1796824605.0857031,
-   "ilk:bitget": 1796824605.0857031,
-   "ilk:okx": 1796824605.0857031,
+   "ilk:binance": 1796824866.6503744,
+   "ilk:bitget": 1796824866.6503744,
+   "ilk:okx": 1796824866.6503744,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
