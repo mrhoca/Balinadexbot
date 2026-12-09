@@ -2719,6 +2719,60 @@
     "two days"
    ],
    "zaman": 1796826070.9121037
+  },
+  {
+   "baslik": "K33, Fed'in kararı öncesinde fiyatın 50.000 $'a doğru yükselmesiyle birlikte Bitcoin'in geçen haftaki satış dalgasında muhtemelen döngü dip seviyesine ulaştığını söylüyor.",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$50",
+    "000",
+    "ahead",
+    "bitcoin",
+    "cycle",
+    "decision",
+    "fed",
+    "hit",
+    "k33",
+    "last",
+    "likely",
+    "low",
+    "price",
+    "rebounds",
+    "selloff",
+    "toward",
+    "week"
+   ],
+   "kokler": [
+    "000",
+    "50",
+    "birli",
+    "bitco",
+    "dalga",
+    "dip",
+    "doğru",
+    "döngü",
+    "fed",
+    "fiyat",
+    "geçen",
+    "hafta",
+    "in",
+    "k33",
+    "karar",
+    "muhte",
+    "satış",
+    "seviy",
+    "söylü",
+    "ulaşt",
+    "yükse",
+    "önces"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "k33"
+   ],
+   "zaman": 1796828493.7643023
   }
  ],
  "gorulen": {
@@ -2892,6 +2946,7 @@
   "344b9681f53cc562": 1796642472.890659,
   "35460b7c3efec4a0": 1796642472.890659,
   "35555659a858c7a7": 1796799065.9261355,
+  "355aca1f3c48c943": 1796828493.7643023,
   "355e72a9134b5d32": 1796642472.890659,
   "3576c0ed0eacd55b": 1796817908.7672238,
   "359a60426130fe65": 1796642472.890659,
