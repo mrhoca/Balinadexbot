@@ -2166,6 +2166,48 @@
     "country"
    ],
    "zaman": 1796791860.443476
+  },
+  {
+   "baslik": "Çin'in enflasyon artışı ivme kaybederken, ekonomistler gelecek yıl üretici deflasyonunun geri döneceği uyarısında bulunuyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "boost",
+    "china",
+    "deflation",
+    "economists",
+    "inflation",
+    "losing",
+    "next",
+    "producer",
+    "return",
+    "steam",
+    "warn",
+    "year"
+   ],
+   "kokler": [
+    "artış",
+    "bulun",
+    "defla",
+    "dönec",
+    "ekono",
+    "enfla",
+    "gelec",
+    "geri",
+    "in",
+    "ivme",
+    "kaybe",
+    "uyarı",
+    "yıl",
+    "çin",
+    "üreti"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "china's"
+   ],
+   "zaman": 1796793658.3990104
   }
  ],
  "gorulen": {
@@ -2453,6 +2495,7 @@
   "621f31b024451723": 1796642472.890659,
   "626c43c5c0080adb": 1796712069.0183353,
   "62911a3410f9748d": 1796651826.5474138,
+  "62db41ac89fba866": 1796793658.3990104,
   "63140d5e2119a003": 1796643667.3755524,
   "632f33139c228538": 1796667086.7237566,
   "64706ee2c927317d": 1796642472.890659,
