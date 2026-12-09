@@ -2129,6 +2129,43 @@
     "gamestop"
    ],
    "zaman": 1796790674.2919588
+  },
+  {
+   "baslik": "Trump, Fed'in politika kararı öncesinde \"tüm ülkelerden\" daha düşük faiz oranları talep ediyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ahead",
+    "any",
+    "country",
+    "demands",
+    "fed",
+    "lowest",
+    "policy",
+    "rates",
+    "trump",
+    "verdict"
+   ],
+   "kokler": [
+    "düşük",
+    "ediyo",
+    "faiz",
+    "fed",
+    "in",
+    "karar",
+    "oranl",
+    "polit",
+    "talep",
+    "trump",
+    "önces",
+    "ülkel"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "country"
+   ],
+   "zaman": 1796791860.443476
   }
  ],
  "gorulen": {
@@ -2307,6 +2344,7 @@
   "3fa66f0b8c9953a2": 1796642472.890659,
   "3fdb58326a4f558b": 1796667086.7237566,
   "400d20e94308a07c": 1796642472.890659,
+  "40322b6c4e0e8e5a": 1796791860.443476,
   "403a146e85da2a1c": 1796738335.5613933,
   "4051a7f61bbaa4f5": 1796718069.2443624,
   "408072e28ad2e3e1": 1796665265.15937,
