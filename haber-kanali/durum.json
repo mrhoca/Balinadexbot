@@ -2050,6 +2050,47 @@
    "puan": 8,
    "varliklar": [],
    "zaman": 1796788275.9108548
+  },
+  {
+   "baslik": "Trump'ın yardımcısı Natalie Harp, Fed yönetim kurulu üyelerine e-posta göndererek faiz indirimleri talep etti",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "aide",
+    "board",
+    "cuts",
+    "demand",
+    "emailed",
+    "fed",
+    "harp",
+    "interest",
+    "members",
+    "natalie",
+    "rate",
+    "trump"
+   ],
+   "kokler": [
+    "faiz",
+    "fed",
+    "gönde",
+    "harp",
+    "indir",
+    "kurul",
+    "natal",
+    "posta",
+    "talep",
+    "trump",
+    "yardı",
+    "yönet",
+    "üyele",
+    "ın"
+   ],
+   "kritik": false,
+   "puan": 12,
+   "varliklar": [
+    "natalie harp"
+   ],
+   "zaman": 1796789466.4764357
   }
  ],
  "gorulen": {
@@ -2454,6 +2495,7 @@
   "88005961a5a96178": 1796642472.890659,
   "882e4986c8a03fa0": 1796653878.719499,
   "88e3cdad45d062ca": 1796738487.4584596,
+  "88fe124b495e5005": 1796789466.4764357,
   "89a758bd0c0fb838": 1796642472.890659,
   "89fa8e1e91a31adf": 1796642472.890659,
   "8a2dc0a60395e98e": 1796754120.6836047,
