@@ -107,7 +107,7 @@ ANALIZ_AKSAM = ortam("ANALIZ_AKSAM", "1") == "1"            # gün içi analizle
 ANALIZ_AKSAM_PLAN = ortam("ANALIZ_AKSAM_PLAN", "13:00=BTC,16:00=ETH,19:00=ALT,22:00=ALT")
 ANALIZ_AKSAM_ALT_ADET = int(ortam("ANALIZ_AKSAM_ALT_ADET", "2"))
 LISTELEME = ortam("LISTELEME", "1") == "1"                  # borsa listeleme / delist duyuruları
-LISTELEME_BORSALAR = ortam("LISTELEME_BORSALAR", "binance,okx,bitget,coinbase,btcturk,paribu")
+LISTELEME_BORSALAR = ortam("LISTELEME_BORSALAR", "binance-futures")   # sadece Binance Futures yeni kontratları
 TR_PIYASA = ortam("TR_PIYASA", "1") == "1"                  # Borsa İstanbul + altın + döviz mesajları
 TR_ACILIS_SAATI = ortam("TR_ACILIS_SAATI", "10:15")         # BIST açılış mesajı (Türkiye saati)
 TR_KAPANIS_SAATI = ortam("TR_KAPANIS_SAATI", "18:20")       # BIST kapanış mesajı (Türkiye saati)

@@ -10,6 +10,7 @@ Mesajlarda link ve başka kanal adı yok; sadece borsa adı ve coin.
 
 import html
 import logging
+import json
 import re
 import time
 
@@ -51,6 +52,33 @@ def binance_duyurulari(katalog):
     js = _json("https://www.binance.com/bapi/composite/v1/public/cms/article/catalog/list/query",
                {"catalogId": katalog, "pageNo": 1, "pageSize": 10})
     return [(f"binance:{a['id']}", a.get("title", ""), None) for a in js["data"]["articles"]]
+
+
+FUTURES_RE = re.compile(r"binance futures will launch", re.I)
+FUTURES_HARIC_RE = re.compile(r"(tradfi|pre-ipo|delist|stock|equity|bstocks?)", re.I)
+VADELI_CIFT_RE = re.compile(r"\b([A-Z0-9]{2,15}?)(USDT|USDC)\b")
+
+
+def binance_futures_duyurulari():
+    """Binance Futures'ın yeni kripto vadeli kontrat duyuruları: (kimlik, başlık, None, kod)."""
+    js = _json("https://www.binance.com/bapi/composite/v1/public/cms/article/catalog/list/query",
+               {"catalogId": 48, "pageNo": 1, "pageSize": 20})
+    return [(f"binancef:{a['id']}", a.get("title", ""), None, a.get("code"))
+            for a in js["data"]["articles"]
+            if FUTURES_RE.search(a.get("title", "")) and not FUTURES_HARIC_RE.search(a.get("title", ""))]
+
+
+def vadeli_ciftler(baslik, kod=None):
+    """Başlıktan (yoksa duyuru metninden) vadeli çiftleri bulur: ['HYPE/USDC', 'TRX/USDC']."""
+    bul = lambda metin: list(dict.fromkeys(f"{m.group(1)}/{m.group(2)}" for m in VADELI_CIFT_RE.finditer(metin)  # noqa: E731
+                                           if m.group(1) not in ("USDT", "USDC", "BUSD")))
+    ciftler = bul(baslik)
+    if not ciftler and kod:
+        detay = _json("https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query",
+                      {"articleCode": kod})
+        govde = json.dumps((detay.get("data") or {}).get("body", ""))
+        ciftler = bul(govde)[:10]
+    return ciftler
 
 
 def okx_duyurulari():
@@ -182,7 +210,43 @@ def _ogeler(durum, borsalar, cevir=None):
                 if k not in bu_tur and simdi - coin_son.get(k, 0) > COIN_TEKRAR_GUN * 86400]
 
     for ad in borsalar:
-        if ad in DUYURU_KAYNAKLARI:
+        if ad == "binance-futures":
+            try:
+                duyurular = binance_futures_duyurulari()
+            except Exception as hata:  # noqa: BLE001
+                log.warning("Listeleme kaynağı okunamadı (%s): %s", ad, str(hata)[:150])
+                continue
+            ilk = f"ilk:{ad}" not in gorulen
+            for kimlik, baslik, _zaman, kod in duyurular:
+                if kimlik in gorulen:
+                    continue
+                if ilk:
+                    gorulen[kimlik] = simdi
+                    continue
+                try:
+                    ciftler = vadeli_ciftler(baslik, kod)
+                except Exception as hata:  # noqa: BLE001
+                    log.warning("Futures duyuru metni okunamadı: %s", str(hata)[:150])
+                    continue   # sonra tekrar denenir
+                anahtarlar = [f"{ad}:vadeli:{c.split('/')[0]}" for c in ciftler]
+                yeni = [c for c, k in zip(ciftler, anahtarlar)
+                        if k not in bu_tur and simdi - coin_son.get(k, 0) > 30 * 86400]
+                if not yeni:
+                    gorulen[kimlik] = simdi   # çift bulunamadı ya da bu coin zaten duyuruldu
+                    continue
+                anahtarlar = [f"{ad}:vadeli:{c.split('/')[0]}" for c in yeni]
+                bu_tur.update(anahtarlar)
+
+                def isaretle(k=kimlik, ak=tuple(anahtarlar)):
+                    gorulen[k] = time.time()
+                    for a_ in ak:
+                        coin_son[a_] = time.time()
+                ogeler.append({"kimlik": kimlik, "borsa": "Binance Futures", "tur": "vadeli", "coinler": yeni,
+                               "ceviri": None, "on_piyasa": bool(re.search(r"pre-market", baslik, re.I)),
+                               "isaretle": isaretle})
+            gorulen[f"ilk:{ad}"] = simdi
+
+        elif ad in DUYURU_KAYNAKLARI:
             try:
                 duyurular = DUYURU_KAYNAKLARI[ad]()
             except Exception as hata:  # noqa: BLE001
@@ -253,9 +317,19 @@ def coin_anahtar(coin):
     return (m.group(1) if m else coin).upper()
 
 
+def _vadeli_satir(oge):
+    return ", ".join(oge["coinler"]) + (" (ön piyasa işlemi)" if oge.get("on_piyasa") else "")
+
+
 def _tekli_mesaj(oge, imza):
     if oge["tur"] == "yeni":
         return yeni_coin_mesaji(oge["borsa"], oge["coinler"], imza)
+    if oge["tur"] == "vadeli":
+        satirlar = ["📈 <b>BINANCE FUTURES LİSTELEME</b>",
+                    f"Binance Futures'ta yeni vadeli işlem: <b>{html.escape(_vadeli_satir(oge), quote=False)}</b>"]
+        if imza:
+            satirlar += ["", html.escape(imza, quote=False)]
+        return "\n".join(satirlar)
     if oge["coinler"]:
         esc = lambda m: html.escape(m, quote=False)  # noqa: E731
         coinler = oge["coinler"]
@@ -283,6 +357,10 @@ def birlesik_mesaj(ogeler, imza=""):
     for o in ogeler:
         gruplar.setdefault((o["tur"], o["borsa"]), []).append(o)
     bolumler = []
+    vadeli = [o for o in ogeler if o["tur"] == "vadeli"]
+    if vadeli:
+        bolumler.append("\n".join(["📈 <b>BINANCE FUTURES LİSTELEME</b>"] +
+                                  [f"• <b>{esc(_vadeli_satir(o))}</b>" for o in vadeli]))
     for tur, baslik in (("liste", "🆕 <b>YENİ LİSTELEMELER</b>"), ("yeni", "🆕 <b>YENİ COINLER</b>"),
                         ("delist", "🚫 <b>DELİST</b>")):
         satirlar = []

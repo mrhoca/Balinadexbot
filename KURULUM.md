@@ -11,7 +11,7 @@ Bu paket BalinaDex Telegram botunun tamamıdır. Sıfırdan kurmak için aşağ�
 |---|---|
 | Önemli kripto haberleri (Türkçe, tek cümle özet) | Anında; günde en fazla 8, aralarında en az 45 dk, aynı konu tekrar edilmez |
 | Kritik haberler: hack, borsa kapanması, saldırı, savaş, ABD verileri (TÜFE, NFP, FED) | Her zaman anında, günlük sınır ve bekleme olmadan (🚨 SON DAKİKA) |
-| Borsa listeleme / delist duyuruları (Binance, OKX, Bitget, Coinbase, BtcTurk, Paribu) | Anında |
+| Binance Futures yeni vadeli kontrat listelemeleri (her coin bir kez; hisse/TradFi kontratları hariç) | Anında |
 | Sert fiyat hareketi uyarısı (sadece BTC ve ETH, tek mesaj) | 1 saatte sert hareket olunca |
 | Günaydın mesajı + günün ABD verileri | Her gün 10:00 |
 | BTC, ETH, SOL grafik analizi (tek tek) | Her gün 10:30 |
@@ -106,7 +106,7 @@ Sana özelden örnek mesajlar gelir (kanala gitmez). En sondaki **Kanal kontrol�
 | `ANALIZ`, `ANALIZ_COINLER`, `ANALIZ_SAATI` | Sabah grafik analizi, coinler, saat |
 | `ANALIZ_AKSAM`, `ANALIZ_AKSAM_PLAN` | Gün içi analizler: `saat=coin` listesi, `ALT` = en hareketli altcoin |
 | `GUNLUK_MAKS_HABER`, `HABER_ARALIK_DK` | Günlük haber sınırı ve iki haber arası bekleme |
-| `LISTELEME`, `LISTELEME_BORSALAR` | Listeleme takibi ve borsalar (binance, okx, bitget, kucoin, coinbase, btcturk, paribu) |
+| `LISTELEME`, `LISTELEME_BORSALAR` | Listeleme takibi. Varsayılan: `binance-futures`. Diğer seçenekler: binance, okx, bitget, kucoin, coinbase, btcturk, paribu |
 | `TR_PIYASA` | Borsa İstanbul + altın + döviz mesajları (`0` = kapalı) |
 | `YOUTUBE_KANAL` | Yeni videosu duyurulacak YouTube kanalı, örn. `@BalinaDex` (`0` = kapalı) |
 | `HASHTAG` | `1` = mesajlara hashtag ekle |
