@@ -8,9 +8,21 @@ jobs:
           python3 - <<'PY'
           import json, urllib.request
           H={"User-Agent":"Mozilla/5.0 Chrome/131.0","Accept":"application/json","lang":"en","clienttype":"web"}
-          for cat in (48, 161):
-              u=f"https://www.binance.com/bapi/composite/v1/public/cms/article/catalog/list/query?catalogId={cat}&pageNo=1&pageSize=50"
-              js=json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=20))
-              for a in js["data"]["articles"]:
-                  print(cat, a["id"], a.get("releaseDate"), a["title"])
+          def get(u): return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=20))
+          for cat in (49, 50, 51, 93, 128, 157, 162, 163):
+              try:
+                  js=get(f"https://www.binance.com/bapi/composite/v1/public/cms/article/catalog/list/query?catalogId={cat}&pageNo=1&pageSize=50")
+                  arts=(js.get("data") or {}).get("articles") or []
+                  fut=[a["title"] for a in arts if "futures" in a["title"].lower()]
+                  print("KAT", cat, len(arts), "futures:", len(fut))
+                  for t in fut[:8]: print("KAT", cat, " ", t)
+              except Exception as e: print("KAT", cat, "hata", e)
+          js=get("https://www.binance.com/bapi/composite/v1/public/cms/article/catalog/list/query?catalogId=48&pageNo=1&pageSize=50")
+          a=[x for x in js["data"]["articles"] if "Futures Will Launch" in x["title"]]
+          print("ALANLAR", sorted(a[0].keys()))
+          for x in a[:3]:
+              d=get(f"https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode={x['code']}")
+              body=json.dumps(d.get("data",{}).get("body",""))[:20000]
+              import re
+              print("DETAY", x["title"][:80], sorted(set(re.findall(r"\b([A-Z0-9]{2,15}(?:USDT|USDC))\b", body)))[:30])
           PY
