@@ -1448,6 +1448,31 @@
    "puan": 12,
    "varliklar": [],
    "zaman": 1796843437.113324
+  },
+  {
+   "baslik": "Fed Faiz Oranlarını 25 Baz Puan Artırdı, Bitcoin Yine 50.000 $'ın Üzerinde İşlem Görüyor",
+   "fiyat_haberi": true,
+   "kelimeler": [
+    "$50k",
+    "25",
+    "above",
+    "again",
+    "basis",
+    "bitcoin",
+    "fed",
+    "interest",
+    "points",
+    "raises",
+    "rates",
+    "trades"
+   ],
+   "puan": 16,
+   "varliklar": [
+    "again trades above",
+    "basis points",
+    "fed raises interest rates"
+   ],
+   "zaman": 1796844038.4538836
   }
  ],
  "gorulen": {
@@ -1537,6 +1562,7 @@
   "3bea004dd4055744": 1796308840.7593484,
   "3c579d115b6b132a": 1796371258.1731427,
   "3cca1ca1a89578f2": 1796601656.6141827,
+  "3d8adc9fad5ab34c": 1796844038.4538836,
   "3f593d2d92cef39d": 1796425837.4713185,
   "3fea09f015696301": 1796493663.8781085,
   "400d20e94308a07c": 1796596837.446781,
@@ -2471,7 +2497,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796843443.3166597,
+   "ilk:binance-futures": 1796844044.558159,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
