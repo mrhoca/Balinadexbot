@@ -1420,6 +1420,24 @@
     "gamestop"
    ],
    "zaman": 1796790039.5945172
+  },
+  {
+   "baslik": "Bitcoin ETF'leri, 7,8 milyar $ tutarındaki altı haftalık çıkışın ardından 632 milyon $ çekti",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$632m",
+    "$7",
+    "8b",
+    "bitcoin",
+    "draw",
+    "etfs",
+    "outflows",
+    "six",
+    "weeks"
+   ],
+   "puan": 11,
+   "varliklar": [],
+   "zaman": 1796805052.8942654
   }
  ],
  "gorulen": {
@@ -1562,7 +1580,6 @@
   "5f0b07371bdf7782": 1796489438.194401,
   "5f5e3e76ec2a7bf0": 1796230242.770786,
   "5f6562c9442a130f": 1796425261.189856,
-  "602fd88e124e1ca3": 1796199653.1548593,
   "619ed3ca759800be": 1796682651.3753319,
   "621f31b024451723": 1796316044.6688263,
   "62911a3410f9748d": 1796652065.6841738,
@@ -1657,6 +1674,7 @@
   "abbc28a732ae10ca": 1796727666.0541177,
   "ac7713f21ddd0ce6": 1796412039.5118322,
   "ac8d036ed28674b0": 1796283052.2010903,
+  "ad93f122e954a357": 1796805052.8942654,
   "add194d221f4de37": 1796320862.3895915,
   "ae3b7f3e9059bd31": 1796461257.7869806,
   "ae4ea39c097d5c99": 1796746873.6879969,
@@ -2444,9 +2462,9 @@
    "bitget:12560603902684": 1796791240.7430987,
    "bitget:12560603902685": 1796795468.1283593,
    "bitget:12560603902690": 1796798445.1038656,
-   "ilk:binance": 1796804440.1235893,
-   "ilk:bitget": 1796804440.1235893,
-   "ilk:okx": 1796804440.1235893,
+   "ilk:binance": 1796805058.3261886,
+   "ilk:bitget": 1796805058.3261886,
+   "ilk:okx": 1796805058.3261886,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
