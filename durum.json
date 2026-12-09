@@ -18,82 +18,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Ripple'ın dolara sabitlenmiş stabil kripto parası, Trump ile bağlantılı benzerini geride bırakarak 280 milyon dolarlık bir farka ulaştı",
-   "kelimeler": [
-    "$280",
-    "builds",
-    "dollar",
-    "equivalent",
-    "lead",
-    "linked",
-    "million",
-    "overtakes",
-    "ripple",
-    "stablecoin",
-    "trump"
-   ],
-   "puan": 8,
-   "zaman": 1796139850.5723848
-  },
-  {
-   "baslik": "Bitcoin, 2022'den bu yana en kötü ayı geçirdikten sonra 61.000 $'a yükseldi; ETF'lerden çıkan para dokuz gündür kesintisiz devam ediyor",
-   "kelimeler": [
-    "$61",
-    "000",
-    "2022",
-    "bitcoin",
-    "bounces",
-    "day",
-    "etf",
-    "hit",
-    "month",
-    "ninth",
-    "outflows",
-    "since",
-    "straight",
-    "worst"
-   ],
-   "puan": 8,
-   "zaman": 1796139850.5723848
-  },
-  {
-   "baslik": "Eric Trump'ın desteklediği American Bitcoin hisseleri, Hut 8 ile yapılan 460 milyon dolara varan anlaşmanın ardından yükseldi",
-   "kelimeler": [
-    "$460",
-    "american",
-    "backed",
-    "bitcoin",
-    "deal",
-    "eric",
-    "following",
-    "hut",
-    "million",
-    "rise",
-    "shares",
-    "trump",
-    "up",
-    "worth"
-   ],
-   "puan": 8,
-   "zaman": 1796139850.5723848
-  },
-  {
-   "baslik": "Bitcoin, Haziran 2022'den bu yana en kötü ayını geçirdikten sonra 60.000 $'a göz kırpıyor",
-   "kelimeler": [
-    "$60",
-    "000",
-    "2022",
-    "bitcoin",
-    "flirts",
-    "june",
-    "month",
-    "since",
-    "worst"
-   ],
-   "puan": 7,
-   "zaman": 1796139850.5723848
-  },
-  {
    "baslik": "Yargıç, Binance hack'inden elde edilen kripto paraların iadesi için altı haftalık bir süre tanıyor",
    "kelimeler": [
     "backs",
@@ -2109,6 +2033,7 @@
    "ZRO",
    "ZRX"
   ],
+  "coin": {},
   "coinbase": [
    "00",
    "1INCH",
@@ -2586,9 +2511,9 @@
    "bitget:12560603902685": 1796795468.1283593,
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
-   "ilk:binance": 1796830897.131552,
-   "ilk:bitget": 1796830897.131552,
-   "ilk:okx": 1796830897.131552,
+   "ilk:binance": 1796831440.6804929,
+   "ilk:bitget": 1796831440.6804929,
+   "ilk:okx": 1796831440.6804929,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
