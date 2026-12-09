@@ -1472,7 +1472,8 @@ def listeleme_kontrol(durum, kuru=False):
     import listeleme
     borsalar = [b.strip().lower() for b in LISTELEME_BORSALAR.split(",") if b.strip()]
     adet = 0
-    for _kimlik, metin, isaretle in listeleme.yeni_listelemeler(durum, borsalar, cevir=ucretsiz_cevir, imza=IMZA):
+    # aynı turdaki listelemeler tek mesajda gider (kanal arka arkaya mesajla dolmasın)
+    for _kimlik, metin, isaretle in listeleme.toplu_listeleme(durum, borsalar, cevir=ucretsiz_cevir, imza=IMZA):
         if any([telegram_gonder(h, metin, kuru) for h in haber_hedefleri()]):
             isaretle()
             adet += 1

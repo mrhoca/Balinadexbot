@@ -28,8 +28,10 @@ BORSA_DA = {"Binance": "Binance'te", "OKX": "OKX'te", "Bitget": "Bitget'te", "Ku
 LISTELEME_RE = re.compile(r"\b(will list|to list|gets listed|is listed|will launch .*spot|for spot trading|"
                           r"hodler airdrops?|launchpool|megadrop|world premiere|innovation)\b", re.I)
 DELIST_RE = re.compile(r"\b(will delist|to delist|delisting of)\b", re.I)
-HARIC_RE = re.compile(r"(futures|perpetual|copy trading|tokeni[sz]ed|stock|tradfi|margin|\bon earn\b|simple earn|"
-                      r"\bconvert\b|\bloan\b|options|trading bot|alpha|migration|pre-market)", re.I)
+HARIC_RE = re.compile(r"(futures|perpetual|\bperps?\b|equity|copy trading|tokeni[sz]ed|stock|tradfi|margin|"
+                      r"\bon earn\b|simple earn|\bconvert\b|\bloan\b|options|trading bot|alpha|migration|pre-market|"
+                      r"pre-launch|xstocks?|\betf\b)", re.I)
+COIN_TEKRAR_GUN = 7   # aynı borsada aynı coin için bu kadar gün içinde ikinci duyuru gönderilmez
 TICKER_RE = re.compile(r"\(([A-Z0-9]{2,15})\)")
 CIFT_RE = re.compile(r"\b([A-Z0-9]{2,15})/(?:USDT|USDC|USD|EUR|TRY)\b")
 DOLGU = {"binance", "will", "list", "lists", "listed", "add", "adds", "launch", "launches", "introducing",
@@ -115,7 +117,8 @@ def coinleri_bul(baslik):
                 break
             ad.insert(0, kelime)
         ticker = m.group(1)
-        coinler.append(f"{' '.join(ad)} ({ticker})" if ad and ad[-1] != ticker else ticker)
+        ad_metni = re.sub(r"[-/_](?:USDT|USDC|USD|EUR|TRY)$", "", " ".join(ad), flags=re.I)
+        coinler.append(f"{ad_metni} ({ticker})" if ad_metni and ad_metni.upper() != ticker else ticker)
     if not coinler:
         coinler = list(dict.fromkeys(CIFT_RE.findall(baslik)))
     return list(dict.fromkeys(coinler))
@@ -163,13 +166,20 @@ def yeni_coin_mesaji(borsa, coinler, imza):
 
 # ─────────────────────────────── ANA KONTROL ───────────────────────────────
 
-def yeni_listelemeler(durum, borsalar, cevir=None, imza="", maks=5):
-    """Gönderilecek (anahtar, metin, işaretleme_fonksiyonu) listesi döndürür.
-    İlk çalışmada (veya yeni eklenen borsada) mevcut her şeyi kaydeder, mesaj üretmez."""
+def _ogeler(durum, borsalar, cevir=None):
+    """Gönderilecek listeleme öğeleri (sözlük). İlk çalışmada (veya yeni eklenen borsada)
+    mevcut her şeyi kaydeder, öğe üretmez. Aynı coin aynı borsada 7 gün içinde tekrar edilmez."""
     kayit = durum.setdefault("listeleme", {})
     gorulen = kayit.setdefault("duyuru", {})
+    coin_son = kayit.setdefault("coin", {})
     simdi = time.time()
-    mesajlar = []
+    ogeler = []
+    bu_tur = set()
+
+    def yeni_coinler(ad, tur, coinler):
+        anahtarlar = [f"{ad}:{tur}:{coin_anahtar(c)}" for c in coinler]
+        return [c for c, k in zip(coinler, anahtarlar)
+                if k not in bu_tur and simdi - coin_son.get(k, 0) > COIN_TEKRAR_GUN * 86400]
 
     for ad in borsalar:
         if ad in DUYURU_KAYNAKLARI:
@@ -187,10 +197,27 @@ def yeni_listelemeler(durum, borsalar, cevir=None, imza="", maks=5):
                 if ilk or eski or tur is None:
                     gorulen[kimlik] = simdi
                     continue
-                metin = duyuru_mesaji(BORSA_ADI[ad], tur, baslik, cevir, imza)
-                if metin is None:
-                    continue   # çeviri olmadı, sonra tekrar denenir
-                mesajlar.append((kimlik, metin, lambda k=kimlik: gorulen.__setitem__(k, time.time())))
+                coinler = coinleri_bul(baslik)
+                ceviri = None
+                if coinler:
+                    coinler = yeni_coinler(ad, tur, coinler)
+                    if not coinler:
+                        gorulen[kimlik] = simdi   # bu coin zaten duyuruldu (ör. USDT ve USDC çifti ayrı duyuru)
+                        log.info("Listeleme tekrarı atlandı: %s", baslik[:100])
+                        continue
+                else:
+                    ceviri = cevir(baslik) if cevir else None
+                    if not ceviri:
+                        continue   # çeviri olmadı, sonra tekrar denenir
+                anahtarlar = [f"{ad}:{tur}:{coin_anahtar(c)}" for c in coinler]
+                bu_tur.update(anahtarlar)
+
+                def isaretle(k=kimlik, ak=tuple(anahtarlar)):
+                    gorulen[k] = time.time()
+                    for a_ in ak:
+                        coin_son[a_] = time.time()
+                ogeler.append({"kimlik": kimlik, "borsa": BORSA_ADI[ad], "tur": tur, "coinler": coinler,
+                               "ceviri": ceviri, "isaretle": isaretle})
             gorulen[f"ilk:{ad}"] = simdi
 
         elif ad in COIN_KAYNAKLARI:
@@ -207,13 +234,89 @@ def yeni_listelemeler(durum, borsalar, cevir=None, imza="", maks=5):
                 continue
             yeni = simdiki - onceki
             if yeni:
-                borsa = BORSA_ADI[ad]
-
                 def isaretle(a=ad, y=frozenset(yeni)):
                     kayit[a] = sorted(set(kayit.get(a, [])) | y)
-                mesajlar.append((f"{ad}:{','.join(sorted(yeni))}", yeni_coin_mesaji(borsa, yeni, imza), isaretle))
+                ogeler.append({"kimlik": f"{ad}:{','.join(sorted(yeni))}", "borsa": BORSA_ADI[ad], "tur": "yeni",
+                               "coinler": sorted(yeni), "ceviri": None, "isaretle": isaretle})
 
-    # 30 günden eski duyuru kayıtlarını temizle (ilk: işaretleri kalır)
+    # eski kayıtları temizle (ilk: işaretleri kalır)
     for k in [k for k, v in gorulen.items() if not k.startswith("ilk:") and simdi - v > 30 * 86400]:
         del gorulen[k]
-    return mesajlar[:maks]
+    for k in [k for k, v in coin_son.items() if simdi - v > 30 * 86400]:
+        del coin_son[k]
+    return ogeler
+
+
+def coin_anahtar(coin):
+    """'Monad (MON)' → 'MON'"""
+    m = TICKER_RE.search(coin)
+    return (m.group(1) if m else coin).upper()
+
+
+def _tekli_mesaj(oge, imza):
+    if oge["tur"] == "yeni":
+        return yeni_coin_mesaji(oge["borsa"], oge["coinler"], imza)
+    if oge["coinler"]:
+        esc = lambda m: html.escape(m, quote=False)  # noqa: E731
+        coinler = oge["coinler"]
+        liste = ", ".join(coinler[:6]) + (f" ve {len(coinler) - 6} coin daha" if len(coinler) > 6 else "")
+        if oge["tur"] == "delist":
+            satirlar = [f"🚫 <b>{oge['borsa'].upper()} DELİST</b>",
+                        f"{esc(oge['borsa'])} şu coinleri listeden çıkarıyor: <b>{esc(liste)}</b>"]
+        else:
+            satirlar = [f"🆕 <b>{oge['borsa'].upper()} LİSTELEME</b>",
+                        f"{esc(oge['borsa'])} yeni coin listeliyor: <b>{esc(liste)}</b>"]
+    else:
+        satirlar = [("🚫" if oge["tur"] == "delist" else "🆕") + f" <b>{oge['borsa'].upper()} DUYURUSU</b>",
+                    html.escape(oge["ceviri"], quote=False)]
+    if imza:
+        satirlar += ["", html.escape(imza, quote=False)]
+    return "\n".join(satirlar)
+
+
+def birlesik_mesaj(ogeler, imza=""):
+    """Birden fazla listeleme tek mesajda: borsa başına bir satır."""
+    if len(ogeler) == 1:
+        return _tekli_mesaj(ogeler[0], imza)
+    esc = lambda m: html.escape(m, quote=False)  # noqa: E731
+    gruplar = {}
+    for o in ogeler:
+        gruplar.setdefault((o["tur"], o["borsa"]), []).append(o)
+    bolumler = []
+    for tur, baslik in (("liste", "🆕 <b>YENİ LİSTELEMELER</b>"), ("yeni", "🆕 <b>YENİ COINLER</b>"),
+                        ("delist", "🚫 <b>DELİST</b>")):
+        satirlar = []
+        for (t, borsa), grup in gruplar.items():
+            if t != tur:
+                continue
+            coinler = list(dict.fromkeys(c for o in grup for c in o["coinler"]))
+            if coinler:
+                liste = ", ".join(coinler[:8]) + (f" ve {len(coinler) - 8} coin daha" if len(coinler) > 8 else "")
+                ek = " (işlemler başladı)" if tur == "yeni" else ""
+                satirlar.append(f"• {esc(borsa)}: <b>{esc(liste)}</b>{ek}")
+            for o in grup:
+                if o["ceviri"]:
+                    satirlar.append(f"• {esc(borsa)}: {esc(o['ceviri'])}")
+        if satirlar:
+            bolumler.append("\n".join([baslik] + satirlar))
+    metin = "\n\n".join(bolumler)
+    if imza:
+        metin += "\n\n" + esc(imza)
+    return metin
+
+
+def yeni_listelemeler(durum, borsalar, cevir=None, imza="", maks=5):
+    """Gönderilecek (anahtar, metin, işaretleme_fonksiyonu) listesi — her öğe ayrı mesaj."""
+    return [(o["kimlik"], _tekli_mesaj(o, imza), o["isaretle"]) for o in _ogeler(durum, borsalar, cevir)][:maks]
+
+
+def toplu_listeleme(durum, borsalar, cevir=None, imza="", maks=12):
+    """Bu turdaki tüm listelemeler TEK mesaj olarak: [] ya da [(anahtar, metin, işaretleme)]."""
+    ogeler = _ogeler(durum, borsalar, cevir)[:maks]
+    if not ogeler:
+        return []
+
+    def hepsini_isaretle():
+        for o in ogeler:
+            o["isaretle"]()
+    return [("+".join(o["kimlik"] for o in ogeler)[:200], birlesik_mesaj(ogeler, imza), hepsini_isaretle)]
