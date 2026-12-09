@@ -2773,6 +2773,41 @@
     "k33"
    ],
    "zaman": 1796828493.7643023
+  },
+  {
+   "baslik": "Google araştırmacılarının Bitcoin kuantum saldırısı senaryosu için 37'ye kadar makine gerekiyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "37",
+    "attack",
+    "bitcoin",
+    "google",
+    "machines",
+    "needs",
+    "quantum",
+    "researchers",
+    "scenario",
+    "up"
+   ],
+   "kokler": [
+    "37",
+    "araşt",
+    "bitco",
+    "gerek",
+    "googl",
+    "kuant",
+    "makin",
+    "saldı",
+    "senar",
+    "ye"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "google"
+   ],
+   "zaman": 1796830876.0883129
   }
  ],
  "gorulen": {
@@ -3504,6 +3539,7 @@
   "cf6d4ce7423fb59a": 1796810493.5948696,
   "cf992c915a07e730": 1796721070.0838175,
   "d0b1b60913290718": 1796642472.890659,
+  "d0b7975d454021ed": 1796830876.0883129,
   "d13dd944a48431db": 1796826070.9121037,
   "d159ea79da540a25": 1796644266.6074345,
   "d1654520d9a8c682": 1796777464.998277,
@@ -3670,6 +3706,7 @@
   "fb7a7b78eecc6e19": 1796823080.176934,
   "fb87f5236f97144e": 1796737863.8762,
   "fb8d2227ef417795": 1796642472.890659,
+  "fbcd7c0cb828f9b2": 1796830876.0883129,
   "fc008fc4fb32855a": 1796642472.890659,
   "fc1ce95dc053e0f6": 1796642472.890659,
   "fc2fff4931ea271f": 1796642472.890659,
