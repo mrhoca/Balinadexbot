@@ -2,7 +2,9 @@
  "aksam_analiz": {
   "altlar": [],
   "tarih": "2026-12-09",
-  "yapilan": []
+  "yapilan": [
+   "780"
+  ]
  },
  "aksam_analiz_tarih": "2026-12-04",
  "aksam_tarih": "2026-12-08",
@@ -1458,6 +1460,28 @@
     "foundation"
    ],
    "zaman": 1796807440.7493165
+  },
+  {
+   "baslik": "Spot bitcoin ETF'leri, bir aydan uzun süredir görülen en yüksek günlük girişle 418 milyon dolar topladı",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$418",
+    "biggest",
+    "bitcoin",
+    "daily",
+    "etfs",
+    "inflow",
+    "million",
+    "month",
+    "scoop",
+    "spot",
+    "up"
+   ],
+   "puan": 10,
+   "varliklar": [
+    "spot"
+   ],
+   "zaman": 1796810457.8673778
   }
  ],
  "gorulen": {
@@ -1625,7 +1649,6 @@
   "770038017757e637": 1796322654.5161273,
   "7741cf1aa748121a": 1796314847.4938214,
   "77e889e00695b735": 1796724641.4980187,
-  "78beea1806c9ac6b": 1796205657.8795984,
   "7924c557324f7913": 1796293801.1250648,
   "797aaa9ac056108d": 1796421041.269094,
   "7b430bd297c978ee": 1796298637.5741382,
@@ -1734,6 +1757,7 @@
   "cc28f5804e1baa2d": 1796675452.3499482,
   "ccc5dcc692059e81": 1796745041.4408073,
   "cd308209977b9106": 1796403662.8393762,
+  "cf6d4ce7423fb59a": 1796810457.8673778,
   "d18e2df4820da9c6": 1796289641.2527533,
   "d267e67506f94807": 1796220061.0970929,
   "d520d2dd387aa27a": 1796543436.487851,
@@ -1774,6 +1798,7 @@
   "ec28fafbb9eb7b20": 1796269255.0475934,
   "ed5e199ad6389e59": 1796660439.8567817,
   "ee2d2bc764cbe86b": 1796588436.8980336,
+  "f023491f3ba0d717": 1796810457.8673778,
   "f0682bc9746bee1a": 1796213436.436634,
   "f19ed46fc354dc05": 1796230242.770786,
   "f23cb435bfad4975": 1796475656.2609065,
@@ -2482,9 +2507,9 @@
    "bitget:12560603902684": 1796791240.7430987,
    "bitget:12560603902685": 1796795468.1283593,
    "bitget:12560603902690": 1796798445.1038656,
-   "ilk:binance": 1796809841.4885807,
-   "ilk:bitget": 1796809841.4885807,
-   "ilk:okx": 1796809841.4885807,
+   "ilk:binance": 1796810464.377736,
+   "ilk:bitget": 1796810464.377736,
+   "ilk:okx": 1796810464.377736,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
