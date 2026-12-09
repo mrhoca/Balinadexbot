@@ -21,43 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "İran saldırısı korkularının petrolü 2 haftanın en yüksek seviyesine çıkarmasıyla Bitcoin 61,4 bin dolarda kaldı",
-   "kelimeler": [
-    "$61",
-    "4k",
-    "bitcoin",
-    "fears",
-    "high",
-    "iran",
-    "oil",
-    "push",
-    "stalls",
-    "strike",
-    "week"
-   ],
-   "puan": 7,
-   "zaman": 1796148059.5353413
-  },
-  {
-   "baslik": "Trump destekli World Liberty Financial'ın Dolomite borç verme havuzuyla ilişkisini kesmesiyle WLFI yükselişe geçti",
-   "kelimeler": [
-    "backed",
-    "cuts",
-    "dolomite",
-    "financial",
-    "lending",
-    "liberty",
-    "pool",
-    "surges",
-    "ties",
-    "trump",
-    "wlfi",
-    "world"
-   ],
-   "puan": 6,
-   "zaman": 1796148059.5353413
-  },
-  {
    "baslik": "Binance, 6,4 milyar dolarlık hack olayıyla bağlantılı mahkeme kararlarıyla binlerce Bitcoin adresini incelemeye aldı",
    "kelimeler": [
     "$6",
@@ -1574,7 +1537,6 @@
   "401ef496a940a570": 1796382064.3144329,
   "4051a7f61bbaa4f5": 1796718035.0028148,
   "408072e28ad2e3e1": 1796661049.9863026,
-  "4141f8aec4c07eec": 1796234459.8785832,
   "41e5a048147fbac9": 1796566238.247143,
   "426fa7750765de17": 1796392871.3421433,
   "42da4acf6236b460": 1796787047.7421246,
@@ -1658,6 +1620,7 @@
   "818ef68b4c464b41": 1796749858.2763684,
   "8282061033a3acb1": 1796736040.7207754,
   "82da24a294ca7981": 1796710847.0479424,
+  "83e4cfa0565afae3": 1796839264.5440333,
   "860c9bc1c43e887e": 1796317840.1931603,
   "8661e05ebb9b5e85": 1796732439.653437,
   "868ab2808db81ddd": 1796416839.8675523,
@@ -1665,7 +1628,6 @@
   "8919ba3d0ad8a93e": 1796329850.1196988,
   "89a266754d696ba2": 1796248860.572803,
   "89a541c1c515f71b": 1796334639.5671463,
-  "89fc52da4138e5cf": 1796234459.8785832,
   "8a2dc0a60395e98e": 1796754058.86605,
   "8b1e2b83e1b1b67c": 1796757040.2754858,
   "8c6c897f6bbf1e61": 1796490639.9007509,
@@ -2500,7 +2462,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796838637.9316852,
+   "ilk:binance-futures": 1796839264.850757,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2872,7 +2834,9 @@
   "surum": 2,
   "zaman": 1796818842.0624428
  },
- "veri_uyarilari": {},
+ "veri_uyarilari": {
+  "1796842800": 1796839266.020163
+ },
  "youtube": {
   "baslatildi": true,
   "gorulen": {
