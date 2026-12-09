@@ -2091,6 +2091,44 @@
     "natalie harp"
    ],
    "zaman": 1796789466.4764357
+  },
+  {
+   "baslik": "GameStop, bitcoin rezervini boşaltarak 3.858 BTC'yi coin başına 85.200 $'dan sattı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$85",
+    "200",
+    "858",
+    "bitcoin",
+    "coin",
+    "empties",
+    "gamestop",
+    "per",
+    "selling",
+    "treasury"
+   ],
+   "kokler": [
+    "200",
+    "85",
+    "858",
+    "başın",
+    "bitco",
+    "boşal",
+    "btc",
+    "coin",
+    "dan",
+    "games",
+    "rezer",
+    "sattı",
+    "yi"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "gamestop"
+   ],
+   "zaman": 1796790674.2919588
   }
  ],
  "gorulen": {
@@ -2574,6 +2612,7 @@
   "a8d6054bb192e528": 1796642472.890659,
   "a8f88e5d259aede4": 1796693485.2489913,
   "a9b6c52c1e6e9e48": 1796642472.890659,
+  "a9c2a09041aa9457": 1796790674.2919588,
   "a9f2199bf3698bad": 1796652682.16787,
   "aa24049f01a42bbf": 1796712069.0183353,
   "aa2bcb19df054066": 1796772681.254394,
