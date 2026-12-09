@@ -2602,6 +2602,48 @@
     "liesman fed's warsh"
    ],
    "zaman": 1796823671.4874942
+  },
+  {
+   "baslik": "Ethereum Vakfı ve Bitmine, kuantum korkularının Ethereum'u \"savaş moduna\" sokması üzerine DC Policy Group'u destekliyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "back",
+    "bitmine",
+    "dc",
+    "ethereum",
+    "fears",
+    "foundation",
+    "group",
+    "mode",
+    "policy",
+    "put",
+    "quantum",
+    "war"
+   ],
+   "kokler": [
+    "bitmi",
+    "dc",
+    "deste",
+    "ether",
+    "group",
+    "korku",
+    "kuant",
+    "modun",
+    "polic",
+    "savaş",
+    "sokma",
+    "vakfı",
+    "üzeri"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "bitmine",
+    "dc",
+    "foundation"
+   ],
+   "zaman": 1796824898.4197345
   }
  ],
  "gorulen": {
@@ -2991,6 +3033,7 @@
   "6e896bdf16ddb882": 1796750488.871055,
   "6e9bc80b38ae2c32": 1796707881.9624689,
   "6eaa7c49e1fe84bd": 1796815266.5385816,
+  "6ebd41a2b1438641": 1796824898.4197345,
   "6ed0fad870749701": 1796642472.890659,
   "6f0a9c07fa471632": 1796806898.9325113,
   "6f5205276142f418": 1796642472.890659,
