@@ -2033,6 +2033,23 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1796759490.3123143
+  },
+  {
+   "baslik": "Yılın son faiz kararı yarın açıklanacak",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "açıkl",
+    "faiz",
+    "karar",
+    "yarın",
+    "yılın"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1796788275.9108548
   }
  ],
  "gorulen": {
@@ -2692,6 +2709,7 @@
   "e3b9a975223071d1": 1796761290.782902,
   "e3e6c2921ad0f127": 1796724090.0385656,
   "e43ef4fc61c2c7c5": 1796645475.9925268,
+  "e47d4dcbd96ee899": 1796788275.9108548,
   "e49c093a3008da67": 1796650283.2110114,
   "e4f9aa669f9c020a": 1796733678.9010108,
   "e52bfee541698ea7": 1796642472.890659,
