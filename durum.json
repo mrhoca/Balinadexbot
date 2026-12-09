@@ -21,39 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Yargıç, Binance hack'inden elde edilen kripto paraların iadesi için altı haftalık bir süre tanıyor",
-   "kelimeler": [
-    "backs",
-    "binance",
-    "crypto",
-    "deadline",
-    "hack",
-    "judge",
-    "return",
-    "six",
-    "week"
-   ],
-   "puan": 6,
-   "zaman": 1796143275.5788915
-  },
-  {
-   "baslik": "Rusya'nın en büyük bankası BTC, ETH ve USDT desteği sunan cüzdanlar piyasaya sürüyor",
-   "kelimeler": [
-    "bank",
-    "biggest",
-    "bitcoin",
-    "ethereum",
-    "out",
-    "rolls",
-    "russia",
-    "support",
-    "usdt",
-    "wallets"
-   ],
-   "puan": 6,
-   "zaman": 1796143275.5788915
-  },
-  {
    "baslik": "İran saldırısı korkularının petrolü 2 haftanın en yüksek seviyesine çıkarmasıyla Bitcoin 61,4 bin dolarda kaldı",
    "kelimeler": [
     "$61",
@@ -1764,6 +1731,7 @@
   "bfa032565f934ace": 1796369450.6115305,
   "c0cc5a1f0e58f16b": 1796337637.7655733,
   "c1ee9d2678832541": 1796575242.0489452,
+  "c23c6ecd899301d8": 1796835037.8098674,
   "c2c909c0b1cdb986": 1796245264.0129766,
   "c4d1c3235ce14e38": 1796422244.8959968,
   "c57225977764e88a": 1796736040.7207754,
@@ -2534,7 +2502,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796834449.3307137,
+   "ilk:binance-futures": 1796835038.1294856,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
