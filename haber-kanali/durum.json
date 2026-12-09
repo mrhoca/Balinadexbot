@@ -2385,6 +2385,47 @@
     "foundation"
    ],
    "zaman": 1796807470.4903932
+  },
+  {
+   "baslik": "Spot bitcoin ETF'leri bir aydan uzun süredir görülen en yüksek günlük girişle 418 milyon dolar topladı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$418",
+    "biggest",
+    "bitcoin",
+    "daily",
+    "etfs",
+    "inflow",
+    "million",
+    "month",
+    "scoop",
+    "spot",
+    "up"
+   ],
+   "kokler": [
+    "418",
+    "aydan",
+    "bitco",
+    "dolar",
+    "etf",
+    "giriş",
+    "görül",
+    "günlü",
+    "leri",
+    "milyo",
+    "spot",
+    "süred",
+    "topla",
+    "uzun",
+    "yükse"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [
+    "spot"
+   ],
+   "zaman": 1796808690.404534
   }
  ],
  "gorulen": {
@@ -3153,6 +3194,7 @@
   "ef792c179ca8280a": 1796642472.890659,
   "ef8e70c66703b234": 1796655687.8625531,
   "efc57478f851f973": 1796739083.9615839,
+  "f023491f3ba0d717": 1796808690.404534,
   "f02fb6c4b6548dd0": 1796758393.4685502,
   "f044d7ddeecca385": 1796803870.3191128,
   "f0483e83e4e5a00a": 1796773866.4905314,
