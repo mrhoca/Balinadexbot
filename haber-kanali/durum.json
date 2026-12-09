@@ -2887,6 +2887,46 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1796835698.60181
+  },
+  {
+   "baslik": "SEC personeli, Fiat Chain Foundation'a \"kullanmazsan kaybedersin\" tokeni için işlem yapmama muafiyeti verdi",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "action",
+    "chain",
+    "fiat",
+    "foundation",
+    "gives",
+    "lose",
+    "no",
+    "or",
+    "relief",
+    "sec",
+    "staff",
+    "token",
+    "use"
+   ],
+   "kokler": [
+    "chain",
+    "fiat",
+    "found",
+    "işlem",
+    "kaybe",
+    "kulla",
+    "muafi",
+    "perso",
+    "sec",
+    "token",
+    "verdi",
+    "yapma"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "fiat chain foundation"
+   ],
+   "zaman": 1796842264.738447
   }
  ],
  "gorulen": {
@@ -3053,6 +3093,7 @@
   "2df94b8c44ff1ad2": 1796642472.890659,
   "2e80b8b1f018f5b6": 1796755908.5565376,
   "2efc868044975ae9": 1796642472.890659,
+  "2f1154c6c00e3321": 1796842264.738447,
   "2f548537b7a3f56e": 1796821869.9552164,
   "305cf579a6af7a40": 1796745700.0315676,
   "3143fbb39e40b6f4": 1796642472.890659,
@@ -3672,6 +3713,7 @@
   "d6bf00b4e93db62b": 1796808069.5826635,
   "d6da42255adf8ebd": 1796651826.5474138,
   "d70b14e7eb67d68a": 1796712069.0183353,
+  "d748e3866f0733e3": 1796842264.738447,
   "d88456e504428613": 1796642472.890659,
   "d890263f273c6d36": 1796767868.8353968,
   "d8dd59090596616e": 1796763035.6815186,
