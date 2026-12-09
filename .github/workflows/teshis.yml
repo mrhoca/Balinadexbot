@@ -1,0 +1,16 @@
+name: Teshis (gecici)
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          H={"User-Agent":"Mozilla/5.0 Chrome/131.0","Accept":"application/json","lang":"en","clienttype":"web"}
+          for cat in (48, 161):
+              u=f"https://www.binance.com/bapi/composite/v1/public/cms/article/catalog/list/query?catalogId={cat}&pageNo=1&pageSize=50"
+              js=json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=20))
+              for a in js["data"]["articles"]:
+                  print(cat, a["id"], a.get("releaseDate"), a["title"])
+          PY
