@@ -3112,6 +3112,46 @@
    "puan": 16,
    "varliklar": [],
    "zaman": 1796848287.209528
+  },
+  {
+   "baslik": "Ethereum Vakfı, Kuantum Tehdidine Karşı \"Savaş Moduna\" Giriyor, 2027'nin Başlarında Bir Yükseltme Planlıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "2027",
+    "against",
+    "early",
+    "enters",
+    "ethereum",
+    "eyes",
+    "foundation",
+    "mode",
+    "quantum",
+    "threat",
+    "upgrade",
+    "war"
+   ],
+   "kokler": [
+    "2027",
+    "başla",
+    "ether",
+    "giriy",
+    "karşı",
+    "kuant",
+    "modun",
+    "nin",
+    "planl",
+    "savaş",
+    "tehdi",
+    "vakfı",
+    "yükse"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "foundation enters war mode' against quantum threat eyes early upgrade"
+   ],
+   "zaman": 1796849476.9951317
   }
  ],
  "gorulen": {
@@ -3559,6 +3599,7 @@
   "7398c948aa1e387f": 1796734897.4360745,
   "73be714a784fc179": 1796844084.7520053,
   "7440a24f10d3644f": 1796642472.890659,
+  "744bdb3581d694ac": 1796849476.9951317,
   "745d0538185cdefa": 1796642472.890659,
   "749a64f290275ccc": 1796810493.5948696,
   "74fc59f0398e68f4": 1796814671.6352026,
@@ -3725,6 +3766,7 @@
   "a4db2c505a0ea878": 1796710284.1788576,
   "a4dc95b4fc49e58c": 1796722273.8770447,
   "a50abe88e520b189": 1796787072.310122,
+  "a52232c642118d9e": 1796849476.9951317,
   "a6ae235ca1f9abe3": 1796730667.2345736,
   "a6c949ec4b232a8a": 1796756519.9496498,
   "a6f6aaf532483eec": 1796744471.6386938,
