@@ -3072,6 +3072,46 @@
    "puan": 10,
    "varliklar": [],
    "zaman": 1796845864.488718
+  },
+  {
+   "baslik": "FED'in Trump'ın faiz indirim taleplerine rağmen faizleri artırmasıyla Bitcoin ve Ether kazançlarını geri kaybetti",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "back",
+    "bitcoin",
+    "cuts",
+    "demands",
+    "despite",
+    "ethereum",
+    "fed",
+    "gains",
+    "raises",
+    "rates",
+    "trump",
+    "walk"
+   ],
+   "kokler": [
+    "artır",
+    "bitco",
+    "ether",
+    "faiz",
+    "faizl",
+    "fed",
+    "geri",
+    "in",
+    "indir",
+    "kaybe",
+    "kazan",
+    "rağme",
+    "talep",
+    "trump",
+    "ın"
+   ],
+   "kritik": true,
+   "puan": 16,
+   "varliklar": [],
+   "zaman": 1796848287.209528
   }
  ],
  "gorulen": {
@@ -3165,6 +3205,7 @@
   "183a455647a3df07": 1796642472.890659,
   "185cce8c8a7cfb7b": 1796713870.6315494,
   "1892f83a0c49de9f": 1796812091.5851457,
+  "18fada8993e19e90": 1796848287.209528,
   "196b4d9beca7781c": 1796839297.6506824,
   "197ebade4848c167": 1796644266.6074345,
   "19a73cd60c57c4e2": 1796642472.890659,
