@@ -2243,6 +2243,26 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1796796419.2150116
+  },
+  {
+   "baslik": "Küresel piyasalarda gözler Fed'in faiz kararına çevrildi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "faiz",
+    "fed",
+    "gözle",
+    "in",
+    "karar",
+    "küres",
+    "piyas",
+    "çevri"
+   ],
+   "kritik": true,
+   "puan": 15,
+   "varliklar": [],
+   "zaman": 1796796673.7817132
   }
  ],
  "gorulen": {
@@ -2491,6 +2511,7 @@
   "54a8a6710432169a": 1796747517.3860955,
   "54e7846cf76098b6": 1796642472.890659,
   "54ea04c4728c8bef": 1796642472.890659,
+  "559a02140661aed4": 1796796673.7817132,
   "563797207b2c8aa6": 1796642472.890659,
   "566ab3009ff62548": 1796725265.5731084,
   "5683151c8f767e6c": 1796642472.890659,
