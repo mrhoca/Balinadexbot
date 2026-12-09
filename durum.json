@@ -1747,7 +1747,6 @@
   "b683c6e631bbff33": 1796667639.1244807,
   "b986d3491dba2173": 1796758856.8187943,
   "ba07020cf25aec52": 1796408441.2641711,
-  "ba3a0e30b36eddb0": 1796214039.7683127,
   "bc40e6c1514adf60": 1796308840.7593484,
   "bcbcdbe7156488d6": 1796401851.7825644,
   "bd6a4debf4afb046": 1796662239.9421873,
@@ -2522,9 +2521,9 @@
    "bitget:12560603902684": 1796791240.7430987,
    "bitget:12560603902685": 1796795468.1283593,
    "bitget:12560603902690": 1796798445.1038656,
-   "ilk:binance": 1796818241.803031,
-   "ilk:bitget": 1796818241.803031,
-   "ilk:okx": 1796818241.803031,
+   "ilk:binance": 1796818839.4407544,
+   "ilk:bitget": 1796818839.4407544,
+   "ilk:okx": 1796818839.4407544,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-ai-usdt-gensyn-for-spot-trading": 1796208607.8216798,
    "okx:https://www.okx.com/en-us/help/okx-to-list-cards-usdt-collector-crypt-for-spot-trading": 1796208607.8216798,
@@ -2884,7 +2883,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1796796649.921246
+  "zaman": 1796818842.0624428
  },
  "veri_uyarilari": {},
  "youtube": {
