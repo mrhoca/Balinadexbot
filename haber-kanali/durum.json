@@ -3,73 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "Rusya, bankaların yaptırım riski taşıyan bilgileri açıklamama hakkını uzatmayı planlıyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "açıkl",
-    "banka",
-    "bilgi",
-    "hakkı",
-    "planl",
-    "riski",
-    "rusya",
-    "taşıy",
-    "uzatm",
-    "yaptı"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796643082.0367868
-  },
-  {
-   "baslik": "Almanya'da asgari ücret artışıyla düşük ücretli iş oranı geriledi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "alman",
-    "artış",
-    "asgar",
-    "düşük",
-    "geril",
-    "iş",
-    "oranı",
-    "ücret"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1796643082.0367868
-  },
-  {
-   "baslik": "Güney Afrika'da limanlara yönelik siber saldırı nedeniyle mücbir sebep ilan edildi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "afrik",
-    "edild",
-    "güney",
-    "ilan",
-    "liman",
-    "mücbi",
-    "neden",
-    "saldı",
-    "sebep",
-    "siber",
-    "yönel"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "afrika"
-   ],
-   "zaman": 1796643667.3755524
-  },
-  {
    "baslik": "Smarter Web, Coinbase borcunu kapatmak için 805 BTC sattı ve bitcoin rezervini %28 azalttı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3590,6 +3523,42 @@
     "altın konseyi altın abd"
    ],
    "zaman": 1796901669.2391922
+  },
+  {
+   "baslik": "Dünya Altın Konseyi: Faiz indirimleri altını yükseltebilir",
+   "dil": "tr",
+   "fiyat_grubu": "altin",
+   "kelimeler": [],
+   "kokler": [
+    "altın",
+    "dünya",
+    "faiz",
+    "indir",
+    "konse",
+    "yükse"
+   ],
+   "kritik": true,
+   "puan": 11,
+   "varliklar": [
+    "altın konseyi faiz"
+   ],
+   "zaman": 1796902869.0759706
+  },
+  {
+   "baslik": "TCMB faizleri sabit tuttu",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "faizl",
+    "sabit",
+    "tcmb",
+    "tuttu"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1796902869.0759706
   }
  ],
  "gorulen": {
@@ -3663,6 +3632,7 @@
   "0f79434a853cc582": 1796823080.176934,
   "0fa079c3ebc9df9a": 1796885094.484314,
   "0fb024d6852a72d3": 1796834483.6099749,
+  "0fd973a346b60cde": 1796902869.0759706,
   "0fda5ed0e911f738": 1796642472.890659,
   "1011bb35b0054628": 1796642472.890659,
   "10196f4d5359474f": 1796642472.890659,
@@ -3830,6 +3800,7 @@
   "38611345d720185b": 1796708463.014111,
   "388306d8b7e29079": 1796678464.4851859,
   "388eea58f1ed7906": 1796895670.0627184,
+  "389bd6742a9b2e57": 1796902869.0759706,
   "38c1ddefbc318232": 1796737863.8762,
   "39194dcac6c71a71": 1796695304.806824,
   "393f0f4adabee60b": 1796677863.902984,
@@ -4234,6 +4205,7 @@
   "8c232e94d52f48b8": 1796706027.3080037,
   "8c6c897f6bbf1e61": 1796642472.890659,
   "8cb1a322681b263a": 1796642472.890659,
+  "8cd9a13b181d4144": 1796902869.0759706,
   "8d2f759798896a10": 1796672857.1205168,
   "8d68ca43a219c6df": 1796751715.3235369,
   "8e5146b0d8de4c69": 1796816467.402634,
