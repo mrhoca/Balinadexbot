@@ -18,24 +18,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Trump ile bağlantılı USD1'in yöneticisi, Binance hacker'ının cüzdanından 28 milyon dolar çıkardı",
-   "kelimeler": [
-    "$28",
-    "administrator",
-    "binance",
-    "hacker",
-    "linked",
-    "million",
-    "moves",
-    "out",
-    "trump",
-    "usd1",
-    "wallet"
-   ],
-   "puan": 9,
-   "zaman": 1796219437.615924
-  },
-  {
    "baslik": "ÖZEL HABER: THORChain, 1,5 milyar dolarlık Bybit hack'inden sonra Ether ticaretini nasıl yeniden açtı?",
    "kelimeler": [
     "$1",
@@ -1504,7 +1486,6 @@
   "6955c1526b34c446": 1796706636.320243,
   "6b4e1bc2f2219d03": 1796387447.445718,
   "6bc840ea9b3f1221": 1796740841.5737371,
-  "6cd52277806417bf": 1796305838.6997387,
   "6d873e0e9df8ff3a": 1796380250.066867,
   "6ebd41a2b1438641": 1796824860.4446008,
   "6fc4e4cb3b9d42ea": 1796658045.130562,
@@ -1537,6 +1518,7 @@
   "860c9bc1c43e887e": 1796317840.1931603,
   "8661e05ebb9b5e85": 1796732439.653437,
   "868ab2808db81ddd": 1796416839.8675523,
+  "87f0a52d8cb3e308": 1796910638.4150367,
   "88005961a5a96178": 1796407260.23986,
   "88ee26e2e1084dd3": 1796880039.9447923,
   "8919ba3d0ad8a93e": 1796329850.1196988,
@@ -2365,7 +2347,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796909456.400739,
+   "ilk:binance-futures": 1796910638.7018337,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
