@@ -3,43 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "FED'in 9 Aralık'ta faiz oranlarını artırması muhtemel - İşte bunun borçlular için anlamı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "borrowers",
-    "dec",
-    "fed",
-    "here",
-    "interest",
-    "likely",
-    "means",
-    "raise",
-    "rates",
-    "what"
-   ],
-   "kokler": [
-    "anlam",
-    "aralı",
-    "artır",
-    "borçl",
-    "bunun",
-    "faiz",
-    "fed",
-    "in",
-    "işte",
-    "muhte",
-    "oranl",
-    "ta"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "dec."
-   ],
-   "zaman": 1796661670.8436193
-  },
-  {
    "baslik": "LG Energy Solution, siber saldırının ardından üretime yeniden başladı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -4072,6 +4035,7 @@
   "91280a38d3e11d10": 1796845268.3385034,
   "912af4a06a0befdb": 1796883675.0132878,
   "9133aac66eb00366": 1796815883.259013,
+  "913d746c37750be8": 1796920874.8195145,
   "9174453f2d9ba95a": 1796874663.2115996,
   "91deaadbb133e414": 1796841083.3744726,
   "928d192134844c98": 1796642472.890659,
@@ -4399,6 +4363,7 @@
   "d6da42255adf8ebd": 1796651826.5474138,
   "d70b14e7eb67d68a": 1796712069.0183353,
   "d748e3866f0733e3": 1796842264.738447,
+  "d7ab1e4fc9b941a0": 1796920874.8195145,
   "d82b43a5237799a6": 1796884874.0496247,
   "d88456e504428613": 1796642472.890659,
   "d890263f273c6d36": 1796767868.8353968,
