@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "2027 bütçesinde 3 trilyon 868 milyar lira açık öngörülüyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "2027",
-    "868",
-    "açık",
-    "bütçe",
-    "lira",
-    "milya",
-    "trily",
-    "öngör"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1796647870.4350495
-  },
-  {
    "baslik": "Michael Saylor'ın şirketi Strategy, yapay zekâ korkuları nedeniyle 24 milyar dolarlık gerçekleşmemiş Bitcoin zararına rağmen 500 BTC daha satın aldı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3693,6 +3673,7 @@
   "2496486b0a102c84": 1796642472.890659,
   "24b14885fb6993ca": 1796642472.890659,
   "24cc55e0fde34b75": 1796906466.8957834,
+  "256fb39398bb8326": 1796907715.0393255,
   "25a6458dc08281e7": 1796642472.890659,
   "264e15d5b038f63e": 1796742096.7284741,
   "26a3ceca0972536f": 1796882491.3435302,
@@ -4327,6 +4308,7 @@
   "ae4ea39c097d5c99": 1796746882.4868634,
   "aea20ca7c41a04fa": 1796830282.7478774,
   "aece9b28b42de911": 1796642472.890659,
+  "af02c954c2132d01": 1796907715.0393255,
   "afaaa33476dca9ef": 1796726465.4933875,
   "afbd815b8d689e78": 1796844084.7520053,
   "b056ba3a9a06b6db": 1796642472.890659,
