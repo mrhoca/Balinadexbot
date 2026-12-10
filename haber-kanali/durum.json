@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "SpaceX birleşme görüşmelerinin sona ermesinin ardından Tesla hisseleri düşerken Bitcoin 50 bin doların altında seyrediyor",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$50k",
-    "below",
-    "bitcoin",
-    "collapse",
-    "hovers",
-    "merger",
-    "slides",
-    "spacex",
-    "stock",
-    "talks",
-    "tesla"
-   ],
-   "kokler": [
-    "50",
-    "altın",
-    "ardın",
-    "bin",
-    "birle",
-    "bitco",
-    "dolar",
-    "düşer",
-    "ermes",
-    "görüş",
-    "hisse",
-    "seyre",
-    "sona",
-    "space",
-    "tesla"
-   ],
-   "kritik": true,
-   "puan": 11,
-   "varliklar": [
-    "spacex",
-    "tesla"
-   ],
-   "zaman": 1796664676.8186707
-  },
-  {
    "baslik": "\"Ateşle, Hazır Ol, Nişan Al\": Tom Lee, Kuantum Çöküşü Sırasında Ethereum'daki Düşüşten Yararlanarak Alım Yaptı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3335,6 +3293,27 @@
     "moves"
    ],
    "zaman": 1796922109.2080705
+  },
+  {
+   "baslik": "IMF'den Fed'in faiz artırımına destek",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "artır",
+    "den",
+    "deste",
+    "faiz",
+    "fed",
+    "in",
+    "ımf"
+   ],
+   "kritik": true,
+   "puan": 14,
+   "varliklar": [
+    "ımf fed"
+   ],
+   "zaman": 1796923883.2427561
   }
  ],
  "gorulen": {
@@ -3570,6 +3549,7 @@
   "332d4c3468b53823": 1796766686.53559,
   "334c3a6b56858299": 1796642472.890659,
   "33ae62dc0f4eea43": 1796813462.8129528,
+  "33b3b923f034c1eb": 1796923883.2427561,
   "344577be55a4064d": 1796724090.0385656,
   "344b9681f53cc562": 1796642472.890659,
   "35460b7c3efec4a0": 1796642472.890659,
@@ -3932,6 +3912,7 @@
   "77f313b94c65ad9c": 1796811664.7377598,
   "782460120ac93b04": 1796922109.2080705,
   "7837069bbd297f64": 1796720495.0407693,
+  "78bf985b2f4a49d5": 1796923883.2427561,
   "7924c557324f7913": 1796642472.890659,
   "797aaa9ac056108d": 1796642472.890659,
   "79ae7b6a7f5a9623": 1796800865.6159403,
