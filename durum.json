@@ -23,22 +23,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Bernie Sanders Yapay Zekâyı \"Ulusal Acil Durum\" Olarak Niteledi, Süper Zekânın Yasaklanmasını Talep Etti",
-   "kelimeler": [
-    "ai",
-    "ban",
-    "bernie",
-    "calls",
-    "demands",
-    "emergency",
-    "national",
-    "sanders",
-    "superintelligence"
-   ],
-   "puan": 7,
-   "zaman": 1796239253.5500855
-  },
-  {
    "baslik": "CryptoQuant, talep zayıf kalırsa Bitcoin fiyatının 50.000 $'a kadar düşebileceğini söylüyor",
    "kelimeler": [
     "$50",
@@ -2283,7 +2267,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796930443.9242063,
+   "ilk:binance-futures": 1796931056.7917395,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
