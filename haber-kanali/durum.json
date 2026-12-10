@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "BlackRock, Coinbase ve Galaxy, Bitcoin Kuantum Savunma Planını Destekliyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "behind",
-    "bitcoin",
-    "blackrock",
-    "coinbase",
-    "defense",
-    "galaxy",
-    "plan",
-    "quantum",
-    "throw",
-    "weight"
-   ],
-   "kokler": [
-    "bitco",
-    "black",
-    "coinb",
-    "deste",
-    "galax",
-    "kuant",
-    "planı",
-    "savun"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "blackrock coinbase",
-    "galaxy throw weight behind",
-    "quantum defense plan"
-   ],
-   "zaman": 1796666488.982663
-  },
-  {
    "baslik": "CoreWeave, 3 milyar dolarlık hisse arzını fiyatlandırdı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -4312,6 +4277,7 @@
   "c62fb07a28fc4183": 1796833269.2681236,
   "c656709704a5cea5": 1796642472.890659,
   "c6b5ed537e329e39": 1796642472.890659,
+  "c73a33f6962c554f": 1796925698.8316329,
   "c7565dfdef13b644": 1796909486.4193714,
   "c76f82cf29ba145d": 1796642472.890659,
   "c797fc7f4a934352": 1796886099.7160728,
