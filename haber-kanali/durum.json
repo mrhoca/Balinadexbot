@@ -3190,6 +3190,47 @@
     "warsh's"
    ],
    "zaman": 1796853065.2701278
+  },
+  {
+   "baslik": "Trump, İran'ın nükleer silaha sahip olmaması gerektiği için ABD'nin askerlerini ülkesine geri getiremeyeceğini söyledi",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "back",
+    "bring",
+    "cannot",
+    "home",
+    "iran",
+    "must",
+    "not",
+    "nuclear",
+    "troops",
+    "trump",
+    "weapon"
+   ],
+   "kokler": [
+    "abd",
+    "asker",
+    "gerek",
+    "geri",
+    "getir",
+    "iran",
+    "nin",
+    "nükle",
+    "olmam",
+    "sahip",
+    "silah",
+    "söyle",
+    "trump",
+    "ülkes",
+    "ın"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "iran"
+   ],
+   "zaman": 1796875281.042926
   }
  ],
  "gorulen": {
@@ -3853,6 +3894,7 @@
   "a8d6054bb192e528": 1796642472.890659,
   "a8f88e5d259aede4": 1796693485.2489913,
   "a94db0f568f6ac4b": 1796794282.1679163,
+  "a967ca5a54481848": 1796875281.042926,
   "a9b6c52c1e6e9e48": 1796642472.890659,
   "a9c2a09041aa9457": 1796790674.2919588,
   "a9e4474ae46eb256": 1796798474.8807125,
