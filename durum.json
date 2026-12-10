@@ -21,25 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Size Tebligat Var: Binance, Bitcoin Dust Kullanarak Hacker'lara Mahkeme Emirleri Gönderiyor",
-   "kelimeler": [
-    "been",
-    "binance",
-    "bitcoin",
-    "court",
-    "dust",
-    "hackers",
-    "orders",
-    "sends",
-    "served",
-    "using",
-    "ve",
-    "you"
-   ],
-   "puan": 10,
-   "zaman": 1796233235.4917295
-  },
-  {
    "baslik": "Binance hack'inden elde edilen dondurulmuş 1 USD borsaya iade edildi",
    "kelimeler": [
     "binance",
@@ -1290,6 +1271,24 @@
    "puan": 14,
    "varliklar": [],
    "zaman": 1796921438.5583944
+  },
+  {
+   "baslik": "ABD'de enflasyon %3,7'de sabit kaldı ve sarsılmış kripto piyasalarına çok az rahatlama sağladı",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "battered",
+    "crypto",
+    "holds",
+    "inflation",
+    "little",
+    "markets",
+    "offers",
+    "relief",
+    "us"
+   ],
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1796924439.782035
   }
  ],
  "gorulen": {
@@ -1320,6 +1319,7 @@
   "0fb024d6852a72d3": 1796834443.5926878,
   "111a0ecb302fadfb": 1796754271.4923823,
   "11ada4761656106d": 1796392871.3421433,
+  "1277ecc32e618ba5": 1796924439.782035,
   "128996ee12643c8d": 1796872241.8847523,
   "12f8846de669c780": 1796677261.1646502,
   "146f5f31fb5f9ed4": 1796852439.604772,
@@ -1577,6 +1577,7 @@
   "e8ec9fa5a8c218ea": 1796841055.7430155,
   "e972182917d44a2a": 1796845840.0468206,
   "ea76324fee0a4323": 1796365237.8514214,
+  "eac2248c9dfdf275": 1796924439.782035,
   "eb064c44289064fb": 1796710247.5791428,
   "eb62f5e91250bbcd": 1796726439.1133142,
   "ed5e199ad6389e59": 1796660439.8567817,
@@ -2286,7 +2287,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796924199.4463997,
+   "ilk:binance-futures": 1796924445.5711484,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
