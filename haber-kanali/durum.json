@@ -3,57 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "Michael Saylor'ın şirketi Strategy, yapay zekâ korkuları nedeniyle 24 milyar dolarlık gerçekleşmemiş Bitcoin zararına rağmen 500 BTC daha satın aldı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$24",
-    "500",
-    "ai",
-    "another",
-    "billion",
-    "bitcoin",
-    "buys",
-    "despite",
-    "fears",
-    "losses",
-    "michael",
-    "saylor",
-    "strategy",
-    "unrealized"
-   ],
-   "kokler": [
-    "24",
-    "500",
-    "aldı",
-    "bitco",
-    "btc",
-    "dolar",
-    "gerçe",
-    "korku",
-    "micha",
-    "milya",
-    "neden",
-    "rağme",
-    "satın",
-    "saylo",
-    "strat",
-    "yapay",
-    "zarar",
-    "zek",
-    "ın",
-    "şirke"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "ai",
-    "michael saylor",
-    "strategy"
-   ],
-   "zaman": 1796649070.0585654
-  },
-  {
    "baslik": "Hazine yaklaşık 35,1 milyar lira borçlandı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -3501,6 +3450,44 @@
     "dormant"
    ],
    "zaman": 1796907062.1121323
+  },
+  {
+   "baslik": "Altın külçeleri ve güvenlik yamaları: Zenginler servetlerini yapay zekâ destekli bilgisayar korsanlarından nasıl koruyor?",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ai",
+    "bars",
+    "fortunes",
+    "gold",
+    "hackers",
+    "how",
+    "patches",
+    "protecting",
+    "security",
+    "wealthy"
+   ],
+   "kokler": [
+    "altın",
+    "bilgi",
+    "deste",
+    "güven",
+    "korsa",
+    "koruy",
+    "külçe",
+    "nasıl",
+    "serve",
+    "yamal",
+    "yapay",
+    "zek",
+    "zengi"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "ai"
+   ],
+   "zaman": 1796908269.2502434
   }
  ],
  "gorulen": {
@@ -4450,6 +4437,7 @@
   "cc36d3cf59782ca7": 1796715084.0801473,
   "cc9e63466ad0e17b": 1796823671.4874942,
   "ccc5dcc692059e81": 1796745067.013996,
+  "cd059b920b0b5475": 1796908269.2502434,
   "cd132a7dc3e20314": 1796831473.897008,
   "cd19637e2e7b9faf": 1796719276.873117,
   "cd2f5fc2769722ea": 1796668864.1835623,
