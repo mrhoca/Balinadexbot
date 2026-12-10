@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "FED toplantısı sonrası herhangi bir düşüşte alım yapın: Analiste göre piyasa, merkez bankasının işini çoktan yaptı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "already",
-    "analyst",
-    "any",
-    "bank",
-    "buy",
-    "central",
-    "dip",
-    "done",
-    "fed",
-    "following",
-    "job",
-    "market",
-    "meeting"
-   ],
-   "kokler": [
-    "alım",
-    "anali",
-    "banka",
-    "düşüş",
-    "fed",
-    "herha",
-    "işini",
-    "merke",
-    "piyas",
-    "sonra",
-    "topla",
-    "yaptı",
-    "yapın",
-    "çokta"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "buy"
-   ],
-   "zaman": 1796659295.2168036
-  },
-  {
    "baslik": "Verizon, Fidium'u 6,5 milyar dolara satın alıyor",
    "dil": "tr",
    "fiyat_grubu": "",
