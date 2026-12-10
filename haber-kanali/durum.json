@@ -3,107 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "Dolar, Fed ve önemli enflasyon verileri öncesinde yükselişe geçiyor. Borsa endişelenmeli mi?",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ahead",
-    "breaking",
-    "data",
-    "dollar",
-    "fed",
-    "inflation",
-    "key",
-    "market",
-    "out",
-    "should",
-    "stock",
-    "worry"
-   ],
-   "kokler": [
-    "borsa",
-    "dolar",
-    "endiş",
-    "enfla",
-    "fed",
-    "geçiy",
-    "veril",
-    "yükse",
-    "önces",
-    "öneml"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "should"
-   ],
-   "zaman": 1796645475.9925268
-  },
-  {
-   "baslik": "Nagel: AMB'nin faiz artırması sürpriz olmamalı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "amb",
-    "artır",
-    "faiz",
-    "nagel",
-    "nin",
-    "olmam",
-    "sürpr"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "amb"
-   ],
-   "zaman": 1796645475.9925268
-  },
-  {
-   "baslik": "Birleşik Krallık'taki Smarter Web Şirketi, Coinbase Kredisini Geri Ödemek İçin Bitcoin'inin Dörtte Birinden Fazlasını Sattı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "bitcoin",
-    "coinbase",
-    "company",
-    "loan",
-    "quarter",
-    "repay",
-    "sells",
-    "smarter",
-    "uk",
-    "web"
-   ],
-   "kokler": [
-    "birin",
-    "birle",
-    "bitco",
-    "coinb",
-    "dörtt",
-    "fazla",
-    "geri",
-    "inin",
-    "krall",
-    "kredi",
-    "sattı",
-    "smart",
-    "taki",
-    "web",
-    "ödeme",
-    "şirke"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "quarter",
-    "repay coinbase loan",
-    "uk's smarter web company sells over"
-   ],
-   "zaman": 1796645475.9925268
-  },
-  {
    "baslik": "5 Türk savunma şirketinin geliri 14,5 milyar dolara ulaştı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -4355,6 +4254,7 @@
   "b37287773d3f7bd2": 1796642472.890659,
   "b381e410ba7cbc98": 1796900483.8794713,
   "b3a171b837dc5afa": 1796751003.7770057,
+  "b3f94ea5d848a2f5": 1796904773.1364632,
   "b3faf903e730d8bb": 1796845864.488718,
   "b4026374ce823d59": 1796642472.890659,
   "b41344e9a81596d6": 1796642472.890659,
