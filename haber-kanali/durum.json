@@ -3,46 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Binance, Yapay Zekâ ve Kuantum Güvenliği Endişeleri Arasında 15 Milyar Dolarlık Bitcoin'i Yeni Cüzdanlara Aktarıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$15",
-    "ai",
-    "billion",
-    "binance",
-    "bitcoin",
-    "fears",
-    "moves",
-    "quantum",
-    "security",
-    "wallets"
-   ],
-   "kokler": [
-    "15",
-    "aktar",
-    "arası",
-    "binan",
-    "bitco",
-    "cüzda",
-    "dolar",
-    "endiş",
-    "güven",
-    "kuant",
-    "milya",
-    "yapay",
-    "zek"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "ai quantum security fears",
-    "binance moves billion",
-    "wallets"
-   ],
-   "zaman": 1796675683.5376914
-  },
-  {
    "baslik": "Fed'in yaklaşan faiz artırımı işin kolay kısmı. Bundan sonraki süreç daha zor olacak",
    "dil": "en",
    "fiyat_grubu": "",
@@ -4328,6 +4288,7 @@
   "caf745943efe8566": 1796642472.890659,
   "caf91500b3428a9d": 1796757712.8150709,
   "cafc5465970a7d20": 1796642472.890659,
+  "cb79068a5073c0c5": 1796935264.072136,
   "cb7d80155ed4433e": 1796853065.2701278,
   "cb8bc9956a8c7e44": 1796930467.8588367,
   "cb8cdc83537e0e36": 1796642472.890659,
