@@ -17,39 +17,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Müfettiş Kongre'ye OCC'nin World Liberty'nin 1 ABD Doları Sabit Fiyatından Ayrılmasını \"İnceleyeceğini\" Söyledi",
-   "kelimeler": [
-    "comptroller",
-    "congress",
-    "depeg",
-    "liberty",
-    "look",
-    "occ",
-    "tells",
-    "usd1",
-    "world"
-   ],
-   "puan": 6,
-   "zaman": 1796209264.454423
-  },
-  {
-   "baslik": "Bitcoin spot işlem hacmi Kasım ayında %46'ya kadar yükseldi: CryptoQuant verileri",
-   "kelimeler": [
-    "46",
-    "bitcoin",
-    "cryptoquant",
-    "data",
-    "november",
-    "spot",
-    "surged",
-    "trading",
-    "up",
-    "volume"
-   ],
-   "puan": 8,
-   "zaman": 1796209836.9544823
-  },
-  {
    "baslik": "Spot Bitcoin ETF'lerinden para çıkışı serisi, fiyatlardaki toparlanma azalırken 10 güne ulaştı",
    "kelimeler": [
     "10",
@@ -1416,7 +1383,6 @@
   "043a2bf5f6f78168": 1796499637.0804338,
   "05085311e6d92889": 1796377843.6373916,
   "05c6dadd2a682a4c": 1796683238.1696904,
-  "0768f5a05f497f85": 1796296238.5940785,
   "07e3594506e0c5fb": 1796823050.4752817,
   "087fdebeb72cad13": 1796638839.2745533,
   "08c4e02b07908736": 1796332837.7477534,
@@ -1725,6 +1691,7 @@
   "f7ad07d9be7700b3": 1796401244.0674796,
   "f7b2ca8b56b30967": 1796672123.0681946,
   "f7e086b7f02950c8": 1796307040.0291576,
+  "f8961d25640c147f": 1796901039.8102922,
   "f95224618d0bc31f": 1796814059.3383462,
   "fa3272bc3326d404": 1796409052.8509831,
   "fbcd7c0cb828f9b2": 1796826038.0082316,
@@ -2413,7 +2380,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796900461.0876532,
+   "ilk:binance-futures": 1796901040.059843,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
