@@ -3427,9 +3427,60 @@
     "bakanı bolat türkiye arap"
    ],
    "zaman": 1796895670.0627184
+  },
+  {
+   "baslik": "Bir faiz artırımı daha mı, iki mi yoksa üç mü? Wall Street ekonomistleri, Kevin Warsh'ün Fed basın toplantısının ardından ikiye bölündü.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "conference",
+    "economists",
+    "fed",
+    "hike",
+    "kevin",
+    "more",
+    "one",
+    "or",
+    "press",
+    "rate",
+    "split",
+    "street",
+    "three",
+    "two",
+    "wall",
+    "warsh"
+   ],
+   "kokler": [
+    "ardın",
+    "artır",
+    "basın",
+    "bölün",
+    "ekono",
+    "faiz",
+    "fed",
+    "iki",
+    "ikiye",
+    "kevin",
+    "mü",
+    "stree",
+    "topla",
+    "wall",
+    "warsh",
+    "yoksa",
+    "ün",
+    "üç"
+   ],
+   "kritik": true,
+   "puan": 9,
+   "varliklar": [
+    "kevin warsh",
+    "one"
+   ],
+   "zaman": 1796898062.9685302
   }
  ],
  "gorulen": {
+  "007143ad85b633bb": 1796898062.9685302,
   "008e6cefc9cfe99d": 1796817691.7716806,
   "00fc809302208a33": 1796853065.2701278,
   "01279b7f72397463": 1796865072.5009809,
@@ -4096,6 +4147,7 @@
   "998998735030c4fe": 1796642472.890659,
   "999c971aef8e466b": 1796801483.4647317,
   "99faa8a39be3bb6c": 1796826070.9121037,
+  "9a8b624de1995f2a": 1796898062.9685302,
   "9aa65ab131ae4da7": 1796837493.7529457,
   "9aae100b8ec6dc08": 1796642472.890659,
   "9ae65f9f4f0abcd0": 1796787666.9356833,
