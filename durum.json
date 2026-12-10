@@ -1355,6 +1355,27 @@
     "warsh"
    ],
    "zaman": 1796855449.8977766
+  },
+  {
+   "baslik": "15 yılı aşkın bir süredir hareketsiz olan Bitcoin balinası, ilk kez 28 milyon dolar değerinde BTC'yi hareket ettirdi",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$28",
+    "15",
+    "bitcoin",
+    "dormant",
+    "first",
+    "million",
+    "moves",
+    "time",
+    "whale",
+    "years"
+   ],
+   "puan": 9,
+   "varliklar": [
+    "dormant"
+   ],
+   "zaman": 1796906438.1089497
   }
  ],
  "gorulen": {
@@ -1619,6 +1640,7 @@
   "d88456e504428613": 1796404839.7763538,
   "d9687ed63876b4ff": 1796321438.585059,
   "d96bc9e38b0e626b": 1796381192.528398,
+  "d9b55c260268b029": 1796906438.1089497,
   "d9c21fef896b4213": 1796821842.7906423,
   "da0b9b6a05d5dc00": 1796360455.7480323,
   "da6a1415ee08a95b": 1796667040.8302598,
@@ -2358,7 +2380,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796905850.683091,
+   "ilk:binance-futures": 1796906443.6101022,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2728,7 +2750,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1796884837.6903503
+  "zaman": 1796906444.202166
  },
  "veri_uyarilari": {
   "1796842800": 1796839266.020163,
