@@ -21,23 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Neden Trump'ın Kripto Kurallarını Sağlama Alabilecek SEC Adayları İçin Zaman Daralıyor?",
-   "kelimeler": [
-    "cement",
-    "clock",
-    "could",
-    "crypto",
-    "picks",
-    "rules",
-    "sec",
-    "ticking",
-    "trump",
-    "why"
-   ],
-   "puan": 7,
-   "zaman": 1796236842.3319993
-  },
-  {
    "baslik": "Bernie Sanders Yapay Zekâyı \"Ulusal Acil Durum\" Olarak Niteledi, Süper Zekânın Yasaklanmasını Talep Etti",
    "kelimeler": [
     "ai",
@@ -1491,6 +1474,7 @@
   "93913e9175683a23": 1796487045.338213,
   "93b3d586cca7a15d": 1796336442.6919153,
   "953d3a1fe8e9bf3c": 1796554240.0343192,
+  "97801fe88c861933": 1796928646.5965805,
   "9828de93e91c9269": 1796780439.1640522,
   "998998735030c4fe": 1796466649.8144827,
   "9a97b0eb6b3a145b": 1796324464.2443738,
@@ -1500,6 +1484,7 @@
   "a049e70fb1d0534a": 1796811045.0135157,
   "a0ce2bf549efeb0b": 1796415050.1025314,
   "a13a890175e05bc2": 1796654423.7683039,
+  "a1cee2bb72ccd55b": 1796928646.5965805,
   "a337a577e64b8d88": 1796407838.1723297,
   "a49091690d287f73": 1796845840.0468206,
   "a50abe88e520b189": 1796787047.7421246,
@@ -1574,7 +1559,6 @@
   "e2e13c5385cb6b94": 1796767843.0272028,
   "e31a5a346c030f69": 1796855449.8977766,
   "e36fc2f5b93fdda8": 1796895644.4468348,
-  "e39bf56333befc9d": 1796323240.907735,
   "e39c7cd75cad9465": 1796759460.4937901,
   "e4a02753e6349f9b": 1796903437.8126593,
   "e4f9aa669f9c020a": 1796733539.5515985,
@@ -2295,7 +2279,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796928039.0964737,
+   "ilk:binance-futures": 1796928646.8837433,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2665,7 +2649,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1796906444.202166
+  "zaman": 1796928647.4556682
  },
  "veri_uyarilari": {
   "1796842800": 1796839266.020163,
