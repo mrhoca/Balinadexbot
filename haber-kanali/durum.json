@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "Verizon, Fidium'u 6,5 milyar dolara satın alıyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "alıyo",
-    "dolar",
-    "fidiu",
-    "milya",
-    "satın",
-    "veriz"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "fidium"
-   ],
-   "zaman": 1796660488.103422
-  },
-  {
    "baslik": "FED'in 9 Aralık'ta faiz oranlarını artırması muhtemel - İşte bunun borçlular için anlamı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3669,6 +3649,7 @@
   "3d843ca2598bfc1b": 1796642472.890659,
   "3d8adc9fad5ab34c": 1796844084.7520053,
   "3d975cf260f46fd6": 1796642472.890659,
+  "3d9dc355db6649af": 1796920282.8905554,
   "3dac07057dcc925b": 1796819476.7841976,
   "3e6a639bfe9826e2": 1796811664.7377598,
   "3e72b21cb13bf73b": 1796642472.890659,
@@ -4542,6 +4523,7 @@
   "eedc06ed274f054d": 1796642472.890659,
   "eef37fc055874299": 1796897467.5864174,
   "ef2077f09d921b85": 1796686872.5160992,
+  "ef678b02765635fe": 1796920282.8905554,
   "ef792c179ca8280a": 1796642472.890659,
   "ef8e70c66703b234": 1796655687.8625531,
   "efc57478f851f973": 1796739083.9615839,
