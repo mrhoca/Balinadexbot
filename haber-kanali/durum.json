@@ -3,36 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin'in oynaklığı FTX'in çöküşünün yarattığı kargaşayı geride bıraktı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "bitcoin",
-    "collapse",
-    "ftx",
-    "surpasses",
-    "turmoil",
-    "volatility"
-   ],
-   "kokler": [
-    "bitco",
-    "bırak",
-    "ftx",
-    "gerid",
-    "in",
-    "karga",
-    "oynak",
-    "yarat",
-    "çöküş"
-   ],
-   "kritik": true,
-   "puan": 7,
-   "varliklar": [
-    "ftx"
-   ],
-   "zaman": 1796673691.2779484
-  },
-  {
    "baslik": "Binance, Yapay Zekâ ve Kuantum Güvenliği Endişeleri Arasında 15 Milyar Dolarlık Bitcoin'i Yeni Cüzdanlara Aktarıyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3545,6 +3515,7 @@
   "2b8d1455c3334a80": 1796806898.9325113,
   "2bb11a0eabdd35c1": 1796869873.3594356,
   "2bd1ca627e08a843": 1796749315.7596416,
+  "2be03d1ebfc31811": 1796933460.1976535,
   "2c6413655b014a54": 1796707881.9624689,
   "2ca0a48425352948": 1796642472.890659,
   "2cec187a571a8653": 1796751003.7770057,
