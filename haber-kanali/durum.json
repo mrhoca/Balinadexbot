@@ -3,50 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "\"Ateşle, Hazır Ol, Nişan Al\": Tom Lee, Kuantum Çöküşü Sırasında Ethereum'daki Düşüşten Yararlanarak Alım Yaptı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "aim",
-    "buys",
-    "crash",
-    "dip",
-    "ethereum",
-    "fire",
-    "lee",
-    "quantum",
-    "ready",
-    "through",
-    "tom"
-   ],
-   "kokler": [
-    "al",
-    "alım",
-    "ateşl",
-    "daki",
-    "düşüş",
-    "ether",
-    "hazır",
-    "kuant",
-    "lee",
-    "nişan",
-    "ol",
-    "sıras",
-    "tom",
-    "yaptı",
-    "yarar",
-    "çöküş"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "dip through",
-    "fire ready aim' tom lee buys",
-    "quantum crash"
-   ],
-   "zaman": 1796665265.15937
-  },
-  {
    "baslik": "BlackRock, Coinbase ve Galaxy, Bitcoin Kuantum Savunma Planını Destekliyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3433,6 +3389,7 @@
   "1133814d0164ba5f": 1796642472.890659,
   "1162ff5bba12885c": 1796811664.7377598,
   "1228930a81f00e4d": 1796913085.2639983,
+  "1277ecc32e618ba5": 1796924469.6965578,
   "128996ee12643c8d": 1796872267.485772,
   "128e68be0bf6a549": 1796892671.0933568,
   "12f8846de669c780": 1796675683.5376914,
