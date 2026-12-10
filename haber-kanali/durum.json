@@ -3314,6 +3314,39 @@
     "ımf fed"
    ],
    "zaman": 1796923883.2427561
+  },
+  {
+   "baslik": "ABD enflasyonu %3,7'de sabit kaldı, darbelerden etkilenen kripto piyasalarına çok az rahatlama sağladı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "battered",
+    "crypto",
+    "holds",
+    "inflation",
+    "little",
+    "markets",
+    "offers",
+    "relief",
+    "us"
+   ],
+   "kokler": [
+    "abd",
+    "az",
+    "darbe",
+    "enfla",
+    "etkil",
+    "kaldı",
+    "kript",
+    "piyas",
+    "rahat",
+    "sabit",
+    "sağla"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1796924222.9944742
   }
  ],
  "gorulen": {
@@ -3987,6 +4020,7 @@
   "86f2dee48d32f460": 1796680883.1107683,
   "87243b89214a3156": 1796919662.2342844,
   "87db738e7868d726": 1796668277.8631012,
+  "87f0a52d8cb3e308": 1796924222.9944742,
   "88005961a5a96178": 1796642472.890659,
   "882e4986c8a03fa0": 1796653878.719499,
   "8845441ba16445c1": 1796904660.1693177,
@@ -4463,6 +4497,7 @@
   "ea35971f32510b8d": 1796728267.5689058,
   "ea5458af0f6201f6": 1796881860.7665603,
   "eaa60499b0a6db5a": 1796762521.868261,
+  "eac2248c9dfdf275": 1796924222.9944742,
   "eadfad2931d70365": 1796794282.1679163,
   "eaea116a1d6c6b7f": 1796642472.890659,
   "eafb87dd4faf220b": 1796919662.2342844,
