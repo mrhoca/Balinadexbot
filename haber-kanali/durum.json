@@ -3,29 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "LG Energy Solution, siber saldırının ardından üretime yeniden başladı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "ardın",
-    "başla",
-    "energ",
-    "lg",
-    "saldı",
-    "siber",
-    "solut",
-    "yenid",
-    "üreti"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "lg energy solution"
-   ],
-   "zaman": 1796662891.8327546
-  },
-  {
    "baslik": "Kripto Piyasasında Korku Tüm Zamanların En Yüksek Seviyesine Ulaşırken Bitcoin Sıçrama Hareketi Gösteriyor: En Kötü Dönem Geride Kaldı mı?",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3326,6 +3303,80 @@
    "puan": 9,
    "varliklar": [],
    "zaman": 1796919662.2342844
+  },
+  {
+   "baslik": "ABD enflasyon verileri ve Fed'in görünümü piyasaları etkilerken Bitcoin 47 bin dolara geriledi",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$47k",
+    "bitcoin",
+    "data",
+    "fed",
+    "inflation",
+    "markets",
+    "outlook",
+    "sinks",
+    "us",
+    "weigh"
+   ],
+   "kokler": [
+    "47",
+    "abd",
+    "bin",
+    "bitco",
+    "dolar",
+    "enfla",
+    "etkil",
+    "fed",
+    "geril",
+    "görün",
+    "in",
+    "piyas",
+    "veril"
+   ],
+   "kritik": true,
+   "puan": 15,
+   "varliklar": [],
+   "zaman": 1796922109.2080705
+  },
+  {
+   "baslik": "İrlandalı Uyuşturucu Satıcısının \"Kaybolan\" Bitcoin'lerinden 24 Milyon Dolarlık Daha Coinbase'e Aktarıldı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$24m",
+    "another",
+    "bitcoin",
+    "coinbase",
+    "dealer",
+    "drug",
+    "irish",
+    "lost",
+    "moves"
+   ],
+   "kokler": [
+    "24",
+    "aktar",
+    "bitco",
+    "coinb",
+    "dolar",
+    "irlan",
+    "kaybo",
+    "lerin",
+    "milyo",
+    "satıc",
+    "uyuşt"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "another",
+    "coinbase",
+    "irish drug dealer's lost'",
+    "moves"
+   ],
+   "zaman": 1796922109.2080705
   }
  ],
  "gorulen": {
@@ -3490,6 +3541,7 @@
   "20e1b6051124845b": 1796806898.9325113,
   "20e75eb67c035efa": 1796642472.890659,
   "21b2396e8c2f1805": 1796642472.890659,
+  "21bfab1d634e524d": 1796922109.2080705,
   "22289ef215491a7d": 1796917272.8432312,
   "22be55c0375e54b7": 1796897467.5864174,
   "22c35abca9e0c6c7": 1796718069.2443624,
@@ -3917,6 +3969,7 @@
   "77e889e00695b735": 1796724675.2124026,
   "77f01b7506ffae82": 1796715084.0801473,
   "77f313b94c65ad9c": 1796811664.7377598,
+  "782460120ac93b04": 1796922109.2080705,
   "7837069bbd297f64": 1796720495.0407693,
   "7924c557324f7913": 1796642472.890659,
   "797aaa9ac056108d": 1796642472.890659,
@@ -3969,6 +4022,7 @@
   "83d5bfd4e5a160c8": 1796711481.5505147,
   "83e4cfa0565afae3": 1796839078.2024438,
   "83eca87dd65192e2": 1796642472.890659,
+  "83f5f0517a49cdda": 1796922109.2080705,
   "8433b21d747e5498": 1796748123.9184206,
   "849bbd30bba85fc8": 1796766086.680349,
   "849ee79c803ea4d4": 1796900942.6159804,
@@ -4399,6 +4453,7 @@
   "ded754ccdcfc14ca": 1796642472.890659,
   "dee0f3b050d14ce3": 1796642472.890659,
   "deefb6e07a6f8b47": 1796712069.0183353,
+  "def845c198cb559b": 1796922109.2080705,
   "df160831457f6104": 1796896896.9040604,
   "df32601320d5d504": 1796642472.890659,
   "df65d9e305244a0c": 1796642472.890659,
