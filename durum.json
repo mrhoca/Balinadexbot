@@ -15,26 +15,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Binance, Kuzey Koreli hacker'lara 23.444 adet küçük Bitcoin ödemesi yoluyla mahkeme kararı tebliğ etti",
-   "kelimeler": [
-    "23",
-    "444",
-    "binance",
-    "bitcoin",
-    "court",
-    "hackers",
-    "korean",
-    "north",
-    "order",
-    "payments",
-    "serves",
-    "tiny",
-    "via"
-   ],
-   "puan": 7,
-   "zaman": 1796195438.3521616
-  },
-  {
    "baslik": "Bitcoin ETF'lerinden çıkan para rekor seviyeye yaklaşırken yatırımcılar %25'lik kayıpla karşı karşıya",
    "kelimeler": [
     "25",
@@ -1766,7 +1746,6 @@
   "f7ad07d9be7700b3": 1796401244.0674796,
   "f7b2ca8b56b30967": 1796672123.0681946,
   "f7e086b7f02950c8": 1796307040.0291576,
-  "f9517e3f4250b540": 1796281258.4587452,
   "f95224618d0bc31f": 1796814059.3383462,
   "fa3272bc3326d404": 1796409052.8509831,
   "fbcd7c0cb828f9b2": 1796826038.0082316,
@@ -2454,7 +2433,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796886056.1368308,
+   "ilk:binance-futures": 1796886651.737707,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
