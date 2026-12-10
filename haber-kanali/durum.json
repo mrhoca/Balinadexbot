@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "Smarter Web, Coinbase borcunu kapatmak için 805 BTC sattı ve bitcoin rezervini %28 azalttı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "28",
-    "805",
-    "bitcoin",
-    "clear",
-    "coinbase",
-    "cutting",
-    "debt",
-    "sells",
-    "smarter",
-    "treasury",
-    "web"
-   ],
-   "kokler": [
-    "28",
-    "805",
-    "azalt",
-    "bitco",
-    "borcu",
-    "btc",
-    "coinb",
-    "kapat",
-    "rezer",
-    "sattı",
-    "smart",
-    "web"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "coinbase",
-    "smarter web"
-   ],
-   "zaman": 1796644266.6074345
-  },
-  {
    "baslik": "Dolar, Fed ve önemli enflasyon verileri öncesinde yükselişe geçiyor. Borsa endişelenmeli mi?",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3559,6 +3520,26 @@
    "puan": 8,
    "varliklar": [],
    "zaman": 1796902869.0759706
+  },
+  {
+   "baslik": "TCMB'nin swap hariç net rezervi artıya geçti",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "artıy",
+    "geçti",
+    "hariç",
+    "net",
+    "nin",
+    "rezer",
+    "swap",
+    "tcmb"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [],
+   "zaman": 1796904084.699714
   }
  ],
  "gorulen": {
@@ -3678,6 +3659,7 @@
   "19a73cd60c57c4e2": 1796642472.890659,
   "19c8c6bbfc205849": 1796823671.4874942,
   "19f4645540b6f160": 1796667666.2369761,
+  "1a2f5c546efb8f94": 1796904084.699714,
   "1a81d7927f0cd981": 1796647870.4350495,
   "1a83255c427bd28a": 1796803281.8779604,
   "1ab50ff8882666a4": 1796642472.890659,
@@ -4436,6 +4418,7 @@
   "c2289940f4624918": 1796642472.890659,
   "c23c6ecd899301d8": 1796835064.0203657,
   "c25ae023f8ec31f6": 1796903465.7061439,
+  "c30d4111ef1fddea": 1796904084.699714,
   "c31c710afecee405": 1796797881.586227,
   "c34a8551da68fa10": 1796715661.2926981,
   "c41db6b5722fed0b": 1796642472.890659,
@@ -4592,6 +4575,7 @@
   "e43ef4fc61c2c7c5": 1796645475.9925268,
   "e47d4dcbd96ee899": 1796788275.9108548,
   "e49c093a3008da67": 1796650283.2110114,
+  "e4a02753e6349f9b": 1796904084.699714,
   "e4f9aa669f9c020a": 1796733678.9010108,
   "e52bfee541698ea7": 1796642472.890659,
   "e5616c988b6b896a": 1796825464.5024555,
