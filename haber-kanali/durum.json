@@ -3,47 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Nestlé, Hacker'ların 80 Milyon Dolarlık Bitcoin veya Monero Talebinde Bulunduğu Güvenlik İhlalini İnceliyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$80",
-    "bitcoin",
-    "breach",
-    "demand",
-    "hackers",
-    "million",
-    "monero",
-    "nestl",
-    "or",
-    "probes"
-   ],
-   "kokler": [
-    "80",
-    "bitco",
-    "bulun",
-    "dolar",
-    "güven",
-    "hacke",
-    "ihlal",
-    "incel",
-    "ların",
-    "milyo",
-    "moner",
-    "nestl",
-    "taleb",
-    "veya"
-   ],
-   "kritik": true,
-   "puan": 12,
-   "varliklar": [
-    "hackers demand million",
-    "monero",
-    "nestlé probes breach"
-   ],
-   "zaman": 1796672857.1205168
-  },
-  {
    "baslik": "Bitcoin'in oynaklığı FTX'in çöküşünün yarattığı kargaşayı geride bıraktı",
    "dil": "en",
    "fiyat_grubu": "",
