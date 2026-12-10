@@ -11,7 +11,7 @@
   ]
  },
  "aksam_analiz_tarih": "2026-12-04",
- "aksam_tarih": "2026-12-09",
+ "aksam_tarih": "2026-12-10",
  "analiz_tarih": "2026-12-10",
  "baslatildi": true,
  "bist_acilis": "2026-12-10",
@@ -20,27 +20,6 @@
  "borsa_kapanis": "2026-12-09",
  "fiyat_uyarilari": {},
  "gonderilenler": [
-  {
-   "baslik": "Binance CEO'su Teng, 6,3 milyar dolarlık Kuzey Kore saldırısı için özür diledi, güvenlik fonu takvimini belirsiz bıraktı",
-   "kelimeler": [
-    "$6",
-    "apologizes",
-    "billion",
-    "binance",
-    "ceo",
-    "fund",
-    "hack",
-    "korea",
-    "leaves",
-    "north",
-    "open",
-    "safety",
-    "teng",
-    "timeline"
-   ],
-   "puan": 7,
-   "zaman": 1796230860.6437716
-  },
   {
    "baslik": "Aşırı Korku Devam Ederken ve Fed Faiz Artırımı Yaklaşırken Bitcoin 60.000 $'ın Altına Düştü",
    "kelimeler": [
@@ -1399,6 +1378,7 @@
   "209221454a45f195": 1796400657.1098273,
   "20dd3c159c28a09f": 1796652065.6841738,
   "20e1b6051124845b": 1796807440.7493165,
+  "21bfab1d634e524d": 1796922066.5104713,
   "22be55c0375e54b7": 1796897439.4320374,
   "2328f5bfc3d8481e": 1796674245.3087497,
   "24b14885fb6993ca": 1796406045.7496831,
@@ -1463,7 +1443,6 @@
   "52ece0dc2cf77ada": 1796364638.7739527,
   "54254109630aa6d4": 1796390441.6803098,
   "54a8a6710432169a": 1796747469.5978668,
-  "54e7846cf76098b6": 1796317257.856517,
   "54ea04c4728c8bef": 1796623839.5572782,
   "5626d5695ed5668b": 1796481050.4701884,
   "56aacdec0114e0b6": 1796320862.3895915,
@@ -2341,7 +2320,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796921446.6693108,
+   "ilk:binance-futures": 1796922067.340427,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
