@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "Kripto Piyasasında Korku Tüm Zamanların En Yüksek Seviyesine Ulaşırken Bitcoin Sıçrama Hareketi Gösteriyor: En Kötü Dönem Geride Kaldı mı?",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "all",
-    "bitcoin",
-    "bounces",
-    "crypto",
-    "fear",
-    "high",
-    "hits",
-    "market",
-    "time",
-    "worst"
-   ],
-   "kokler": [
-    "bitco",
-    "dönem",
-    "gerid",
-    "göste",
-    "harek",
-    "kaldı",
-    "korku",
-    "kript",
-    "kötü",
-    "piyas",
-    "seviy",
-    "sıçra",
-    "ulaşı",
-    "yükse",
-    "zaman"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "bounces",
-    "fear hits all-time high",
-    "worst over"
-   ],
-   "zaman": 1796664079.3490243
-  },
-  {
    "baslik": "SpaceX birleşme görüşmelerinin sona ermesinin ardından Tesla hisseleri düşerken Bitcoin 50 bin doların altında seyrediyor",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -4388,6 +4346,7 @@
   "ce5e80b01af44987": 1796652089.1504502,
   "cf0387bce14a0ead": 1796750488.871055,
   "cf22d9b9cbf585fc": 1796863862.707467,
+  "cf56542b2161c179": 1796923289.7069478,
   "cf6cf0d61d10215f": 1796659868.178774,
   "cf6d4ce7423fb59a": 1796810493.5948696,
   "cf992c915a07e730": 1796721070.0838175,
