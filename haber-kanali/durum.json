@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "Erdoğan: İhracatımızı 300 milyar dolar sınırına yaklaştırdık",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "300",
-    "dolar",
-    "erdoğ",
-    "ihrac",
-    "milya",
-    "sınır",
-    "yakla"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "ihracatımızı"
-   ],
-   "zaman": 1796668864.1835623
-  },
-  {
    "baslik": "İran savaşının ABD'li hanelere maliyeti 2.340 dolara yükseldi",
    "dil": "tr",
    "fiyat_grubu": "doviz",
@@ -3798,6 +3777,7 @@
   "5e7fa1e53c87b880": 1796739676.369989,
   "5ea18e9b96d1fbd8": 1796692870.586237,
   "5f0b07371bdf7782": 1796642472.890659,
+  "5f350152333abc49": 1796928075.18731,
   "5f3bf2bf39d0c028": 1796838070.632542,
   "5f6562c9442a130f": 1796642472.890659,
   "5f799b2773f4dd4b": 1796642472.890659,
@@ -4142,7 +4122,9 @@
   "a1453651896f8848": 1796642472.890659,
   "a1709218234a35ff": 1796881257.498577,
   "a17165d7108c5e83": 1796757712.8150709,
+  "a1cee2bb72ccd55b": 1796928075.18731,
   "a1f15e435925e5fb": 1796808069.5826635,
+  "a1f4900671f31d6a": 1796928075.18731,
   "a270d582db3f503a": 1796728267.5689058,
   "a285eb9c614d873e": 1796760126.4080176,
   "a2efeff5892b2c82": 1796653878.719499,
