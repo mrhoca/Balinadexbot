@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-09",
  "gonderilenler": [
   {
-   "baslik": "5 Türk savunma şirketinin geliri 14,5 milyar dolara ulaştı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "14",
-    "dolar",
-    "gelir",
-    "milya",
-    "savun",
-    "türk",
-    "ulaşt",
-    "şirke"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1796646680.7798154
-  },
-  {
    "baslik": "2027 bütçesinde 3 trilyon 868 milyar lira açık öngörülüyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -3439,6 +3419,67 @@
    "puan": 10,
    "varliklar": [],
    "zaman": 1796904084.699714
+  },
+  {
+   "baslik": "Ekonomistler TCMB'nin Aralık ayı faiz kararı için ne dedi?",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "aralı",
+    "ayı",
+    "dedi",
+    "ekono",
+    "faiz",
+    "karar",
+    "ne",
+    "nin",
+    "tcmb"
+   ],
+   "kritik": true,
+   "puan": 9,
+   "varliklar": [
+    "tcmb aralık"
+   ],
+   "zaman": 1796905879.866136
+  },
+  {
+   "baslik": "Trump dünyanın en düşük faiz oranlarını istiyor. İşte İsviçre'nin faiz oranlarını nasıl sıfırda tuttuğu",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "here",
+    "how",
+    "interest",
+    "lowest",
+    "rates",
+    "staying",
+    "switzerland",
+    "trump",
+    "wants",
+    "world",
+    "zero"
+   ],
+   "kokler": [
+    "dünya",
+    "düşük",
+    "faiz",
+    "istiy",
+    "isviç",
+    "işte",
+    "nasıl",
+    "nin",
+    "oranl",
+    "sıfır",
+    "trump",
+    "tuttu"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "switzerland"
+   ],
+   "zaman": 1796905879.866136
   }
  ],
  "gorulen": {
@@ -3516,6 +3557,7 @@
   "0fda5ed0e911f738": 1796642472.890659,
   "1011bb35b0054628": 1796642472.890659,
   "10196f4d5359474f": 1796642472.890659,
+  "1094172bacee7d2f": 1796905879.866136,
   "10cabc2bf965fdab": 1796642472.890659,
   "111a0ecb302fadfb": 1796752919.7293067,
   "1133814d0164ba5f": 1796642472.890659,
@@ -3538,6 +3580,7 @@
   "16227ba4b36cff79": 1796895083.7528718,
   "1637ec1f9fd76116": 1796714476.8767905,
   "166a8a53b46777b8": 1796728267.5689058,
+  "1673978f5af9af35": 1796905879.866136,
   "16a3fd395f1e02ab": 1796642472.890659,
   "16bbfb11b5daee6c": 1796765523.4256773,
   "16fa77879ac8014f": 1796741475.578511,
@@ -3713,6 +3756,7 @@
   "3e6a639bfe9826e2": 1796811664.7377598,
   "3e72b21cb13bf73b": 1796642472.890659,
   "3ead48519c195bd4": 1796661670.8436193,
+  "3ed0b6af1bc47fb2": 1796905879.866136,
   "3ed65919341d9f67": 1796642472.890659,
   "3ef9769ecacec545": 1796903465.7061439,
   "3f7fa9f9c88800d7": 1796822475.7527146,
@@ -3726,6 +3770,7 @@
   "407f73b70d559171": 1796888459.1416924,
   "408072e28ad2e3e1": 1796665265.15937,
   "40a2484309b6d073": 1796749891.4764566,
+  "413c5be0befd4ba2": 1796905879.866136,
   "414d18b6af0fc3d6": 1796653261.5021439,
   "4156cff0c26fa46c": 1796824274.448635,
   "41a6dcc1e37c7c07": 1796642472.890659,
@@ -3752,6 +3797,7 @@
   "44b47868cc3e175a": 1796826070.9121037,
   "44cff419c2b808d1": 1796841368.743552,
   "44e37b497e0057a3": 1796668864.1835623,
+  "44fbdb26d3cdd6be": 1796905879.866136,
   "45405c7d8bcc48e6": 1796642472.890659,
   "45be7f5ba1009bad": 1796883675.0132878,
   "4609f75d33eb936a": 1796651461.8450751,
@@ -4397,6 +4443,7 @@
   "d165bc7490d2558c": 1796824274.448635,
   "d19ac3bf182e01af": 1796642472.890659,
   "d21254fc83c3ebcd": 1796730667.2345736,
+  "d23864c0f12322e0": 1796905879.866136,
   "d25c966ff7a6d03b": 1796759490.3123143,
   "d27712ef8c7b3456": 1796642472.890659,
   "d2bad0ab354bddcd": 1796823080.176934,
