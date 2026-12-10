@@ -12,28 +12,11 @@
  "analiz_tarih": "2026-12-10",
  "baslatildi": true,
  "bist_acilis": "2026-12-10",
- "bist_kapanis": "2026-12-09",
+ "bist_kapanis": "2026-12-10",
  "borsa_acilis": "2026-12-01",
  "borsa_kapanis": "2026-12-09",
  "fiyat_uyarilari": {},
  "gonderilenler": [
-  {
-   "baslik": "ÖZEL HABER: THORChain, 1,5 milyar dolarlık Bybit hack'inden sonra Ether ticaretini nasıl yeniden açtı?",
-   "kelimeler": [
-    "$1",
-    "5b",
-    "bybit",
-    "ethereum",
-    "exclusive",
-    "hack",
-    "how",
-    "reopened",
-    "thorchain",
-    "trading"
-   ],
-   "puan": 10,
-   "zaman": 1796224243.181357
-  },
   {
    "baslik": "Binance CEO'su Teng, 6,3 milyar dolarlık Kuzey Kore saldırısı için özür diledi, güvenlik fonu takvimini belirsiz bıraktı",
    "kelimeler": [
@@ -1356,7 +1339,6 @@
   "08aa23cac09a8d7a": 1796909456.232592,
   "08c4e02b07908736": 1796332837.7477534,
   "08dc1f7b0b84a134": 1796428862.81116,
-  "0940400b6b66900e": 1796311242.8853078,
   "09aad9f7e715322c": 1796737239.090664,
   "0a3f29972a29b21b": 1796428862.81116,
   "0aa53900ca3197da": 1796377581.1633892,
@@ -2342,7 +2324,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796915440.4652865,
+   "ilk:binance-futures": 1796916048.3816109,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
