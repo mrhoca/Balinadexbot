@@ -21,19 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Binance hack'inden elde edilen dondurulmuş 1 USD borsaya iade edildi",
-   "kelimeler": [
-    "binance",
-    "exchange",
-    "frozen",
-    "hack",
-    "returned",
-    "usd1"
-   ],
-   "puan": 11,
-   "zaman": 1796234459.8785832
-  },
-  {
    "baslik": "Neden Trump'ın Kripto Kurallarını Sağlama Alabilecek SEC Adayları İçin Zaman Daralıyor?",
    "kelimeler": [
     "cement",
@@ -1289,6 +1276,30 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1796924439.782035
+  },
+  {
+   "baslik": "ABD'de İnflasyonun Azalmaması Küresel Piyasaları Sarsarken Bitcoin 48.000 $'ın Altına Düştü",
+   "fiyat_haberi": true,
+   "kelimeler": [
+    "$48",
+    "000",
+    "below",
+    "bitcoin",
+    "falls",
+    "global",
+    "inflation",
+    "markets",
+    "rattles",
+    "sticky",
+    "us"
+   ],
+   "puan": 11,
+   "varliklar": [
+    "falls below",
+    "inflation rattles global",
+    "sticky"
+   ],
+   "zaman": 1796925662.6771355
   }
  ],
  "gorulen": {
@@ -1411,7 +1422,6 @@
   "54a8a6710432169a": 1796747469.5978668,
   "54ea04c4728c8bef": 1796623839.5572782,
   "5626d5695ed5668b": 1796481050.4701884,
-  "56aacdec0114e0b6": 1796320862.3895915,
   "572ee3d404e8307f": 1796417438.9900515,
   "58b29ccfc4540552": 1796330441.053054,
   "58f4778ad83f8731": 1796814639.2473397,
@@ -1440,6 +1450,7 @@
   "70378e80ebdf709a": 1796768436.1620584,
   "70380bf86c6a9964": 1796912437.7580028,
   "70381af399f2e052": 1796692841.772323,
+  "710c5a492815bdc0": 1796925662.6771355,
   "713238fcf2772cdb": 1796670640.94596,
   "714c0560e3235ef3": 1796899243.8954656,
   "714c5c2949dfa14e": 1796832067.8541331,
@@ -1506,7 +1517,6 @@
   "abbc28a732ae10ca": 1796727666.0541177,
   "ac7713f21ddd0ce6": 1796412039.5118322,
   "ad93f122e954a357": 1796805052.8942654,
-  "add194d221f4de37": 1796320862.3895915,
   "ae3b7f3e9059bd31": 1796461257.7869806,
   "ae4ea39c097d5c99": 1796746873.6879969,
   "af02c954c2132d01": 1796908243.7684948,
@@ -2287,7 +2297,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796925045.1515796,
+   "ilk:binance-futures": 1796925669.898692,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
