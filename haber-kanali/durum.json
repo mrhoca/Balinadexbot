@@ -1,28 +1,7 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-09",
+ "gece_tarih": "2026-12-10",
  "gonderilenler": [
-  {
-   "baslik": "İran savaşının ABD'li hanelere maliyeti 2.340 dolara yükseldi",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "340",
-    "abd",
-    "dolar",
-    "hanel",
-    "iran",
-    "li",
-    "maliy",
-    "savaş",
-    "yükse"
-   ],
-   "kritik": true,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1796669946.7416048
-  },
   {
    "baslik": "Nestlé, Hacker'ların 80 Milyon Dolarlık Bitcoin veya Monero Talebinde Bulunduğu Güvenlik İhlalini İnceliyor",
    "dil": "en",
