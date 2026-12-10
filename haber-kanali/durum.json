@@ -3326,6 +3326,53 @@
     "ıbm"
    ],
    "zaman": 1796929100.3718925
+  },
+  {
+   "baslik": "İran savaşı Amerikan ailelerine kişi başı 2.340 dolara mal oluyor. Fed'in faiz artırımları işleri daha da kötüleştirebilir.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$2",
+    "340",
+    "american",
+    "costing",
+    "could",
+    "each",
+    "families",
+    "fed",
+    "hikes",
+    "iran",
+    "make",
+    "rate",
+    "things",
+    "war",
+    "worse"
+   ],
+   "kokler": [
+    "340",
+    "ailel",
+    "ameri",
+    "artır",
+    "başı",
+    "dolar",
+    "faiz",
+    "fed",
+    "in",
+    "iran",
+    "işler",
+    "kişi",
+    "kötül",
+    "mal",
+    "oluyo",
+    "savaş"
+   ],
+   "kritik": true,
+   "puan": 12,
+   "varliklar": [
+    "american",
+    "iran"
+   ],
+   "zaman": 1796931085.338733
   }
  ],
  "gorulen": {
@@ -3757,6 +3804,7 @@
   "56c6a73cee225c2b": 1796846485.847774,
   "572ee3d404e8307f": 1796642472.890659,
   "576fbea0eeef4813": 1796716884.10156,
+  "578e2637970a941f": 1796931085.338733,
   "578e57e0805fbef4": 1796853065.2701278,
   "57f822d2a0c45b86": 1796642472.890659,
   "58192fe0997b7430": 1796883675.0132878,
@@ -4383,6 +4431,7 @@
   "d25c966ff7a6d03b": 1796759490.3123143,
   "d27712ef8c7b3456": 1796642472.890659,
   "d2bad0ab354bddcd": 1796823080.176934,
+  "d2bd2e14ddf709ef": 1796931085.338733,
   "d2bed90718e77dba": 1796733080.7363055,
   "d377a5093af9d411": 1796659868.178774,
   "d42ca342f8b49528": 1796642472.890659,
