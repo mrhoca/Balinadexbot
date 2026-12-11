@@ -3,46 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Trafigura, İran savaşı nedeniyle elde ettiği beklenmedik kârın 8 milyar dolarını 1.400 trader'ına ödeyecek",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$8",
-    "400",
-    "billion",
-    "iran",
-    "pay",
-    "record",
-    "traders",
-    "trafigura",
-    "war",
-    "windfall"
-   ],
-   "kokler": [
-    "400",
-    "bekle",
-    "dolar",
-    "elde",
-    "ettiğ",
-    "iran",
-    "milya",
-    "neden",
-    "rın",
-    "savaş",
-    "trade",
-    "trafi",
-    "ödeye",
-    "ına"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "iran",
-    "trafigura"
-   ],
-   "zaman": 1796740867.2991865
-  },
-  {
    "baslik": "Tether'in yatırım planları doğrultusunda Ethena, Bitcoin, Ether ve altına karşılık USDT borç verecek",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3275,7 +3235,6 @@
   "0b2ab80654f914a7": 1796983878.10657,
   "0b702d6d14ec1583": 1796957200.8863208,
   "0c00215bb353b8f7": 1796989263.1486132,
-  "0ca050dadab55dde": 1796654478.3493056,
   "0cc33f30b8dca1f8": 1796888459.1416924,
   "0cdabb83f2b06203": 1796672857.1205168,
   "0cf71fe5b17f37fa": 1796714394.559541,
@@ -3496,6 +3455,7 @@
   "3cbca4af78bc9948": 1796970747.801814,
   "3ce71f3ec68442c7": 1796773866.4905314,
   "3d0cd79dbb3e2a96": 1796979109.0236492,
+  "3d284b62be415c6a": 1797000656.163707,
   "3d58a3c1d3a89048": 1796853689.2264562,
   "3d644b1a36aca466": 1796898668.8852928,
   "3d8adc9fad5ab34c": 1796844084.7520053,
@@ -4178,6 +4138,7 @@
   "cf992c915a07e730": 1796721070.0838175,
   "cfa1f3e1a52a6fea": 1796992285.7443025,
   "cfe5781c0be1aff4": 1796965322.216071,
+  "d059d74185714982": 1797000656.163707,
   "d0b7975d454021ed": 1796830876.0883129,
   "d0ddc90ac933da39": 1796888459.1416924,
   "d13dd944a48431db": 1796826070.9121037,
