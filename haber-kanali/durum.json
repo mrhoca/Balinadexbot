@@ -3,31 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "AB ülkelerinin AR-GE harcamaları geçen yıl 422 milyar avroya yükseldi",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "422",
-    "ab",
-    "ar",
-    "avroy",
-    "ge",
-    "geçen",
-    "harca",
-    "milya",
-    "yükse",
-    "yıl",
-    "ülkel"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "ar ge"
-   ],
-   "zaman": 1796739351.7544982
-  },
-  {
    "baslik": "Trafigura, İran savaşı nedeniyle elde ettiği beklenmedik kârın 8 milyar dolarını 1.400 trader'ına ödeyecek",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3543,7 +3518,6 @@
   "40a2484309b6d073": 1796749891.4764566,
   "40da9fd398756083": 1796911782.5024161,
   "413c5be0befd4ba2": 1796905879.866136,
-  "414d18b6af0fc3d6": 1796653261.5021439,
   "4156cff0c26fa46c": 1796824274.448635,
   "41a6dcc1e37c7c07": 1796989263.1486132,
   "41acb1447e5ca0e5": 1796663073.2767816,
@@ -4346,7 +4320,6 @@
   "edac90cd61562efe": 1796737268.3883884,
   "ee37e609f1c17752": 1796994096.4254882,
   "ee5e9bf6ff53896e": 1796880678.6419594,
-  "ee7976d501dccfcd": 1796653261.5021439,
   "ee8ca90d7503ec3b": 1796841083.3744726,
   "eef37fc055874299": 1796897467.5864174,
   "ef2077f09d921b85": 1796686872.5160992,
