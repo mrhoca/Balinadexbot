@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Trump, hükümetin kapanması halinde yurtdışındaki askerleri geri çekmekle ve Ukrayna'ya yapılan yardımları kesmekle tehdit ediyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "aid",
-    "cut",
-    "down",
-    "government",
-    "if",
-    "overseas",
-    "pull",
-    "shuts",
-    "threatens",
-    "troops",
-    "trump",
-    "ukraine"
-   ],
-   "kokler": [
-    "asker",
-    "ediyo",
-    "geri",
-    "halin",
-    "hüküm",
-    "kapan",
-    "kesme",
-    "tehdi",
-    "trump",
-    "ukray",
-    "ya",
-    "yapıl",
-    "yardı",
-    "yurtd",
-    "çekme"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "ukraine"
-   ],
-   "zaman": 1796724090.0385656
-  },
-  {
    "baslik": "Jack Dorsey Destekli Bitcoin Cüzdanı Bitkey, Nakliye Ortağının Veri İhlaline Uğraması Sonucu Etkilendi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -4094,6 +4052,7 @@
   "998998735030c4fe": 1796642472.890659,
   "999c971aef8e466b": 1796801483.4647317,
   "99a60ed6d2fb55b9": 1796974316.4564548,
+  "99af6c4828b041b8": 1796983305.0441122,
   "99faa8a39be3bb6c": 1796826070.9121037,
   "9a8b624de1995f2a": 1796898062.9685302,
   "9aa65ab131ae4da7": 1796837493.7529457,
@@ -4455,6 +4414,7 @@
   "d8dd59090596616e": 1796763035.6815186,
   "d950a1db65c521c0": 1796642472.890659,
   "d9687ed63876b4ff": 1796642472.890659,
+  "d9872f5906a599c3": 1796983305.0441122,
   "d9b55c260268b029": 1796907062.1121323,
   "d9c21fef896b4213": 1796821869.9552164,
   "d9f259ef18e5f89a": 1796830282.7478774,
