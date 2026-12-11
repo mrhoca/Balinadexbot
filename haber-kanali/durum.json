@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Türkiye'de sağlık harcamaları 2025'te 3 trilyon 422 milyar lirayı geçti",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "2025",
-    "422",
-    "geçti",
-    "harca",
-    "liray",
-    "milya",
-    "sağlı",
-    "te",
-    "trily",
-    "türki"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1796715661.2926981
-  },
-  {
    "baslik": "Alman sanayisinde 2,5 yılın en sert düşüşü",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -3268,6 +3246,28 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1796973686.2543006
+  },
+  {
+   "baslik": "TCMB'nin aralık ayı Piyasa Katılımcıları Anketi yayımlandı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "anket",
+    "aralı",
+    "ayı",
+    "katıl",
+    "nin",
+    "piyas",
+    "tcmb",
+    "yayım"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "piyasa katılımcıları anketi"
+   ],
+   "zaman": 1796974899.1386228
   }
  ],
  "gorulen": {
@@ -3420,6 +3420,7 @@
   "1cb307a17618268e": 1796642472.890659,
   "1ccd04e11c67a9dc": 1796922973.7434719,
   "1cde14828a31e38c": 1796652089.1504502,
+  "1cde1dd3764b8ca7": 1796974899.1386228,
   "1d0c20639899da78": 1796759490.3123143,
   "1d513eb76f4abda2": 1796680269.5008047,
   "1d8e5c22eab86992": 1796644266.6074345,
@@ -3688,6 +3689,7 @@
   "4ddbfadb707033fa": 1796642472.890659,
   "4e08ed6109cf492b": 1796746882.4868634,
   "4e34a6b4c2034986": 1796642472.890659,
+  "4e46513295fa50e7": 1796974899.1386228,
   "4e77c19e35538f0c": 1796902280.6278977,
   "4e88b43a6565a3b5": 1796882491.3435302,
   "4eca8c5e52a38210": 1796847068.591806,
@@ -3996,6 +3998,7 @@
   "865626e6b1ccc9a7": 1796642472.890659,
   "865956e8caf0c092": 1796855481.549113,
   "8661e05ebb9b5e85": 1796732483.365848,
+  "8668ea0ce11a6899": 1796974899.1386228,
   "868ab2808db81ddd": 1796642472.890659,
   "86c2ccc5dc3f2e4d": 1796916015.4657815,
   "86eaa22799d7d452": 1796743890.8559623,
