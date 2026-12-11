@@ -3,40 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "AB, Yeni Rusya Yaptırım Paketinde KuCoin'e Yasak Getirmeyi Öneriyor: Haber",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ban",
-    "eu",
-    "kucoin",
-    "package",
-    "proposes",
-    "report",
-    "russia",
-    "sanctions"
-   ],
-   "kokler": [
-    "ab",
-    "getir",
-    "haber",
-    "kucoi",
-    "paket",
-    "rusya",
-    "yaptı",
-    "yasak",
-    "öneri"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "eu proposes ban",
-    "kucoin",
-    "russia sanctions package"
-   ],
-   "zaman": 1796731298.0187423
-  },
-  {
    "baslik": "Fed anketi: Aralık ayındaki faiz artırımının ardından enflasyon endişeleri bahara doğru bir artırıma daha işaret ediyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3225,6 +3191,47 @@
    "puan": 8,
    "varliklar": [],
    "zaman": 1796988668.022215
+  },
+  {
+   "baslik": "Temerrüt riski: Faiz oranları yükselirken özel kredilerin 107 milyar dolarlık refinansman testi yaklaşıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$107",
+    "billion",
+    "climb",
+    "credit",
+    "default",
+    "interest",
+    "looms",
+    "private",
+    "rates",
+    "refinancing",
+    "risk",
+    "test"
+   ],
+   "kokler": [
+    "107",
+    "dolar",
+    "faiz",
+    "kredi",
+    "milya",
+    "oranl",
+    "refin",
+    "riski",
+    "temer",
+    "testi",
+    "yakla",
+    "yükse",
+    "özel"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [
+    "default",
+    "private"
+   ],
+   "zaman": 1796991060.7632577
   }
  ],
  "gorulen": {
@@ -3248,6 +3255,7 @@
   "04f59d979cfe942c": 1796746882.4868634,
   "05a13d0f8362c5a8": 1796901070.3165102,
   "05c6dadd2a682a4c": 1796697661.5960555,
+  "05e33a8118965b75": 1796991060.7632577,
   "062f3bcb853454d7": 1796937661.8266392,
   "06d370c56ad46b4d": 1796673489.3143046,
   "06e6812f85f8f8df": 1796843470.3932464,
@@ -3458,7 +3466,6 @@
   "3769e5d26176b1e8": 1796740285.570446,
   "3779a45268eb761a": 1796730077.1669328,
   "3788fe430002d986": 1796758318.545811,
-  "38020a63a64689b9": 1796644890.310552,
   "382d1842b310f149": 1796659295.2168036,
   "3858601dc21ebff9": 1796736688.5859237,
   "38611345d720185b": 1796708463.014111,
@@ -3810,6 +3817,7 @@
   "8158a0779b694751": 1796888459.1416924,
   "818ef68b4c464b41": 1796749891.4764566,
   "819c0c28256d47ae": 1796911292.0766377,
+  "81bc0723e7e404e0": 1796991060.7632577,
   "8282061033a3acb1": 1796736070.6831844,
   "829ab9ce7bc24e74": 1796860260.8165796,
   "82a7b331bcc995b6": 1796719876.1996071,
@@ -4085,6 +4093,7 @@
   "bdac6268385859f3": 1796743890.8559623,
   "bdbfe2b80e4e3fa4": 1796817691.7716806,
   "bdfc5a0c86f6aa5f": 1796890860.9213398,
+  "be12528e47e8d337": 1796991060.7632577,
   "be239022ec8e672f": 1796989263.1486132,
   "be43405ea6488eff": 1796973686.2543006,
   "be62d595bad86daf": 1796985116.173342,
@@ -4135,6 +4144,7 @@
   "c7f64c761b66a242": 1796652682.16787,
   "c7f9b87376534f13": 1796915464.4256952,
   "c81f1c688c979c0a": 1796679473.634516,
+  "c84eb0c9a5f69bf7": 1796991060.7632577,
   "c8a3d3fa2792858a": 1796929870.0943644,
   "c8b3f0bf7f5de59f": 1796655687.8625531,
   "c8c1b974d05fd68a": 1796977869.2292726,
@@ -4289,6 +4299,7 @@
   "e7cc4d133c1abaad": 1796745700.0315676,
   "e7dc36af3aef1bfc": 1796877074.336526,
   "e7ecf5c42070e794": 1796714476.8767905,
+  "e7f3a44e94879e49": 1796991060.7632577,
   "e8ec9fa5a8c218ea": 1796841083.3744726,
   "e968b4c0ced85ec2": 1796799683.1032264,
   "e972182917d44a2a": 1796845864.488718,
