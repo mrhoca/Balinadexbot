@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Fed, Wall Street'ten gelen uyarılara rağmen muhtemelen faiz artırımlarına devam edecek",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ahead",
-    "despite",
-    "fed",
-    "forge",
-    "hikes",
-    "likely",
-    "rate",
-    "street",
-    "wall",
-    "warnings"
-   ],
-   "kokler": [
-    "artır",
-    "devam",
-    "edece",
-    "faiz",
-    "fed",
-    "gelen",
-    "muhte",
-    "rağme",
-    "stree",
-    "ten",
-    "uyarı",
-    "wall"
-   ],
-   "kritik": false,
-   "puan": 11,
-   "varliklar": [],
-   "zaman": 1796755908.5565376
-  },
-  {
    "baslik": "Kongre'deki Cumhuriyetçiler, Demokratlar iktidara gelmeden önce hisse senedi alım satım yasağını geçirmek için yarışıyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3802,6 +3767,7 @@
   "7ed3fdb3613ab800": 1796714394.559541,
   "7f8c41d61cbfa0cc": 1796673489.3143046,
   "7fdb3f9792019566": 1796906466.8957834,
+  "8042b3c72d9b33c8": 1797015233.7953951,
   "80587af1316563f8": 1796904660.1693177,
   "807fee11f0656985": 1796836862.4366488,
   "80c58d74d3b2ce87": 1797007874.2624104,
