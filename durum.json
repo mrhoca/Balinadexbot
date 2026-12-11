@@ -23,22 +23,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Bitcoin Çakılırken Zcash Yükseliyor; Kuantum Güvenliğine Yönelik Güncelleme Birkaç Hafta İçinde Geliyor",
-   "kelimeler": [
-    "bitcoin",
-    "crashes",
-    "due",
-    "pumps",
-    "quantum",
-    "safe",
-    "upgrade",
-    "weeks",
-    "zcash"
-   ],
-   "puan": 8,
-   "zaman": 1796330441.053054
-  },
-  {
    "baslik": "Geliştiriciler Ocak ayında kuantum \"teklifleri\" vereceklerini taahhüt ederken Bitcoin'in fiyatı 50.000 $'a ulaştı",
    "kelimeler": [
     "$50k",
@@ -1116,7 +1100,6 @@
   "55d078421e123389": 1796990456.3398216,
   "5626d5695ed5668b": 1796481050.4701884,
   "564026f2cee97248": 1796945021.8761008,
-  "572ee3d404e8307f": 1796417438.9900515,
   "58f4778ad83f8731": 1796814639.2473397,
   "5acc94bf7ea83840": 1796796059.1629684,
   "5bd9fe3f9af5e3b0": 1796984437.8298867,
@@ -1167,7 +1150,6 @@
   "83f5f0517a49cdda": 1796911759.3099632,
   "85fbf6f65ad1a4de": 1797015037.3115065,
   "8661e05ebb9b5e85": 1796732439.653437,
-  "868ab2808db81ddd": 1796416839.8675523,
   "87f0a52d8cb3e308": 1796910638.4150367,
   "88ee26e2e1084dd3": 1796880039.9447923,
   "8a2dc0a60395e98e": 1796754058.86605,
@@ -1977,7 +1959,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797021637.64783,
+   "ilk:binance-futures": 1797022239.102873,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
