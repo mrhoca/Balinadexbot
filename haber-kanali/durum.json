@@ -1,6 +1,6 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-10",
+ "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
    "baslik": "Kongre'deki Cumhuriyetçiler, Demokratlar iktidara gelmeden önce hisse senedi alım satım yasağını geçirmek için yarışıyor",
@@ -3202,6 +3202,58 @@
     "satoshi"
    ],
    "zaman": 1797014459.628737
+  },
+  {
+   "baslik": "Principal Financial'ın hisseleri, Wall Street'in binlerce çalışanın 401(k) emeklilik planlarına erişimini engelleyen siber olayı fark etmesiyle birlikte düşüşe geçti.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "401",
+    "cyber",
+    "employees",
+    "financial",
+    "incident",
+    "locking",
+    "plans",
+    "principal",
+    "stock",
+    "street",
+    "their",
+    "thousands",
+    "tumbles",
+    "up",
+    "wakes",
+    "wall"
+   ],
+   "kokler": [
+    "401",
+    "binle",
+    "birli",
+    "düşüş",
+    "emekl",
+    "engel",
+    "erişi",
+    "etmes",
+    "fark",
+    "finan",
+    "geçti",
+    "hisse",
+    "in",
+    "olayı",
+    "planl",
+    "princ",
+    "siber",
+    "stree",
+    "wall",
+    "çalış",
+    "ın"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "principal financial"
+   ],
+   "zaman": 1797015701.0139768
   }
  ],
  "gorulen": {
@@ -3441,6 +3493,7 @@
   "3769e5d26176b1e8": 1796740285.570446,
   "3779a45268eb761a": 1796730077.1669328,
   "3788fe430002d986": 1796758318.545811,
+  "37942ef305d396ce": 1797015701.0139768,
   "3858601dc21ebff9": 1796736688.5859237,
   "38611345d720185b": 1796708463.014111,
   "388306d8b7e29079": 1796678464.4851859,
@@ -3717,6 +3770,7 @@
   "71ab4b0c02357cc3": 1796809866.2615027,
   "7209b4e3257df254": 1796716274.3835595,
   "73026f697450fd07": 1796989263.1486132,
+  "730acd21e09fc6da": 1797015701.0139768,
   "730ecd9bc0af2ec0": 1796795495.81236,
   "7311d3c4704337ce": 1796930467.8588367,
   "73573851ae716670": 1796739351.7544982,
@@ -4109,7 +4163,6 @@
   "ca03e48a6277380e": 1796726465.4933875,
   "ca266ef7e2063fd9": 1796811070.0976806,
   "ca51e09d792bf268": 1796847068.591806,
-  "ca8c172ef7fb09fc": 1796669946.7416048,
   "caf745943efe8566": 1796989263.1486132,
   "caf91500b3428a9d": 1796757712.8150709,
   "cb424e3302d4f3f0": 1796971302.6503358,
