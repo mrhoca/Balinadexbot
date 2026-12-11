@@ -21,23 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Trump Media, satış baskılarının teminatı etkilediği Bitcoin kredisi şartlarını açıkladı",
-   "kelimeler": [
-    "bitcoin",
-    "collateral",
-    "loan",
-    "media",
-    "off",
-    "pressures",
-    "reveals",
-    "sell",
-    "terms",
-    "trump"
-   ],
-   "puan": 7,
-   "zaman": 1796321438.585059
-  },
-  {
    "baslik": "Bitcoin Çakılırken Zcash Yükseliyor; Kuantum Güvenliğine Yönelik Güncelleme Birkaç Hafta İçinde Geliyor",
    "kelimeler": [
     "bitcoin",
@@ -1205,7 +1188,6 @@
   "a0ce2bf549efeb0b": 1796415050.1025314,
   "a13a890175e05bc2": 1796654423.7683039,
   "a1cee2bb72ccd55b": 1796928646.5965805,
-  "a337a577e64b8d88": 1796407838.1723297,
   "a349e083c0bdbf01": 1796936462.822673,
   "a49091690d287f73": 1796845840.0468206,
   "a50abe88e520b189": 1796787047.7421246,
@@ -1999,7 +1981,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797012064.7094283,
+   "ilk:binance-futures": 1797012637.9952533,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2376,7 +2358,8 @@
   "1796844600": 1796841056.672692,
   "1796909400": 1796905851.181393,
   "1797000000": 1796996468.8444238,
-  "1797015600": 1797012065.9104064
+  "1797015600": 1797012065.9104064,
+  "1797016500": 1797012638.3890727
  },
  "youtube": {
   "baslatildi": true,
