@@ -3,51 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Türk lirasıyla dış ticaret hacmi 11 ayda 1,5 trilyon lirayı aştı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "11",
-    "ayda",
-    "aştı",
-    "dış",
-    "hacmi",
-    "liras",
-    "liray",
-    "ticar",
-    "trily",
-    "türk"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796718069.2443624
-  },
-  {
-   "baslik": "Lane: AMB'nin bu ay faiz artırması orantılı tepki olur",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "amb",
-    "artır",
-    "ay",
-    "faiz",
-    "lane",
-    "nin",
-    "olur",
-    "orant",
-    "tepki"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "amb"
-   ],
-   "zaman": 1796718667.5580544
-  },
-  {
    "baslik": "SİPER-1D, ADVENT Savaş Yönetim Sistemi ile hedefine ulaştı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -3469,6 +3424,7 @@
   "20f9141ad081eefd": 1796929100.3718925,
   "21b2396e8c2f1805": 1796642472.890659,
   "21bfab1d634e524d": 1796922109.2080705,
+  "21c0404940d86aaa": 1796977869.2292726,
   "22289ef215491a7d": 1796917272.8432312,
   "22be55c0375e54b7": 1796897467.5864174,
   "22c35abca9e0c6c7": 1796718069.2443624,
@@ -3753,6 +3709,7 @@
   "563797207b2c8aa6": 1796642472.890659,
   "564026f2cee97248": 1796944877.4778454,
   "5649755335997f32": 1796862063.7618942,
+  "564aefb242ef1d67": 1796977869.2292726,
   "5652162065223866": 1796897467.5864174,
   "566ab3009ff62548": 1796725265.5731084,
   "5683151c8f767e6c": 1796642472.890659,
@@ -4387,6 +4344,7 @@
   "c83cabe90b4f50cc": 1796642472.890659,
   "c8a3d3fa2792858a": 1796929870.0943644,
   "c8b3f0bf7f5de59f": 1796655687.8625531,
+  "c8c1b974d05fd68a": 1796977869.2292726,
   "c8c6182ee7788ff5": 1796642472.890659,
   "c8fed7b320f319dd": 1796795495.81236,
   "c9538fc82fcd4abc": 1796896896.9040604,
