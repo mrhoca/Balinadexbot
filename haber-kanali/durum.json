@@ -3,40 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "ABD Dışişleri Bakanlığı'nın ödeme sistemi hack'lendi ve kapatıldı: NBC",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "department",
-    "down",
-    "hacked",
-    "nbc",
-    "payment",
-    "shut",
-    "state",
-    "system"
-   ],
-   "kokler": [
-    "abd",
-    "bakan",
-    "dışiş",
-    "hack",
-    "kapat",
-    "lendi",
-    "nbc",
-    "nın",
-    "siste",
-    "ödeme"
-   ],
-   "kritik": true,
-   "puan": 7,
-   "varliklar": [
-    "nbc",
-    "state department"
-   ],
-   "zaman": 1796697661.5960555
-  },
-  {
    "baslik": "Avustralya, Çin için casusluk yapması amacıyla özel dedektif tuttuğu iddia edilen kişiyi suçladı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3317,6 +3283,7 @@
   "0b0264581e62ac8d": 1796682087.9665654,
   "0b215ef454aff72a": 1796722273.8770447,
   "0b3f815a67db209c": 1796642472.890659,
+  "0b702d6d14ec1583": 1796957200.8863208,
   "0c00215bb353b8f7": 1796642472.890659,
   "0ca050dadab55dde": 1796654478.3493056,
   "0cb2296209228519": 1796642472.890659,
