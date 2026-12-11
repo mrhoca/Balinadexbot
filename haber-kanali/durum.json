@@ -3,24 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "İran, nükleer faaliyetlerinden taviz vermeyeceğini açıkladı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "açıkl",
-    "faali",
-    "iran",
-    "nükle",
-    "taviz",
-    "verme"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796752311.6430378
-  },
-  {
    "baslik": "Fed, Wall Street'ten gelen uyarılara rağmen muhtemelen faiz artırımlarına devam edecek",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3300,6 +3282,7 @@
   "1cde1dd3764b8ca7": 1796974899.1386228,
   "1d0c20639899da78": 1796759490.3123143,
   "1d513eb76f4abda2": 1796680269.5008047,
+  "1d6e54c0050772b5": 1797012088.5376098,
   "1dac5f6cd0096952": 1796823080.176934,
   "1df069ff6170538d": 1796997060.3117797,
   "1e26d3e467dcd27e": 1796890860.9213398,
@@ -3661,6 +3644,7 @@
   "6eb79458751d209c": 1797006058.266171,
   "6ebd41a2b1438641": 1796824898.4197345,
   "6f0a9c07fa471632": 1796806898.9325113,
+  "6f75f05191eae85b": 1797012088.5376098,
   "6fa4ec864a403349": 1796800271.3381183,
   "6fb0f7417079f9e5": 1796888459.1416924,
   "6fbbb03dc2d8f0e5": 1796719276.873117,
