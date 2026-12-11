@@ -3,46 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "Kongre'deki Cumhuriyetçiler, Demokratlar iktidara gelmeden önce hisse senedi alım satım yasağını geçirmek için yarışıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ban",
-    "before",
-    "congressional",
-    "democrats",
-    "pass",
-    "power",
-    "race",
-    "republicans",
-    "stock",
-    "take",
-    "trading"
-   ],
-   "kokler": [
-    "alım",
-    "cumhu",
-    "deki",
-    "demok",
-    "gelme",
-    "geçir",
-    "hisse",
-    "iktid",
-    "kongr",
-    "satım",
-    "sened",
-    "yarış",
-    "yasağ"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "congressional republicans",
-    "democrats"
-   ],
-   "zaman": 1796757067.3817043
-  },
-  {
    "baslik": "Trump artan ticaret açıklarını durduramadı ancak ABD ekonomisi için büyük bir umut ışığı var",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3763,7 +3723,6 @@
   "70cbe119d3060fbc": 1796886687.2958794,
   "70d32f2c5e44561a": 1796984458.9401026,
   "710c5a492815bdc0": 1796926882.2770247,
-  "713238fcf2772cdb": 1796670671.1002598,
   "714c0560e3235ef3": 1796899266.6017058,
   "714c5c2949dfa14e": 1796832142.0947373,
   "71a0bfc868784dd3": 1796970747.801814,
