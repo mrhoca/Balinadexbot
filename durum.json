@@ -17,42 +17,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "ABD hükümeti kuantum saldırılarına dayanıklı şifrelemeye daha hızlı geçilmesini istedi, Bitcoin 52.000 $'a düştü",
-   "kelimeler": [
-    "$52",
-    "000",
-    "bitcoin",
-    "crashes",
-    "encryption",
-    "faster",
-    "government",
-    "move",
-    "quantum",
-    "resistant",
-    "urges"
-   ],
-   "puan": 7,
-   "zaman": 1796293801.1250648
-  },
-  {
-   "baslik": "Büyük Teknoloji Şirketleri Kuantum Sonrası Kriptografiye Geçişi Teşvik Ederken Bitcoin İki Basamaklı Düşüş Yaşadı",
-   "kelimeler": [
-    "big",
-    "bitcoin",
-    "cryptography",
-    "digits",
-    "double",
-    "plunges",
-    "post",
-    "quantum",
-    "switch",
-    "tech",
-    "urges"
-   ],
-   "puan": 7,
-   "zaman": 1796293801.1250648
-  },
-  {
    "baslik": "Bitcoin, kuantum ve yapay zekâ güvenliğiyle ilgili endişeler nedeniyle 28 ayın en düşük seviyesi olan 52.000 $'a geriledi",
    "kelimeler": [
     "$52k",
@@ -1285,7 +1249,6 @@
   "6955c1526b34c446": 1796706636.320243,
   "6b4e1bc2f2219d03": 1796387447.445718,
   "6bc840ea9b3f1221": 1796740841.5737371,
-  "6d873e0e9df8ff3a": 1796380250.066867,
   "6ebd41a2b1438641": 1796824860.4446008,
   "6fc4e4cb3b9d42ea": 1796658045.130562,
   "70378e80ebdf709a": 1796768436.1620584,
@@ -2134,7 +2097,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1796984437.9875054,
+   "ilk:binance-futures": 1796985075.6932776,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
