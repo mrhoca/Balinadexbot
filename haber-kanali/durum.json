@@ -3298,6 +3298,46 @@
     "meclisi trump iran"
    ],
    "zaman": 1796968063.8192215
+  },
+  {
+   "baslik": "Küresel piyasalar Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka endişeleriyle negatif seyrediyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "artır",
+    "bekle",
+    "endiş",
+    "faiz",
+    "fed",
+    "in",
+    "küres",
+    "negat",
+    "piyas",
+    "seyre",
+    "sürdü",
+    "yapay",
+    "zeka"
+   ],
+   "kritik": true,
+   "puan": 13,
+   "varliklar": [],
+   "zaman": 1796969458.5550199
+  },
+  {
+   "baslik": "Altında düşüş sürüyor",
+   "dil": "tr",
+   "fiyat_grubu": "altin",
+   "kelimeler": [],
+   "kokler": [
+    "altın",
+    "düşüş",
+    "sürüy"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1796969458.5550199
   }
  ],
  "gorulen": {
@@ -3521,6 +3561,7 @@
   "2b22162732a81031": 1796642472.890659,
   "2b8d1455c3334a80": 1796806898.9325113,
   "2bb11a0eabdd35c1": 1796869873.3594356,
+  "2bc5d37836f845dd": 1796969458.5550199,
   "2bd1ca627e08a843": 1796749315.7596416,
   "2be03d1ebfc31811": 1796933460.1976535,
   "2c6413655b014a54": 1796707881.9624689,
@@ -4061,6 +4102,7 @@
   "8f8d6517dc8b0bfe": 1796927476.3477445,
   "900ecc1c5a85dbcb": 1796739083.9615839,
   "900f44d524ff4e08": 1796826070.9121037,
+  "902f5bda7b9ec309": 1796969458.5550199,
   "903a3e5814bea9bc": 1796909486.4193714,
   "9044166bddc9d2dd": 1796904660.1693177,
   "90899eb27b8da9c1": 1796642472.890659,
@@ -4417,6 +4459,7 @@
   "d2bd2e14ddf709ef": 1796931085.338733,
   "d2bed90718e77dba": 1796733080.7363055,
   "d377a5093af9d411": 1796659868.178774,
+  "d3b8136d9970fa84": 1796969458.5550199,
   "d42ca342f8b49528": 1796642472.890659,
   "d4906debe65cf1a0": 1796646060.9628642,
   "d4af6bb9cbc76eb7": 1796651826.5474138,
