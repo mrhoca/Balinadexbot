@@ -3,47 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Jack Dorsey Destekli Bitcoin Cüzdanı Bitkey, Nakliye Ortağının Veri İhlaline Uğraması Sonucu Etkilendi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "backed",
-    "bitcoin",
-    "bitkey",
-    "breach",
-    "data",
-    "dorsey",
-    "hit",
-    "jack",
-    "partner",
-    "shipping",
-    "wallet"
-   ],
-   "kokler": [
-    "bitco",
-    "bitke",
-    "cüzda",
-    "deste",
-    "dorse",
-    "etkil",
-    "ihlal",
-    "jack",
-    "nakli",
-    "ortağ",
-    "sonuc",
-    "uğram",
-    "veri"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "jack dorsey-backed",
-    "shipping partner data breach",
-    "wallet bitkey hit"
-   ],
-   "zaman": 1796727708.4781954
-  },
-  {
    "baslik": "Trump, Jensen Huang'ın görevine geri dönmesine yardımcı olmadan önce Nvidia ile bağlantılı hisse senedi kayıpları nedeniyle 104 milyon dolara kadar zarar etti.",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3733,6 +3692,7 @@
   "4dd6470bc5e485d5": 1796651461.8450751,
   "4ddbfadb707033fa": 1796642472.890659,
   "4e08ed6109cf492b": 1796746882.4868634,
+  "4e1d9ef95bc13b2a": 1796987252.301262,
   "4e34a6b4c2034986": 1796642472.890659,
   "4e46513295fa50e7": 1796974899.1386228,
   "4e77c19e35538f0c": 1796902280.6278977,
