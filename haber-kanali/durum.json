@@ -3253,6 +3253,48 @@
     "genius act"
    ],
    "zaman": 1796983878.10657
+  },
+  {
+   "baslik": "IEA, tanker saldırılarının toparlanmayı tehdit etmesi nedeniyle 2027'de petrol arzında yaşanması beklenen canlanmaya dair umutları azaltıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "2027",
+    "attacks",
+    "dims",
+    "hopes",
+    "iea",
+    "oil",
+    "rebound",
+    "recovery",
+    "supply",
+    "tanker",
+    "threaten"
+   ],
+   "kokler": [
+    "2027",
+    "arzın",
+    "azalt",
+    "bekle",
+    "canla",
+    "dair",
+    "etmes",
+    "neden",
+    "petro",
+    "saldı",
+    "tanke",
+    "tehdi",
+    "topar",
+    "umutl",
+    "yaşan",
+    "ıea"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [
+    "iea"
+   ],
+   "zaman": 1796986260.39002
   }
  ],
  "gorulen": {
@@ -4572,6 +4614,7 @@
   "eaea116a1d6c6b7f": 1796642472.890659,
   "eafb87dd4faf220b": 1796919662.2342844,
   "eb064c44289064fb": 1796710284.1788576,
+  "eb0b3cd782f25c49": 1796986260.39002,
   "eb5eb7f0c5da04be": 1796650283.2110114,
   "eb62f5e91250bbcd": 1796726465.4933875,
   "eb855dac8f08dc9c": 1796937071.2596195,
@@ -4659,6 +4702,7 @@
   "f8d98624b0151113": 1796975483.5254586,
   "f9056aad8ceb8cb1": 1796663073.2767816,
   "f936712e88ea0bf5": 1796926882.2770247,
+  "f93becede667ccad": 1796986260.39002,
   "f94fc7fd65e6ab3a": 1796910665.6979048,
   "f95224618d0bc31f": 1796814084.4177828,
   "f98e887381e769a7": 1796642472.890659,
