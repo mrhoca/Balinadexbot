@@ -3,47 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Rapora göre SEC, Trump'ın desteklediği World Liberty Financial hakkındaki soruşturmayı göreve başlamasından haftalar sonra kapattı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "backed",
-    "closed",
-    "financial",
-    "finds",
-    "inauguration",
-    "inquiry",
-    "liberty",
-    "report",
-    "sec",
-    "trump",
-    "weeks",
-    "world"
-   ],
-   "kokler": [
-    "başla",
-    "deste",
-    "finan",
-    "görev",
-    "hafta",
-    "hakkı",
-    "kapat",
-    "liber",
-    "rapor",
-    "sec",
-    "soruş",
-    "trump",
-    "world",
-    "ın"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "trump-backed world liberty financial"
-   ],
-   "zaman": 1796751003.7770057
-  },
-  {
    "baslik": "İran, nükleer faaliyetlerinden taviz vermeyeceğini açıkladı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -3180,6 +3139,7 @@
   "008e6cefc9cfe99d": 1796817691.7716806,
   "00fc809302208a33": 1796853065.2701278,
   "01279b7f72397463": 1796865072.5009809,
+  "014bae966895437d": 1797010270.5081031,
   "017996df6eafa8f8": 1796996517.215369,
   "01f7e6efbbfdc0db": 1796664676.8186707,
   "0275af8a199975ed": 1796938865.1851606,
@@ -4275,6 +4235,7 @@
   "f0483e83e4e5a00a": 1796773866.4905314,
   "f129f30a4ab654eb": 1796976080.9821665,
   "f17009cad4bae5ea": 1796803281.8779604,
+  "f191de927f862de7": 1797010270.5081031,
   "f1c7beb7bc8d8753": 1796916687.2998152,
   "f1fe1160dc831b07": 1796910665.6979048,
   "f2265a4495e3b4a0": 1796713870.6315494,
