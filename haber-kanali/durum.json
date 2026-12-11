@@ -3212,6 +3212,48 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1796979109.0236492
+  },
+  {
+   "baslik": "Japon holdingi SBI'nin XRP hazine şirketi Evernorth'taki hissesinin değeri %57 düştü",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "57",
+    "conglomerate",
+    "evernorth",
+    "firm",
+    "japanese",
+    "plunges",
+    "sbi",
+    "stake",
+    "treasury",
+    "value",
+    "xrp"
+   ],
+   "kokler": [
+    "57",
+    "değer",
+    "düştü",
+    "evern",
+    "hazin",
+    "hisse",
+    "holdi",
+    "japon",
+    "nin",
+    "sbı",
+    "taki",
+    "xrp",
+    "şirke"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "evernorth",
+    "japanese",
+    "sbi",
+    "xrp"
+   ],
+   "zaman": 1796981517.6434484
   }
  ],
  "gorulen": {
@@ -3508,6 +3550,7 @@
   "393f0f4adabee60b": 1796677863.902984,
   "39e19ebc8fa0852e": 1796642472.890659,
   "39ed980ccb43c161": 1796891469.9057107,
+  "39fc61835ac46078": 1796981517.6434484,
   "3a04aafe1e137d7b": 1796932889.338015,
   "3a1e2b2bdcfa89de": 1796850002.0156727,
   "3a56876c4c80c256": 1796805089.0589626,
@@ -3638,6 +3681,7 @@
   "4cf182ee86a73169": 1796751003.7770057,
   "4d0bd02806caad27": 1796642472.890659,
   "4d17f9232c68a890": 1796927476.3477445,
+  "4d7209883776037c": 1796981517.6434484,
   "4dd5e63ac4fab3c6": 1796882491.3435302,
   "4dd6470bc5e485d5": 1796651461.8450751,
   "4ddbfadb707033fa": 1796642472.890659,
@@ -3716,6 +3760,7 @@
   "5d1df51dba096a91": 1796762521.868261,
   "5d258043054368cd": 1796835698.60181,
   "5d28a5ddaa2745f4": 1796642472.890659,
+  "5dac2df89141ea26": 1796981517.6434484,
   "5e353cb19790aa4a": 1796642472.890659,
   "5e7fa1e53c87b880": 1796739676.369989,
   "5ea18e9b96d1fbd8": 1796692870.586237,
