@@ -21,28 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "\"Panik yapmaya gerek yok\": CZ, Saylor ve kripto liderleri, Bitcoin'in düşüşü sonrasında kuantum sonrası korkularına karşı çıkıyor",
-   "kelimeler": [
-    "against",
-    "back",
-    "bitcoin",
-    "crypto",
-    "cz",
-    "fears",
-    "leaders",
-    "need",
-    "no",
-    "panic",
-    "post",
-    "push",
-    "quantum",
-    "saylor",
-    "tumbles"
-   ],
-   "puan": 8,
-   "zaman": 1796320862.3895915
-  },
-  {
    "baslik": "Trump Media, satış baskılarının teminatı etkilediği Bitcoin kredisi şartlarını açıkladı",
    "kelimeler": [
     "bitcoin",
@@ -1186,6 +1164,7 @@
   "714c0560e3235ef3": 1796899243.8954656,
   "714c5c2949dfa14e": 1796832067.8541331,
   "7209b4e3257df254": 1796716238.1018724,
+  "730acd21e09fc6da": 1797012061.1697392,
   "744bdb3581d694ac": 1796849443.3560736,
   "7500787b5f7b0b13": 1796818187.2419474,
   "7530bbfb64b17b81": 1796753461.2823944,
@@ -1205,7 +1184,6 @@
   "8661e05ebb9b5e85": 1796732439.653437,
   "868ab2808db81ddd": 1796416839.8675523,
   "87f0a52d8cb3e308": 1796910638.4150367,
-  "88005961a5a96178": 1796407260.23986,
   "88ee26e2e1084dd3": 1796880039.9447923,
   "8a2dc0a60395e98e": 1796754058.86605,
   "8b1e2b83e1b1b67c": 1796757040.2754858,
@@ -2021,7 +1999,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797011435.2523232,
+   "ilk:binance-futures": 1797012064.7094283,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2397,7 +2375,8 @@
   "1796842800": 1796839266.020163,
   "1796844600": 1796841056.672692,
   "1796909400": 1796905851.181393,
-  "1797000000": 1796996468.8444238
+  "1797000000": 1796996468.8444238,
+  "1797015600": 1797012065.9104064
  },
  "youtube": {
   "baslatildi": true,
