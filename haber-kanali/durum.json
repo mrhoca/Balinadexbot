@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Gözler Merkez Bankası'nın faiz kararında olacak",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "banka",
-    "faiz",
-    "gözle",
-    "karar",
-    "merke",
-    "nın",
-    "olaca"
-   ],
-   "kritik": true,
-   "puan": 11,
-   "varliklar": [],
-   "zaman": 1796707881.9624689
-  },
-  {
    "baslik": "Borsa İstanbul'da kredili işlem hacmi zirveden yarı yarıya geriledi",
    "dil": "tr",
    "fiyat_grubu": "borsa",
@@ -3279,6 +3260,24 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1796965906.4434173
+  },
+  {
+   "baslik": "Yapay zekâ hisselerindeki satış doları güçlendirdi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "dolar",
+    "güçle",
+    "hisse",
+    "satış",
+    "yapay",
+    "zek"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1796967091.2338066
   }
  ],
  "gorulen": {
@@ -3578,6 +3577,7 @@
   "3c32daacc84deafb": 1796916015.4657815,
   "3c3fe7fa3a177b8d": 1796820673.7918978,
   "3c4d14d0cefaa2d6": 1796642472.890659,
+  "3c60853e3497bb8c": 1796967091.2338066,
   "3ca2589ed7a2dc6d": 1796668864.1835623,
   "3cca1ca1a89578f2": 1796642472.890659,
   "3ce71f3ec68442c7": 1796773866.4905314,
@@ -4201,6 +4201,7 @@
   "b0b63372f8479f28": 1796659868.178774,
   "b0bad0a84fb4004e": 1796835064.0203657,
   "b0cc1a6358791553": 1796934077.888701,
+  "b0ceb7012c23e85b": 1796967091.2338066,
   "b12be5e5dd32c50b": 1796642472.890659,
   "b15b128aff547969": 1796700673.15293,
   "b1dbc236e7ba830f": 1796642472.890659,
@@ -4520,6 +4521,7 @@
   "ebd12e467269dcb9": 1796752311.6430378,
   "ec0b49f3ea9200e9": 1796903465.7061439,
   "ec22d529f166780b": 1796764865.735919,
+  "ec4283fca9086e50": 1796967091.2338066,
   "ec68b6971d61c3e3": 1796667666.2369761,
   "ec73b98046031d70": 1796885484.7013278,
   "ecbea2067345d8f6": 1796854861.865879,
