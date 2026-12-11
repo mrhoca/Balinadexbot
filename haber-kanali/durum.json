@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Daha yüksek faiz oranları yapay zekâya, altına ve Bitcoin'e zarar verecek: Alice Liu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ai",
-    "alice",
-    "bitcoin",
-    "gold",
-    "higher",
-    "hurt",
-    "interest",
-    "liu",
-    "rates"
-   ],
-   "kokler": [
-    "alice",
-    "altın",
-    "bitco",
-    "faiz",
-    "liu",
-    "oranl",
-    "verec",
-    "ya",
-    "yapay",
-    "yükse",
-    "zarar",
-    "zek"
-   ],
-   "kritik": false,
-   "puan": 10,
-   "varliklar": [
-    "ai",
-    "alice liu",
-    "higher"
-   ],
-   "zaman": 1796737268.3883884
-  },
-  {
    "baslik": "Siber saldırılar gündemden düşmüyor: İşte son dönemin öne çıkan örnekleri...",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -3168,6 +3130,52 @@
    "puan": 9,
    "varliklar": [],
    "zaman": 1796994096.4254882
+  },
+  {
+   "baslik": "On yılı aşkın bir süredir hareketsiz olan üç Ethereum adresi, 133 milyon dolar değerinde ETH'yi hareket ettirmek için yeniden aktif hâle geldi",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$133",
+    "10",
+    "addresses",
+    "dormant",
+    "ethereum",
+    "million",
+    "more",
+    "move",
+    "three",
+    "up",
+    "wake",
+    "years"
+   ],
+   "kokler": [
+    "133",
+    "adres",
+    "aktif",
+    "aşkın",
+    "değer",
+    "dolar",
+    "eth",
+    "ether",
+    "ettir",
+    "geldi",
+    "harek",
+    "le",
+    "milyo",
+    "on",
+    "süred",
+    "yenid",
+    "yi",
+    "yılı",
+    "üç"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "three"
+   ],
+   "zaman": 1796996517.215369
   }
  ],
  "gorulen": {
@@ -3175,6 +3183,7 @@
   "008e6cefc9cfe99d": 1796817691.7716806,
   "00fc809302208a33": 1796853065.2701278,
   "01279b7f72397463": 1796865072.5009809,
+  "017996df6eafa8f8": 1796996517.215369,
   "01f7e6efbbfdc0db": 1796664676.8186707,
   "0275af8a199975ed": 1796938865.1851606,
   "028ffc16f5b8f58f": 1796667893.3703117,
@@ -3374,6 +3383,7 @@
   "2f548537b7a3f56e": 1796821869.9552164,
   "2f5e35c9f3b91f3d": 1796974316.4564548,
   "305cf579a6af7a40": 1796745700.0315676,
+  "30f0a603849f3ada": 1796996517.215369,
   "3103d26b49827f26": 1796872874.9224203,
   "312c477b889feda3": 1796911782.5024161,
   "31952803a4b1b45f": 1796760126.4080176,
@@ -4105,6 +4115,7 @@
   "cd132a7dc3e20314": 1796831473.897008,
   "cd19637e2e7b9faf": 1796719276.873117,
   "cd2f5fc2769722ea": 1796668864.1835623,
+  "cd93bd8aa8fa6290": 1796996517.215369,
   "cdac20bcce8d58ff": 1796713870.6315494,
   "cdbdd788e4730432": 1796938275.1798136,
   "cdce9b46c1d33b57": 1796965322.216071,
