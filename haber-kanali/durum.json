@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-10",
  "gonderilenler": [
   {
-   "baslik": "Fed'in kararı öncesinde borsada Aralık 2018'i yaşıyor gibiyiz ve yatırımcılar endişelenmeli",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "2018",
-    "ahead",
-    "december",
-    "decision",
-    "fed",
-    "feels",
-    "investors",
-    "like",
-    "market",
-    "should",
-    "stock",
-    "worried"
-   ],
-   "kokler": [
-    "2018",
-    "aralı",
-    "borsa",
-    "endiş",
-    "fed",
-    "gibiy",
-    "in",
-    "karar",
-    "yatır",
-    "yaşıy",
-    "önces"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796745700.0315676
-  },
-  {
    "baslik": "\"Sizin olsun %5\": Fed'in bir sonraki faiz artırımına kadar piyasa neden tahvillere yönelmeye devam edebilir?",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3423,7 +3387,6 @@
   "3769e5d26176b1e8": 1796740285.570446,
   "3779a45268eb761a": 1796730077.1669328,
   "3788fe430002d986": 1796758318.545811,
-  "382d1842b310f149": 1796659295.2168036,
   "3858601dc21ebff9": 1796736688.5859237,
   "38611345d720185b": 1796708463.014111,
   "388306d8b7e29079": 1796678464.4851859,
@@ -3513,7 +3476,6 @@
   "48955f6f2f5e82a9": 1796660488.103422,
   "489fdbd4c8ca4185": 1796965322.216071,
   "48be56835c2f2fa7": 1796718667.5580544,
-  "48cb4552a85bcdb3": 1796659295.2168036,
   "4909401e99b0f701": 1796814084.4177828,
   "4922e473d8d24938": 1796676070.9472082,
   "493014f6e93768b5": 1796865663.8583195,
