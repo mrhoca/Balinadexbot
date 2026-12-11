@@ -3198,6 +3198,37 @@
     "trump accounts"
    ],
    "zaman": 1797006058.266171
+  },
+  {
+   "baslik": "Chicago Fed Başkanı Goolsbee, enflasyonun \"daha da kötüleşmesinden\" endişe ediyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "chicago",
+    "fed",
+    "getting",
+    "goolsbee",
+    "inflation",
+    "president",
+    "worries",
+    "worse"
+   ],
+   "kokler": [
+    "başka",
+    "chica",
+    "ediyo",
+    "endiş",
+    "enfla",
+    "fed",
+    "gools",
+    "kötül"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "chicago fed president goolsbee"
+   ],
+   "zaman": 1797008481.8143365
   }
  ],
  "gorulen": {
@@ -4051,6 +4082,7 @@
   "be12528e47e8d337": 1796991060.7632577,
   "be239022ec8e672f": 1796989263.1486132,
   "be43405ea6488eff": 1796973686.2543006,
+  "be57417436823e1b": 1797008481.8143365,
   "be62d595bad86daf": 1796985116.173342,
   "be6d76689930bf7d": 1796936493.677692,
   "be89607bd9acf131": 1796749891.4764566,
@@ -4247,6 +4279,7 @@
   "e792cdef2b3cf35d": 1796673489.3143046,
   "e7af1e3ff6ccf1f9": 1796748123.9184206,
   "e7cc4d133c1abaad": 1796745700.0315676,
+  "e7d303bdad416243": 1797008481.8143365,
   "e7dc36af3aef1bfc": 1796877074.336526,
   "e7ecf5c42070e794": 1796714476.8767905,
   "e7efc80ba8e48b49": 1797003081.1248176,
