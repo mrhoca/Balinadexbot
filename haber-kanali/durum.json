@@ -3228,6 +3228,43 @@
     "nestlé"
    ],
    "zaman": 1796936493.677692
+  },
+  {
+   "baslik": "Üç kat kaldıraçlı Bitcoin ETF'si, işlem gördüğü ilk günde %16,5 değer kaybetti",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "16",
+    "bitcoin",
+    "day",
+    "etf",
+    "first",
+    "leveraged",
+    "sheds",
+    "trading",
+    "triple"
+   ],
+   "kokler": [
+    "16",
+    "bitco",
+    "değer",
+    "etf",
+    "gördü",
+    "günde",
+    "ilk",
+    "işlem",
+    "kaldı",
+    "kat",
+    "kaybe",
+    "si",
+    "üç"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "triple-leveraged"
+   ],
+   "zaman": 1796962257.3226514
   }
  ],
  "gorulen": {
@@ -3763,6 +3800,7 @@
   "661ed97d03fb9a9a": 1796642472.890659,
   "6641a6bb75c992af": 1796740285.570446,
   "664f9897234a9db3": 1796934077.888701,
+  "6650fdcf9e3b121e": 1796962257.3226514,
   "6688a61df663eff5": 1796716274.3835595,
   "66bc915901354a10": 1796713284.8494256,
   "6777f57ec7a12421": 1796939322.524585,
