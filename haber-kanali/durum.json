@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "BoC'dan bu yıl ikinci faiz artırımı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "artır",
-    "boc",
-    "dan",
-    "faiz",
-    "ikinc",
-    "yıl"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1796833269.2681236
-  },
-  {
-   "baslik": "ABD'li fonlardan Melrose'a 8,8 milyar sterlinlik teklif",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "abd",
-    "fonla",
-    "li",
-    "melro",
-    "milya",
-    "sterl",
-    "tekli"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "melrose"
-   ],
-   "zaman": 1796833269.2681236
-  },
-  {
    "baslik": "Bu enflasyon rakamları, Fed'in 2027'deki faiz artırımları açısından kilit önem taşıyacaktır. İşte bilmeniz gerekenler.",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2631,7 +2592,6 @@
   "040318e197bad519": 1796910665.6979048,
   "042433d8f93cca39": 1796805089.0589626,
   "043a2bf5f6f78168": 1796989263.1486132,
-  "04f59d979cfe942c": 1796746882.4868634,
   "04fb7130e45d75dc": 1797076261.3536232,
   "051586ca73daadc0": 1797012670.670857,
   "05a13d0f8362c5a8": 1796901070.3165102,
@@ -2914,7 +2874,6 @@
   "4d7209883776037c": 1796981517.6434484,
   "4dd5e63ac4fab3c6": 1796882491.3435302,
   "4dffbcc873802e18": 1797001286.0243897,
-  "4e08ed6109cf492b": 1796746882.4868634,
   "4e1d9ef95bc13b2a": 1796987252.301262,
   "4e46513295fa50e7": 1796974899.1386228,
   "4e50adf2272991b3": 1797091857.8202827,
@@ -3306,7 +3265,6 @@
   "ad96dad222cc80ed": 1796952672.177176,
   "adec8a322e130333": 1796887302.994671,
   "ae4acd9f520b245f": 1796879472.863039,
-  "ae4ea39c097d5c99": 1796746882.4868634,
   "ae989a40f7081fbb": 1797064279.2858253,
   "ae9b81a70167fbe6": 1797058258.3514156,
   "aea20ca7c41a04fa": 1796830282.7478774,
@@ -3511,7 +3469,6 @@
   "de9adf43f7d6b177": 1796989263.1486132,
   "def845c198cb559b": 1796922109.2080705,
   "df160831457f6104": 1796896896.9040604,
-  "df862d113482bab8": 1796746882.4868634,
   "dfa7c171c9f58f65": 1796810493.5948696,
   "dfab158fff1991ef": 1796805654.6484537,
   "dfeb208d6dc0df99": 1796968063.8192215,
