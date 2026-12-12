@@ -3,47 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "Trump'ın yardımcısı Natalie Harp, Fed yönetim kurulu üyelerine e-posta göndererek faiz indirimleri talep etti",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "aide",
-    "board",
-    "cuts",
-    "demand",
-    "emailed",
-    "fed",
-    "harp",
-    "interest",
-    "members",
-    "natalie",
-    "rate",
-    "trump"
-   ],
-   "kokler": [
-    "faiz",
-    "fed",
-    "gönde",
-    "harp",
-    "indir",
-    "kurul",
-    "natal",
-    "posta",
-    "talep",
-    "trump",
-    "yardı",
-    "yönet",
-    "üyele",
-    "ın"
-   ],
-   "kritik": false,
-   "puan": 12,
-   "varliklar": [
-    "natalie harp"
-   ],
-   "zaman": 1796789466.4764357
-  },
-  {
    "baslik": "GameStop, bitcoin rezervini boşaltarak 3.858 BTC'yi coin başına 85.200 $'dan sattı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3175,7 +3134,6 @@
   "02bb001032494232": 1796709060.9575138,
   "02e63e358d968193": 1796800271.3381183,
   "036485e88b2594e5": 1796810493.5948696,
-  "03be0814c77dd0e6": 1796703072.0073075,
   "03e273a1db406885": 1796851884.245807,
   "040318e197bad519": 1796910665.6979048,
   "042433d8f93cca39": 1796805089.0589626,
