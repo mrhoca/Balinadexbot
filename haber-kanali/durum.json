@@ -1,47 +1,7 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-11",
+ "gece_tarih": "2026-12-12",
  "gonderilenler": [
-  {
-   "baslik": "SEC personeli, Fiat Chain Foundation'a \"kullanmazsan kaybedersin\" tokeni için işlem yapmama muafiyeti verdi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "action",
-    "chain",
-    "fiat",
-    "foundation",
-    "gives",
-    "lose",
-    "no",
-    "or",
-    "relief",
-    "sec",
-    "staff",
-    "token",
-    "use"
-   ],
-   "kokler": [
-    "chain",
-    "fiat",
-    "found",
-    "işlem",
-    "kaybe",
-    "kulla",
-    "muafi",
-    "perso",
-    "sec",
-    "token",
-    "verdi",
-    "yapma"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "fiat chain foundation"
-   ],
-   "zaman": 1796842264.738447
-  },
   {
    "baslik": "Kripto yatırımcıları 2027'ye dair beklentileri değerlendirirken Fed faiz oranlarını 25 baz puan artırdı",
    "dil": "en",
@@ -2533,6 +2493,49 @@
     "solana"
    ],
    "zaman": 1797092459.932116
+  },
+  {
+   "baslik": "Bitcoin ETF'leri, cuma günkü kayıplara rağmen haftalık 571 milyon dolarlık girişle altı haftalık çıkış serisini sonlandırdı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$571",
+    "bitcoin",
+    "despite",
+    "etfs",
+    "friday",
+    "inflow",
+    "losses",
+    "million",
+    "outflow",
+    "six",
+    "snap",
+    "streak",
+    "week",
+    "weekly"
+   ],
+   "kokler": [
+    "571",
+    "altı",
+    "bitco",
+    "cuma",
+    "dolar",
+    "etf",
+    "giriş",
+    "günkü",
+    "hafta",
+    "kayıp",
+    "leri",
+    "milyo",
+    "rağme",
+    "seris",
+    "sonla",
+    "çıkış"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1797102092.318833
   }
  ],
  "gorulen": {
@@ -2708,7 +2711,6 @@
   "2d5baaf09ea2fe31": 1796802064.3148136,
   "2dc2cab24af9b94c": 1797007874.2624104,
   "2e5074b731334a59": 1796894462.392217,
-  "2e80b8b1f018f5b6": 1796755908.5565376,
   "2edfcc3bf170b9d0": 1796911292.0766377,
   "2f1154c6c00e3321": 1796842264.738447,
   "2f302ba95c7f511a": 1796983878.10657,
@@ -3120,6 +3122,7 @@
   "99a60ed6d2fb55b9": 1796974316.4564548,
   "99af6c4828b041b8": 1796983305.0441122,
   "99faa8a39be3bb6c": 1796826070.9121037,
+  "9a5c8539ef646977": 1797102092.318833,
   "9a8b624de1995f2a": 1796898062.9685302,
   "9aa65ab131ae4da7": 1796837493.7529457,
   "9ae65f9f4f0abcd0": 1796787666.9356833,
@@ -3200,7 +3203,6 @@
   "ab1432a31c3651ae": 1796936493.677692,
   "ab16aaa3466b228d": 1796761812.8841162,
   "ab450ac1a6e21ddc": 1796929870.0943644,
-  "ac775fe656d63d78": 1796755908.5565376,
   "ac9eb1f30a171f88": 1796893866.375678,
   "ad09d6acd0b67450": 1796839906.709128,
   "ad5fbab91a2a69e7": 1796993454.92196,
@@ -3248,7 +3250,6 @@
   "b7eed8432a7d5ab7": 1796967670.6594443,
   "b88e8deaa686f92a": 1797077466.377968,
   "b909ce2d672e1ae6": 1796900942.6159804,
-  "b90b289159267edb": 1796755908.5565376,
   "b986d3491dba2173": 1796758904.2689579,
   "b9dd7efd43a5feb1": 1796989263.1486132,
   "ba370011fc0b2e1e": 1796945467.3383975,
