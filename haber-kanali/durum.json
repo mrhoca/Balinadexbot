@@ -3,29 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "ICBC: Türkiye'de ücret artışları Ocak-Şubat enflasyonunu yükseltebilir",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "artış",
-    "enfla",
-    "ocak",
-    "türki",
-    "yükse",
-    "ücret",
-    "ıcbc",
-    "şubat"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "ocak şubat",
-    "ıcbc türkiye"
-   ],
-   "zaman": 1796813462.8129528
-  },
-  {
    "baslik": "Bitcoin'in gerçekleşen fiyatı, 40,8 bin dolara düşmeden bir ay önce gerilemişti",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -3808,6 +3785,7 @@
   "dd8ccd2186986260": 1796997687.776549,
   "dd9aee296fde44b9": 1797025268.258063,
   "de37f073d2843d50": 1796801483.4647317,
+  "de78862a4802f033": 1797073281.812768,
   "de9adf43f7d6b177": 1796989263.1486132,
   "def845c198cb559b": 1796922109.2080705,
   "df160831457f6104": 1796896896.9040604,
