@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin toparlanmasını sürdürerek 50 bin doların üzerine çıktı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "50",
-    "bin",
-    "bitco",
-    "dolar",
-    "sürdü",
-    "topar",
-    "çıktı",
-    "üzeri"
-   ],
-   "kritik": false,
-   "puan": 10,
-   "varliklar": [],
-   "zaman": 1796845864.488718
-  },
-  {
    "baslik": "FED'in Trump'ın faiz indirim taleplerine rağmen faizleri artırmasıyla Bitcoin ve Ether kazançlarını geri kaybetti",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2549,7 +2529,6 @@
   "1cb307a17618268e": 1796989263.1486132,
   "1ccd04e11c67a9dc": 1796922973.7434719,
   "1cde1dd3764b8ca7": 1796974899.1386228,
-  "1d0c20639899da78": 1796759490.3123143,
   "1d6e54c0050772b5": 1797012088.5376098,
   "1dac5f6cd0096952": 1796823080.176934,
   "1df069ff6170538d": 1796997060.3117797,
@@ -3248,7 +3227,6 @@
   "d1851bc88d14a25e": 1796929100.3718925,
   "d23864c0f12322e0": 1796905879.866136,
   "d25b3499c5fe6bc1": 1797025268.258063,
-  "d25c966ff7a6d03b": 1796759490.3123143,
   "d2bad0ab354bddcd": 1796823080.176934,
   "d2bd2e14ddf709ef": 1796931085.338733,
   "d2f53bb1d2864c0d": 1797004261.7221487,
@@ -3313,7 +3291,6 @@
   "e34dfb4649d940c6": 1796844084.7520053,
   "e35a23af226530d6": 1796853065.2701278,
   "e36fc2f5b93fdda8": 1796895670.0627184,
-  "e39c7cd75cad9465": 1796759490.3123143,
   "e3b9a975223071d1": 1796761290.782902,
   "e3d68a2a1453b784": 1797017472.889718,
   "e433937eda0fc2fd": 1796979109.0236492,
