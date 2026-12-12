@@ -3,81 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "İran, grip vakalarındaki artış ve yakıt kıtlığı nedeniyle ülke genelinde kapanma kararı aldı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "flu",
-    "fuel",
-    "iran",
-    "nationwide",
-    "orders",
-    "shortages",
-    "shutdown",
-    "surge"
-   ],
-   "kokler": [
-    "aldı",
-    "artış",
-    "genel",
-    "grip",
-    "iran",
-    "kapan",
-    "karar",
-    "kıtlı",
-    "neden",
-    "vakal",
-    "yakıt",
-    "ülke"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "iran"
-   ],
-   "zaman": 1796826070.9121037
-  },
-  {
-   "baslik": "Bitcoin ETF Alıcıları İki Günde 632 Milyon $ ile Geri Döndü, BTC 50.000 $'ı Test Ediyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$50k",
-    "$632m",
-    "bitcoin",
-    "buyers",
-    "days",
-    "etf",
-    "return",
-    "tests",
-    "two"
-   ],
-   "kokler": [
-    "000",
-    "50",
-    "632",
-    "alıcı",
-    "bitco",
-    "btc",
-    "döndü",
-    "ediyo",
-    "etf",
-    "geri",
-    "günde",
-    "iki",
-    "milyo",
-    "test"
-   ],
-   "kritik": false,
-   "puan": 10,
-   "varliklar": [
-    "buyers return",
-    "tests",
-    "two days"
-   ],
-   "zaman": 1796826070.9121037
-  },
-  {
    "baslik": "K33, Fed'in kararı öncesinde fiyatın 50.000 $'a doğru yükselmesiyle birlikte Bitcoin'in geçen haftaki satış dalgasında muhtemelen döngü dip seviyesine ulaştığını söylüyor.",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -2810,6 +2735,7 @@
   "186ed25a3e6e8ddb": 1796885484.7013278,
   "1892f83a0c49de9f": 1796812091.5851457,
   "18b93374d57dab81": 1796904660.1693177,
+  "18fa4e06801042d4": 1797085878.4607558,
   "18fada8993e19e90": 1796848287.209528,
   "1925dee4754a7b7c": 1796979109.0236492,
   "196b4d9beca7781c": 1796839297.6506824,
@@ -3082,7 +3008,6 @@
   "5dac2df89141ea26": 1796981517.6434484,
   "5e353cb19790aa4a": 1796989263.1486132,
   "5e444c8b98839c2c": 1797010725.4783936,
-  "5e7fa1e53c87b880": 1796739676.369989,
   "5f350152333abc49": 1796928075.18731,
   "5f3bf2bf39d0c028": 1796838070.632542,
   "5f9ae281a3af2f58": 1796922973.7434719,
