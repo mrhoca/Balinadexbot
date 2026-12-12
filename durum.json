@@ -18,22 +18,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "BlackRock, Katman 2 ücret paylaşımının Ether değerinin artmasını sağlayabileceğini söylüyor",
-   "kelimeler": [
-    "accrual",
-    "blackrock",
-    "ethereum",
-    "fee",
-    "improve",
-    "l2",
-    "may",
-    "sharing",
-    "value"
-   ],
-   "puan": 8,
-   "zaman": 1796390441.6803098
-  },
-  {
    "baslik": "CFTC, kamu yararı kuralıyla spor bahisleri denetimini pekiştirme adımı atıyor",
    "kelimeler": [
     "betting",
@@ -1907,7 +1891,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797081635.8762589,
+   "ilk:binance-futures": 1797082248.1260667,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2277,7 +2261,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1797060045.456216
+  "zaman": 1797082248.6259348
  },
  "veri_uyarilari": {
   "1796842800": 1796839266.020163,
