@@ -3,24 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "Milyonları ilgilendiren asgari ücrette süreç başlıyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "asgar",
-    "başlı",
-    "ilgil",
-    "milyo",
-    "süreç",
-    "ücret"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796795495.81236
-  },
-  {
    "baslik": "Fed toplantısı öncesi bilmeniz gerekenler",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -3014,7 +2996,6 @@
   "014bae966895437d": 1797010270.5081031,
   "017996df6eafa8f8": 1796996517.215369,
   "0275af8a199975ed": 1796938865.1851606,
-  "02bb001032494232": 1796709060.9575138,
   "02e63e358d968193": 1796800271.3381183,
   "036485e88b2594e5": 1796810493.5948696,
   "03e273a1db406885": 1796851884.245807,
@@ -4148,5 +4129,5 @@
   "ffd23e7477b3d03b": 1796884874.0496247
  },
  "kanal_hata_tarih": "2026-12-07",
- "sabah_tarih": "2026-12-11"
+ "sabah_tarih": "2026-12-12"
 }
