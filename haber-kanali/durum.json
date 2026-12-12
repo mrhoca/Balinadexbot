@@ -2570,6 +2570,48 @@
     "atom enerjisi kurumu"
    ],
    "zaman": 1797091857.8202827
+  },
+  {
+   "baslik": "\"gg no re\": Hacker, Solana protokolü Hylo'dan 12 saniyede 5,2 milyon dolar kazandı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$5",
+    "12",
+    "gg",
+    "hacker",
+    "hylo",
+    "million",
+    "nets",
+    "no",
+    "protocol",
+    "re",
+    "seconds",
+    "solana"
+   ],
+   "kokler": [
+    "12",
+    "dan",
+    "dolar",
+    "gg",
+    "hacke",
+    "hylo",
+    "kazan",
+    "milyo",
+    "no",
+    "proto",
+    "re",
+    "saniy",
+    "solan"
+   ],
+   "kritik": true,
+   "puan": 9,
+   "varliklar": [
+    "hacker",
+    "hylo",
+    "solana"
+   ],
+   "zaman": 1797092459.932116
   }
  ],
  "gorulen": {
@@ -3160,6 +3202,7 @@
   "960bb592f6ee6400": 1796989263.1486132,
   "9647946e801b5afc": 1796926882.2770247,
   "968a43c9e3a17a97": 1796899876.4114738,
+  "96e3d7f792770e12": 1797092459.932116,
   "96ffd0af4fb5c2d2": 1796922973.7434719,
   "97801fe88c861933": 1796928674.508729,
   "97c70116abb80922": 1796911782.5024161,
@@ -3237,7 +3280,6 @@
   "a7b42771118fdb2d": 1796976701.5914304,
   "a7bd117bda6165a6": 1796819476.7841976,
   "a84f35ba83c4feea": 1796908871.1973562,
-  "a89c11cb970732fa": 1796746284.2990017,
   "a8b989dbef4dc0b3": 1796817691.7716806,
   "a93c1188d6836bea": 1796895083.7528718,
   "a9450698bae1585b": 1796971302.6503358,
