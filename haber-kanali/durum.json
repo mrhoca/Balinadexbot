@@ -3,47 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "Spot bitcoin ETF'leri bir aydan uzun süredir görülen en yüksek günlük girişle 418 milyon dolar topladı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$418",
-    "biggest",
-    "bitcoin",
-    "daily",
-    "etfs",
-    "inflow",
-    "million",
-    "month",
-    "scoop",
-    "spot",
-    "up"
-   ],
-   "kokler": [
-    "418",
-    "aydan",
-    "bitco",
-    "dolar",
-    "etf",
-    "giriş",
-    "görül",
-    "günlü",
-    "leri",
-    "milyo",
-    "spot",
-    "süred",
-    "topla",
-    "uzun",
-    "yükse"
-   ],
-   "kritik": false,
-   "puan": 10,
-   "varliklar": [
-    "spot"
-   ],
-   "zaman": 1796808690.404534
-  },
-  {
    "baslik": "Çekici ihracatında yıl bitmeden 2,2 milyar dolarla rekor geldi",
    "dil": "tr",
    "fiyat_grubu": "doviz",
@@ -2909,6 +2868,29 @@
     "bayraktar gabar"
    ],
    "zaman": 1797066087.9743154
+  },
+  {
+   "baslik": "Yılın 10 ayında Türkiye'ye 9,4 milyar dolar uluslararası doğrudan yatırım geldi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "10",
+    "ayınd",
+    "dolar",
+    "doğru",
+    "geldi",
+    "milya",
+    "türki",
+    "ulusl",
+    "yatır",
+    "ye",
+    "yılın"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797068461.5707793
   }
  ],
  "gorulen": {
@@ -2949,7 +2931,6 @@
   "09b1552b26eecf11": 1796986881.7846174,
   "0a3ee011b867f4a5": 1796879472.863039,
   "0ad185d01f3fca1e": 1796767287.1921957,
-  "0b215ef454aff72a": 1796722273.8770447,
   "0b2ab80654f914a7": 1796983878.10657,
   "0b702d6d14ec1583": 1796957200.8863208,
   "0bd829571d8d6f40": 1797012670.670857,
@@ -3489,6 +3470,7 @@
   "88e3cdad45d062ca": 1796738487.4584596,
   "88ee26e2e1084dd3": 1796880065.309978,
   "88fe124b495e5005": 1796789466.4764357,
+  "8971b445f2d879cd": 1797068461.5707793,
   "89f6f397162332b6": 1796813462.8129528,
   "8a05a17becd82367": 1796917272.8432312,
   "8a2dc0a60395e98e": 1796754120.6836047,
@@ -3509,7 +3491,6 @@
   "8e5146b0d8de4c69": 1796816467.402634,
   "8eb82c9a9ddfb44c": 1796991625.8511403,
   "8efb77c0669b3bcd": 1796812860.8760536,
-  "8f308b47d6e5f31f": 1796722273.8770447,
   "8f34120e8ff186b8": 1796805654.6484537,
   "8f477ae83adb9584": 1796887302.994671,
   "8f8d6517dc8b0bfe": 1796927476.3477445,
@@ -3605,7 +3586,6 @@
   "a444245d0d9ed930": 1796968299.921048,
   "a49091690d287f73": 1796845864.488718,
   "a49e39f0fe64c14a": 1796970747.801814,
-  "a4dc95b4fc49e58c": 1796722273.8770447,
   "a50abe88e520b189": 1796787072.310122,
   "a52232c642118d9e": 1796849476.9951317,
   "a559931c61d748c0": 1796900942.6159804,
@@ -3774,6 +3754,7 @@
   "c8fed7b320f319dd": 1796795495.81236,
   "c9538fc82fcd4abc": 1796896896.9040604,
   "c9cf073c069a225a": 1796893866.375678,
+  "c9e638ee73f2382e": 1797068461.5707793,
   "ca03e48a6277380e": 1796726465.4933875,
   "ca266ef7e2063fd9": 1796811070.0976806,
   "ca51e09d792bf268": 1796847068.591806,
