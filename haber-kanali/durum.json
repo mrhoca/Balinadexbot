@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Fed'in faiz kararı ve Warsh'ün basın toplantısından çıkarılacak beş önemli ders şöyle:",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "conference",
-    "decision",
-    "fed",
-    "five",
-    "here",
-    "key",
-    "press",
-    "rate",
-    "takeaways",
-    "warsh"
-   ],
-   "kokler": [
-    "basın",
-    "beş",
-    "ders",
-    "faiz",
-    "fed",
-    "in",
-    "karar",
-    "topla",
-    "warsh",
-    "çıkar",
-    "öneml",
-    "ün",
-    "şöyle"
-   ],
-   "kritik": true,
-   "puan": 7,
-   "varliklar": [
-    "warsh's"
-   ],
-   "zaman": 1796853065.2701278
-  },
-  {
    "baslik": "Trump, İran'ın nükleer silaha sahip olmaması gerektiği için ABD'nin askerlerini ülkesine geri getiremeyeceğini söyledi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2517,7 +2479,6 @@
   "323d9c2e0a1f33be": 1796940076.8106844,
   "325bb7b39e43d781": 1796891469.9057107,
   "3307006950b3502a": 1796910665.6979048,
-  "332d4c3468b53823": 1796766686.53559,
   "33ae62dc0f4eea43": 1796813462.8129528,
   "33b3b923f034c1eb": 1796923883.2427561,
   "33d552150978d9d8": 1797110450.50729,
