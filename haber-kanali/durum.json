@@ -2294,6 +2294,33 @@
     "vergi"
    ],
    "zaman": 1797104456.9046235
+  },
+  {
+   "baslik": "Trump, hükümetin kapanmasını önlemek için bütçe tasarısını imzaladı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "avoid",
+    "bill",
+    "funding",
+    "government",
+    "shutdown",
+    "signs",
+    "trump"
+   ],
+   "kokler": [
+    "bütçe",
+    "hüküm",
+    "imzal",
+    "kapan",
+    "tasar",
+    "trump",
+    "önlem"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797114050.84515
   }
  ],
  "gorulen": {
@@ -2482,6 +2509,7 @@
   "33ae62dc0f4eea43": 1796813462.8129528,
   "33b3b923f034c1eb": 1796923883.2427561,
   "33d552150978d9d8": 1797110450.50729,
+  "3486e809791097e0": 1797114050.84515,
   "34905372476e6913": 1796937661.8266392,
   "35394845cebf84d2": 1797088263.910271,
   "3548c515680c5452": 1797060068.7138212,
