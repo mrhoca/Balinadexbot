@@ -3,24 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "Küresel borç 372 trilyon dolara ulaştı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "372",
-    "borç",
-    "dolar",
-    "küres",
-    "trily",
-    "ulaşt"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1796803870.3191128
-  },
-  {
    "baslik": "Bitcoin ETF'leri, 7,8 milyar $ tutarında altı haftalık çıkışın ardından 632 milyon $ çekti",
    "dil": "en",
    "fiyat_grubu": "",
@@ -4010,7 +3992,6 @@
   "f35b0fb3b465321f": 1796989263.1486132,
   "f35ec208f75de5fb": 1796942474.291616,
   "f384cac67a54ee1a": 1796740867.2991865,
-  "f3a7147166c787c9": 1796717459.1134367,
   "f3cc9dae172eee08": 1796735473.5299335,
   "f4373df0c035b431": 1796883675.0132878,
   "f477f8502d44c834": 1796833269.2681236,
