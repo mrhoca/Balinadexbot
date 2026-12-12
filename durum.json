@@ -21,22 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "CFTC, kamu yararı kuralıyla spor bahisleri denetimini pekiştirme adımı atıyor",
-   "kelimeler": [
-    "betting",
-    "cement",
-    "cftc",
-    "interest",
-    "moves",
-    "oversight",
-    "public",
-    "rule",
-    "sports"
-   ],
-   "puan": 6,
-   "zaman": 1796403041.7397385
-  },
-  {
    "baslik": "ABD ekonomisi, Fed'in faiz kararı öncesinde Kasım ayında 6.000 istihdam kaybetti",
    "kelimeler": [
     "000",
@@ -1067,7 +1051,6 @@
   "5bd9fe3f9af5e3b0": 1796984437.8298867,
   "5cf75c7ec2d20a00": 1796731261.176458,
   "5d258043054368cd": 1796836241.5910795,
-  "5f0b07371bdf7782": 1796489438.194401,
   "5f3bf2bf39d0c028": 1796837463.2304316,
   "5f9ae281a3af2f58": 1796923240.3559759,
   "600af5f6d9ca6d9b": 1796850639.332534,
@@ -1916,7 +1899,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797093641.6405942,
+   "ilk:binance-futures": 1797094244.829069,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
