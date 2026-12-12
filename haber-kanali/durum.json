@@ -3,46 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Ethereum Vakfı, Kuantum Tehdidine Karşı \"Savaş Moduna\" Giriyor, 2027'nin Başlarında Bir Yükseltme Planlıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "2027",
-    "against",
-    "early",
-    "enters",
-    "ethereum",
-    "eyes",
-    "foundation",
-    "mode",
-    "quantum",
-    "threat",
-    "upgrade",
-    "war"
-   ],
-   "kokler": [
-    "2027",
-    "başla",
-    "ether",
-    "giriy",
-    "karşı",
-    "kuant",
-    "modun",
-    "nin",
-    "planl",
-    "savaş",
-    "tehdi",
-    "vakfı",
-    "yükse"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "foundation enters war mode' against quantum threat eyes early upgrade"
-   ],
-   "zaman": 1796849476.9951317
-  },
-  {
    "baslik": "Fed'in faiz kararı ve Warsh'ün basın toplantısından çıkarılacak beş önemli ders şöyle:",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3320,6 +3280,7 @@
   "f477f8502d44c834": 1796833269.2681236,
   "f4bcdbf37d8a3bda": 1796839906.709128,
   "f4cbc35f939c6e1c": 1796987456.3451028,
+  "f4ed1bd2a7fae230": 1797109273.714699,
   "f530306f6d63492d": 1796998258.2552655,
   "f53767ccf57d08ed": 1796937071.2596195,
   "f5619e3a51c7c8f6": 1797005467.4738102,
