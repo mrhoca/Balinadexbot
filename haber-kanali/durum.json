@@ -3,38 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin'in gerçekleşen fiyatı, 40,8 bin dolara düşmeden bir ay önce gerilemişti",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$40",
-    "8k",
-    "before",
-    "bitcoin",
-    "crash",
-    "fell",
-    "month",
-    "price",
-    "realized"
-   ],
-   "kokler": [
-    "40",
-    "ay",
-    "bin",
-    "bitco",
-    "dolar",
-    "düşme",
-    "fiyat",
-    "geril",
-    "gerçe",
-    "in"
-   ],
-   "kritik": false,
-   "puan": 12,
-   "varliklar": [],
-   "zaman": 1796815883.259013
-  },
-  {
    "baslik": "FBI'dan uyarı: Yapay zekâ saldırıları hızlandırdığı için hacker'lar artık üç saatten kısa sürede saldırı gerçekleştirebiliyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3183,7 +3151,6 @@
   "51fc6bb0476ee890": 1796994096.4254882,
   "5267644f22f56d80": 1797004261.7221487,
   "52dea6a21a6720a5": 1796843470.3932464,
-  "5331b264bf8a4e0a": 1796728869.75057,
   "535f513b2d52b538": 1796850002.0156727,
   "5437762f13cd7110": 1796950886.6801775,
   "54729ba955e4b48e": 1796755303.247432,
