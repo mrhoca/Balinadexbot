@@ -897,6 +897,29 @@
     "solana"
    ],
    "zaman": 1797092432.2886198
+  },
+  {
+   "baslik": "Bitcoin ETF'leri, cuma günkü kayıplara rağmen haftalık 571 milyon dolarlık girişle altı haftalık çıkış serisini sonlandırdı",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$571",
+    "bitcoin",
+    "despite",
+    "etfs",
+    "friday",
+    "inflow",
+    "losses",
+    "million",
+    "outflow",
+    "six",
+    "snap",
+    "streak",
+    "week",
+    "weekly"
+   ],
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1797102636.73779
   }
  ],
  "gorulen": {
@@ -1054,6 +1077,7 @@
   "96e3d7f792770e12": 1797092432.2886198,
   "97801fe88c861933": 1796928646.5965805,
   "9828de93e91c9269": 1796780439.1640522,
+  "9a5c8539ef646977": 1797102636.73779,
   "9ca26172f88a64cf": 1796639446.2248673,
   "a049e70fb1d0534a": 1796811045.0135157,
   "a13a890175e05bc2": 1796654423.7683039,
@@ -1845,7 +1869,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797102058.4683912,
+   "ilk:binance-futures": 1797102642.3342113,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
