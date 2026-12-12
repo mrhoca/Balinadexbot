@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-11",
  "gonderilenler": [
   {
-   "baslik": "Ethereum Vakfı ve Bitmine, kuantum korkularının Ethereum'u \"savaş moduna\" sokması üzerine DC Policy Group'u destekliyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "back",
-    "bitmine",
-    "dc",
-    "ethereum",
-    "fears",
-    "foundation",
-    "group",
-    "mode",
-    "policy",
-    "put",
-    "quantum",
-    "war"
-   ],
-   "kokler": [
-    "bitmi",
-    "dc",
-    "deste",
-    "ether",
-    "group",
-    "korku",
-    "kuant",
-    "modun",
-    "polic",
-    "savaş",
-    "sokma",
-    "vakfı",
-    "üzeri"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "bitmine",
-    "dc",
-    "foundation"
-   ],
-   "zaman": 1796824898.4197345
-  },
-  {
    "baslik": "İran, grip vakalarındaki artış ve yakıt kıtlığı nedeniyle ülke genelinde kapanma kararı aldı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3305,7 +3263,6 @@
   "8845441ba16445c1": 1796904660.1693177,
   "889a3b9c4e89e660": 1796966506.6872718,
   "88e04adf1dc8c109": 1796902280.6278977,
-  "88e3cdad45d062ca": 1796738487.4584596,
   "88ee26e2e1084dd3": 1796880065.309978,
   "88fe124b495e5005": 1796789466.4764357,
   "8971b445f2d879cd": 1797068461.5707793,
