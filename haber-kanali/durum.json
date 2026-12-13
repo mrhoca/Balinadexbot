@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Dünya Altın Konseyi: Faiz indirimleri altını yükseltebilir",
-   "dil": "tr",
-   "fiyat_grubu": "altin",
-   "kelimeler": [],
-   "kokler": [
-    "altın",
-    "dünya",
-    "faiz",
-    "indir",
-    "konse",
-    "yükse"
-   ],
-   "kritik": true,
-   "puan": 11,
-   "varliklar": [
-    "altın konseyi faiz"
-   ],
-   "zaman": 1796902869.0759706
-  },
-  {
-   "baslik": "TCMB faizleri sabit tuttu",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "faizl",
-    "sabit",
-    "tcmb",
-    "tuttu"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1796902869.0759706
-  },
-  {
    "baslik": "TCMB'nin swap hariç net rezervi artıya geçti",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2527,7 +2491,6 @@
   "8ceabf8d72dfcbe6": 1796984458.9401026,
   "8cedf01ffd0ce5a9": 1797090661.1825535,
   "8de0bdcdac5b5857": 1797061857.1302192,
-  "8e5146b0d8de4c69": 1796816467.402634,
   "8eb82c9a9ddfb44c": 1796991625.8511403,
   "8f477ae83adb9584": 1796887302.994671,
   "8f8d6517dc8b0bfe": 1796927476.3477445,
