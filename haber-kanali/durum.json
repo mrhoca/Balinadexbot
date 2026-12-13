@@ -3,22 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Petrolde tanker saldırıları etkisi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "etkis",
-    "petro",
-    "saldı",
-    "tanke"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1796879472.863039
-  },
-  {
    "baslik": "Küresel piyasalarda ABD tahvillerine talep",
    "dil": "tr",
    "fiyat_grubu": "",
