@@ -3,23 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Küresel piyasalarda ABD tahvillerine talep",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "abd",
-    "küres",
-    "piyas",
-    "tahvi",
-    "talep"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796880678.6419594
-  },
-  {
    "baslik": "Küresel piyasalarda Fed sonrası dalgalı seyir",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2874,7 +2857,6 @@
   "a8b989dbef4dc0b3": 1796817691.7716806,
   "a93c1188d6836bea": 1796895083.7528718,
   "a9450698bae1585b": 1796971302.6503358,
-  "a94db0f568f6ac4b": 1796794282.1679163,
   "a967ca5a54481848": 1796875281.042926,
   "a978b621b9d0d858": 1796901669.2391922,
   "a9e4474ae46eb256": 1796798474.8807125,
@@ -3123,7 +3105,6 @@
   "ea5458af0f6201f6": 1796881860.7665603,
   "ea9ccb94bab926c2": 1797013263.3486297,
   "eac2248c9dfdf275": 1796924222.9944742,
-  "eadfad2931d70365": 1796794282.1679163,
   "eae58aec0f20a95f": 1797003657.5167909,
   "eafb87dd4faf220b": 1796919662.2342844,
   "eb0b3cd782f25c49": 1796986260.39002,
