@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Nestlé veri ihlalini doğruladı: Hacker'lar 80 milyon dolar tutarında Bitcoin ve Monero talep ediyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$80",
-    "bitcoin",
-    "breach",
-    "confirms",
-    "data",
-    "demand",
-    "hackers",
-    "million",
-    "monero",
-    "nestl"
-   ],
-   "kokler": [
-    "80",
-    "bitco",
-    "dolar",
-    "doğru",
-    "ediyo",
-    "hacke",
-    "ihlal",
-    "lar",
-    "milyo",
-    "moner",
-    "nestl",
-    "talep",
-    "tutar",
-    "veri"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "nestlé"
-   ],
-   "zaman": 1796936493.677692
-  },
-  {
    "baslik": "Üç kat kaldıraçlı Bitcoin ETF'si, işlem gördüğü ilk günde %16,5 değer kaybetti",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1905,6 +1866,7 @@
   "7352ed17aa285bde": 1797144059.7466106,
   "7375a549dd2032ea": 1796973100.2867427,
   "7415e74f259a0d70": 1796891469.9057107,
+  "744bdb3581d694ac": 1797196255.4775317,
   "7455e3ba44cde00b": 1797046276.4948852,
   "745eb5d235fbbda2": 1796916015.4657815,
   "745ff94000deae16": 1796894462.392217,
