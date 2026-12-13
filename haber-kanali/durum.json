@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Altın külçeleri ve güvenlik yamaları: Zenginler servetlerini yapay zekâ destekli bilgisayar korsanlarından nasıl koruyor?",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ai",
-    "bars",
-    "fortunes",
-    "gold",
-    "hackers",
-    "how",
-    "patches",
-    "protecting",
-    "security",
-    "wealthy"
-   ],
-   "kokler": [
-    "altın",
-    "bilgi",
-    "deste",
-    "güven",
-    "korsa",
-    "koruy",
-    "külçe",
-    "nasıl",
-    "serve",
-    "yamal",
-    "yapay",
-    "zek",
-    "zengi"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "ai"
-   ],
-   "zaman": 1796908269.2502434
-  },
-  {
    "baslik": "ABD'de enflasyon yıllık bazda yüzde 3,7 arttı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2041,7 +2003,6 @@
   "2f1154c6c00e3321": 1796842264.738447,
   "2f302ba95c7f511a": 1796983878.10657,
   "2f35fc68530db831": 1797164473.2935328,
-  "2f548537b7a3f56e": 1796821869.9552164,
   "2f5e35c9f3b91f3d": 1796974316.4564548,
   "2fe4c965af7fd884": 1797061202.319736,
   "30f0a603849f3ada": 1796996517.215369,
@@ -2628,7 +2589,6 @@
   "d82b43a5237799a6": 1796884874.0496247,
   "d9872f5906a599c3": 1796983305.0441122,
   "d9b55c260268b029": 1796907062.1121323,
-  "d9c21fef896b4213": 1796821869.9552164,
   "d9f259ef18e5f89a": 1796830282.7478774,
   "da4631405e8f56a3": 1796826070.9121037,
   "db16b9b0fbb0c46e": 1796840461.666042,
@@ -2643,7 +2603,6 @@
   "dcdad7fd888659bd": 1796989263.1486132,
   "dce9fd644c877e97": 1796975483.5254586,
   "dd342eed403280c5": 1796845268.3385034,
-  "dd797fd94bbed760": 1796821869.9552164,
   "dd8ccd2186986260": 1796997687.776549,
   "dd9aee296fde44b9": 1797025268.258063,
   "de78862a4802f033": 1797073281.812768,
