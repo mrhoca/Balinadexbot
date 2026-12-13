@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "DeepSeek, halka arzda 250 milyar dolarlık değerleme hedefliyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "250",
-    "arzda",
-    "deeps",
-    "değer",
-    "dolar",
-    "halka",
-    "hedef",
-    "milya"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1796926882.2770247
-  },
-  {
    "baslik": "Fed faiz oranlarını yükseltirken Affirm, kendi bankasını kurmak için FDIC onayını aldı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2385,6 +2365,7 @@
   "d9872f5906a599c3": 1796983305.0441122,
   "d9b55c260268b029": 1796907062.1121323,
   "d9c21fef896b4213": 1797168680.0647867,
+  "db16b9b0fbb0c46e": 1797186155.6163251,
   "db8dcf5d7678643e": 1796983878.10657,
   "db9d925ce6f697cc": 1797152247.8196244,
   "dc14fbec769e259e": 1796947866.5104618,
