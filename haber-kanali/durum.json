@@ -3,67 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Ekonomistler TCMB'nin Aralık ayı faiz kararı için ne dedi?",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "aralı",
-    "ayı",
-    "dedi",
-    "ekono",
-    "faiz",
-    "karar",
-    "ne",
-    "nin",
-    "tcmb"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "tcmb aralık"
-   ],
-   "zaman": 1796905879.866136
-  },
-  {
-   "baslik": "Trump dünyanın en düşük faiz oranlarını istiyor. İşte İsviçre'nin faiz oranlarını nasıl sıfırda tuttuğu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "here",
-    "how",
-    "interest",
-    "lowest",
-    "rates",
-    "staying",
-    "switzerland",
-    "trump",
-    "wants",
-    "world",
-    "zero"
-   ],
-   "kokler": [
-    "dünya",
-    "düşük",
-    "faiz",
-    "istiy",
-    "isviç",
-    "işte",
-    "nasıl",
-    "nin",
-    "oranl",
-    "sıfır",
-    "trump",
-    "tuttu"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "switzerland"
-   ],
-   "zaman": 1796905879.866136
-  },
-  {
    "baslik": "15 yılı aşkın bir süredir hareketsiz olan Bitcoin balinası, ilk kez 28 milyon dolar değerinde BTC'yi hareket ettirdi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2193,7 +2132,6 @@
   "3d644b1a36aca466": 1796898668.8852928,
   "3d8adc9fad5ab34c": 1796844084.7520053,
   "3d9dc355db6649af": 1796920282.8905554,
-  "3dac07057dcc925b": 1796819476.7841976,
   "3ed0b6af1bc47fb2": 1796905879.866136,
   "3ef9769ecacec545": 1796903465.7061439,
   "3f1c3cfe4587f5a5": 1797021094.6103137,
@@ -2557,7 +2495,6 @@
   "a6cd09ccd1139b66": 1796910665.6979048,
   "a705f1f29b7af295": 1796988668.022215,
   "a7b42771118fdb2d": 1796976701.5914304,
-  "a7bd117bda6165a6": 1796819476.7841976,
   "a84f35ba83c4feea": 1796908871.1973562,
   "a93c1188d6836bea": 1796895083.7528718,
   "a9450698bae1585b": 1796971302.6503358,
@@ -2602,7 +2539,6 @@
   "b48bb39f6a478d99": 1796979721.0179348,
   "b4965bddf4d09e8f": 1797061857.1302192,
   "b4a61f89b094ffa1": 1796972518.7490118,
-  "b4eda1850274f39b": 1796819476.7841976,
   "b50aee56c6c189f7": 1797021663.1554697,
   "b5a67b2788351afb": 1796886687.2958794,
   "b5b726778b17110a": 1796928674.508729,
@@ -2731,7 +2667,6 @@
   "d5a17edc44609176": 1796930467.8588367,
   "d5ce324214896840": 1797011459.4023108,
   "d664d4d2bc5100f2": 1796992869.1628351,
-  "d6863ac53be848bb": 1796819476.7841976,
   "d6af318e169c46a8": 1796990481.8728542,
   "d748e3866f0733e3": 1796842264.738447,
   "d7ab1e4fc9b941a0": 1796920874.8195145,
