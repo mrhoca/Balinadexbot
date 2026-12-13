@@ -3,31 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Dünya Altın Konseyi: Altın 2027'de ABD faizleri ve yapay zeka hisselerinin gölgesinde şekillenecek",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "2027",
-    "abd",
-    "altın",
-    "dünya",
-    "faizl",
-    "gölge",
-    "hisse",
-    "konse",
-    "yapay",
-    "zeka",
-    "şekil"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "altın konseyi altın abd"
-   ],
-   "zaman": 1796901669.2391922
-  },
-  {
    "baslik": "Dünya Altın Konseyi: Faiz indirimleri altını yükseltebilir",
    "dil": "tr",
    "fiyat_grubu": "altin",
@@ -2446,7 +2421,6 @@
   "6e339a09855ee62e": 1796886687.2958794,
   "6e5ebfeb812e7968": 1797009067.1623821,
   "6e8d1e84403a0caf": 1796974316.4564548,
-  "6eaa7c49e1fe84bd": 1796815266.5385816,
   "6eac8d8ca1fb5df4": 1796837493.7529457,
   "6eb79458751d209c": 1797006058.266171,
   "6ebd41a2b1438641": 1796824898.4197345,
@@ -2939,7 +2913,6 @@
   "f70e40288036ae02": 1797117890.3954544,
   "f7b5e5f4ae7220ce": 1796947285.9411845,
   "f7c00ceb8cc01905": 1796966506.6872718,
-  "f7d64c5728101215": 1796815266.5385816,
   "f839a9c4f07e183a": 1796864479.7871754,
   "f8961d25640c147f": 1796900942.6159804,
   "f8d98624b0151113": 1796975483.5254586,
