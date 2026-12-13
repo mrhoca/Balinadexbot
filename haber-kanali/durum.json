@@ -3,75 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "Altın, rekor seviyesinden üçte bir oranında düştü. Morgan Stanley ve Dünya Altın Konseyi neden hâlâ bir toparlanma potansiyeli görüyor?",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "council",
-    "gold",
-    "high",
-    "morgan",
-    "plunged",
-    "potential",
-    "rebound",
-    "record",
-    "see",
-    "stanley",
-    "still",
-    "third",
-    "why",
-    "world"
-   ],
-   "kokler": [
-    "altın",
-    "dünya",
-    "düştü",
-    "görüy",
-    "konse",
-    "morga",
-    "neden",
-    "oranı",
-    "potan",
-    "rekor",
-    "seviy",
-    "stanl",
-    "topar",
-    "üçte"
-   ],
-   "kritik": false,
-   "puan": 11,
-   "varliklar": [
-    "council",
-    "morgan stanley",
-    "world"
-   ],
-   "zaman": 1796900483.8794713
-  },
-  {
-   "baslik": "Türkiye Cumhuriyet Merkez Bankası politika faizini yüzde 36'da sabit bıraktı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "36",
-    "banka",
-    "bırak",
-    "cumhu",
-    "faizi",
-    "merke",
-    "polit",
-    "sabit",
-    "türki",
-    "yüzde"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "cumhuriyet merkez bankası"
-   ],
-   "zaman": 1796900942.6159804
-  },
-  {
    "baslik": "Merkez Bankası faiz kararını açıkladı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2403,7 +2334,6 @@
   "473157e56acbe819": 1797144662.5386648,
   "47da107f704b176b": 1796928674.508729,
   "489fdbd4c8ca4185": 1796965322.216071,
-  "4909401e99b0f701": 1796814084.4177828,
   "493014f6e93768b5": 1796865663.8583195,
   "497b86b3d41ccbb3": 1796890860.9213398,
   "49d7b9b0c9ba4ad9": 1796821301.1059666,
@@ -2491,7 +2421,6 @@
   "628d332edb2c31ae": 1796887302.994671,
   "62941d56d0afd87a": 1796913085.2639983,
   "62f69da19d051ca3": 1797056471.4841557,
-  "6358a27aa28b00f9": 1796814084.4177828,
   "635923b82ede7657": 1796834483.6099749,
   "635b38748a7a4712": 1796843470.3932464,
   "6360faf0b570cc18": 1797024059.471254,
@@ -2594,7 +2523,6 @@
   "7ab94b471e61a524": 1796889059.905687,
   "7ada91f303a6ea49": 1796946064.353739,
   "7b05023e8b4b8060": 1797156074.8048773,
-  "7b75ad196997e42b": 1796814084.4177828,
   "7bb6537c79807774": 1796989263.1486132,
   "7ce9ebf07c3f4687": 1796912475.5646477,
   "7d258b61b4541706": 1796902280.6278977,
@@ -3039,7 +2967,6 @@
   "f936712e88ea0bf5": 1796926882.2770247,
   "f93becede667ccad": 1796986260.39002,
   "f94fc7fd65e6ab3a": 1796910665.6979048,
-  "f95224618d0bc31f": 1796814084.4177828,
   "f9bf1338ec7f2c6d": 1797072660.3910527,
   "fa46f47cf8fc8226": 1796876459.1598852,
   "fa5cf93de0eb3787": 1796814671.6352026,
