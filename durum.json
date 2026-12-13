@@ -973,7 +973,6 @@
   "cdbdd788e4730432": 1796937638.9740229,
   "cf6d4ce7423fb59a": 1796810457.8673778,
   "d25b3499c5fe6bc1": 1797025239.8677504,
-  "d520d2dd387aa27a": 1796543436.487851,
   "d5336c891cd2c978": 1796633437.5617924,
   "d5a17edc44609176": 1796930443.730567,
   "d664d4d2bc5100f2": 1796992837.3609211,
@@ -1710,7 +1709,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797148234.321532,
+   "ilk:binance-futures": 1797148855.1737022,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2001,86 +2000,74 @@
  "takvim": {
   "olaylar": [
    {
-    "baslik": "Federal Funds Rate",
-    "beklenti": "4.25%",
-    "onceki": "4.00%",
-    "zaman": 1796842800.0
-   },
-   {
-    "baslik": "FOMC Economic Projections",
+    "baslik": "FOMC Member Musalem Speaks",
     "beklenti": "",
     "onceki": "",
-    "zaman": 1796842800.0
+    "zaman": 1797255000.0
    },
    {
-    "baslik": "FOMC Statement",
+    "baslik": "FOMC Member Bowman Speaks",
     "beklenti": "",
     "onceki": "",
-    "zaman": 1796842800.0
+    "zaman": 1797336000.0
    },
    {
-    "baslik": "FOMC Press Conference",
-    "beklenti": "",
-    "onceki": "",
-    "zaman": 1796844600.0
-   },
-   {
-    "baslik": "Core CPI m/m",
+    "baslik": "Core PPI m/m",
     "beklenti": "0.2%",
     "onceki": "0.3%",
-    "zaman": 1796909400.0
+    "zaman": 1797341400.0
    },
    {
-    "baslik": "Core CPI y/y",
-    "beklenti": "2.9%",
-    "onceki": "2.6%",
-    "zaman": 1796909400.0
+    "baslik": "PPI m/m",
+    "beklenti": "-0.2%",
+    "onceki": "0.3%",
+    "zaman": 1797341400.0
    },
    {
-    "baslik": "CPI m/m",
+    "baslik": "FOMC Member Bowman Speaks",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1797346800.0
+   },
+   {
+    "baslik": "FOMC Member Williams Speaks",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1797358500.0
+   },
+   {
+    "baslik": "Core Retail Sales m/m",
     "beklenti": "-0.1%",
-    "onceki": "0.4%",
-    "zaman": 1796909400.0
+    "onceki": "0.6%",
+    "zaman": 1797427800.0
    },
    {
-    "baslik": "CPI y/y",
-    "beklenti": "3.7%",
-    "onceki": "3.7%",
-    "zaman": 1796909400.0
+    "baslik": "Retail Sales m/m",
+    "beklenti": "0.0%",
+    "onceki": "0.2%",
+    "zaman": 1797427800.0
+   },
+   {
+    "baslik": "FOMC Member Bowman Speaks",
+    "beklenti": "",
+    "onceki": "",
+    "zaman": 1797429600.0
    },
    {
     "baslik": "Unemployment Claims",
-    "beklenti": "192K",
-    "onceki": "181K",
-    "zaman": 1796909400.0
+    "beklenti": "195K",
+    "onceki": "193K",
+    "zaman": 1797514200.0
    },
    {
-    "baslik": "FOMC Member Barkin Speaks",
-    "beklenti": "",
-    "onceki": "",
-    "zaman": 1797000000.0
-   },
-   {
-    "baslik": "FOMC Member Goolsbee Speaks",
-    "beklenti": "",
-    "onceki": "",
-    "zaman": 1797000000.0
-   },
-   {
-    "baslik": "FOMC Member Waller Speaks",
-    "beklenti": "",
-    "onceki": "",
-    "zaman": 1797015600.0
-   },
-   {
-    "baslik": "FOMC Member Cook Speaks",
-    "beklenti": "",
-    "onceki": "",
-    "zaman": 1797016500.0
+    "baslik": "Revised UoM Consumer Sentiment",
+    "beklenti": "55.8",
+    "onceki": "55.7",
+    "zaman": 1797606000.0
    }
   ],
   "surum": 2,
-  "zaman": 1797126639.4758825
+  "zaman": 1797148855.6544547
  },
  "veri_uyarilari": {
   "1796909400": 1796905851.181393,
