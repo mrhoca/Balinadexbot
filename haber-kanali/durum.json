@@ -3,47 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "15 yılı aşkın bir süredir hareketsiz olan Bitcoin balinası, ilk kez 28 milyon dolar değerinde BTC'yi hareket ettirdi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$28",
-    "15",
-    "bitcoin",
-    "dormant",
-    "first",
-    "million",
-    "moves",
-    "time",
-    "whale",
-    "years"
-   ],
-   "kokler": [
-    "15",
-    "28",
-    "aşkın",
-    "balin",
-    "bitco",
-    "btc",
-    "değer",
-    "dolar",
-    "ettir",
-    "harek",
-    "ilk",
-    "kez",
-    "milyo",
-    "süred",
-    "yi",
-    "yılı"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "dormant"
-   ],
-   "zaman": 1796907062.1121323
-  },
-  {
    "baslik": "Altın külçeleri ve güvenlik yamaları: Zenginler servetlerini yapay zekâ destekli bilgisayar korsanlarından nasıl koruyor?",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2800,7 +2759,6 @@
   "fc0981e905b85af9": 1796848865.1456432,
   "fc11b79ad6fc1fda": 1796833269.2681236,
   "fc39f1c0a3d81d7b": 1796929100.3718925,
-  "fc6075bc18faf5ec": 1796820062.3952305,
   "fcb94f004188b187": 1796826070.9121037,
   "fd350df0d206c951": 1797004261.7221487,
   "fd6742e243d7911f": 1796856075.8054035,
