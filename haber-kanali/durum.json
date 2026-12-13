@@ -3,80 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "ABD enflasyon verileri ve Fed'in görünümü piyasaları etkilerken Bitcoin 47 bin dolara geriledi",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$47k",
-    "bitcoin",
-    "data",
-    "fed",
-    "inflation",
-    "markets",
-    "outlook",
-    "sinks",
-    "us",
-    "weigh"
-   ],
-   "kokler": [
-    "47",
-    "abd",
-    "bin",
-    "bitco",
-    "dolar",
-    "enfla",
-    "etkil",
-    "fed",
-    "geril",
-    "görün",
-    "in",
-    "piyas",
-    "veril"
-   ],
-   "kritik": true,
-   "puan": 15,
-   "varliklar": [],
-   "zaman": 1796922109.2080705
-  },
-  {
-   "baslik": "İrlandalı Uyuşturucu Satıcısının \"Kaybolan\" Bitcoin'lerinden 24 Milyon Dolarlık Daha Coinbase'e Aktarıldı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$24m",
-    "another",
-    "bitcoin",
-    "coinbase",
-    "dealer",
-    "drug",
-    "irish",
-    "lost",
-    "moves"
-   ],
-   "kokler": [
-    "24",
-    "aktar",
-    "bitco",
-    "coinb",
-    "dolar",
-    "irlan",
-    "kaybo",
-    "lerin",
-    "milyo",
-    "satıc",
-    "uyuşt"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "another",
-    "coinbase",
-    "irish drug dealer's lost'",
-    "moves"
-   ],
-   "zaman": 1796922109.2080705
-  },
-  {
    "baslik": "IMF'den Fed'in faiz artırımına destek",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1778,6 +1704,58 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1797171057.7001474
+  },
+  {
+   "baslik": "Yaptırım uygulanan Rus şirketi A7, 10 milyar dolarlık bir planla Moskova'daki nakit parayı Tether'in USDT'siyle takas etti: FT",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$10",
+    "a7",
+    "billion",
+    "cash",
+    "firm",
+    "ft",
+    "moscow",
+    "russian",
+    "sanctioned",
+    "scheme",
+    "swapped",
+    "tether",
+    "usdt"
+   ],
+   "kokler": [
+    "10",
+    "a7",
+    "daki",
+    "dolar",
+    "ft",
+    "in",
+    "milya",
+    "mosko",
+    "nakit",
+    "paray",
+    "planl",
+    "rus",
+    "siyle",
+    "takas",
+    "tethe",
+    "usdt",
+    "uygul",
+    "yaptı",
+    "şirke"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "a7",
+    "ft",
+    "moscow",
+    "sanctioned russian",
+    "tether",
+    "usdt"
+   ],
+   "zaman": 1797181372.3987317
   }
  ],
  "gorulen": {
@@ -1959,6 +1937,7 @@
   "386a1593cae1d97e": 1797028869.0561235,
   "388eea58f1ed7906": 1796895670.0627184,
   "389bd6742a9b2e57": 1796902869.0759706,
+  "38fe9cee1c15f652": 1797181372.3987317,
   "39ed980ccb43c161": 1796891469.9057107,
   "39fc61835ac46078": 1796981517.6434484,
   "3a04aafe1e137d7b": 1796932889.338015,
@@ -2071,7 +2050,6 @@
   "5bd9fe3f9af5e3b0": 1796983878.10657,
   "5c7b5734df98cc07": 1796890282.0440233,
   "5ca62cf177705094": 1797025005.5184684,
-  "5d258043054368cd": 1796835698.60181,
   "5d48939495a971cc": 1796988071.7231731,
   "5d7085c7becda6e8": 1797093664.7584956,
   "5d8d7ca9d2d61dd2": 1796984458.9401026,
@@ -2508,7 +2486,6 @@
   "db2667120d8be366": 1796836268.3401606,
   "db8dcf5d7678643e": 1796983878.10657,
   "db9d925ce6f697cc": 1797152247.8196244,
-  "dbb32084c162a37c": 1796835698.60181,
   "dc14fbec769e259e": 1796947866.5104618,
   "dcaf9c0ce228448b": 1797081068.655433,
   "dcb6b62fc3ce396b": 1796894462.392217,
