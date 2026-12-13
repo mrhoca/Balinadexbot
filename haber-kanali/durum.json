@@ -1,34 +1,7 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-12",
+ "gece_tarih": "2026-12-13",
  "gonderilenler": [
-  {
-   "baslik": "IBM, kuantum bilişimden 10 yıl içinde yıllık 30 milyar dolarlık gelir potansiyeli öngörüyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "10",
-    "30",
-    "biliş",
-    "dolar",
-    "gelir",
-    "içind",
-    "kuant",
-    "milya",
-    "potan",
-    "yıl",
-    "yıllı",
-    "öngör",
-    "ıbm"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "ıbm"
-   ],
-   "zaman": 1796929100.3718925
-  },
   {
    "baslik": "İran savaşı Amerikan ailelerine kişi başı 2.340 dolara mal oluyor. Fed'in faiz artırımları işleri daha da kötüleştirebilir.",
    "dil": "en",
@@ -1741,7 +1714,6 @@
   "2743c3e61f19a4ed": 1796881257.498577,
   "27acbf0932622ac2": 1796989263.1486132,
   "282472c32f6b16ed": 1797156074.8048773,
-  "283327e5b7a3f178": 1796842539.1991453,
   "2872f6c82ce7b1ec": 1796993454.92196,
   "287de944efa69ea8": 1796936493.677692,
   "28d7f9c59abc5200": 1797043856.7141674,
@@ -1759,7 +1731,6 @@
   "2dc2cab24af9b94c": 1797007874.2624104,
   "2e5074b731334a59": 1796894462.392217,
   "2edfcc3bf170b9d0": 1796911292.0766377,
-  "2f1154c6c00e3321": 1796842264.738447,
   "2f302ba95c7f511a": 1796983878.10657,
   "2f35fc68530db831": 1797164473.2935328,
   "2f5e35c9f3b91f3d": 1796974316.4564548,
@@ -2318,7 +2289,6 @@
   "d62b67d03757f7a6": 1797177062.2937112,
   "d664d4d2bc5100f2": 1796992869.1628351,
   "d6af318e169c46a8": 1796990481.8728542,
-  "d748e3866f0733e3": 1796842264.738447,
   "d7ab1e4fc9b941a0": 1796920874.8195145,
   "d7d0052bf27936c4": 1797067266.957304,
   "d82b43a5237799a6": 1796884874.0496247,
