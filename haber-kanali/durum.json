@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-12",
  "gonderilenler": [
   {
-   "baslik": "TCMB'den bankalara TL payı hedefinde geçici esneklik",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "banka",
-    "den",
-    "esnek",
-    "geçic",
-    "hedef",
-    "payı",
-    "tcmb",
-    "tl"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796876459.1598852
-  },
-  {
    "baslik": "Petrolde tanker saldırıları etkisi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2858,7 +2838,6 @@
   "9b2a40c795bfae97": 1796855481.549113,
   "9b936898c1896d91": 1796903465.7061439,
   "9ba83a78a1527d4d": 1796941264.7025018,
-  "9bb6901273eb4161": 1796790169.2819,
   "9bd044ef4e6435ed": 1796880065.309978,
   "9bd5ec63a70dc618": 1796997060.3117797,
   "9be0d95d9e2d6a51": 1796859002.0307436,
