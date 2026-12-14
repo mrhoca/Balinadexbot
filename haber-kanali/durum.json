@@ -3,43 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Üç kat kaldıraçlı Bitcoin ETF'si, işlem gördüğü ilk günde %16,5 değer kaybetti",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "16",
-    "bitcoin",
-    "day",
-    "etf",
-    "first",
-    "leveraged",
-    "sheds",
-    "trading",
-    "triple"
-   ],
-   "kokler": [
-    "16",
-    "bitco",
-    "değer",
-    "etf",
-    "gördü",
-    "günde",
-    "ilk",
-    "işlem",
-    "kaldı",
-    "kat",
-    "kaybe",
-    "si",
-    "üç"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "triple-leveraged"
-   ],
-   "zaman": 1796962257.3226514
-  },
-  {
    "baslik": "ABD Temsilciler Meclisi, hükümetin kapanması yaklaşırken İran savaşına son verme kararını ilerletti",
    "dil": "en",
    "fiyat_grubu": "",
