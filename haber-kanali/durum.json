@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Goldman Sachs, satın almalar stratejiyi değiştirdiği için Bitcoin gelir ETF'sini rafa kaldırıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "acquisitions",
-    "bitcoin",
-    "change",
-    "etf",
-    "goldman",
-    "income",
-    "playbook",
-    "sachs",
-    "scraps"
-   ],
-   "kokler": [
-    "almal",
-    "bitco",
-    "değiş",
-    "etf",
-    "gelir",
-    "goldm",
-    "kaldı",
-    "rafa",
-    "sachs",
-    "satın",
-    "sini",
-    "strat"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "goldman sachs"
-   ],
-   "zaman": 1797010725.4783936
-  },
-  {
    "baslik": "Fed'in enflasyon konusundaki tutumunu değiştirmesine ve faiz oranlarını artırma konusunda sert konuşmaya başlamasına ne sebep oldu?",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1319,6 +1283,49 @@
    "puan": 16,
    "varliklar": [],
    "zaman": 1797267686.4211934
+  },
+  {
+   "baslik": "Yapay Zekâ Kullanan Hacker'lar NASA'ya ve ABD Devlet Kurumlarına Sızmak İçin Microsoft'taki Güvenlik Açığından Yararlanıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "agencies",
+    "ai",
+    "breach",
+    "exploit",
+    "flaw",
+    "government",
+    "hackers",
+    "microsoft",
+    "nasa",
+    "us"
+   ],
+   "kokler": [
+    "abd",
+    "açığı",
+    "devle",
+    "güven",
+    "hacke",
+    "kulla",
+    "kurum",
+    "lar",
+    "micro",
+    "nasa",
+    "sızma",
+    "taki",
+    "ya",
+    "yapay",
+    "yarar",
+    "zek"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "ai hackers exploit microsoft flaw",
+    "breach nasa",
+    "government agencies"
+   ],
+   "zaman": 1797270224.7368543
   }
  ],
  "gorulen": {
@@ -1371,7 +1378,6 @@
   "113ee326ec7300f0": 1797238882.9871345,
   "11494ddaf89df833": 1797066423.2504034,
   "121d936d2585963c": 1797249682.2687736,
-  "1277ecc32e618ba5": 1796924469.6965578,
   "128eee193ce06971": 1796950886.6801775,
   "12fad47065427db6": 1796989263.1486132,
   "133ee9f847e24f5b": 1797260493.6124306,
@@ -1540,6 +1546,7 @@
   "5267644f22f56d80": 1797004261.7221487,
   "5355f195ee4ae220": 1797165068.2237298,
   "5437762f13cd7110": 1796950886.6801775,
+  "556ec785b43c60b0": 1797270224.7368543,
   "5577b62bc7a61dc4": 1797255086.406168,
   "55d078421e123389": 1796990481.8728542,
   "55fe9b9d76c23109": 1797237089.3643935,
@@ -1699,7 +1706,6 @@
   "8668ea0ce11a6899": 1796974899.1386228,
   "867cb32698a5b8e7": 1797249682.2687736,
   "86db380032ed2387": 1797258066.547299,
-  "87f0a52d8cb3e308": 1796924222.9944742,
   "881148c3dba6dc42": 1797228658.4645984,
   "882d3d6ad49f0034": 1797228078.9510548,
   "889a3b9c4e89e660": 1796966506.6872718,
@@ -1818,6 +1824,7 @@
   "b2e6d2e9105c913f": 1797248371.5794635,
   "b3050de32671165c": 1797041679.2356904,
   "b335ddbc74a5ffd2": 1796974316.4564548,
+  "b34a5ec440ee3b32": 1797270224.7368543,
   "b37287773d3f7bd2": 1796989263.1486132,
   "b393a5098402cb10": 1797265255.8495486,
   "b3f94ea5d848a2f5": 1797251488.8963673,
@@ -1983,7 +1990,6 @@
   "e9a706b2a40abff0": 1796965906.4434173,
   "e9c8eb1343535342": 1797258066.547299,
   "ea9ccb94bab926c2": 1797013263.3486297,
-  "eac2248c9dfdf275": 1796924222.9944742,
   "eae58aec0f20a95f": 1797003657.5167909,
   "eb0b3cd782f25c49": 1796986260.39002,
   "eb855dac8f08dc9c": 1796937071.2596195,
