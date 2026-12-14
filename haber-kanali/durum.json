@@ -1498,6 +1498,41 @@
     "usdt"
    ],
    "zaman": 1797181372.3987317
+  },
+  {
+   "baslik": "Bitcoin sahipleri bir hafta içinde kuantum bilgisayarlarına karşı savunmasız adreslerden 30 milyar dolar çıkardı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$30b",
+    "addresses",
+    "bitcoin",
+    "holders",
+    "moved",
+    "out",
+    "quantum",
+    "vulnerable",
+    "week"
+   ],
+   "kokler": [
+    "30",
+    "adres",
+    "bilgi",
+    "bitco",
+    "dolar",
+    "hafta",
+    "içind",
+    "karşı",
+    "kuant",
+    "milya",
+    "sahip",
+    "savun",
+    "çıkar"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1797220877.3591206
   }
  ],
  "gorulen": {
@@ -2008,7 +2043,6 @@
   "a84f35ba83c4feea": 1796908871.1973562,
   "a93c1188d6836bea": 1796895083.7528718,
   "a9450698bae1585b": 1796971302.6503358,
-  "a967ca5a54481848": 1796875281.042926,
   "a978b621b9d0d858": 1796901669.2391922,
   "aa30a489ee7b58db": 1796994656.2101958,
   "aa6c019c15748b5f": 1797001286.0243897,
@@ -2167,6 +2201,7 @@
   "d62b67d03757f7a6": 1797177062.2937112,
   "d664d4d2bc5100f2": 1796992869.1628351,
   "d6af318e169c46a8": 1796990481.8728542,
+  "d72b5cbbbe2cff83": 1797220877.3591206,
   "d7ab1e4fc9b941a0": 1796920874.8195145,
   "d7d0052bf27936c4": 1797067266.957304,
   "d82b43a5237799a6": 1796884874.0496247,
