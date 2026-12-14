@@ -761,6 +761,29 @@
     "solana"
    ],
    "zaman": 1797146433.961759
+  },
+  {
+   "baslik": "Kripto uygulaması Bamboo, gönüllü idareye geçtikten sonra para çekme işlemlerini durdurdu; 18,4 milyon dolar tutarındaki kullanıcı fonu tehlikede",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$18",
+    "administration",
+    "app",
+    "bamboo",
+    "crypto",
+    "funds",
+    "halts",
+    "million",
+    "stake",
+    "user",
+    "voluntary",
+    "withdrawals"
+   ],
+   "puan": 8,
+   "varliklar": [
+    "bamboo"
+   ],
+   "zaman": 1797236436.0102582
   }
  ],
  "gorulen": {
@@ -851,6 +874,7 @@
   "51f3ec74206cd0b8": 1796980860.4612741,
   "54a8a6710432169a": 1796747469.5978668,
   "55d078421e123389": 1796990456.3398216,
+  "55fe9b9d76c23109": 1797236436.0102582,
   "564026f2cee97248": 1796945021.8761008,
   "58f4778ad83f8731": 1796814639.2473397,
   "5acc94bf7ea83840": 1796796059.1629684,
@@ -949,6 +973,7 @@
   "c023d1a79cf39114": 1796926241.7669451,
   "c23c6ecd899301d8": 1796835037.8098674,
   "c25ae023f8ec31f6": 1796903437.8126593,
+  "c32048b213a86418": 1797236436.0102582,
   "c3fea0259c0083ee": 1796961656.4818752,
   "c4be1165f9b942d5": 1797054032.4520333,
   "c57225977764e88a": 1796736040.7207754,
@@ -1702,7 +1727,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797235844.9320338,
+   "ilk:binance-futures": 1797236441.1753087,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2060,7 +2085,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1797214834.9064302
+  "zaman": 1797236441.8155038
  },
  "veri_uyarilari": {
   "1797000000": 1796996468.8444238,
