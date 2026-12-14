@@ -3,24 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Piyasanın yıl sonu enflasyon beklentisi düştü",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "bekle",
-    "düştü",
-    "enfla",
-    "piyas",
-    "sonu",
-    "yıl"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1796976080.9821665
-  },
-  {
    "baslik": "Türkiye'nin su ürünleri ihracatı yıl bitmeden rekor tazeledi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1450,6 +1432,23 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797234655.064262
+  },
+  {
+   "baslik": "İthal otomobil satışlarında sert düşüş",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "düşüş",
+    "ithal",
+    "otomo",
+    "satış",
+    "sert"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797235873.3505337
   }
  ],
  "gorulen": {
@@ -1606,6 +1605,7 @@
   "35839cdbae89c068": 1796982104.3419695,
   "35ddfb0aa0461c94": 1797003657.5167909,
   "3629c79350d7bed3": 1797115860.8864038,
+  "366dd92854aae732": 1797235873.3505337,
   "3701bb327d46490e": 1796983878.10657,
   "379364a6caa37086": 1797031891.1029272,
   "37942ef305d396ce": 1797015701.0139768,
@@ -1865,6 +1865,7 @@
   "8cedf01ffd0ce5a9": 1797090661.1825535,
   "8de0bdcdac5b5857": 1797061857.1302192,
   "8eb82c9a9ddfb44c": 1796991625.8511403,
+  "8f184aa7f6f28ce9": 1797235873.3505337,
   "8f8d6517dc8b0bfe": 1796927476.3477445,
   "8fe8f95f1dc03000": 1797155467.7172983,
   "900f44d524ff4e08": 1797172855.8786435,
