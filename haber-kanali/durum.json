@@ -1326,6 +1326,26 @@
     "government agencies"
    ],
    "zaman": 1797270224.7368543
+  },
+  {
+   "baslik": "Trump: G20'de ticareti, savaşı ve barışı tartışacağız",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "barış",
+    "g20",
+    "savaş",
+    "tartı",
+    "ticar",
+    "trump"
+   ],
+   "kritik": true,
+   "puan": 9,
+   "varliklar": [
+    "g20"
+   ],
+   "zaman": 1797271290.4588382
   }
  ],
  "gorulen": {
@@ -1651,6 +1671,7 @@
   "73296596269d8c9c": 1797016260.8561006,
   "7352ed17aa285bde": 1797144059.7466106,
   "7375a549dd2032ea": 1796973100.2867427,
+  "74086a4b0db30a76": 1797271290.4588382,
   "744bdb3581d694ac": 1797196255.4775317,
   "7455e3ba44cde00b": 1797046276.4948852,
   "7467aa0cfd67b967": 1797247873.391108,
