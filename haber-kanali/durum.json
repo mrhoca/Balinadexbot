@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "ABD Temsilciler Meclisi, hükümetin kapanması yaklaşırken İran savaşına son verme kararını ilerletti",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "advances",
-    "government",
-    "halt",
-    "house",
-    "iran",
-    "looms",
-    "resolution",
-    "shutdown",
-    "war"
-   ],
-   "kokler": [
-    "abd",
-    "hüküm",
-    "ilerl",
-    "iran",
-    "kapan",
-    "karar",
-    "mecli",
-    "savaş",
-    "temsi",
-    "verme",
-    "yakla"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "house",
-    "iran"
-   ],
-   "zaman": 1796965322.216071
-  },
-  {
    "baslik": "Benzine zam geldi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1572,6 +1536,7 @@
   "0b702d6d14ec1583": 1796957200.8863208,
   "0bd829571d8d6f40": 1797012670.670857,
   "0c00215bb353b8f7": 1796989263.1486132,
+  "0c36a9d6b31de4cf": 1797225060.859826,
   "0c84eabeb7d00524": 1797009770.405188,
   "0cc33f30b8dca1f8": 1796888459.1416924,
   "0ce4bf623a0fe91f": 1797155467.7172983,
@@ -1883,6 +1848,7 @@
   "714c0560e3235ef3": 1796899266.6017058,
   "714c5c2949dfa14e": 1797178793.1533313,
   "7174a405e1796c62": 1797058889.5987308,
+  "7174db712d02e8dc": 1797225060.859826,
   "717e3710e4251cc8": 1797078679.6704726,
   "71a0bfc868784dd3": 1796970747.801814,
   "72483945c8fa7e93": 1797067266.957304,
