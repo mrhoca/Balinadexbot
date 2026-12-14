@@ -3,52 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "On yılı aşkın bir süredir hareketsiz olan üç Ethereum adresi, 133 milyon dolar değerinde ETH'yi hareket ettirmek için yeniden aktif hâle geldi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$133",
-    "10",
-    "addresses",
-    "dormant",
-    "ethereum",
-    "million",
-    "more",
-    "move",
-    "three",
-    "up",
-    "wake",
-    "years"
-   ],
-   "kokler": [
-    "133",
-    "adres",
-    "aktif",
-    "aşkın",
-    "değer",
-    "dolar",
-    "eth",
-    "ether",
-    "ettir",
-    "geldi",
-    "harek",
-    "le",
-    "milyo",
-    "on",
-    "süred",
-    "yenid",
-    "yi",
-    "yılı",
-    "üç"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "three"
-   ],
-   "zaman": 1796996517.215369
-  },
-  {
    "baslik": "Gadi Eisenkot'un İsrail'de iktidara yükselişi, petrol fiyatlarının düşmesine neden oluyor; zira yatırımcılar İran savaşına dair bahislerini güvence altına alıyor.",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1793,6 +1747,7 @@
   "73026f697450fd07": 1796989263.1486132,
   "730acd21e09fc6da": 1797015701.0139768,
   "7311d3c4704337ce": 1796930467.8588367,
+  "73173dea97af5e27": 1797255944.1002314,
   "73296596269d8c9c": 1797016260.8561006,
   "7352ed17aa285bde": 1797144059.7466106,
   "7375a549dd2032ea": 1796973100.2867427,
