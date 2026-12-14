@@ -3,37 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Chicago Fed Başkanı Goolsbee, enflasyonun \"daha da kötüleşmesinden\" endişe ediyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "chicago",
-    "fed",
-    "getting",
-    "goolsbee",
-    "inflation",
-    "president",
-    "worries",
-    "worse"
-   ],
-   "kokler": [
-    "başka",
-    "chica",
-    "ediyo",
-    "endiş",
-    "enfla",
-    "fed",
-    "gools",
-    "kötül"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "chicago fed president goolsbee"
-   ],
-   "zaman": 1797008481.8143365
-  },
-  {
    "baslik": "Fed/Goolsbee: Faiz artırımlarında geç kalma riski var",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1349,6 +1318,29 @@
     "usdt"
    ],
    "zaman": 1797265255.8495486
+  },
+  {
+   "baslik": "Kripto piyasasına yönelik saldırılarda 2026'da yaklaşık 9 milyar dolar kayıpla rekor kırıldı",
+   "dil": "tr",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [],
+   "kokler": [
+    "2026",
+    "dolar",
+    "kayıp",
+    "kript",
+    "kırıl",
+    "milya",
+    "piyas",
+    "rekor",
+    "saldı",
+    "yakla",
+    "yönel"
+   ],
+   "kritik": false,
+   "puan": 16,
+   "varliklar": [],
+   "zaman": 1797267686.4211934
   }
  ],
  "gorulen": {
@@ -1753,7 +1745,6 @@
   "900f44d524ff4e08": 1797172855.8786435,
   "901ceb6f811f03f4": 1797153658.3699598,
   "902f5bda7b9ec309": 1796969458.5550199,
-  "90971e6150395ce4": 1796921483.539514,
   "90eb65fa95b4d953": 1797067266.957304,
   "910a3f52114c4812": 1796922332.1931372,
   "91deece13ed6c986": 1796934247.786163,
@@ -1813,6 +1804,7 @@
   "a49e39f0fe64c14a": 1796970747.801814,
   "a4a1fcdb2c214e9d": 1797076880.382952,
   "a4e63042fb0342da": 1797157270.8561075,
+  "a556fb3c57581ee5": 1797267686.4211934,
   "a5879065aa5045d3": 1797060068.7138212,
   "a6ae235ca1f9abe3": 1797077466.377968,
   "a6b0e23610085e6c": 1796945467.3383975,
