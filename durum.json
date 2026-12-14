@@ -813,6 +813,29 @@
     "usdt"
    ],
    "zaman": 1797264638.582442
+  },
+  {
+   "baslik": "Yapay Zekâ Kullanan Hacker'lar NASA'ya ve ABD Devlet Kurumlarına Saldırmak İçin Microsoft'taki Açığı Kullanıyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "agencies",
+    "ai",
+    "breach",
+    "exploit",
+    "flaw",
+    "government",
+    "hackers",
+    "microsoft",
+    "nasa",
+    "us"
+   ],
+   "puan": 9,
+   "varliklar": [
+    "ai hackers exploit microsoft flaw",
+    "breach nasa",
+    "government agencies"
+   ],
+   "zaman": 1797268839.2747283
   }
  ],
  "gorulen": {
@@ -896,6 +919,7 @@
   "50842283374feb5d": 1797265848.9635508,
   "51f3ec74206cd0b8": 1796980860.4612741,
   "54a8a6710432169a": 1796747469.5978668,
+  "556ec785b43c60b0": 1797268839.2747283,
   "5577b62bc7a61dc4": 1797255048.5660255,
   "55d078421e123389": 1796990456.3398216,
   "55fe9b9d76c23109": 1797236436.0102582,
@@ -917,7 +941,6 @@
   "6650fdcf9e3b121e": 1796951442.2238386,
   "672ba649299492a5": 1796968878.33552,
   "67a160de10c5c093": 1797253836.7726216,
-  "69449a0944693b34": 1796664043.0552917,
   "6955c1526b34c446": 1796706636.320243,
   "6bc840ea9b3f1221": 1796740841.5737371,
   "6d7cc9b07977dba0": 1797207036.7335806,
@@ -1750,7 +1773,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797268295.3335109,
+   "ilk:binance-futures": 1797268845.2827685,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
