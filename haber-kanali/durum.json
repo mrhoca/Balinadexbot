@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Fed'in enflasyon konusundaki tutumunu değiştirmesine ve faiz oranlarını artırma konusunda sert konuşmaya başlamasına ne sebep oldu?",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "about",
-    "change",
-    "fed",
-    "inflation",
-    "made",
-    "raising",
-    "rates",
-    "start",
-    "talking",
-    "tough",
-    "tune",
-    "what"
-   ],
-   "kokler": [
-    "artır",
-    "başla",
-    "değiş",
-    "enfla",
-    "faiz",
-    "fed",
-    "in",
-    "konus",
-    "konuş",
-    "ne",
-    "oranl",
-    "sebep",
-    "sert",
-    "tutum"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1797013263.3486297
-  },
-  {
    "baslik": "BitGo CEO'su, hacker'ların Satoshi'nin coin'lerini çalması ve piyasaya sürmesi durumunda Bitcoin'in \"oldukça hızlı\" toparlanacağını söylüyor",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -1346,6 +1307,42 @@
     "g20"
    ],
    "zaman": 1797271290.4588382
+  },
+  {
+   "baslik": "Kripto borsası Kraken, Bitcoin teminatlı zincir içi USDC kredilerini piyasaya sürdü",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "backed",
+    "bitcoin",
+    "crypto",
+    "exchange",
+    "kraken",
+    "launches",
+    "loans",
+    "onchain",
+    "usdc"
+   ],
+   "kokler": [
+    "bitco",
+    "borsa",
+    "içi",
+    "krake",
+    "kredi",
+    "kript",
+    "piyas",
+    "sürdü",
+    "temin",
+    "usdc",
+    "zinci"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "kraken",
+    "usdc"
+   ],
+   "zaman": 1797272461.5073357
   }
  ],
  "gorulen": {
@@ -1439,6 +1436,7 @@
   "20fa9acbf3cde152": 1797010725.4783936,
   "213c200e3da44159": 1797003081.1248176,
   "213c930e59d5cbe1": 1797173060.0569444,
+  "21ac98694301ef40": 1797272461.5073357,
   "21c0404940d86aaa": 1796977869.2292726,
   "22c641b5127b21d1": 1797153054.9637244,
   "2324793c99639a1f": 1796946663.4630947,
@@ -1565,6 +1563,7 @@
   "5267644f22f56d80": 1797004261.7221487,
   "5355f195ee4ae220": 1797165068.2237298,
   "5437762f13cd7110": 1796950886.6801775,
+  "55009d3977030d5e": 1797272461.5073357,
   "556ec785b43c60b0": 1797270224.7368543,
   "5577b62bc7a61dc4": 1797255086.406168,
   "55d078421e123389": 1796990481.8728542,
@@ -1776,6 +1775,7 @@
   "9a926212e38864e7": 1797226858.7196662,
   "9af85a2c02979b36": 1797057659.2479396,
   "9ba83a78a1527d4d": 1796941264.7025018,
+  "9bbe4acbff9f219b": 1797272461.5073357,
   "9bd5ec63a70dc618": 1796997060.3117797,
   "9c35eb81b8d15967": 1797232261.8016331,
   "9c5b7cb2b0af9a92": 1796989263.1486132,
@@ -1870,6 +1870,7 @@
   "bc828bbcd8870233": 1796989263.1486132,
   "bcf3b9a8d0a6d5d7": 1797001286.0243897,
   "bd2dcd6cfb5498b4": 1797149461.949628,
+  "bdcec04a7a83e82b": 1797272461.5073357,
   "be12528e47e8d337": 1796991060.7632577,
   "be239022ec8e672f": 1796989263.1486132,
   "be3c8ceccc7f44e6": 1797150642.7149537,
@@ -1881,7 +1882,6 @@
   "bf4381e36b38fbd6": 1797245454.416445,
   "bf5a4c4e3dd47dd6": 1796975483.5254586,
   "c003d38f0ebda0ac": 1797174544.8811402,
-  "c023d1a79cf39114": 1796926266.6471007,
   "c030456b8475c485": 1797103268.0221705,
   "c0d3fb331fbd5b32": 1796971914.792743,
   "c1d3fe73ab871bc8": 1796997687.776549,
@@ -1912,6 +1912,7 @@
   "cad2ec32f697bb1a": 1797237089.3643935,
   "cae86c8930b80ff7": 1797256263.79511,
   "caf745943efe8566": 1796989263.1486132,
+  "cb23dad80af04023": 1797272461.5073357,
   "cb424e3302d4f3f0": 1796971302.6503358,
   "cb79068a5073c0c5": 1796935264.072136,
   "cb7d80155ed4433e": 1797199282.0007043,
