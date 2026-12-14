@@ -1496,6 +1496,46 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1797220877.3591206
+  },
+  {
+   "baslik": "Bitcoin OG cüzdanı, altı yıl boyunca hareketsiz kaldıktan sonra 186 milyon dolar değerinde BTC'yi hareket ettirdi",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$186",
+    "bitcoin",
+    "dormancy",
+    "million",
+    "moves",
+    "og",
+    "six",
+    "wallet",
+    "worth",
+    "years"
+   ],
+   "kokler": [
+    "186",
+    "altı",
+    "bitco",
+    "boyun",
+    "btc",
+    "cüzda",
+    "değer",
+    "dolar",
+    "ettir",
+    "harek",
+    "kaldı",
+    "milyo",
+    "og",
+    "yi",
+    "yıl"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "og"
+   ],
+   "zaman": 1797223260.871286
   }
  ],
  "gorulen": {
@@ -2167,6 +2207,7 @@
   "d7ab1e4fc9b941a0": 1796920874.8195145,
   "d7d0052bf27936c4": 1797067266.957304,
   "d82b43a5237799a6": 1796884874.0496247,
+  "d8619e8d3f69c185": 1797223260.871286,
   "d9872f5906a599c3": 1796983305.0441122,
   "d9b55c260268b029": 1796907062.1121323,
   "d9c21fef896b4213": 1797168680.0647867,
@@ -2203,7 +2244,6 @@
   "e55747f3e8e0f8be": 1797081655.6527305,
   "e55af5d7507d6fef": 1797028269.371405,
   "e7d303bdad416243": 1797008481.8143365,
-  "e7dc36af3aef1bfc": 1796877074.336526,
   "e7efc80ba8e48b49": 1797003081.1248176,
   "e7f3a44e94879e49": 1796991060.7632577,
   "e8cd4598bdd46a83": 1797016260.8561006,
