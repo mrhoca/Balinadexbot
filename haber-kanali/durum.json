@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Japon holdingi SBI'nin XRP hazine şirketi Evernorth'taki hissesinin değeri %57 düştü",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "57",
-    "conglomerate",
-    "evernorth",
-    "firm",
-    "japanese",
-    "plunges",
-    "sbi",
-    "stake",
-    "treasury",
-    "value",
-    "xrp"
-   ],
-   "kokler": [
-    "57",
-    "değer",
-    "düştü",
-    "evern",
-    "hazin",
-    "hisse",
-    "holdi",
-    "japon",
-    "nin",
-    "sbı",
-    "taki",
-    "xrp",
-    "şirke"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "evernorth",
-    "japanese",
-    "sbi",
-    "xrp"
-   ],
-   "zaman": 1796981517.6434484
-  },
-  {
    "baslik": "FDIC yönetim kurulu, ödeme amaçlı stabil kripto paralar için GENIUS Yasası'nı uygulayan nihai kuralı onayladı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1510,6 +1468,27 @@
     "tinto"
    ],
    "zaman": 1797239457.1636024
+  },
+  {
+   "baslik": "Elektrik ve elektronik sektörü gelecek yıl 21 milyar dolarlık ihracat öngörüyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "21",
+    "dolar",
+    "elekt",
+    "gelec",
+    "ihrac",
+    "milya",
+    "sektö",
+    "yıl",
+    "öngör"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797241237.7886295
   }
  ],
  "gorulen": {
@@ -1571,7 +1550,6 @@
   "14c4bbd56117f37b": 1796919662.2342844,
   "15a9089da825af52": 1797010725.4783936,
   "15fcb668fb0af471": 1797075396.691361,
-  "16227ba4b36cff79": 1796895083.7528718,
   "1673978f5af9af35": 1796905879.866136,
   "16aab0f403ec3c59": 1797025862.944512,
   "16d067ae569b0e47": 1796988071.7231731,
@@ -1637,6 +1615,7 @@
   "2d256cf9fc062148": 1796900483.8794713,
   "2dbaedff1ee8d9f7": 1797226858.7196662,
   "2dc2cab24af9b94c": 1797007874.2624104,
+  "2e13701ebb39857c": 1797241237.7886295,
   "2edfcc3bf170b9d0": 1796911292.0766377,
   "2f302ba95c7f511a": 1796983878.10657,
   "2f35fc68530db831": 1797164473.2935328,
@@ -2003,7 +1982,6 @@
   "a7b42771118fdb2d": 1796976701.5914304,
   "a84f35ba83c4feea": 1796908871.1973562,
   "a92a2e932c8fd89c": 1797229888.7741175,
-  "a93c1188d6836bea": 1796895083.7528718,
   "a9450698bae1585b": 1796971302.6503358,
   "a978b621b9d0d858": 1796901669.2391922,
   "aa30a489ee7b58db": 1796994656.2101958,
