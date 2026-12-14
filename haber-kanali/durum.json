@@ -3,50 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Doların Güçlenmesi ve Fed'in Faiz Artırımları Kripto Varlıkları Olumsuz Etkilerken Bitcoin 46.000 $'ın Altına Düştü",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$46k",
-    "bitcoin",
-    "crypto",
-    "dollar",
-    "fed",
-    "hikes",
-    "rate",
-    "slides",
-    "strength",
-    "under",
-    "weigh"
-   ],
-   "kokler": [
-    "000",
-    "46",
-    "altın",
-    "artır",
-    "bitco",
-    "dolar",
-    "düştü",
-    "etkil",
-    "faiz",
-    "fed",
-    "güçle",
-    "in",
-    "kript",
-    "olums",
-    "varlı",
-    "ın"
-   ],
-   "kritik": false,
-   "puan": 15,
-   "varliklar": [
-    "fed rate hikes weigh",
-    "slides under",
-    "strength"
-   ],
-   "zaman": 1797003657.5167909
-  },
-  {
    "baslik": "Anthropic'in kurucu ortağı Tom Brown, Trump Accounts aracılığıyla yaklaşık 20 milyon çocuğa hisse bağışlayacak",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1376,6 +1332,27 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797260493.6124306
+  },
+  {
+   "baslik": "Meta'dan kesinti açıklaması: Siber saldırı değil",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "açıkl",
+    "dan",
+    "değil",
+    "kesin",
+    "meta",
+    "saldı",
+    "siber"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "siber"
+   ],
+   "zaman": 1797262868.6896935
   }
  ],
  "gorulen": {
@@ -1768,7 +1745,6 @@
   "8ac28a67c3ad47a1": 1797225657.6582127,
   "8b02d85ba2f94b31": 1797081068.655433,
   "8b08ec18a056b8a7": 1796977255.1976922,
-  "8b6626aef377768a": 1796916687.2998152,
   "8c7ec1250c84fd8f": 1796997687.776549,
   "8c808a113ee154bd": 1797000061.5642853,
   "8cc6c1817e528b31": 1796971302.6503358,
@@ -1788,6 +1764,7 @@
   "910a3f52114c4812": 1796922332.1931372,
   "913d746c37750be8": 1796920874.8195145,
   "91deece13ed6c986": 1796934247.786163,
+  "920940d31de1d1a3": 1797262868.6896935,
   "925221d8ef7f50a5": 1796979109.0236492,
   "92523f0c22e6bc36": 1797225657.6582127,
   "92cbdc7ef16639c3": 1797248371.5794635,
@@ -1798,6 +1775,7 @@
   "946d1f1c4f0b03dd": 1797022260.1561859,
   "960bb592f6ee6400": 1796989263.1486132,
   "9647946e801b5afc": 1796926882.2770247,
+  "96671061bb21d082": 1797262868.6896935,
   "96c209a936a3a1b0": 1797217979.6069727,
   "96e3d7f792770e12": 1797092459.932116,
   "96ffd0af4fb5c2d2": 1796922973.7434719,
@@ -1827,7 +1805,6 @@
   "9f6083ee53fdd6bb": 1797077466.377968,
   "9f9600a54cb1aafb": 1797246082.847603,
   "9fdb4455353a2d9e": 1797107466.3722482,
-  "9ffe4df5f2849b50": 1796916687.2998152,
   "a0b057ebde82fb82": 1797150642.7149537,
   "a0e929a58dbf962b": 1797063662.6626246,
   "a1cee2bb72ccd55b": 1796928075.18731,
@@ -2075,7 +2052,6 @@
   "f1008bb35082d4bd": 1797014459.628737,
   "f129f30a4ab654eb": 1796976080.9821665,
   "f191de927f862de7": 1797010270.5081031,
-  "f1c7beb7bc8d8753": 1796916687.2998152,
   "f2513f9c73aafff5": 1796917901.5426555,
   "f2647d1bc1df5bf5": 1797183666.432247,
   "f33c75917ce4100a": 1797232862.7514455,
