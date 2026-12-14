@@ -3,54 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "BitGo CEO'su, hacker'ların Satoshi'nin coin'lerini çalması ve piyasaya sürmesi durumunda Bitcoin'in \"oldukça hızlı\" toparlanacağını söylüyor",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "bitcoin",
-    "bitgo",
-    "ceo",
-    "coins",
-    "dumped",
-    "fast",
-    "hackers",
-    "if",
-    "pretty",
-    "recover",
-    "satoshi",
-    "stole",
-    "would"
-   ],
-   "kokler": [
-    "bitco",
-    "bitgo",
-    "ceo",
-    "coin",
-    "durum",
-    "hacke",
-    "hızlı",
-    "in",
-    "ların",
-    "lerin",
-    "nin",
-    "olduk",
-    "piyas",
-    "satos",
-    "su",
-    "söylü",
-    "sürme",
-    "topar",
-    "çalma"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "bitgo ceo",
-    "satoshi"
-   ],
-   "zaman": 1797014459.628737
-  },
-  {
    "baslik": "Principal Financial'ın hisseleri, Wall Street'in binlerce çalışanın 401(k) emeklilik planlarına erişimini engelleyen siber olayı fark etmesiyle birlikte düşüşe geçti.",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1745,6 +1697,7 @@
   "80c58d74d3b2ce87": 1797007874.2624104,
   "81bc0723e7e404e0": 1796991060.7632577,
   "81ec9921e07422bd": 1797235277.974474,
+  "8235b40ef322d0a7": 1797273663.8978648,
   "82a6cea3bf2c6ab1": 1797261660.3802106,
   "8301d8a2effa3ff1": 1797269582.1965427,
   "83f5f0517a49cdda": 1797268318.6919737,
