@@ -858,6 +858,27 @@
     "trump-xi"
    ],
    "zaman": 1797271835.295252
+  },
+  {
+   "baslik": "Drift'in 150 milyon dolarlık kurtarma planı, halefi olan borsanın kapanmasıyla suya düştü",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$150m",
+    "apart",
+    "down",
+    "drift",
+    "exchange",
+    "falls",
+    "plan",
+    "recovery",
+    "shuts",
+    "successor"
+   ],
+   "puan": 6,
+   "varliklar": [
+    "drift"
+   ],
+   "zaman": 1797273556.7777958
   }
  ],
  "gorulen": {
@@ -1071,6 +1092,7 @@
   "db16b9b0fbb0c46e": 1796840434.9198458,
   "db2667120d8be366": 1796836241.5910795,
   "dd342eed403280c5": 1796845238.9580953,
+  "dd8cd9bc2b196e58": 1797273556.7777958,
   "def845c198cb559b": 1796921438.5583944,
   "dfcac1fb208abeb0": 1797247241.186558,
   "dfccc099799210b0": 1797270635.6025639,
@@ -1797,7 +1819,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797273061.3106987,
+   "ilk:binance-futures": 1797273563.91579,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
