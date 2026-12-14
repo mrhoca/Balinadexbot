@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Kripto Kiosklarına Yönelik Operasyonlar Yayılırken Baltimore İki Bitcoin ATM Şirketine Dava Açtı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "atm",
-    "baltimore",
-    "bitcoin",
-    "crackdown",
-    "crypto",
-    "firms",
-    "kiosk",
-    "spreads",
-    "sues",
-    "two"
-   ],
-   "kokler": [
-    "atm",
-    "açtı",
-    "balti",
-    "bitco",
-    "dava",
-    "iki",
-    "kiosk",
-    "kript",
-    "opera",
-    "yayıl",
-    "yönel",
-    "şirke"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "atm firms",
-    "baltimore sues two",
-    "kiosk crackdown spreads"
-   ],
-   "zaman": 1797001286.0243897
-  },
-  {
    "baslik": "Doların Güçlenmesi ve Fed'in Faiz Artırımları Kripto Varlıkları Olumsuz Etkilerken Bitcoin 46.000 $'ın Altına Düştü",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -1397,6 +1358,24 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797258685.615212
+  },
+  {
+   "baslik": "İngiltere'de iki şirkete daha siber saldırı yapıldı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "iki",
+    "ingil",
+    "saldı",
+    "siber",
+    "yapıl",
+    "şirke"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797260493.6124306
   }
  ],
  "gorulen": {
@@ -1434,6 +1413,7 @@
   "0ce4bf623a0fe91f": 1797155467.7172983,
   "0ce96b5691efe88e": 1797224479.1263309,
   "0d2edccd214b8237": 1796941264.7025018,
+  "0d69ab65e6ca6853": 1797260493.6124306,
   "0d70d246863c13bb": 1796997687.776549,
   "0d89b395fd29f6e7": 1796914909.2902834,
   "0f4bd1de1f461538": 1797250873.222535,
@@ -1450,6 +1430,7 @@
   "1277ecc32e618ba5": 1796924469.6965578,
   "128eee193ce06971": 1796950886.6801775,
   "12fad47065427db6": 1796989263.1486132,
+  "133ee9f847e24f5b": 1797260493.6124306,
   "1378d28890b09aa8": 1796989263.1486132,
   "137fef3b65b0bf7d": 1796927476.3477445,
   "142736f52dda945b": 1797257465.0775733,
@@ -1523,6 +1504,7 @@
   "2fe4c965af7fd884": 1797061202.319736,
   "309d6b4eed267eac": 1797249682.2687736,
   "30f0a603849f3ada": 1796996517.215369,
+  "319dcb8ff7f4a725": 1797260493.6124306,
   "31f9e21beffa219a": 1796946663.4630947,
   "323d9c2e0a1f33be": 1796940076.8106844,
   "332d4c3468b53823": 1797112920.393165,
@@ -1907,6 +1889,7 @@
   "b50aee56c6c189f7": 1797021663.1554697,
   "b595109a7b8c0a04": 1797219067.1189566,
   "b5b726778b17110a": 1796928674.508729,
+  "b611da1231749051": 1797260493.6124306,
   "b620cecebbfc28fa": 1796998465.542484,
   "b6e1d7d581249959": 1797246663.7830865,
   "b763b0131bdcf2d6": 1796919662.2342844,
