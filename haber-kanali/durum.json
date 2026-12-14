@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Temsilciler Meclisi'nden Trump'a İran freni",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "freni",
-    "iran",
-    "mecli",
-    "nden",
-    "temsi",
-    "trump"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "meclisi trump iran"
-   ],
-   "zaman": 1796968063.8192215
-  },
-  {
    "baslik": "Küresel piyasalar Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka endişeleriyle negatif seyrediyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1751,6 +1731,7 @@
   "58192fe0997b7430": 1796883675.0132878,
   "59ac9a064ef21dca": 1797079859.701127,
   "59c0e733581068e3": 1796893866.375678,
+  "5aad9f9df74519fa": 1797227455.7351193,
   "5bd9fe3f9af5e3b0": 1796983878.10657,
   "5c7b5734df98cc07": 1796890282.0440233,
   "5ca62cf177705094": 1797025005.5184684,
@@ -1861,6 +1842,7 @@
   "78c6f0d1c87e7104": 1796990481.8728542,
   "78ca2aeb9ded802c": 1797154855.7747145,
   "78ea6efe1efd11c5": 1796968063.8192215,
+  "7a0b490271e693c2": 1797227455.7351193,
   "7aa29fc1610ebce5": 1797226858.7196662,
   "7ab94b471e61a524": 1796889059.905687,
   "7ada91f303a6ea49": 1796946064.353739,
