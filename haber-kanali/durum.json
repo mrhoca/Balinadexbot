@@ -3,52 +3,6 @@
  "gece_tarih": "2026-12-13",
  "gonderilenler": [
   {
-   "baslik": "Anthropic'in kurucu ortağı Tom Brown, Trump Accounts aracılığıyla yaklaşık 20 milyon çocuğa hisse bağışlayacak",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "20",
-    "accounts",
-    "anthropic",
-    "brown",
-    "children",
-    "co",
-    "donate",
-    "founder",
-    "million",
-    "nearly",
-    "shares",
-    "tom",
-    "trump",
-    "via"
-   ],
-   "kokler": [
-    "20",
-    "accou",
-    "anthr",
-    "aracı",
-    "bağış",
-    "brown",
-    "hisse",
-    "in",
-    "kuruc",
-    "milyo",
-    "ortağ",
-    "tom",
-    "trump",
-    "yakla",
-    "çocuğ"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "anthropic",
-    "tom brown",
-    "trump accounts"
-   ],
-   "zaman": 1797006058.266171
-  },
-  {
    "baslik": "Chicago Fed Başkanı Goolsbee, enflasyonun \"daha da kötüleşmesinden\" endişe ediyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1353,6 +1307,48 @@
     "siber"
    ],
    "zaman": 1797262868.6896935
+  },
+  {
+   "baslik": "Tether, 2023'te 3.800'den fazla cüzdanı dondurarak toplamda 7,2 milyar dolar değerinde USDT'yi bloke etti",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$7",
+    "2026",
+    "800",
+    "billion",
+    "bringing",
+    "froze",
+    "more",
+    "tether",
+    "total",
+    "usdt",
+    "wallets"
+   ],
+   "kokler": [
+    "2023",
+    "800",
+    "bloke",
+    "cüzda",
+    "den",
+    "değer",
+    "dolar",
+    "dondu",
+    "fazla",
+    "milya",
+    "te",
+    "tethe",
+    "topla",
+    "usdt",
+    "yi"
+   ],
+   "kritik": false,
+   "puan": 12,
+   "varliklar": [
+    "tether",
+    "usdt"
+   ],
+   "zaman": 1797265255.8495486
   }
  ],
  "gorulen": {
@@ -1520,6 +1516,7 @@
   "3c60853e3497bb8c": 1796967091.2338066,
   "3cadac0af85a0780": 1796975483.5254586,
   "3cbca4af78bc9948": 1796970747.801814,
+  "3ce3dd2bd2605fce": 1797265255.8495486,
   "3d0cd79dbb3e2a96": 1796979109.0236492,
   "3d284b62be415c6a": 1797000656.163707,
   "3d603300608774d9": 1797232862.7514455,
@@ -1860,6 +1857,7 @@
   "b3050de32671165c": 1797041679.2356904,
   "b335ddbc74a5ffd2": 1796974316.4564548,
   "b37287773d3f7bd2": 1796989263.1486132,
+  "b393a5098402cb10": 1797265255.8495486,
   "b3f94ea5d848a2f5": 1797251488.8963673,
   "b48bb39f6a478d99": 1796979721.0179348,
   "b4965bddf4d09e8f": 1797061857.1302192,
@@ -1962,6 +1960,7 @@
   "d35b54192b931a5b": 1797103268.0221705,
   "d3b8136d9970fa84": 1796969458.5550199,
   "d4638d69e6c153d0": 1797240666.7321622,
+  "d4cc5ecee22b5176": 1797265255.8495486,
   "d51d8682fdf0afc6": 1797013898.9446225,
   "d53bbe907f31048d": 1796968922.2645862,
   "d5a17edc44609176": 1796930467.8588367,
