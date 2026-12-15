@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-14",
  "gonderilenler": [
   {
-   "baslik": "\"gg no re\": Hacker, Solana protokolü Hylo'dan 12 saniyede 5,2 milyon dolar kazandı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$5",
-    "12",
-    "gg",
-    "hacker",
-    "hylo",
-    "million",
-    "nets",
-    "no",
-    "protocol",
-    "re",
-    "seconds",
-    "solana"
-   ],
-   "kokler": [
-    "12",
-    "dan",
-    "dolar",
-    "gg",
-    "hacke",
-    "hylo",
-    "kazan",
-    "milyo",
-    "no",
-    "proto",
-    "re",
-    "saniy",
-    "solan"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "hacker",
-    "hylo",
-    "solana"
-   ],
-   "zaman": 1797092459.932116
-  },
-  {
    "baslik": "Bitcoin ETF'leri, cuma günkü kayıplara rağmen haftalık 571 milyon dolarlık girişle altı haftalık çıkış serisini sonlandırdı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1894,6 +1852,56 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797349259.1025965
+  },
+  {
+   "baslik": "RedStone, BlackRock'ın BUIDL'ından ve Ethereum üzerindeki diğer tokenleştirilmiş fonlardan gelen veriler için kuantum sonrası imzaları menkul kıymetleştirme testine tabi tutuyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "blackrock",
+    "buidl",
+    "data",
+    "ethereum",
+    "funds",
+    "other",
+    "post",
+    "quantum",
+    "redstone",
+    "securitize",
+    "signatures",
+    "test",
+    "tokenized"
+   ],
+   "kokler": [
+    "black",
+    "buıdl",
+    "diğer",
+    "ether",
+    "fonla",
+    "gelen",
+    "imzal",
+    "kuant",
+    "kıyme",
+    "menku",
+    "redst",
+    "sonra",
+    "tabi",
+    "testi",
+    "token",
+    "tutuy",
+    "veril",
+    "üzeri",
+    "ın",
+    "ından"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "blackrock",
+    "buidl",
+    "redstone securitize"
+   ],
+   "zaman": 1797351662.83548
   }
  ],
  "gorulen": {
@@ -2211,7 +2219,6 @@
   "6e5ebfeb812e7968": 1797009067.1623821,
   "6ead15d0b7cfb50a": 1797233479.5998077,
   "6eb40141282f0b7f": 1797277264.455446,
-  "6eb79458751d209c": 1797006058.266171,
   "6ee4d4a7d448e39f": 1797150066.430287,
   "6f75f05191eae85b": 1797012088.5376098,
   "70380bf86c6a9964": 1797259265.0318003,
@@ -2307,6 +2314,7 @@
   "8dbbedd88ec2dad8": 1797327655.8444154,
   "8de0bdcdac5b5857": 1797061857.1302192,
   "8e1f64b4dc0d6b47": 1797237659.2577887,
+  "8e414cac2e827ec1": 1797351662.83548,
   "8ebdfd4bd2dc9f5b": 1797331164.9019988,
   "8f184aa7f6f28ce9": 1797235873.3505337,
   "8fc51215cf97cbd7": 1797278430.3822234,
@@ -2322,6 +2330,7 @@
   "93bbddc21213ba47": 1797258685.615212,
   "9458fc752e200ccb": 1797174544.8811402,
   "946d1f1c4f0b03dd": 1797022260.1561859,
+  "95969b9ee89a16c9": 1797351662.83548,
   "960bb592f6ee6400": 1797336069.4664187,
   "96671061bb21d082": 1797262868.6896935,
   "96af6e6d7c76307a": 1797313264.553389,
@@ -2355,7 +2364,6 @@
   "9dfa8801972f6a9c": 1797336069.4664187,
   "9e3c505e5806260e": 1797338459.6378598,
   "9e3ddf28e48221f5": 1797151253.8493507,
-  "9e7afdcc91aec635": 1797006058.266171,
   "9ec67481b01d0657": 1797347462.2362323,
   "9ed241cb6381f330": 1797219067.1189566,
   "9ee38095c781bcc5": 1797345674.5425882,
