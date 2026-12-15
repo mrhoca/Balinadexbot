@@ -2,7 +2,9 @@
  "aksam_analiz": {
   "altlar": [],
   "tarih": "2026-12-15",
-  "yapilan": []
+  "yapilan": [
+   "780"
+  ]
  },
  "aksam_analiz_tarih": "2026-12-04",
  "aksam_tarih": "2026-12-14",
@@ -877,6 +879,27 @@
     "satoshi"
    ],
    "zaman": 1797312035.7539043
+  },
+  {
+   "baslik": "Kripto hacker'ları 2023'te 9,6 milyar dolarlık ganimetle hırsızlık rekorlarını altüst etti: CertiK",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$9",
+    "2026",
+    "6b",
+    "certik",
+    "crypto",
+    "hackers",
+    "haul",
+    "records",
+    "shatter",
+    "theft"
+   ],
+   "puan": 8,
+   "varliklar": [
+    "certik"
+   ],
+   "zaman": 1797328859.2642117
   }
  ],
  "gorulen": {
@@ -1025,6 +1048,7 @@
   "97801fe88c861933": 1796928646.5965805,
   "9828de93e91c9269": 1796780439.1640522,
   "9839cecf14180d0a": 1797248340.1783714,
+  "9a4a5fac4fd5c68b": 1797328859.2642117,
   "9a5c8539ef646977": 1797102636.73779,
   "9ac7327655e10c2a": 1797285654.1976044,
   "9bbe4acbff9f219b": 1797261636.4314787,
@@ -1809,7 +1833,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797328241.6073387,
+   "ilk:binance-futures": 1797328866.8308785,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
