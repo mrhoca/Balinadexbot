@@ -15,24 +15,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Yatırımcılar kuantum risklerini ve Fed kararını değerlendirirken Bitcoin yeniden yükselişe geçti",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "bitcoin",
-    "decision",
-    "fed",
-    "ground",
-    "investors",
-    "quantum",
-    "regains",
-    "risks",
-    "weigh"
-   ],
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1796680239.8121796
-  },
-  {
    "baslik": "Jack Dorsey'nin Desteklediği Bitcoin Cüzdanı Bitkey, Nakliye Ortağının Veri İhlaline Uğraması Sonucu Etkilendi",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -899,7 +881,6 @@
   "2f548537b7a3f56e": 1796821842.7906423,
   "3103d26b49827f26": 1796872835.994163,
   "328954bc3d6aff41": 1797339659.6772454,
-  "332d4c3468b53823": 1796766642.3474655,
   "33b3b923f034c1eb": 1796923852.0820556,
   "33d552150978d9d8": 1797110431.4927335,
   "355aca1f3c48c943": 1796824239.052306,
@@ -1041,11 +1022,13 @@
   "c7476e92a5c815e5": 1796995234.2628338,
   "c7565dfdef13b644": 1796909456.232592,
   "c8a3d3fa2792858a": 1796929841.0658662,
+  "c9b0dd634ca392c3": 1797372057.6663392,
   "cc7ac009ee2eba5e": 1797191435.8254883,
   "cd93bd8aa8fa6290": 1796989842.6602814,
   "cdbdd788e4730432": 1796937638.9740229,
   "cf3ffaadf3751816": 1797280838.0943725,
   "cf6d4ce7423fb59a": 1796810457.8673778,
+  "d16454cf421a3253": 1797372057.6663392,
   "d25b3499c5fe6bc1": 1797025239.8677504,
   "d5a17edc44609176": 1796930443.730567,
   "d5f044610f25358f": 1797279639.7685053,
@@ -1779,7 +1762,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797371435.8368592,
+   "ilk:binance-futures": 1797372058.701533,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
