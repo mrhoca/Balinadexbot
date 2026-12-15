@@ -3,33 +3,6 @@
  "gece_tarih": "2026-12-15",
  "gonderilenler": [
   {
-   "baslik": "Trump, hükümetin kapanmasını önlemek için bütçe tasarısını imzaladı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "avoid",
-    "bill",
-    "funding",
-    "government",
-    "shutdown",
-    "signs",
-    "trump"
-   ],
-   "kokler": [
-    "bütçe",
-    "hüküm",
-    "imzal",
-    "kapan",
-    "tasar",
-    "trump",
-    "önlem"
-   ],
-   "kritik": true,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797114050.84515
-  },
-  {
    "baslik": "Hylo, 9,86 milyon dolarlık Solana saldırısının ardından fonları geri almak için %10'luk bir ödül sunuyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1986,6 +1959,7 @@
   "0c40fdfed353b3af": 1797229260.5097477,
   "0ce4bf623a0fe91f": 1797155467.7172983,
   "0ce96b5691efe88e": 1797224479.1263309,
+  "0cf490b7d83e7757": 1797373255.0980759,
   "0d2edccd214b8237": 1797287495.9188855,
   "0d69ab65e6ca6853": 1797260493.6124306,
   "0e299cf0baecb455": 1797324658.432967,
@@ -2110,6 +2084,7 @@
   "39dce79bfa460ac1": 1797319886.0442755,
   "39fc61835ac46078": 1797328266.965149,
   "3a04aafe1e137d7b": 1797279301.55254,
+  "3a56aa9466e02528": 1797373255.0980759,
   "3a599d3ea8f147d9": 1797336069.4664187,
   "3a7cc86546f1ec55": 1797229888.7741175,
   "3b2526ce86248d2f": 1797033698.9198873,
@@ -2519,6 +2494,7 @@
   "bf4381e36b38fbd6": 1797245454.416445,
   "bf97f8ede0881a94": 1797318663.826399,
   "bf9ddff83cecde8d": 1797362003.0591772,
+  "bff9339bab6b0112": 1797373255.0980759,
   "c003d38f0ebda0ac": 1797174544.8811402,
   "c030456b8475c485": 1797103268.0221705,
   "c0d0ebb15ff3781f": 1797335453.9611607,
