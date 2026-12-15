@@ -1,50 +1,7 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-14",
+ "gece_tarih": "2026-12-15",
  "gonderilenler": [
-  {
-   "baslik": "Bitcoin ETF'leri, cuma günkü kayıplara rağmen haftalık 571 milyon dolarlık girişle altı haftalık çıkış serisini sonlandırdı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$571",
-    "bitcoin",
-    "despite",
-    "etfs",
-    "friday",
-    "inflow",
-    "losses",
-    "million",
-    "outflow",
-    "six",
-    "snap",
-    "streak",
-    "week",
-    "weekly"
-   ],
-   "kokler": [
-    "571",
-    "altı",
-    "bitco",
-    "cuma",
-    "dolar",
-    "etf",
-    "giriş",
-    "günkü",
-    "hafta",
-    "kayıp",
-    "leri",
-    "milyo",
-    "rağme",
-    "seris",
-    "sonla",
-    "çıkış"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1797102092.318833
-  },
   {
    "baslik": "Şimşek: Vergi ve harçlarda enflasyonu esas almayı değerlendireceğiz",
    "dil": "tr",
@@ -1970,6 +1927,48 @@
     "siber"
    ],
    "zaman": 1797358847.5616844
+  },
+  {
+   "baslik": "New York Fed Başkanı Williams daha fazla faiz artırımına işaret ediyor ve yapay zekânın etkisinden bahsediyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ai",
+    "cites",
+    "fed",
+    "hikes",
+    "impact",
+    "more",
+    "points",
+    "president",
+    "rate",
+    "williams",
+    "york"
+   ],
+   "kokler": [
+    "artır",
+    "bahse",
+    "başka",
+    "ediyo",
+    "etkis",
+    "faiz",
+    "fazla",
+    "fed",
+    "işare",
+    "new",
+    "nın",
+    "willi",
+    "yapay",
+    "york",
+    "zek"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "ai's",
+    "york fed president williams"
+   ],
+   "zaman": 1797361286.682202
   }
  ],
  "gorulen": {
@@ -2196,6 +2195,7 @@
   "52bc2d807eafd3da": 1797342036.4068067,
   "5355f195ee4ae220": 1797165068.2237298,
   "53f3e675a80441d4": 1797313857.6769283,
+  "5451871e3d9a8b20": 1797361286.682202,
   "5488b02d1f40293c": 1797319886.0442755,
   "55009d3977030d5e": 1797272461.5073357,
   "556ec785b43c60b0": 1797270224.7368543,
@@ -2339,7 +2339,6 @@
   "7f12bfc7891259db": 1797277264.455446,
   "7f644324ce8f511e": 1797278430.3822234,
   "7fdb3f9792019566": 1797252667.5388668,
-  "8042b3c72d9b33c8": 1797015233.7953951,
   "8055fa3b9e740812": 1797192662.0706484,
   "8162b60f5aab1fba": 1797316246.111492,
   "81ec9921e07422bd": 1797235277.974474,
