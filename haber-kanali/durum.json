@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-15",
  "gonderilenler": [
   {
-   "baslik": "Şimşek: Vergi ve harçlarda enflasyonu esas almayı değerlendireceğiz",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "almay",
-    "değer",
-    "enfla",
-    "esas",
-    "harçl",
-    "vergi",
-    "şimşe"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "vergi"
-   ],
-   "zaman": 1797104456.9046235
-  },
-  {
    "baslik": "Trump, hükümetin kapanmasını önlemek için bütçe tasarısını imzaladı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2006,6 +1985,7 @@
   "0d2edccd214b8237": 1797287495.9188855,
   "0d69ab65e6ca6853": 1797260493.6124306,
   "0e299cf0baecb455": 1797324658.432967,
+  "0f036156899a4086": 1797363662.5426,
   "0f4bd1de1f461538": 1797250873.222535,
   "0fda5ed0e911f738": 1797336069.4664187,
   "10020a66ca5d9577": 1797323465.3301466,
