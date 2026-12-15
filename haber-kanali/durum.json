@@ -1421,6 +1421,25 @@
     "hesabı spacex"
    ],
    "zaman": 1797313264.553389
+  },
+  {
+   "baslik": "Küresel piyasalarda enflasyon ve durgunluk endişeleri ön planda",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "durgu",
+    "endiş",
+    "enfla",
+    "küres",
+    "piyas",
+    "pland",
+    "ön"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797315457.5604713
   }
  ],
  "gorulen": {
@@ -1899,6 +1918,7 @@
   "ac4f4d2875dbe7bb": 1797150066.430287,
   "ad5fbab91a2a69e7": 1796993454.92196,
   "adfd620815bb1955": 1797239457.1636024,
+  "ae18c3e478c338f9": 1797315457.5604713,
   "ae989a40f7081fbb": 1797064279.2858253,
   "ae9b81a70167fbe6": 1797058258.3514156,
   "aebed835245afedf": 1797277264.455446,
