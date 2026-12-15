@@ -1811,7 +1811,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797301247.86446,
+   "ilk:binance-futures": 1797301857.8877134,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2121,7 +2121,7 @@
    },
    {
     "baslik": "PPI m/m",
-    "beklenti": "-0.2%",
+    "beklenti": "-0.1%",
     "onceki": "0.3%",
     "zaman": 1797341400.0
    },
@@ -2169,7 +2169,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1797280250.7658632
+  "zaman": 1797301858.229366
  },
  "veri_uyarilari": {
   "1797255000": 1797251456.3798215
