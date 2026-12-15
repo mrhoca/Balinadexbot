@@ -3,29 +3,6 @@
  "gece_tarih": "2026-12-14",
  "gonderilenler": [
   {
-   "baslik": "Yılın 10 ayında Türkiye'ye 9,4 milyar dolar uluslararası doğrudan yatırım geldi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "10",
-    "ayınd",
-    "dolar",
-    "doğru",
-    "geldi",
-    "milya",
-    "türki",
-    "ulusl",
-    "yatır",
-    "ye",
-    "yılın"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797068461.5707793
-  },
-  {
    "baslik": "CNBC anketine göre Trump'ın enflasyon konusundaki onay oranı tüm zamanların en düşük seviyesine indi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1616,7 +1593,6 @@
   "0839a9fe34d0285a": 1797064279.2858253,
   "08912438bdbb5ff6": 1797014459.628737,
   "08b8ec65c4acfe04": 1797256263.79511,
-  "08cdc472bb8ab88f": 1796982658.873347,
   "093cab9548d31518": 1797198660.3605614,
   "09b1552b26eecf11": 1796986881.7846174,
   "09f850c7cda88e17": 1797319886.0442755,
@@ -1732,7 +1708,6 @@
   "35394845cebf84d2": 1797088263.910271,
   "3548c515680c5452": 1797060068.7138212,
   "35739e341c5de50b": 1797326467.7946188,
-  "35839cdbae89c068": 1796982104.3419695,
   "35ddfb0aa0461c94": 1797003657.5167909,
   "35fd25211b1af827": 1797251488.8963673,
   "3629c79350d7bed3": 1797115860.8864038,
@@ -1745,6 +1720,7 @@
   "38fe9cee1c15f652": 1797181372.3987317,
   "39585bea3576f638": 1797232261.8016331,
   "39dce79bfa460ac1": 1797319886.0442755,
+  "39fc61835ac46078": 1797328266.965149,
   "3a04aafe1e137d7b": 1797279301.55254,
   "3a599d3ea8f147d9": 1796989263.1486132,
   "3a7cc86546f1ec55": 1797229888.7741175,
