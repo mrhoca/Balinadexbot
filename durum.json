@@ -21,29 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "SpaceX birleşme görüşmelerinin sona ermesinin ardından Tesla hisseleri düşerken Bitcoin 50 bin doların altında seyrediyor",
-   "fiyat_haberi": true,
-   "kelimeler": [
-    "$50k",
-    "below",
-    "bitcoin",
-    "collapse",
-    "hovers",
-    "merger",
-    "slides",
-    "spacex",
-    "stock",
-    "talks",
-    "tesla"
-   ],
-   "puan": 7,
-   "varliklar": [
-    "spacex",
-    "tesla"
-   ],
-   "zaman": 1796664043.0552917
-  },
-  {
    "baslik": "Nestlé, Hacker'ların 80 Milyon Dolarlık Bitcoin veya Monero Talebinde Bulunduğu Güvenlik İhlalini Araştırıyor",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -929,7 +906,6 @@
   "2886c039be006519": 1796807440.7493165,
   "294133523edc2aea": 1797340839.5112054,
   "2bb11a0eabdd35c1": 1796855449.8977766,
-  "2cec187a571a8653": 1796750956.0837224,
   "2d256cf9fc062148": 1796900460.7712483,
   "2edfcc3bf170b9d0": 1796911263.781028,
   "2f35fc68530db831": 1797165045.278609,
@@ -991,6 +967,7 @@
   "6ead15d0b7cfb50a": 1797233448.704058,
   "6eb40141282f0b7f": 1797277234.8255625,
   "6ebd41a2b1438641": 1796824860.4446008,
+  "701d7697e4068cfb": 1797355857.9469113,
   "70378e80ebdf709a": 1796768436.1620584,
   "70380bf86c6a9964": 1796912437.7580028,
   "710c5a492815bdc0": 1796925662.6771355,
@@ -1815,7 +1792,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797355236.7278469,
+   "ilk:binance-futures": 1797355858.3240926,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -2194,6 +2171,7 @@
    "AhFCthNr-rA": 1796421730.5422032,
    "D4LvpmWuOwc": 1796755262.138625,
    "EYA_o6xm9Ko": 1796421730.542204,
+   "FnrJyIKTcgo": 1797355860.6410573,
    "KNryXFpVS-s": 1796491853.3107517,
    "LtnSZdgvQ2U": 1796421730.542201,
    "Lyil5vsDxX8": 1796421730.5422034,
