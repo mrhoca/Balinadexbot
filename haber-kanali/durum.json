@@ -1355,6 +1355,51 @@
     "hak iş"
    ],
    "zaman": 1797308463.6398623
+  },
+  {
+   "baslik": "Jack Mallers Satoshi'nin Bitcoin'lerinin dondurulmasına karşı çıkıyor, hareketsiz BTC balinası 186 milyon doları hareket ettiriyor ve daha fazlası",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$186",
+    "bitcoin",
+    "dormant",
+    "freezing",
+    "jack",
+    "mallers",
+    "million",
+    "more",
+    "moves",
+    "opposes",
+    "satoshi",
+    "whale"
+   ],
+   "kokler": [
+    "186",
+    "balin",
+    "bitco",
+    "btc",
+    "dolar",
+    "dondu",
+    "ettir",
+    "fazla",
+    "harek",
+    "jack",
+    "karşı",
+    "lerin",
+    "malle",
+    "milyo",
+    "nin",
+    "satos",
+    "çıkıy"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [
+    "jack mallers",
+    "satoshi"
+   ],
+   "zaman": 1797312062.5395277
   }
  ],
  "gorulen": {
@@ -1554,6 +1599,7 @@
   "48fbb6d4b66b177e": 1797295260.4491272,
   "4aaa7ab91b5207fa": 1797255086.406168,
   "4ab74a52e6b1b088": 1797304857.2296386,
+  "4b17612f60df1181": 1797312062.5395277,
   "4b6d8b01c8a17a8d": 1797234655.064262,
   "4c30a87bcc486259": 1797286868.803814,
   "4ce5652de18b9e5e": 1797311459.9986727,
@@ -2017,7 +2063,6 @@
   "e916cfc05b4c5010": 1797268273.550308,
   "e95ac5b2584899fd": 1797169259.9823909,
   "e972182917d44a2a": 1797192073.4029844,
-  "e9a706b2a40abff0": 1796965906.4434173,
   "e9c8eb1343535342": 1797258066.547299,
   "ea9ccb94bab926c2": 1797013263.3486297,
   "eae58aec0f20a95f": 1797003657.5167909,
