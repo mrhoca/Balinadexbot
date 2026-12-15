@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-14",
  "gonderilenler": [
   {
-   "baslik": "İngiltere Atom Enerjisi Kurumu'na siber saldırı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "atom",
-    "enerj",
-    "ingil",
-    "kurum",
-    "na",
-    "saldı",
-    "siber"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "atom enerjisi kurumu"
-   ],
-   "zaman": 1797091857.8202827
-  },
-  {
    "baslik": "\"gg no re\": Hacker, Solana protokolü Hylo'dan 12 saniyede 5,2 milyon dolar kazandı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2108,6 +2087,7 @@
   "4490bdf6cbcadc05": 1797238882.9871345,
   "44c7c0e15fada898": 1797292880.258788,
   "44f9771d88ec4256": 1797202420.0267806,
+  "45aecc93881778b0": 1797351075.383693,
   "45c41f94bd2eb8c8": 1797276061.6871533,
   "462cbe1ea3d59d46": 1797316246.111492,
   "46f3f06781353626": 1797268273.550308,
@@ -2600,7 +2580,6 @@
   "ee54974262bb732f": 1797146467.8905993,
   "ee59e99c7ad48948": 1797229888.7741175,
   "eeb05effe40ee4bc": 1797157270.8561075,
-  "eec0422cbbe8bea0": 1797005467.4738102,
   "ef17f391c0812756": 1797163854.2017999,
   "ef45af86a3e1aa2a": 1797336069.4664187,
   "efcb2d7e7396f2a9": 1797313264.553389,
@@ -2621,7 +2600,6 @@
   "f4ed1bd2a7fae230": 1797109273.714699,
   "f4f725f8a9167cc7": 1797318663.826399,
   "f530306f6d63492d": 1797344459.8836644,
-  "f5619e3a51c7c8f6": 1797005467.4738102,
   "f59807d763298a8f": 1797344459.8836644,
   "f6d45f86eadf435a": 1797267064.045465,
   "f70e40288036ae02": 1797117890.3954544,
