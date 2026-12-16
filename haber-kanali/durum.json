@@ -1985,6 +1985,56 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797409257.9074244
+  },
+  {
+   "baslik": "Japonya Merkez Bankasının faiz artırımlarının küresel likidite dengelerini değiştirmesi bekleniyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "artır",
+    "banka",
+    "bekle",
+    "denge",
+    "değiş",
+    "faiz",
+    "japon",
+    "küres",
+    "likid",
+    "merke"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "merkez bankasının"
+   ],
+   "zaman": 1797410462.662137
+  },
+  {
+   "baslik": "ING Başekonomisti Blom'dan Fed ve AMB için yakın vadede sınırlı sıkılaşma öngörüsü",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "amb",
+    "başek",
+    "blom",
+    "dan",
+    "fed",
+    "sıkıl",
+    "sınır",
+    "vaded",
+    "yakın",
+    "öngör",
+    "ıng"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "amb",
+    "ıng başekonomisti blom fed"
+   ],
+   "zaman": 1797410462.662137
   }
  ],
  "gorulen": {
@@ -2027,6 +2077,7 @@
   "0d2edccd214b8237": 1797287495.9188855,
   "0d69ab65e6ca6853": 1797260493.6124306,
   "0e299cf0baecb455": 1797324658.432967,
+  "0eb4a0a8bc8eee10": 1797410462.662137,
   "0f036156899a4086": 1797363662.5426,
   "0f4bd1de1f461538": 1797250873.222535,
   "0f5dc45ead697f56": 1797407474.2819293,
@@ -2702,6 +2753,7 @@
   "e1953010de1e1dd1": 1797228078.9510548,
   "e1f431bad3102a55": 1797079331.3190858,
   "e21fcc6d63ab2965": 1797255086.406168,
+  "e23febd32a418abf": 1797410462.662137,
   "e262f35f92a95b83": 1797313264.553389,
   "e276bdb22bee7579": 1797333670.1493528,
   "e2b0f2ef7f0dc5d0": 1797288060.39464,
