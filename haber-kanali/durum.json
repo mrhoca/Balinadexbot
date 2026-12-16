@@ -2212,6 +2212,50 @@
     "tcmb başkanı karahan bankalar birliği yönetim kurulu"
    ],
    "zaman": 1797424869.1009247
+  },
+  {
+   "baslik": "Coinbase, BlackRock'un IBIT'ini ve diğer 10 iShares ETF'ini takip eden token'ları Base'de piyasaya sürüyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "10",
+    "base",
+    "blackrock",
+    "coinbase",
+    "etfs",
+    "ibit",
+    "ishares",
+    "launches",
+    "other",
+    "tokens",
+    "tracking"
+   ],
+   "kokler": [
+    "10",
+    "base",
+    "black",
+    "coinb",
+    "diğer",
+    "etf",
+    "ini",
+    "ishar",
+    "ları",
+    "piyas",
+    "sürüy",
+    "takip",
+    "token",
+    "un",
+    "ıbıt"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [
+    "base",
+    "blackrock",
+    "coinbase",
+    "ibit"
+   ],
+   "zaman": 1797426661.5290177
   }
  ],
  "gorulen": {
@@ -2541,6 +2585,7 @@
   "632c06f9ff0c1ee3": 1797235277.974474,
   "634ade24a32ae330": 1797403259.3078644,
   "636049c68e493b4a": 1797423665.4126754,
+  "6442ecdbd886ad7f": 1797426661.5290177,
   "6464d8f1117eb7c9": 1797100267.7066684,
   "648bc9e12471fd12": 1797349861.8719368,
   "651d942fe14031b1": 1797336069.4664187,
@@ -2624,6 +2669,7 @@
   "7724dc0831755491": 1797288060.39464,
   "7799c09ecf9aafd6": 1797178260.8627157,
   "782f5e15102cb339": 1797424270.8814359,
+  "78c4a068f52d81d9": 1797426661.5290177,
   "78ca2aeb9ded802c": 1797154855.7747145,
   "79a0c84b1adbb7bd": 1797403624.5216594,
   "79c087b5047d0817": 1797256884.1005368,
@@ -3023,6 +3069,7 @@
   "f0483e83e4e5a00a": 1797120651.5072267,
   "f094c9e04f6044fa": 1797363077.2363067,
   "f0ee1a81b22f4c57": 1797286868.803814,
+  "f15937dbc2ed09fe": 1797426661.5290177,
   "f1d7f4fb2c779495": 1797326467.7946188,
   "f2647d1bc1df5bf5": 1797183666.432247,
   "f2f1749aba62365d": 1797353916.42903,
