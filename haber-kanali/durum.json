@@ -2429,6 +2429,44 @@
     "initia"
    ],
    "zaman": 1797437931.2750618
+  },
+  {
+   "baslik": "Fed'in faiz artırımları enflasyonu hızla düşürmeyebilir ve bunun yerine ekonomiye zarar verebilir",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "bring",
+    "could",
+    "damage",
+    "down",
+    "economy",
+    "fed",
+    "hikes",
+    "inflation",
+    "instead",
+    "may",
+    "not",
+    "quickly",
+    "rate"
+   ],
+   "kokler": [
+    "artır",
+    "bunun",
+    "düşür",
+    "ekono",
+    "enfla",
+    "faiz",
+    "fed",
+    "hızla",
+    "in",
+    "vereb",
+    "yerin",
+    "zarar"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1797440487.779264
   }
  ],
  "gorulen": {
@@ -2531,6 +2569,7 @@
   "1b41e0ccd98c13ad": 1797407474.2819293,
   "1c070b76cb8209b0": 1797245454.416445,
   "1c47c9f636d44755": 1797365457.6643164,
+  "1c58a9df9c609394": 1797440487.779264,
   "1ca6b39f4eab4f85": 1797423665.4126754,
   "1caf0d835b41d087": 1797429687.582755,
   "1cb307a17618268e": 1797336069.4664187,
@@ -2623,6 +2662,7 @@
   "3637a8ef2b8c305d": 1797408662.9231005,
   "366dd92854aae732": 1797235873.3505337,
   "3671497eed537f99": 1797323825.5260537,
+  "36de706058350bc0": 1797440487.779264,
   "37aa9a24eaed92bb": 1797421861.902452,
   "389e4f16e77dd7af": 1797406857.1374679,
   "38fe9cee1c15f652": 1797181372.3987317,
