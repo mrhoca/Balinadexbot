@@ -1961,6 +1961,25 @@
    "puan": 9,
    "varliklar": [],
    "zaman": 1797400260.5159025
+  },
+  {
+   "baslik": "Küresel piyasalarda Fed ve yapay zeka endişeleri sürüyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "endiş",
+    "fed",
+    "küres",
+    "piyas",
+    "sürüy",
+    "yapay",
+    "zeka"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797401453.6263554
   }
  ],
  "gorulen": {
@@ -2568,6 +2587,7 @@
   "c6076cb412845ef8": 1797179468.1332207,
   "c737483ac011aa2b": 1797350496.332131,
   "c7954a71c0b79385": 1797153658.3699598,
+  "c7c0303d3fafe4a0": 1797401453.6263554,
   "c7d7262ad3797667": 1797154855.7747145,
   "c83186a98811377d": 1797059468.9237595,
   "c8446510d915c3a5": 1797396655.127221,
