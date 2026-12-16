@@ -2256,6 +2256,44 @@
     "ibit"
    ],
    "zaman": 1797426661.5290177
+  },
+  {
+   "baslik": "Apple Hisselerinden Hazine Bonolarına: Coinbase, BlackRock ETF'lerini Temel Ürün Yelpazesine Ekliyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "adds",
+    "apple",
+    "base",
+    "blackrock",
+    "coinbase",
+    "etfs",
+    "lineup",
+    "shares",
+    "treasuries"
+   ],
+   "kokler": [
+    "apple",
+    "black",
+    "bonol",
+    "coinb",
+    "ekliy",
+    "etf",
+    "hazin",
+    "hisse",
+    "lerin",
+    "temel",
+    "yelpa",
+    "ürün"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "apple shares",
+    "base lineup",
+    "treasuries coinbase adds blackrock"
+   ],
+   "zaman": 1797427872.0093107
   }
  ],
  "gorulen": {
@@ -2658,6 +2696,7 @@
   "7467aa0cfd67b967": 1797247873.391108,
   "746e33820920865b": 1797239457.1636024,
   "74856eac064dba26": 1797406857.1374679,
+  "74940cfdad511517": 1797427872.0093107,
   "74a6c81d7e855b89": 1797424270.8814359,
   "74f3dccee6c1cb9f": 1797355886.3727036,
   "7500787b5f7b0b13": 1797164473.2935328,
