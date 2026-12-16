@@ -2013,6 +2013,53 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797412259.1169071
+  },
+  {
+   "baslik": "New York Fed Başkanı John Williams az önce merkez bankasının elini mi mi ifşa etti? Goldman Sachs öyle düşünüyor.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "bank",
+    "central",
+    "did",
+    "fed",
+    "goldman",
+    "hand",
+    "john",
+    "just",
+    "president",
+    "sachs",
+    "so",
+    "thinks",
+    "tip",
+    "williams",
+    "york"
+   ],
+   "kokler": [
+    "az",
+    "banka",
+    "başka",
+    "düşün",
+    "elini",
+    "fed",
+    "goldm",
+    "ifşa",
+    "john",
+    "merke",
+    "new",
+    "sachs",
+    "willi",
+    "york",
+    "öyle"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "did",
+    "goldman sachs",
+    "york fed president john williams"
+   ],
+   "zaman": 1797413308.6712923
   }
  ],
  "gorulen": {
@@ -2284,6 +2331,7 @@
   "56c60d9f5c347e3a": 1797097856.3757496,
   "578821b36b707cf1": 1797149461.949628,
   "578c02f2eb98ab9d": 1797091857.8202827,
+  "57b26239db2c5722": 1797413308.6712923,
   "5824cdee1f6462a8": 1797240069.1828198,
   "58d21562cde715af": 1797233479.5998077,
   "58e51bbacdbddebf": 1797254460.7480376,
@@ -2362,6 +2410,7 @@
   "6ead15d0b7cfb50a": 1797233479.5998077,
   "6eb40141282f0b7f": 1797277264.455446,
   "6ee4d4a7d448e39f": 1797150066.430287,
+  "6f96af28ea34f8a5": 1797413308.6712923,
   "701d7697e4068cfb": 1797370272.4255633,
   "70380bf86c6a9964": 1797259265.0318003,
   "706741b6cf1a6782": 1797331868.8970823,
