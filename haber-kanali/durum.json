@@ -1921,6 +1921,27 @@
     "york fed president williams"
    ],
    "zaman": 1797361286.682202
+  },
+  {
+   "baslik": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "artış",
+    "avrol",
+    "finan",
+    "ihrac",
+    "imkan",
+    "istih",
+    "milya",
+    "reel",
+    "sektö"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1797399077.4805975
   }
  ],
  "gorulen": {
@@ -2044,6 +2065,7 @@
   "2a989c114aef83ff": 1797268273.550308,
   "2b158e58999f6530": 1797341470.0557296,
   "2c2f61d3612945bb": 1797277264.455446,
+  "2d75839266cae0ce": 1797399077.4805975,
   "2dbaedff1ee8d9f7": 1797226858.7196662,
   "2ddca82540988902": 1797342663.1513784,
   "2e08ab1acc4835d3": 1797379297.782564,
