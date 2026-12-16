@@ -2342,6 +2342,53 @@
    "puan": 11,
    "varliklar": [],
    "zaman": 1797434471.181739
+  },
+  {
+   "baslik": "Ev inşaatçıları, güven endeksinin 15 yılın en düşük seviyesine gerilemesiyle birlikte donmuş konut piyasasının 2027 ekonomisini etkileyebileceği uyarısında bulunuyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "15",
+    "2027",
+    "could",
+    "drops",
+    "economy",
+    "frozen",
+    "homebuilders",
+    "housing",
+    "impact",
+    "low",
+    "market",
+    "sentiment",
+    "warn",
+    "year"
+   ],
+   "kokler": [
+    "15",
+    "2027",
+    "birli",
+    "bulun",
+    "donmu",
+    "düşük",
+    "ekono",
+    "endek",
+    "etkil",
+    "ev",
+    "geril",
+    "güven",
+    "inşaa",
+    "konut",
+    "piyas",
+    "seviy",
+    "uyarı",
+    "yılın"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "homebuilders"
+   ],
+   "zaman": 1797435377.1752322
   }
  ],
  "gorulen": {
@@ -2376,6 +2423,7 @@
   "09f850c7cda88e17": 1797319886.0442755,
   "0ab52c53fb26b4c4": 1797369062.2840023,
   "0acf3f603e2b3d30": 1797343294.6367152,
+  "0b23b8f4ae015cad": 1797435377.1752322,
   "0c00215bb353b8f7": 1797336069.4664187,
   "0c36a9d6b31de4cf": 1797225060.859826,
   "0c40fdfed353b3af": 1797229260.5097477,
