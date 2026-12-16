@@ -812,6 +812,27 @@
    "puan": 11,
    "varliklar": [],
    "zaman": 1797434435.9485765
+  },
+  {
+   "baslik": "Initia, iki aydan kısa bir süre içinde üçüncü kez saldırıya uğrayarak 3,5 milyon dolarlık bir güvenlik açığından etkilendi",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$3",
+    "attack",
+    "exploit",
+    "hit",
+    "initia",
+    "less",
+    "million",
+    "months",
+    "third",
+    "two"
+   ],
+   "puan": 9,
+   "varliklar": [
+    "initia"
+   ],
+   "zaman": 1797437900.9905982
   }
  ],
  "gorulen": {
@@ -888,6 +909,7 @@
   "4f4a4d9699cdd7e5": 1797019836.9216871,
   "50842283374feb5d": 1797265848.9635508,
   "51f3ec74206cd0b8": 1796980860.4612741,
+  "5478da9df2df01ce": 1797437900.9905982,
   "556ec785b43c60b0": 1797268839.2747283,
   "5577b62bc7a61dc4": 1797255048.5660255,
   "55d078421e123389": 1796990456.3398216,
@@ -1736,7 +1758,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797437449.903426,
+   "ilk:binance-futures": 1797437906.5027251,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
