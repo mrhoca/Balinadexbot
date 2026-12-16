@@ -17,27 +17,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "AB, Yeni Rusya Yaptırımları Paketinde KuCoin'e Yönelik Yasak Öneriyor: Haber",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "ban",
-    "eu",
-    "kucoin",
-    "package",
-    "proposes",
-    "report",
-    "russia",
-    "sanctions"
-   ],
-   "puan": 7,
-   "varliklar": [
-    "eu proposes ban",
-    "kucoin",
-    "russia sanctions package"
-   ],
-   "zaman": 1796731261.176458
-  },
-  {
    "baslik": "Tether'in yatırım planları doğrultusunda Ethena, Bitcoin, Ether ve altına karşılık USDT borç verecek",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -1736,7 +1715,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797421842.441168,
+   "ilk:binance-futures": 1797422462.125089,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
