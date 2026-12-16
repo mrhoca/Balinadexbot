@@ -3,34 +3,6 @@
  "gece_tarih": "2026-12-15",
  "gonderilenler": [
   {
-   "baslik": "Emtia piyasalarında Çin altın alımlarını 25'inci aya taşırken Brent petrol 85 doların altına indi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "25",
-    "85",
-    "altın",
-    "alıml",
-    "aya",
-    "brent",
-    "dolar",
-    "emtia",
-    "inci",
-    "indi",
-    "petro",
-    "piyas",
-    "taşır",
-    "çin"
-   ],
-   "kritik": false,
-   "puan": 14,
-   "varliklar": [
-    "brent"
-   ],
-   "zaman": 1797151857.4889374
-  },
-  {
    "baslik": "Emtia piyasaları karışık seyrediyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2509,6 +2481,7 @@
   "976a88d922b47224": 1797367873.0391161,
   "9839cecf14180d0a": 1797247873.391108,
   "989539eb0eee7c00": 1797336069.4664187,
+  "98f63db51beba924": 1797411065.8609986,
   "991b62b422d0f43e": 1797411015.3911066,
   "9926969683d28f2d": 1797336069.4664187,
   "9942929e222abf75": 1797372301.9793117,
