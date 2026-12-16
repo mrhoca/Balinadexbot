@@ -2302,6 +2302,46 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1797430859.7674832
+  },
+  {
+   "baslik": "ETF'lerden çıkan para akışları sürekli talep konusunda şüpheler uyandırırken Bitcoin 44.000 $ seviyesinin altında kaldı",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$44",
+    "000",
+    "below",
+    "bitcoin",
+    "demand",
+    "doubts",
+    "etf",
+    "outflows",
+    "raise",
+    "stalls",
+    "sustained"
+   ],
+   "kokler": [
+    "000",
+    "44",
+    "akışl",
+    "altın",
+    "bitco",
+    "etf",
+    "kaldı",
+    "konus",
+    "lerde",
+    "para",
+    "seviy",
+    "sürek",
+    "talep",
+    "uyand",
+    "çıkan",
+    "şüphe"
+   ],
+   "kritik": false,
+   "puan": 11,
+   "varliklar": [],
+   "zaman": 1797434471.181739
   }
  ],
  "gorulen": {
@@ -2327,6 +2367,7 @@
   "0793a42be0276c55": 1797418275.1957526,
   "07e3594506e0c5fb": 1797169259.9823909,
   "0827fb0750ba703a": 1797318077.551163,
+  "08b85fe1e07b5588": 1797434471.181739,
   "08b8ec65c4acfe04": 1797256263.79511,
   "08f862d7bfc28cf4": 1797371456.563294,
   "093cab9548d31518": 1797198660.3605614,
@@ -2632,6 +2673,7 @@
   "5ff51c812e6fdd02": 1797169259.9823909,
   "5ffb54214c1f6661": 1797321057.929226,
   "608db9f54a99338c": 1797256263.79511,
+  "60ee3adc4e962c63": 1797434471.181739,
   "612b7db65a29708f": 1797331868.8970823,
   "618304cdee41db69": 1797144059.7466106,
   "61e8a1771b83c064": 1797312673.184799,
