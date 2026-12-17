@@ -18,53 +18,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Bitcoin ETF Alıcıları, BTC 50.000 $'ı Test Ederken İki Günde 632 Milyon $ ile Geri Döndü",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "$50k",
-    "$632m",
-    "bitcoin",
-    "buyers",
-    "days",
-    "etf",
-    "return",
-    "tests",
-    "two"
-   ],
-   "puan": 10,
-   "varliklar": [
-    "buyers return",
-    "tests",
-    "two days"
-   ],
-   "zaman": 1796824239.052306
-  },
-  {
-   "baslik": "Ethereum Vakfı ve Bitmine, kuantum korkularının Ethereum'u \"savaş moduna\" sokması üzerine DC Policy Group'u destekliyor",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "back",
-    "bitmine",
-    "dc",
-    "ethereum",
-    "fears",
-    "foundation",
-    "group",
-    "mode",
-    "policy",
-    "put",
-    "quantum",
-    "war"
-   ],
-   "puan": 6,
-   "varliklar": [
-    "bitmine",
-    "dc",
-    "foundation"
-   ],
-   "zaman": 1796824860.4446008
-  },
-  {
    "baslik": "Google araştırmacılarının Bitcoin kuantum saldırısı senaryosu için 37 adede kadar makine gerekiyor",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -850,7 +803,6 @@
   "84022f4228e4cf67": 1797204655.5619895,
   "85fbf6f65ad1a4de": 1797015037.3115065,
   "864b0d8314acf96c": 1797374435.0732598,
-  "87f0a52d8cb3e308": 1796910638.4150367,
   "88522bec31b164ff": 1797319843.1920505,
   "8ca008eca865b866": 1797342013.8522253,
   "8cb76642d3d25ee6": 1797384647.6330752,
@@ -860,6 +812,7 @@
   "8e414cac2e827ec1": 1797342013.8522253,
   "910a3f52114c4812": 1796922642.2804983,
   "9458fc752e200ccb": 1797174523.1482563,
+  "94facd5c596aa657": 1797516060.8117712,
   "95b76434d4214d0f": 1797501652.6838655,
   "96e3d7f792770e12": 1797092432.2886198,
   "976a88d922b47224": 1797367834.4606915,
@@ -1644,7 +1597,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797515434.6084526,
+   "ilk:binance-futures": 1797516061.4817035,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
