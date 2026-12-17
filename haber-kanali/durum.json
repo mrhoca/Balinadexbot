@@ -3,24 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "Serbest bölgelerden 11 ayda ihracat rekoru",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "11",
-    "ayda",
-    "bölge",
-    "ihrac",
-    "rekor",
-    "serbe"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1797238259.5063438
-  },
-  {
    "baslik": "Rio Tinto'dan 6 milyar doların üzerinde varlık satışı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2595,7 +2577,6 @@
   "03771ece6043f0d0": 1797354666.0925508,
   "03a16561e1ade00f": 1797497098.988952,
   "043a2bf5f6f78168": 1797336069.4664187,
-  "04b7b473864ea72d": 1797151857.4889374,
   "04e8a83dbbd9a199": 1797405061.5254111,
   "0521bac2afd157c1": 1797269761.6671658,
   "053deefefff32df4": 1797345080.9459105,
@@ -3298,6 +3279,7 @@
   "b393a5098402cb10": 1797265255.8495486,
   "b3f94ea5d848a2f5": 1797251488.8963673,
   "b40846b33780f1c8": 1797319886.0442755,
+  "b47d0df4ac6bde7a": 1797497462.2969942,
   "b4b583aa2d0ffa9c": 1797438636.4352713,
   "b4e6aac6d602064e": 1797276061.6871533,
   "b595109a7b8c0a04": 1797219067.1189566,
