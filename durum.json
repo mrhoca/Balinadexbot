@@ -15,27 +15,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Fed'den Warsh, enflasyon görünümünde iyileşme belirtileri görülürken şahin bir tutum sergiliyor",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "fed",
-    "hawkish",
-    "holds",
-    "inflation",
-    "line",
-    "outlook",
-    "relief",
-    "shows",
-    "signs",
-    "warsh"
-   ],
-   "puan": 9,
-   "varliklar": [
-    "warsh"
-   ],
-   "zaman": 1796855449.8977766
-  },
-  {
    "baslik": "15 yılı aşkın bir süredir hareketsiz olan Bitcoin balinası, ilk kez 28 milyon dolar değerinde BTC'yi hareket ettirdi",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -689,7 +668,6 @@
   "0789c6c9beee0202": 1797253836.7726216,
   "08b85fe1e07b5588": 1797434435.9485765,
   "0b702d6d14ec1583": 1796957445.1071439,
-  "0d2edccd214b8237": 1796941846.9372675,
   "11961b96b209b8fd": 1797321654.8904223,
   "1390f3963a0d6103": 1797417049.8642786,
   "171d3490dc942720": 1797313838.980807,
@@ -1585,7 +1563,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797546038.658169,
+   "ilk:binance-futures": 1797546650.1034555,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
