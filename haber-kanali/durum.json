@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "Meta'dan kesinti açıklaması: Siber saldırı değil",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "açıkl",
-    "dan",
-    "değil",
-    "kesin",
-    "meta",
-    "saldı",
-    "siber"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "siber"
-   ],
-   "zaman": 1797262868.6896935
-  },
-  {
    "baslik": "Tether, 2023'te 3.800'den fazla cüzdanı dondurarak toplamda 7,2 milyar dolar değerinde USDT'yi bloke etti",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2668,7 +2647,6 @@
   }
  ],
  "gorulen": {
-  "0049e7b689f2d3ef": 1797177062.2937112,
   "00b7a8c1fc305350": 1797428990.4032528,
   "015c25bfe9d49839": 1797368379.7607381,
   "016fc0aad487e6af": 1797491459.6338108,
@@ -3563,6 +3541,7 @@
   "cf8ebc7ab4f8591f": 1797492944.3545322,
   "cfce2bbfc7545124": 1797400260.5159025,
   "cfff0c5ab8e17997": 1797322258.9037113,
+  "d0b80d2dc06e42c5": 1797522663.3525593,
   "d129e21906c0989d": 1797512499.167222,
   "d16454cf421a3253": 1797385855.920918,
   "d1898be8af66d7d4": 1797358847.5616844,
@@ -3588,7 +3567,6 @@
   "d5a17edc44609176": 1797277264.455446,
   "d5f044610f25358f": 1797279063.048075,
   "d627cd96d66168c8": 1797315069.551074,
-  "d62b67d03757f7a6": 1797177062.2937112,
   "d664d4d2bc5100f2": 1797339690.2206316,
   "d72b5cbbbe2cff83": 1797220877.3591206,
   "d72ccc4ec01697e5": 1797341470.0557296,
