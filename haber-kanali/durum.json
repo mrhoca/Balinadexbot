@@ -3,32 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "BP, Kuzey Denizi'ndeki faaliyetlerini 3,6 milyar dolara Serica Energy'ye satıyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "bp",
-    "deniz",
-    "dolar",
-    "energ",
-    "faali",
-    "kuzey",
-    "milya",
-    "ndeki",
-    "satıy",
-    "seric",
-    "ye"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "bp kuzey denizi",
-    "serica energy"
-   ],
-   "zaman": 1797233479.5998077
-  },
-  {
    "baslik": "Bakanlıktan asgari ücrette yapılacak artışın fırsatçılığa dönüşmemesi uyarısı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2587,6 +2561,50 @@
     "merkez bankası başkanı"
    ],
    "zaman": 1797490877.7048006
+  },
+  {
+   "baslik": "Trump, gece yarısı son teslim tarihinden önce Epstein dosyaları tasarısını veto etti, Temsilciler Meclisi vetoyu geçersiz kılma oylaması planlıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ahead",
+    "bill",
+    "deadline",
+    "epstein",
+    "files",
+    "house",
+    "midnight",
+    "override",
+    "plans",
+    "trump",
+    "vetoes",
+    "vote"
+   ],
+   "kokler": [
+    "dosya",
+    "epste",
+    "gece",
+    "geçer",
+    "kılma",
+    "mecli",
+    "oylam",
+    "planl",
+    "tarih",
+    "tasar",
+    "temsi",
+    "tesli",
+    "trump",
+    "veto",
+    "vetoy",
+    "yarıs"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "epstein",
+    "house"
+   ],
+   "zaman": 1797492944.3545322
   }
  ],
  "gorulen": {
@@ -2710,7 +2728,6 @@
   "1d53bf785e0f92fd": 1797472255.2774692,
   "1d60bf4b136a19e9": 1797454881.693387,
   "1df069ff6170538d": 1797343294.6367152,
-  "1e415b9d56cb3153": 1797147080.7810416,
   "1e6468f138e99f76": 1797336069.4664187,
   "1e8cccf03dfeb68e": 1797229888.7741175,
   "1e9b800b2f761c80": 1797263415.7327285,
@@ -3406,6 +3423,7 @@
   "ce9a9e6697479ed3": 1797243058.0690486,
   "cf3ffaadf3751816": 1797280871.376912,
   "cf6d4ce7423fb59a": 1797156668.3634512,
+  "cf8ebc7ab4f8591f": 1797492944.3545322,
   "cfce2bbfc7545124": 1797400260.5159025,
   "cfff0c5ab8e17997": 1797322258.9037113,
   "d1383f85d72a0300": 1797157866.5471098,
