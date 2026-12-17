@@ -3,29 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "Kripto piyasasına yönelik saldırılarda 2026'da yaklaşık 9 milyar dolar kayıpla rekor kırıldı",
-   "dil": "tr",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [],
-   "kokler": [
-    "2026",
-    "dolar",
-    "kayıp",
-    "kript",
-    "kırıl",
-    "milya",
-    "piyas",
-    "rekor",
-    "saldı",
-    "yakla",
-    "yönel"
-   ],
-   "kritik": false,
-   "puan": 16,
-   "varliklar": [],
-   "zaman": 1797267686.4211934
-  },
-  {
    "baslik": "Yapay Zekâ Kullanan Hacker'lar NASA'ya ve ABD Devlet Kurumlarına Sızmak İçin Microsoft'taki Güvenlik Açığından Yararlanıyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2640,6 +2617,41 @@
    "puan": 12,
    "varliklar": [],
    "zaman": 1797524482.9013867
+  },
+  {
+   "baslik": "Ethereum Vakfı, Bitcoin'in Kriptografisine Yönelik \"Çok Daha Yıkıcı Bir Saldırı\" Tespit Etti",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "attack",
+    "bitcoin",
+    "cryptography",
+    "devastating",
+    "ethereum",
+    "found",
+    "foundation",
+    "more",
+    "much"
+   ],
+   "kokler": [
+    "bitco",
+    "ether",
+    "in",
+    "kript",
+    "saldı",
+    "tespi",
+    "vakfı",
+    "yönel",
+    "yıkıc"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "cryptography",
+    "foundation found",
+    "much more devastating attack'"
+   ],
+   "zaman": 1797526888.1377957
   }
  ],
  "gorulen": {
@@ -2744,6 +2756,7 @@
   "17c5284b6822dbdb": 1797377476.4429827,
   "17c7d7cd0a950be7": 1797492096.2741096,
   "18148638c03e3380": 1797484256.6910686,
+  "186273ed7a193996": 1797526888.1377957,
   "1879c912c84b31a5": 1797349259.1025965,
   "18aca20dd0301551": 1797353916.42903,
   "18d5e13673d9d4ad": 1797371456.563294,
@@ -3013,6 +3026,7 @@
   "50842283374feb5d": 1797269761.6671658,
   "5125a52e0865061c": 1797343871.0924442,
   "51283ddd750b1c82": 1797508255.5566921,
+  "517aaad79e5fc442": 1797526888.1377957,
   "51b078bf9cfb0b28": 1797520262.5208154,
   "51d0288bff808fbf": 1797444083.3429182,
   "51d4a9521c6db0ad": 1797284464.9716637,
@@ -3050,6 +3064,7 @@
   "59777193ae9906cb": 1797240666.7321622,
   "59e37aca1b62bc3e": 1797294070.5722442,
   "5a14299444f67406": 1797409805.3715112,
+  "5a920970822df0b6": 1797526888.1377957,
   "5aad9f9df74519fa": 1797227455.7351193,
   "5ac5b49e8cf5bc70": 1797504654.4494843,
   "5aca1b779f910a96": 1797492096.2741096,
@@ -3326,6 +3341,7 @@
   "9b7fdb385295af75": 1797353462.8148696,
   "9b852d8c94c94ee4": 1797430859.7674832,
   "9bbe4acbff9f219b": 1797272461.5073357,
+  "9bc955db7da47424": 1797526888.1377957,
   "9bd5ec63a70dc618": 1797343294.6367152,
   "9c11de0989431e42": 1797285677.5518117,
   "9c35eb81b8d15967": 1797232261.8016331,
@@ -3558,6 +3574,7 @@
   "d4638d69e6c153d0": 1797240666.7321622,
   "d4877cb102ad7edd": 1797333056.4625692,
   "d489c676dd764346": 1797349259.1025965,
+  "d4b3cc583055a309": 1797526888.1377957,
   "d4cc5ecee22b5176": 1797265255.8495486,
   "d4fa46dc8b84feef": 1797427263.5448542,
   "d509ede463a5231f": 1797283884.1214921,
