@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "Avrupa'da doğalgaz fiyatları 70 euronun altına düştü",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "70",
-    "altın",
-    "avrup",
-    "doğal",
-    "düştü",
-    "euron",
-    "fiyat"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1797276061.6871533
-  },
-  {
    "baslik": "Çin ekonomisi, temel ekonomik göstergelerin hayal kırıklığı yaratmasıyla Kasım ayında da zayıflığını sürdürüyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2796,6 +2777,7 @@
   "1bc3fbe1eaa29591": 1797446479.4050286,
   "1be6f7c25c667164": 1797484256.6910686,
   "1c070b76cb8209b0": 1797245454.416445,
+  "1c0883a8ccde4201": 1797535770.1344633,
   "1c47c9f636d44755": 1797365457.6643164,
   "1c58a9df9c609394": 1797440487.779264,
   "1ca6b39f4eab4f85": 1797423665.4126754,
@@ -3075,6 +3057,7 @@
   "566ab3009ff62548": 1797417828.5188684,
   "5682cc953ae70e67": 1797381676.2414699,
   "5683151c8f767e6c": 1797336069.4664187,
+  "56de1d85d6fac69e": 1797535770.1344633,
   "56e61332ec925a3f": 1797493260.700744,
   "576ec27a6a0ab712": 1797487862.243314,
   "57976293a8bfd3ef": 1797508255.5566921,
