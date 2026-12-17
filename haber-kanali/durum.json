@@ -2627,6 +2627,44 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797519699.381293
+  },
+  {
+   "baslik": "Chicago Fed Başkanı Goolsbee, yapay zekânın \"tehlikeli\" bir enflasyon tehdidi oluşturduğu uyarısında bulundu",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ai",
+    "chicago",
+    "dangerous",
+    "fed",
+    "goolsbee",
+    "inflation",
+    "posing",
+    "threat",
+    "warns"
+   ],
+   "kokler": [
+    "başka",
+    "bulun",
+    "chica",
+    "enfla",
+    "fed",
+    "gools",
+    "nın",
+    "oluşt",
+    "tehdi",
+    "tehli",
+    "uyarı",
+    "yapay",
+    "zek"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "ai",
+    "chicago fed's goolsbee"
+   ],
+   "zaman": 1797521684.1734
   }
  ],
  "gorulen": {
@@ -2774,6 +2812,7 @@
   "2031527f4f63beb8": 1797439868.479806,
   "204799bf70ab8fe6": 1797514417.8807607,
   "2085014cadd08e74": 1797470457.7870321,
+  "20f7552e71c24c40": 1797521684.1734,
   "2109f5b4ab621d50": 1797499265.1726449,
   "212564e789fbc6b7": 1797456668.444863,
   "2132879560e4af8b": 1797505860.0302818,
@@ -2877,6 +2916,7 @@
   "37731a313a3be590": 1797477052.303351,
   "37aa9a24eaed92bb": 1797421861.902452,
   "37fab7548510cf34": 1797463871.064543,
+  "3807ad6c48f532dd": 1797521684.1734,
   "3852f9cb03674382": 1797507657.6514173,
   "389e4f16e77dd7af": 1797406857.1374679,
   "38fe9cee1c15f652": 1797181372.3987317,
