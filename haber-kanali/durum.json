@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "Kripto borsası Kraken, Bitcoin teminatlı zincir içi USDC kredilerini piyasaya sürdü",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "backed",
-    "bitcoin",
-    "crypto",
-    "exchange",
-    "kraken",
-    "launches",
-    "loans",
-    "onchain",
-    "usdc"
-   ],
-   "kokler": [
-    "bitco",
-    "borsa",
-    "içi",
-    "krake",
-    "kredi",
-    "kript",
-    "piyas",
-    "sürdü",
-    "temin",
-    "usdc",
-    "zinci"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "kraken",
-    "usdc"
-   ],
-   "zaman": 1797272461.5073357
-  },
-  {
    "baslik": "Drift'in 150 milyon dolarlık kurtarma planı, halef borsanın kapanmasıyla suya düştü",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2696,6 +2660,30 @@
     "russia"
    ],
    "zaman": 1797529263.5485458
+  },
+  {
+   "baslik": "Micron'dan New York'ta 25 milyar dolarlık çip yatırımı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "25",
+    "dan",
+    "dolar",
+    "micro",
+    "milya",
+    "new",
+    "ta",
+    "yatır",
+    "york",
+    "çip"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "new york"
+   ],
+   "zaman": 1797531720.9539504
   }
  ],
  "gorulen": {
@@ -3316,6 +3304,7 @@
   "88522bec31b164ff": 1797319886.0442755,
   "88a4a0a89ae4f56a": 1797454881.693387,
   "8948d450dd9c97b8": 1797324056.8138623,
+  "89d01c63402d8085": 1797531720.9539504,
   "8a2755a85be973ca": 1797498084.0168498,
   "8a3fab13395377f0": 1797403259.3078644,
   "8a4652cd885b19f4": 1797521488.6177826,
