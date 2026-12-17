@@ -2652,6 +2652,113 @@
     "much more devastating attack'"
    ],
    "zaman": 1797526888.1377957
+  },
+  {
+   "baslik": "Teknoloji hisseleri yükselirken ve ECB faiz oranlarını artırırken Bitcoin 45.000 doların üzerinde seyrediyor",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$45k",
+    "above",
+    "bitcoin",
+    "ecb",
+    "holds",
+    "raises",
+    "rally",
+    "rates",
+    "stocks",
+    "tech"
+   ],
+   "kokler": [
+    "000",
+    "45",
+    "artır",
+    "bitco",
+    "dolar",
+    "ecb",
+    "faiz",
+    "hisse",
+    "oranl",
+    "seyre",
+    "tekno",
+    "yükse",
+    "üzeri"
+   ],
+   "kritik": true,
+   "puan": 15,
+   "varliklar": [
+    "ecb"
+   ],
+   "zaman": 1797529263.5485458
+  },
+  {
+   "baslik": "Güney Kore'de iki bankaya siber saldırı iddiası",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "banka",
+    "güney",
+    "iddia",
+    "iki",
+    "kore",
+    "saldı",
+    "siber"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [
+    "kore"
+   ],
+   "zaman": 1797529263.5485458
+  },
+  {
+   "baslik": "KuCoin Global, Rusya'ya yönelik yaptırımlar nedeniyle AB'nin işlem yasağına itiraz edecek ve etkilenen kullanıcıları paralarını çekmeye çağırıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "affected",
+    "ban",
+    "challenge",
+    "eu",
+    "funds",
+    "global",
+    "kucoin",
+    "russia",
+    "sanctions",
+    "transaction",
+    "urges",
+    "users",
+    "withdraw"
+   ],
+   "kokler": [
+    "ab",
+    "edece",
+    "etkil",
+    "globa",
+    "itira",
+    "işlem",
+    "kucoi",
+    "kulla",
+    "neden",
+    "nin",
+    "paral",
+    "rusya",
+    "ya",
+    "yaptı",
+    "yasağ",
+    "yönel",
+    "çağır",
+    "çekme"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "eu",
+    "kucoin global",
+    "russia"
+   ],
+   "zaman": 1797529263.5485458
   }
  ],
  "gorulen": {
@@ -2838,6 +2945,7 @@
   "281c2baed5f42a5c": 1797496293.2440796,
   "28290c038495e66c": 1797218459.329892,
   "28d937ba02b4ce49": 1797495059.6227064,
+  "293a42fd6052e0e7": 1797529263.5485458,
   "293eed1724fa16cc": 1797520262.5208154,
   "294133523edc2aea": 1797340863.6215231,
   "29a75dd25f0bedb7": 1797363077.2363067,
@@ -3096,6 +3204,7 @@
   "5fdf9e0b9991ee3c": 1797336095.0700653,
   "5ffb54214c1f6661": 1797321057.929226,
   "6038fee4261b28a9": 1797490266.4494464,
+  "605c3c38196a5a46": 1797529263.5485458,
   "608db9f54a99338c": 1797256263.79511,
   "609e4bde9f3d8373": 1797526296.6122782,
   "60e6d19f63106f52": 1797481256.1491356,
@@ -3196,6 +3305,7 @@
   "76a2db4a1a29909d": 1797418275.1957526,
   "76dedf64235fcc64": 1797246082.847603,
   "7724dc0831755491": 1797288060.39464,
+  "77700f0b0c467916": 1797529263.5485458,
   "77d2b46d4f28f965": 1797497098.988952,
   "782f5e15102cb339": 1797424270.8814359,
   "78c4a068f52d81d9": 1797426661.5290177,
@@ -3531,6 +3641,7 @@
   "c7c0303d3fafe4a0": 1797401453.6263554,
   "c8446510d915c3a5": 1797396655.127221,
   "c8c4208772b6b106": 1797408662.9231005,
+  "c979670fad2986dc": 1797529263.5485458,
   "c9b0dd634ca392c3": 1797372081.989631,
   "c9cd2a533e65b7f2": 1797249279.0609457,
   "c9cd41b82cfbb9f9": 1797405061.5254111,
@@ -3712,7 +3823,6 @@
   "f18a45e0a4496400": 1797428990.4032528,
   "f1d7f4fb2c779495": 1797326467.7946188,
   "f21be80d1aebcb7f": 1797524482.9013867,
-  "f2647d1bc1df5bf5": 1797183666.432247,
   "f2d0fa691a6f14ec": 1797457857.586471,
   "f2efb1cea00723bb": 1797486661.5094569,
   "f2f1749aba62365d": 1797353916.42903,
