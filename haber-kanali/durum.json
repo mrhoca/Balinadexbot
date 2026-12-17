@@ -2600,6 +2600,58 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797509362.1120698
+  },
+  {
+   "baslik": "İngiltere Merkez Bankası, beklentilerin aksine faiz oranlarını %4'te tuttu",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "against",
+    "bank",
+    "england",
+    "expectations",
+    "holds",
+    "interest",
+    "rates"
+   ],
+   "kokler": [
+    "aksin",
+    "banka",
+    "bekle",
+    "faiz",
+    "ingil",
+    "merke",
+    "oranl",
+    "te",
+    "tuttu"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "bank",
+    "england"
+   ],
+   "zaman": 1797509462.7715774
+  },
+  {
+   "baslik": "Merkez Bankası rezervleri 144,3 milyar dolar oldu",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "144",
+    "banka",
+    "dolar",
+    "merke",
+    "milya",
+    "rezer"
+   ],
+   "kritik": false,
+   "puan": 12,
+   "varliklar": [
+    "bankası"
+   ],
+   "zaman": 1797509462.7715774
   }
  ],
  "gorulen": {
@@ -2752,6 +2804,7 @@
   "2251dc931586cf0f": 1797316246.111492,
   "22576def75d3ac3e": 1797284173.5061574,
   "22869d733a44f676": 1797439262.6475928,
+  "22ba94fbdeb75de4": 1797509462.7715774,
   "22ca1c38fca7b21d": 1797336666.4725688,
   "22f9101b54fee0c0": 1797281468.6318328,
   "22f95e80b0602890": 1797417077.6664448,
@@ -2913,6 +2966,7 @@
   "490c92ff02140c18": 1797508884.8390396,
   "492a682a6bc3ff31": 1797405663.9838119,
   "493dc15e9f432851": 1797345674.5425882,
+  "49687c54f0189e6b": 1797509462.7715774,
   "49833d2ac3ad7d73": 1797324056.8138623,
   "4a0c22b6a109bfa2": 1797439868.479806,
   "4a515f96ba1d5854": 1797445254.8735974,
@@ -3582,7 +3636,6 @@
   "ee3c01f30cd3ada1": 1797480079.9035258,
   "ee59e99c7ad48948": 1797229888.7741175,
   "eee2220c4c3a9f18": 1797489661.5893452,
-  "ef17f391c0812756": 1797163854.2017999,
   "ef1f5f87b1887351": 1797399662.2072628,
   "ef329f4d73a436a1": 1797428990.4032528,
   "ef45af86a3e1aa2a": 1797336069.4664187,
