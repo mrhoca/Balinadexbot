@@ -1,6 +1,6 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-16",
+ "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
    "baslik": "Avrupa'da doğalgaz fiyatları 70 euronun altına düştü",
@@ -2647,6 +2647,29 @@
     "new york"
    ],
    "zaman": 1797531720.9539504
+  },
+  {
+   "baslik": "Alman Silahlı Kuvvetlerinden Rheinmetall'e 1 milyar avroyu aşan mühimmat siparişi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "alman",
+    "avroy",
+    "aşan",
+    "kuvve",
+    "milya",
+    "mühim",
+    "rhein",
+    "silah",
+    "sipar"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "silahlı kuvvetlerinden rheinmetall"
+   ],
+   "zaman": 1797534103.4771173
   }
  ],
  "gorulen": {
@@ -3571,6 +3594,7 @@
   "d1aab650e1dd9488": 1797245454.416445,
   "d1d8fc7b74150539": 1797487281.8601184,
   "d2ceed679efe4a4c": 1797370879.360362,
+  "d30e9a03605bcbca": 1797534103.4771173,
   "d32793dce1f2ae01": 1797340863.6215231,
   "d3376d7163b3080a": 1797440836.9635046,
   "d38a4fe15d031820": 1797448615.0734756,
@@ -3686,6 +3710,7 @@
   "ebac11ab737a1d44": 1797252667.5388668,
   "ec377cb39a1d84e4": 1797345674.5425882,
   "ec3824353a9c39d9": 1797246663.7830865,
+  "ec59e5caca23965a": 1797534103.4771173,
   "ec6f7954dfce2e36": 1797361863.5183759,
   "eccc5a89196c40b4": 1797380458.144034,
   "ecdd41d38bc73724": 1797219657.628085,
