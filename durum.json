@@ -12,7 +12,7 @@
  "analiz_tarih": "2026-12-17",
  "baslatildi": true,
  "bist_acilis": "2026-12-17",
- "bist_kapanis": "2026-12-16",
+ "bist_kapanis": "2026-12-17",
  "borsa_acilis": "2026-12-01",
  "borsa_kapanis": "2026-12-16",
  "fiyat_uyarilari": {},
@@ -666,6 +666,32 @@
     "russia"
    ],
    "zaman": 1797505091.9431157
+  },
+  {
+   "baslik": "KuCoin Global, Rusya'ya yönelik yaptırımlar nedeniyle uygulanan AB işlem yasağına itiraz edecek ve etkilenen kullanıcıları paralarını çekmeye çağırıyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "affected",
+    "ban",
+    "challenge",
+    "eu",
+    "funds",
+    "global",
+    "kucoin",
+    "russia",
+    "sanctions",
+    "transaction",
+    "urges",
+    "users",
+    "withdraw"
+   ],
+   "puan": 7,
+   "varliklar": [
+    "eu",
+    "kucoin global",
+    "russia"
+   ],
+   "zaman": 1797520841.1499956
   }
  ],
  "gorulen": {
@@ -702,6 +728,7 @@
   "26d0fcf7afb825c0": 1797244249.8776278,
   "2872f6c82ce7b1ec": 1796993433.6565573,
   "287de944efa69ea8": 1796935837.6539652,
+  "293a42fd6052e0e7": 1797520841.1499956,
   "294133523edc2aea": 1797340839.5112054,
   "2a3d316b0f9f3a79": 1797447656.1107974,
   "2d7a149d468b4abb": 1797468636.9863694,
@@ -1574,7 +1601,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797520356.2816708,
+   "ilk:binance-futures": 1797520846.7456043,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
