@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "Bakanlıktan asgari ücrette yapılacak artışın fırsatçılığa dönüşmemesi uyarısı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "artış",
-    "asgar",
-    "bakan",
-    "dönüş",
-    "fırsa",
-    "uyarı",
-    "yapıl",
-    "ücret"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797234655.064262
-  },
-  {
    "baslik": "İthal otomobil satışlarında sert düşüş",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2605,6 +2585,24 @@
     "house"
    ],
    "zaman": 1797492944.3545322
+  },
+  {
+   "baslik": "Altın fiyatı teknoloji hisselerindeki yükselişe eşlik etti",
+   "dil": "tr",
+   "fiyat_grubu": "altin",
+   "kelimeler": [],
+   "kokler": [
+    "altın",
+    "eşlik",
+    "fiyat",
+    "hisse",
+    "tekno",
+    "yükse"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797493869.2317219
   }
  ],
  "gorulen": {
@@ -2913,6 +2911,7 @@
   "4c570655c8eea9e7": 1797370879.360362,
   "4c787462ee8138b8": 1797370272.4255633,
   "4ce5652de18b9e5e": 1797311459.9986727,
+  "4d5079f5efc3f963": 1797493869.2317219,
   "4d87adefab48f5ef": 1797327065.414935,
   "4d9cc5051e93ab8d": 1797280275.7566593,
   "4de2df6f63e19cc7": 1797196856.6835845,
@@ -3570,6 +3569,7 @@
   "f45fb372628a3391": 1797238882.9871345,
   "f477f8502d44c834": 1797180073.5399325,
   "f49b2b6b19a5f917": 1797444662.6166155,
+  "f4bf03f4a867fcc3": 1797493869.2317219,
   "f4f725f8a9167cc7": 1797318663.826399,
   "f530306f6d63492d": 1797344459.8836644,
   "f53d04eff9d39f2f": 1797358847.5616844,
