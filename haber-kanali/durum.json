@@ -3,49 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "Yapay Zekâ Kullanan Hacker'lar NASA'ya ve ABD Devlet Kurumlarına Sızmak İçin Microsoft'taki Güvenlik Açığından Yararlanıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "agencies",
-    "ai",
-    "breach",
-    "exploit",
-    "flaw",
-    "government",
-    "hackers",
-    "microsoft",
-    "nasa",
-    "us"
-   ],
-   "kokler": [
-    "abd",
-    "açığı",
-    "devle",
-    "güven",
-    "hacke",
-    "kulla",
-    "kurum",
-    "lar",
-    "micro",
-    "nasa",
-    "sızma",
-    "taki",
-    "ya",
-    "yapay",
-    "yarar",
-    "zek"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "ai hackers exploit microsoft flaw",
-    "breach nasa",
-    "government agencies"
-   ],
-   "zaman": 1797270224.7368543
-  },
-  {
    "baslik": "Trump: G20'de ticareti, savaşı ve barışı tartışacağız",
    "dil": "tr",
    "fiyat_grubu": "",
