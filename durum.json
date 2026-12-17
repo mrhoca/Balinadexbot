@@ -17,28 +17,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Spot bitcoin ETF'leri, bir aydan uzun süredir görülen en yüksek günlük girişle 418 milyon dolar topladı",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "$418",
-    "biggest",
-    "bitcoin",
-    "daily",
-    "etfs",
-    "inflow",
-    "million",
-    "month",
-    "scoop",
-    "spot",
-    "up"
-   ],
-   "puan": 10,
-   "varliklar": [
-    "spot"
-   ],
-   "zaman": 1796810457.8673778
-  },
-  {
    "baslik": "Bitcoin'in gerçekleşen fiyatı, 40,8 bin dolara düşmeden bir ay önce gerilemişti",
    "fiyat_haberi": true,
    "kelimeler": [
@@ -784,7 +762,6 @@
   "20fa9acbf3cde152": 1797009634.716077,
   "21bfab1d634e524d": 1796922066.5104713,
   "22576def75d3ac3e": 1797284442.1674273,
-  "22be55c0375e54b7": 1796897439.4320374,
   "2494fcb2cb610c95": 1797453070.94378,
   "256fb39398bb8326": 1796907681.1155295,
   "26158a9274ead932": 1797366647.9383974,
@@ -979,7 +956,6 @@
   "ef329f4d73a436a1": 1797427848.207768,
   "ef5cc9c00c29d496": 1796988648.7516236,
   "f15937dbc2ed09fe": 1797426059.1092777,
-  "f34934c31b2e21a0": 1796897439.4320374,
   "f3e39e40c4250046": 1797393036.276537,
   "f530306f6d63492d": 1796998232.564938,
   "f53d04eff9d39f2f": 1797358815.8709228,
@@ -1670,7 +1646,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797501653.0378075,
+   "ilk:binance-futures": 1797502244.1855764,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
