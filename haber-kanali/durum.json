@@ -2579,6 +2579,27 @@
     "bölgesi"
    ],
    "zaman": 1797507037.139839
+  },
+  {
+   "baslik": "İngiltere Merkez Bankası, politika faizini yüzde 4'te sabit bıraktı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "banka",
+    "bırak",
+    "faizi",
+    "ingil",
+    "merke",
+    "polit",
+    "sabit",
+    "te",
+    "yüzde"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797509362.1120698
   }
  ],
  "gorulen": {
@@ -3390,6 +3411,7 @@
   "c32048b213a86418": 1797236461.5505679,
   "c320b2a038011509": 1797237089.3643935,
   "c3bb26f539e68c85": 1797394869.170077,
+  "c41a55cc855a0736": 1797509362.1120698,
   "c48bb710b6d62261": 1797460858.4704247,
   "c4c71fae01ea326f": 1797376262.9466655,
   "c4cb818cf6437a81": 1797405061.5254111,
