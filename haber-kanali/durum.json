@@ -2595,6 +2595,30 @@
    "puan": 9,
    "varliklar": [],
    "zaman": 1797502267.271882
+  },
+  {
+   "baslik": "Küresel faiz politikalarının gelecek yıl emtia piyasasının yönü üzerinde belirleyici olması bekleniyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "bekle",
+    "belir",
+    "emtia",
+    "faiz",
+    "gelec",
+    "küres",
+    "olmas",
+    "piyas",
+    "polit",
+    "yönü",
+    "yıl",
+    "üzeri"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1797504654.4494843
   }
  ],
  "gorulen": {
@@ -2965,6 +2989,7 @@
   "59e37aca1b62bc3e": 1797294070.5722442,
   "5a14299444f67406": 1797409805.3715112,
   "5aad9f9df74519fa": 1797227455.7351193,
+  "5ac5b49e8cf5bc70": 1797504654.4494843,
   "5aca1b779f910a96": 1797492096.2741096,
   "5b013436b72e2cab": 1797428990.4032528,
   "5b7f319e0e00a7c1": 1797249063.901842,
@@ -3258,6 +3283,7 @@
   "a1fcbddca1fa5445": 1797234055.1617556,
   "a218806b4c8f345f": 1797441079.0210888,
   "a25a9b1226d3f98f": 1797412259.1169071,
+  "a28defe4e54bc8a0": 1797504654.4494843,
   "a291459222641b8d": 1797352280.7628393,
   "a3064015af1adc6b": 1797325292.9360087,
   "a48a91036f3c9084": 1797420274.0883303,
