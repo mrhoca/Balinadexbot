@@ -2539,6 +2539,28 @@
     "ai"
    ],
    "zaman": 1797482465.5771015
+  },
+  {
+   "baslik": "Merkez Bankası’ndan 200 baz puanlık faiz indirimi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "200",
+    "banka",
+    "baz",
+    "faiz",
+    "indir",
+    "merke",
+    "ndan",
+    "puanl"
+   ],
+   "kritik": true,
+   "puan": 11,
+   "varliklar": [
+    "bankası"
+   ],
+   "zaman": 1797483123.456209
   }
  ],
  "gorulen": {
@@ -3032,6 +3054,7 @@
   "7de3bfaddc0ce76d": 1797353916.42903,
   "7e44935c58be1abb": 1797151253.8493507,
   "7e72aeffbeaa1b4a": 1797339690.2206316,
+  "7f05f6aa37e485c9": 1797483123.456209,
   "7f0972c678e55f8c": 1797243058.0690486,
   "7f12bfc7891259db": 1797277264.455446,
   "7f644324ce8f511e": 1797278430.3822234,
