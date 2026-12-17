@@ -2494,6 +2494,45 @@
     "maliye bakanlığı"
    ],
    "zaman": 1797480079.9035258
+  },
+  {
+   "baslik": "Kalshi yatırımcıları, Bitcoin'in 100.000 $'a ulaşmadan önce 25.000 $'a ulaşma olasılığını yaklaşık %50 olarak görüyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$100",
+    "$25",
+    "000",
+    "50",
+    "before",
+    "bitcoin",
+    "give",
+    "hits",
+    "kalshi",
+    "nearly",
+    "odds",
+    "traders"
+   ],
+   "kokler": [
+    "000",
+    "100",
+    "25",
+    "50",
+    "bitco",
+    "görüy",
+    "in",
+    "kalsh",
+    "olası",
+    "ulaşm",
+    "yakla",
+    "yatır"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "kalshi"
+   ],
+   "zaman": 1797481256.1491356
   }
  ],
  "gorulen": {
@@ -2862,6 +2901,7 @@
   "5ff51c812e6fdd02": 1797169259.9823909,
   "5ffb54214c1f6661": 1797321057.929226,
   "608db9f54a99338c": 1797256263.79511,
+  "60e6d19f63106f52": 1797481256.1491356,
   "60ee3adc4e962c63": 1797434471.181739,
   "612b7db65a29708f": 1797331868.8970823,
   "618304cdee41db69": 1797144059.7466106,
