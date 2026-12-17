@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-16",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin sahipleri bir hafta içinde kuantum bilgisayarlarına karşı savunmasız adreslerden 30 milyar dolar çıkardı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$30b",
-    "addresses",
-    "bitcoin",
-    "holders",
-    "moved",
-    "out",
-    "quantum",
-    "vulnerable",
-    "week"
-   ],
-   "kokler": [
-    "30",
-    "adres",
-    "bilgi",
-    "bitco",
-    "dolar",
-    "hafta",
-    "içind",
-    "karşı",
-    "kuant",
-    "milya",
-    "sahip",
-    "savun",
-    "çıkar"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1797220877.3591206
-  },
-  {
    "baslik": "Bitcoin OG cüzdanı, altı yıl boyunca hareketsiz kaldıktan sonra 186 milyon dolar değerinde BTC'yi hareket ettirdi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2507,6 +2472,28 @@
     "meclisi israil"
    ],
    "zaman": 1797447694.3571556
+  },
+  {
+   "baslik": "Hazine ve Maliye Bakanlığı 100 vergi müfettiş yardımcısı alacak",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "100",
+    "alaca",
+    "bakan",
+    "hazin",
+    "maliy",
+    "müfet",
+    "vergi",
+    "yardı"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "maliye bakanlığı"
+   ],
+   "zaman": 1797480079.9035258
   }
  ],
  "gorulen": {
@@ -2732,6 +2719,7 @@
   "3a56aa9466e02528": 1797373255.0980759,
   "3a599d3ea8f147d9": 1797336069.4664187,
   "3a7cc86546f1ec55": 1797229888.7741175,
+  "3ab28c87eead0ec8": 1797480079.9035258,
   "3b675fc0e4b49e51": 1797239457.1636024,
   "3bd1de840e5f7290": 1797400260.5159025,
   "3be433a922f08440": 1797409257.9074244,
@@ -3405,6 +3393,7 @@
   "ecf70fc5deab7672": 1797329458.416286,
   "eda984899c731e88": 1797243058.0690486,
   "ee2c3621fa7b6114": 1797244270.9221497,
+  "ee3c01f30cd3ada1": 1797480079.9035258,
   "ee54974262bb732f": 1797146467.8905993,
   "ee59e99c7ad48948": 1797229888.7741175,
   "eeb05effe40ee4bc": 1797157270.8561075,
