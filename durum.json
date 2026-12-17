@@ -649,6 +649,33 @@
     "withdrawals six weeks"
    ],
    "zaman": 1797538240.8912508
+  },
+  {
+   "baslik": "Kuzey Koreli hacker'ların rekor 8 milyar dolarlık vurgunu, yapay zekâ IPO'ları kripto piyasasını etkileyebilir: Hodler's Digest",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$8b",
+    "ai",
+    "could",
+    "crypto",
+    "digest",
+    "hackers",
+    "haul",
+    "hit",
+    "hodler",
+    "ipos",
+    "korean",
+    "north",
+    "record"
+   ],
+   "puan": 6,
+   "varliklar": [
+    "ai ipos",
+    "digest",
+    "hodler",
+    "north korean"
+   ],
+   "zaman": 1797545328.0778039
   }
  ],
  "gorulen": {
@@ -772,6 +799,7 @@
   "8e04304d8260804d": 1797466245.8828022,
   "8e414cac2e827ec1": 1797342013.8522253,
   "9458fc752e200ccb": 1797174523.1482563,
+  "946613af59ab17ff": 1797545328.0778039,
   "94facd5c596aa657": 1797516060.8117712,
   "95b76434d4214d0f": 1797501652.6838655,
   "96e3d7f792770e12": 1797092432.2886198,
@@ -1557,7 +1585,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797544857.0251143,
+   "ilk:binance-futures": 1797545333.5247865,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
