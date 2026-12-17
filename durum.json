@@ -15,26 +15,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Ethereum Vakfı, kuantum güvenliğini hızlandırmak için \"savaş moduna\" geçtiğini açıkladı",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "declares",
-    "ethereum",
-    "fast",
-    "foundation",
-    "mode",
-    "quantum",
-    "security",
-    "track",
-    "war"
-   ],
-   "puan": 6,
-   "varliklar": [
-    "foundation"
-   ],
-   "zaman": 1796807440.7493165
-  },
-  {
    "baslik": "Spot bitcoin ETF'leri, bir aydan uzun süredir görülen en yüksek günlük girişle 418 milyon dolar topladı",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -1687,7 +1667,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797498635.0471287,
+   "ilk:binance-futures": 1797499241.2541306,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
