@@ -2743,6 +2743,41 @@
     "north korean"
    ],
    "zaman": 1797545461.807836
+  },
+  {
+   "baslik": "Japonya, çekirdek enflasyonun bir yılın en yüksek seviyesine fırlamasıyla faiz oranlarını 31 yılın en yüksek seviyesine çıkardı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "31",
+    "core",
+    "fresh",
+    "high",
+    "highest",
+    "inflation",
+    "japan",
+    "raises",
+    "rates",
+    "surges",
+    "year"
+   ],
+   "kokler": [
+    "31",
+    "enfla",
+    "faiz",
+    "fırla",
+    "japon",
+    "oranl",
+    "seviy",
+    "yükse",
+    "yılın",
+    "çekir",
+    "çıkar"
+   ],
+   "kritik": true,
+   "puan": 11,
+   "varliklar": [],
+   "zaman": 1797563462.899551
   }
  ],
  "gorulen": {
@@ -3755,6 +3790,7 @@
   "dc71258956caefae": 1797343294.6367152,
   "dcc7b503296ae8dd": 1797336069.4664187,
   "dccb544880b204f2": 1797235277.974474,
+  "dcd6a6f306e60bd9": 1797563462.899551,
   "dd7c06f58e0bd5be": 1797238259.5063438,
   "dd8cd9bc2b196e58": 1797273088.6043575,
   "dd927a81e260fb49": 1797334281.3281689,
