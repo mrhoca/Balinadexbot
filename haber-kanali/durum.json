@@ -2558,6 +2558,40 @@
     "almanya"
    ],
    "zaman": 1797615499.8695517
+  },
+  {
+   "baslik": "Coinbase, Müşteri Veri İhlalinin Ardından Kimlik Doğrulama Sağlayıcısı ile İlişkisini Kesti",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "breach",
+    "coinbase",
+    "customer",
+    "data",
+    "drops",
+    "identity",
+    "provider",
+    "verification"
+   ],
+   "kokler": [
+    "ardın",
+    "coinb",
+    "doğru",
+    "ihlal",
+    "ilişk",
+    "kesti",
+    "kimli",
+    "müşte",
+    "sağla",
+    "veri"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "coinbase drops identity verification provider",
+    "customer data breach"
+   ],
+   "zaman": 1797616889.5379755
   }
  ],
  "gorulen": {
@@ -3147,7 +3181,6 @@
   "73183e4d54fe2cf5": 1797271862.1323626,
   "736963399d96cc77": 1797598889.1708996,
   "739554a912b180f9": 1797616276.2420533,
-  "74086a4b0db30a76": 1797271290.4588382,
   "74856eac064dba26": 1797406857.1374679,
   "74940cfdad511517": 1797427872.0093107,
   "74a6c81d7e855b89": 1797424270.8814359,
@@ -3195,6 +3228,7 @@
   "7fdb3f9792019566": 1797598889.1708996,
   "801df1e09ccd23ee": 1797440836.9635046,
   "80c85ff8de01757f": 1797447057.2205029,
+  "81545e9c95af3846": 1797616889.5379755,
   "8162b60f5aab1fba": 1797316246.111492,
   "81b06376f747e437": 1797534683.9124763,
   "81c23a70bb9b5987": 1797521488.6177826,
