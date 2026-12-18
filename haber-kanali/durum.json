@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "Tether'in 27 milyar dolarlık soru işareti",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "27",
-    "dolar",
-    "in",
-    "işare",
-    "milya",
-    "soru",
-    "tethe"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797349259.1025965
-  },
-  {
    "baslik": "RedStone, BlackRock'ın BUIDL'ından ve Ethereum üzerindeki diğer tokenleştirilmiş fonlardan gelen veriler için kuantum sonrası imzaları menkul kıymetleştirme testine tabi tutuyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3329,7 +3310,6 @@
   "91a9b4dd19ca7eec": 1797577865.4721029,
   "91eb40ac645b7159": 1797592861.0772626,
   "91edcef1b488172e": 1797486661.5094569,
-  "920940d31de1d1a3": 1797262868.6896935,
   "929f88b669b4fb3b": 1797594068.5484235,
   "92ab4e3bebacc53f": 1797544274.6398816,
   "92f448c477cdf2fd": 1797518463.675529,
@@ -3342,7 +3322,6 @@
   "959c53b8b5e9a520": 1797414663.5425067,
   "95b76434d4214d0f": 1797501682.8328674,
   "960bb592f6ee6400": 1797336069.4664187,
-  "96671061bb21d082": 1797262868.6896935,
   "96af6e6d7c76307a": 1797313264.553389,
   "96d26ef416a26537": 1797579091.5245168,
   "97181334de892a18": 1797576688.9656937,
