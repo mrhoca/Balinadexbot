@@ -1,49 +1,7 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-17",
+ "gece_tarih": "2026-12-18",
  "gonderilenler": [
-  {
-   "baslik": "New York Fed Başkanı Williams daha fazla faiz artırımına işaret ediyor ve yapay zekânın etkisinden bahsediyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ai",
-    "cites",
-    "fed",
-    "hikes",
-    "impact",
-    "more",
-    "points",
-    "president",
-    "rate",
-    "williams",
-    "york"
-   ],
-   "kokler": [
-    "artır",
-    "bahse",
-    "başka",
-    "ediyo",
-    "etkis",
-    "faiz",
-    "fazla",
-    "fed",
-    "işare",
-    "new",
-    "nın",
-    "willi",
-    "yapay",
-    "york",
-    "zek"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "ai's",
-    "york fed president williams"
-   ],
-   "zaman": 1797361286.682202
-  },
   {
    "baslik": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
    "dil": "tr",
@@ -2594,6 +2552,42 @@
     "volkswagen"
    ],
    "zaman": 1797618064.9810145
+  },
+  {
+   "baslik": "Bitcoin Balinası 15 Yıllık Uykudan Sonra 23 Milyon Dolarlık BTC Hareketi Gerçekleştirdi",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$23",
+    "15",
+    "bitcoin",
+    "dormancy",
+    "million",
+    "moves",
+    "whale",
+    "years"
+   ],
+   "kokler": [
+    "15",
+    "23",
+    "balin",
+    "bitco",
+    "btc",
+    "dolar",
+    "gerçe",
+    "harek",
+    "milyo",
+    "uykud",
+    "yıllı"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [
+    "dormancy",
+    "whale moves million",
+    "years"
+   ],
+   "zaman": 1797620497.3692896
   }
  ],
  "gorulen": {
@@ -3047,6 +3041,7 @@
   "57f646ea967a087f": 1797586287.7123375,
   "5919de54efad4382": 1797556859.823759,
   "592cd4cca8c41f2f": 1797514857.3413992,
+  "59518a968a9159a1": 1797620497.3692896,
   "5955826445c228b2": 1797446479.4050286,
   "59e37aca1b62bc3e": 1797294070.5722442,
   "5a14299444f67406": 1797409805.3715112,
@@ -3235,7 +3230,6 @@
   "82f06f55a7438266": 1797588689.755875,
   "831461573dd78f98": 1797342036.4068067,
   "834ad6600672c0aa": 1797458820.7350945,
-  "8368f7b34df8bfd0": 1797274887.7934911,
   "83960a2b28bce5ad": 1797404482.8024633,
   "83b8b2ac7caec561": 1797616754.3033593,
   "8436273e2f6b8c58": 1797435077.8508594,
@@ -3371,7 +3365,6 @@
   "a119b4a31da6aee0": 1797433209.8083568,
   "a15efc3780419d03": 1797417655.22512,
   "a18723e06ce63691": 1797403259.3078644,
-  "a1cee2bb72ccd55b": 1797274620.8693347,
   "a1e80765cf4acae8": 1797319886.0442755,
   "a218806b4c8f345f": 1797441079.0210888,
   "a25a9b1226d3f98f": 1797412259.1169071,
@@ -3437,12 +3430,14 @@
   "afbd815b8d689e78": 1797537676.3305225,
   "b04fde166fbed1fe": 1797405061.5254111,
   "b0d0c111c7cc0f1c": 1797325292.9360087,
+  "b0e2821bb0f486ee": 1797620497.3692896,
   "b13f29f03ffed192": 1797527477.3278134,
   "b1dbc236e7ba830f": 1797336069.4664187,
   "b1e40f5218156c1d": 1797335453.9611607,
   "b26d6ec918f816ae": 1797412259.1169071,
   "b2810f69d8913199": 1797561573.8046203,
   "b2d5c0d48dfce80a": 1797357691.1440718,
+  "b3010038e9e54d7b": 1797620497.3692896,
   "b36760eaca68cae2": 1797501682.8328674,
   "b37287773d3f7bd2": 1797336069.4664187,
   "b3d39979fdb13122": 1797511873.1785622,
@@ -3609,7 +3604,6 @@
   "d84080c280115adc": 1797445254.8735974,
   "d86f1d9e49885e6a": 1797458477.8822608,
   "d8dc0e9510f4456a": 1797604278.589087,
-  "d8e8c8551aa7cfad": 1797274620.8693347,
   "d8efcd4fbbc4339d": 1797405663.9838119,
   "d98c24c54f1e5f5f": 1797505860.0302818,
   "d9a76a8cda2f1ae2": 1797413471.183868,
