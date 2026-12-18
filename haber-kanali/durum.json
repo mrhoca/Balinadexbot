@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "2 milyon çocuğun 'Trump Hesabı'na SpaceX hissesi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "hesab",
-    "hisse",
-    "milyo",
-    "na",
-    "space",
-    "trump",
-    "çocuğ"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "hesabı spacex"
-   ],
-   "zaman": 1797313264.553389
-  },
-  {
    "baslik": "Küresel piyasalarda enflasyon ve durgunluk endişeleri ön planda",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2699,6 +2678,55 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1797566485.2912087
+  },
+  {
+   "baslik": "JPMorgan, kuantum korkularının Bitcoin yatırımcılarını \"son derece düşüş yönünde\" etkilediğini söylüyor, Justin Drake daha ciddi bir kriptografik saldırı uyarısında bulunuyor ve daha fazlası...",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "attack",
+    "bearish",
+    "bitcoin",
+    "cryptographic",
+    "drake",
+    "extremely",
+    "fears",
+    "jpmorgan",
+    "justin",
+    "more",
+    "quantum",
+    "serious",
+    "traders",
+    "turn",
+    "warns"
+   ],
+   "kokler": [
+    "bitco",
+    "bulun",
+    "ciddi",
+    "derec",
+    "drake",
+    "düşüş",
+    "etkil",
+    "fazla",
+    "jpmor",
+    "justi",
+    "korku",
+    "kript",
+    "kuant",
+    "saldı",
+    "söylü",
+    "uyarı",
+    "yatır",
+    "yönün"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "jpmorgan",
+    "justin drake"
+   ],
+   "zaman": 1797572476.301855
   }
  ],
  "gorulen": {
@@ -2916,7 +2944,6 @@
   "2ccef18945f1bc6b": 1797499872.2117207,
   "2d75839266cae0ce": 1797399077.4805975,
   "2d7a149d468b4abb": 1797469278.3083804,
-  "2dbaedff1ee8d9f7": 1797226858.7196662,
   "2dd6ffc33476d3f5": 1797414325.160956,
   "2ddca82540988902": 1797342663.1513784,
   "2df89a459e03a3e7": 1797498084.0168498,
@@ -2932,6 +2959,7 @@
   "2f95c240d5d32e88": 1797235277.974474,
   "2fad8f54dc51e800": 1797525082.8206258,
   "303694aa881d2b50": 1797516098.29023,
+  "305d55e61f839c75": 1797572476.301855,
   "3060722bed5664df": 1797542049.6698062,
   "306a3b9380cc5075": 1797447694.3571556,
   "309d6b4eed267eac": 1797249682.2687736,
@@ -3280,7 +3308,6 @@
   "79dae0effaa79020": 1797418275.1957526,
   "7a0b490271e693c2": 1797227455.7351193,
   "7a246e3a05584b3f": 1797519699.381293,
-  "7aa29fc1610ebce5": 1797226858.7196662,
   "7b4686a3226704ba": 1797520880.9847834,
   "7b4d06eda8857499": 1797544886.9675179,
   "7b6863860fd27485": 1797299456.2434564,
@@ -3413,7 +3440,6 @@
   "9a703a8bd34027bf": 1797432311.2413044,
   "9a75d795021f1f23": 1797463215.4556286,
   "9a8b624de1995f2a": 1797244856.5162249,
-  "9a926212e38864e7": 1797226858.7196662,
   "9a961977a4965b7c": 1797386487.7430735,
   "9ac7327655e10c2a": 1797285677.5518117,
   "9afa45476e7492ed": 1797516098.29023,
@@ -3611,6 +3637,7 @@
   "c5af6ba6d6ea9736": 1797439868.479806,
   "c5e0f5efb5c34484": 1797322258.9037113,
   "c65ec8dbded6b30a": 1797498658.7133415,
+  "c6ea23553a025385": 1797572476.301855,
   "c737483ac011aa2b": 1797350496.332131,
   "c738c07192f47516": 1797417077.6664448,
   "c74017536a03dd9c": 1797546668.9954083,
@@ -3765,7 +3792,6 @@
   "e86a9f2c6ef0008c": 1797527799.9365757,
   "e8af214b6519ee84": 1797268318.6919737,
   "e8b68f10b016045d": 1797406295.505576,
-  "e8b92048a58c8e89": 1797226858.7196662,
   "e916cfc05b4c5010": 1797268273.550308,
   "e973a9ae8ec1632a": 1797406295.505576,
   "e9c8eb1343535342": 1797258066.547299,
