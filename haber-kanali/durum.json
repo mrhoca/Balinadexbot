@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "Çin ekonomisi, temel ekonomik göstergelerin hayal kırıklığı yaratmasıyla Kasım ayında da zayıflığını sürdürüyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "china",
-    "continued",
-    "disappoint",
-    "economic",
-    "economy",
-    "indicators",
-    "key",
-    "november",
-    "shows",
-    "weakness"
-   ],
-   "kokler": [
-    "ayınd",
-    "ekono",
-    "göste",
-    "hayal",
-    "kasım",
-    "kırık",
-    "sürdü",
-    "temel",
-    "yarat",
-    "zayıf",
-    "çin"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "china's"
-   ],
-   "zaman": 1797307282.7597456
-  },
-  {
    "baslik": "HAK-İŞ’ten asgari ücret önerisi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2778,6 +2742,28 @@
    "puan": 11,
    "varliklar": [],
    "zaman": 1797563462.899551
+  },
+  {
+   "baslik": "Japonya Merkez Bankası faizleri 1995'ten bu yana en yüksek seviyeye çıkardı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "1995",
+    "banka",
+    "faizl",
+    "japon",
+    "merke",
+    "seviy",
+    "ten",
+    "yana",
+    "yükse",
+    "çıkar"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1797566485.2912087
   }
  ],
  "gorulen": {
@@ -3351,6 +3337,7 @@
   "77d2b46d4f28f965": 1797497098.988952,
   "782f5e15102cb339": 1797424270.8814359,
   "78c4a068f52d81d9": 1797426661.5290177,
+  "79a02dc7af655e1b": 1797566485.2912087,
   "79a0c84b1adbb7bd": 1797403624.5216594,
   "79c087b5047d0817": 1797256884.1005368,
   "79dae0effaa79020": 1797418275.1957526,
@@ -3759,7 +3746,6 @@
   "d627cd96d66168c8": 1797315069.551074,
   "d664d4d2bc5100f2": 1797339690.2206316,
   "d682d53a7b7560f4": 1797545023.9960158,
-  "d72b5cbbbe2cff83": 1797220877.3591206,
   "d72ccc4ec01697e5": 1797341470.0557296,
   "d7473fd3dd0cae59": 1797231482.8969872,
   "d7924689a1972040": 1797336666.4725688,
