@@ -2698,6 +2698,27 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797582619.0436196
+  },
+  {
+   "baslik": "BoJ'un Fed'in izinde temkinli adımlar atması bekleniyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "adıml",
+    "atmas",
+    "bekle",
+    "boj",
+    "fed",
+    "in",
+    "izind",
+    "temki",
+    "un"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797585788.2545638
   }
  ],
  "gorulen": {
@@ -3116,6 +3137,7 @@
   "5478da9df2df01ce": 1797437931.2750618,
   "5488b02d1f40293c": 1797319886.0442755,
   "549d9d3b3cd416c2": 1797387665.3263545,
+  "54b9b61006de2eac": 1797585788.2545638,
   "55009d3977030d5e": 1797272461.5073357,
   "5501f3df50c0a44c": 1797460858.4704247,
   "552356fa0be5c4c1": 1797424869.1009247,
