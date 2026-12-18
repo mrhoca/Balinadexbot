@@ -2597,6 +2597,24 @@
     "vestel"
    ],
    "zaman": 1797608397.9806912
+  },
+  {
+   "baslik": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "araçl",
+    "borsa",
+    "hafta",
+    "istan",
+    "kazan",
+    "yatır"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1797610837.3362389
   }
  ],
  "gorulen": {
@@ -2676,6 +2694,7 @@
   "1134b89a110a4747": 1797574863.0502012,
   "1151307c116dda1c": 1797423080.0094795,
   "1153fc1fc30bd41c": 1797582060.2322426,
+  "116123f1008c9a98": 1797610837.3362389,
   "11961b96b209b8fd": 1797329458.416286,
   "11c09f2cb6795e42": 1797330058.4979978,
   "11c4b090eed8a641": 1797275462.4676483,
