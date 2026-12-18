@@ -669,6 +669,27 @@
     "usdt"
    ],
    "zaman": 1797579047.158721
+  },
+  {
+   "baslik": "Bitcoin Balinası 15 Yıllık Uykudan Sonra 23 Milyon Dolarlık BTC Hareketi Gerçekleştirdi",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$23",
+    "15",
+    "bitcoin",
+    "dormancy",
+    "million",
+    "moves",
+    "whale",
+    "years"
+   ],
+   "puan": 10,
+   "varliklar": [
+    "dormancy",
+    "whale moves million",
+    "years"
+   ],
+   "zaman": 1797613851.265729
   }
  ],
  "gorulen": {
@@ -829,6 +850,7 @@
   "b13f29f03ffed192": 1797527770.8800588,
   "b1e40f5218156c1d": 1797335433.8460214,
   "b2810f69d8913199": 1797561635.4547346,
+  "b3010038e9e54d7b": 1797613851.265729,
   "b34a5ec440ee3b32": 1797270037.791447,
   "b393a5098402cb10": 1797264638.582442,
   "b5248c7b5e9f1128": 1797598861.2376509,
@@ -1576,7 +1598,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797613261.0728102,
+   "ilk:binance-futures": 1797613856.009629,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -1937,7 +1959,6 @@
   "zaman": 1797608373.3125525
  },
  "veri_uyarilari": {
-  "1797358500": 1797354638.5653598,
   "1797427800": 1797424247.747472,
   "1797429600": 1797426068.4671886,
   "1797514200": 1797510650.386333,
