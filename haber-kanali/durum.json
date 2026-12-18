@@ -3,31 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "Rusya'nın OPEC+ anlaşmasıyla sağladığı ek gelir 40 trilyon rubleyi aştı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "40",
-    "anlaş",
-    "aştı",
-    "ek",
-    "gelir",
-    "nın",
-    "opec",
-    "ruble",
-    "rusya",
-    "sağla",
-    "trily"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "opec"
-   ],
-   "zaman": 1797353916.42903
-  },
-  {
    "baslik": "Sigorta devi MetLife, siber saldırının ardından veri ihlalini doğruladı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2752,6 +2727,7 @@
   "2251dc931586cf0f": 1797316246.111492,
   "22576def75d3ac3e": 1797284173.5061574,
   "22869d733a44f676": 1797439262.6475928,
+  "22887545355e223e": 1797613128.3011532,
   "22ba94fbdeb75de4": 1797509462.7715774,
   "22ca1c38fca7b21d": 1797336666.4725688,
   "22f9101b54fee0c0": 1797281468.6318328,
@@ -3676,6 +3652,7 @@
   "ecf70fc5deab7672": 1797329458.416286,
   "ed912a48d874e087": 1797580269.9044716,
   "edf7665e73e6c5aa": 1797503470.191094,
+  "ee2503d12a5a60db": 1797613128.3011532,
   "ee3c01f30cd3ada1": 1797480079.9035258,
   "eee2220c4c3a9f18": 1797489661.5893452,
   "ef1f5f87b1887351": 1797399662.2072628,
