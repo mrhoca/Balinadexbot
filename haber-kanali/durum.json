@@ -3,75 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "9 milyar dolarlık kripto para çalındı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "dolar",
-    "kript",
-    "milya",
-    "para",
-    "çalın"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1797319886.0442755
-  },
-  {
-   "baslik": "Yatırımcılar toptan enflasyon verilerini beklerken Hazine tahvili getirileri sabit seyrediyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "brace",
-    "data",
-    "inflation",
-    "steady",
-    "traders",
-    "treasury",
-    "wholesale",
-    "yields"
-   ],
-   "kokler": [
-    "bekle",
-    "enfla",
-    "getir",
-    "hazin",
-    "sabit",
-    "seyre",
-    "tahvi",
-    "topta",
-    "veril",
-    "yatır"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1797319886.0442755
-  },
-  {
-   "baslik": "Doğan Holding'den 682 milyon dolarlık satış",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "682",
-    "den",
-    "dolar",
-    "doğan",
-    "holdi",
-    "milyo",
-    "satış"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "holding"
-   ],
-   "zaman": 1797319886.0442755
-  },
-  {
    "baslik": "ECB'nin faiz artırım döngüsünde sona yaklaşmış olabileceği tahmin ediliyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2724,6 +2655,43 @@
     "amb"
    ],
    "zaman": 1797577302.9493368
+  },
+  {
+   "baslik": "Bitcoin 45.000 doların altına düşerken Ether, USDT'den 2. sırayı geri aldı",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$45k",
+    "below",
+    "bitcoin",
+    "ethereum",
+    "no",
+    "reclaims",
+    "slips",
+    "spot",
+    "usdt"
+   ],
+   "kokler": [
+    "000",
+    "45",
+    "aldı",
+    "altın",
+    "bitco",
+    "den",
+    "dolar",
+    "düşer",
+    "ether",
+    "geri",
+    "sıray",
+    "usdt"
+   ],
+   "kritik": false,
+   "puan": 11,
+   "varliklar": [
+    "no.",
+    "usdt"
+   ],
+   "zaman": 1797579091.5245168
   }
  ],
  "gorulen": {
@@ -3032,6 +3000,7 @@
   "3f2d040cc7040950": 1797577865.4721029,
   "3f52678ee10dc655": 1797243660.2511816,
   "3f790e5b47fff72f": 1797292265.7751532,
+  "3f9c6756d8855f53": 1797579091.5245168,
   "3fa66f0b8c9953a2": 1797336069.4664187,
   "3fa9f8f1d844295d": 1797276061.6871533,
   "3fca93ccee699ca3": 1797513064.4554462,
@@ -3156,7 +3125,6 @@
   "57976293a8bfd3ef": 1797508255.5566921,
   "57b26239db2c5722": 1797413308.6712923,
   "5824cdee1f6462a8": 1797240069.1828198,
-  "58d21562cde715af": 1797233479.5998077,
   "58e51bbacdbddebf": 1797254460.7480376,
   "5919de54efad4382": 1797556859.823759,
   "592cd4cca8c41f2f": 1797514857.3413992,
@@ -3170,6 +3138,7 @@
   "5ac5b49e8cf5bc70": 1797504654.4494843,
   "5aca1b779f910a96": 1797492096.2741096,
   "5b013436b72e2cab": 1797428990.4032528,
+  "5b0e2e562effc964": 1797579091.5245168,
   "5b16ac180105167f": 1797506474.6690965,
   "5b7f319e0e00a7c1": 1797249063.901842,
   "5b906b4521466651": 1797427263.5448542,
@@ -3246,6 +3215,7 @@
   "6a0923fd116763b1": 1797316246.111492,
   "6a6891a5210f332f": 1797337887.698874,
   "6b83e24beea14151": 1797348096.4991415,
+  "6b9802dd31a0a84e": 1797579091.5245168,
   "6bca7dcff5817a73": 1797409899.3583984,
   "6bd90d4a3bc58c92": 1797355260.1698503,
   "6c188b664c77d1d8": 1797500486.1915014,
@@ -3262,7 +3232,6 @@
   "6e061796a538c59c": 1797437931.2750618,
   "6e3389a0e6f73aa9": 1797330058.4979978,
   "6e8ebc09dcb172b3": 1797402057.381923,
-  "6ead15d0b7cfb50a": 1797233479.5998077,
   "6eb40141282f0b7f": 1797277264.455446,
   "6ed6330efeeef455": 1797424869.1009247,
   "6f38bd84d4d0d3ae": 1797559286.8170075,
@@ -3426,6 +3395,7 @@
   "960bb592f6ee6400": 1797336069.4664187,
   "96671061bb21d082": 1797262868.6896935,
   "96af6e6d7c76307a": 1797313264.553389,
+  "96d26ef416a26537": 1797579091.5245168,
   "97181334de892a18": 1797576688.9656937,
   "976a88d922b47224": 1797367873.0391161,
   "978c7b2060d5a7f0": 1797445254.8735974,
@@ -3612,6 +3582,7 @@
   "be1d6acbb031f6b4": 1797343871.0924442,
   "be239022ec8e672f": 1797336069.4664187,
   "be9c225687b6f789": 1797516671.128721,
+  "bf405538e4c6e85c": 1797579091.5245168,
   "bf4381e36b38fbd6": 1797245454.416445,
   "bf97f8ede0881a94": 1797318663.826399,
   "bf9ddff83cecde8d": 1797362003.0591772,
