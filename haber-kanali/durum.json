@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "Kripto hacker'ları 2026'da 9,6 milyar dolarlık ganimetle hırsızlık rekorlarını altüst etti: CertiK",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$9",
-    "2026",
-    "6b",
-    "certik",
-    "crypto",
-    "hackers",
-    "haul",
-    "records",
-    "shatter",
-    "theft"
-   ],
-   "kokler": [
-    "2026",
-    "altüs",
-    "certi",
-    "dolar",
-    "ganim",
-    "hacke",
-    "hırsı",
-    "kript",
-    "ları",
-    "milya",
-    "rekor"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "certik"
-   ],
-   "zaman": 1797328894.3740048
-  },
-  {
    "baslik": "Türk Telekom'a 1,22 milyar dolarlık kredi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2659,6 +2623,50 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797585788.2545638
+  },
+  {
+   "baslik": "İran tankerlerine yönelik saldırılar Hürmüz Boğazı'nın ötesine yayıldıkça Brent petrolü 90 $'a yakın seyrediyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$90",
+    "attacks",
+    "beyond",
+    "brent",
+    "holds",
+    "hormuz",
+    "iranian",
+    "near",
+    "oil",
+    "spread",
+    "strait",
+    "tanker"
+   ],
+   "kokler": [
+    "90",
+    "boğaz",
+    "brent",
+    "hürmü",
+    "iran",
+    "nın",
+    "petro",
+    "saldı",
+    "seyre",
+    "tanke",
+    "yakın",
+    "yayıl",
+    "yönel",
+    "ötesi"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "brent",
+    "hormuz",
+    "iranian",
+    "strait"
+   ],
+   "zaman": 1797588101.55089
   }
  ],
  "gorulen": {
@@ -3336,6 +3344,7 @@
   "8d927b2bd43d75c9": 1797511269.8303845,
   "8dbba4d3efaccd4d": 1797288060.39464,
   "8dbbedd88ec2dad8": 1797327655.8444154,
+  "8de84418be7a5fc8": 1797588101.55089,
   "8df39a17b77d2034": 1797550164.05315,
   "8e04304d8260804d": 1797466268.8074467,
   "8e1d90d56da6dced": 1797515459.115123,
@@ -3478,6 +3487,7 @@
   "ae77796e352f6b42": 1797353916.42903,
   "aebed835245afedf": 1797277264.455446,
   "aefd0d056c26df39": 1797402057.381923,
+  "af2bfdc91be3dbb4": 1797588101.55089,
   "af44bea89bf91184": 1797430277.2360754,
   "af75840c1f6f8a13": 1797333056.4625692,
   "af77b1259622f7bf": 1797544274.6398816,
@@ -3580,6 +3590,7 @@
   "c5af6ba6d6ea9736": 1797439868.479806,
   "c5e0f5efb5c34484": 1797322258.9037113,
   "c65ec8dbded6b30a": 1797498658.7133415,
+  "c6aab3e95e98e13c": 1797588101.55089,
   "c6ea23553a025385": 1797572476.301855,
   "c737483ac011aa2b": 1797350496.332131,
   "c738c07192f47516": 1797417077.6664448,
