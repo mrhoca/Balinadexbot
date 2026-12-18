@@ -3,43 +3,6 @@
  "gece_tarih": "2026-12-17",
  "gonderilenler": [
   {
-   "baslik": "Euroclear ve Fransa merkez bankası, 322 milyar dolarlık pazarda tokenleştirilmiş borçlanma senetlerini piyasaya sürüyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$322b",
-    "bank",
-    "central",
-    "debt",
-    "euroclear",
-    "french",
-    "launch",
-    "market",
-    "tokenized"
-   ],
-   "kokler": [
-    "322",
-    "banka",
-    "borçl",
-    "dolar",
-    "euroc",
-    "frans",
-    "merke",
-    "milya",
-    "pazar",
-    "piyas",
-    "senet",
-    "sürüy",
-    "token"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "euroclear french"
-   ],
-   "zaman": 1797337255.7599409
-  },
-  {
    "baslik": "TEPAV'dan asgari ücrette negatif gelir vergisi önerisi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2745,6 +2708,7 @@
   "0ab52c53fb26b4c4": 1797369062.2840023,
   "0aba589916581a5a": 1797546668.9954083,
   "0acf3f603e2b3d30": 1797343294.6367152,
+  "0b031cf7e7a42a4b": 1797596489.8540092,
   "0b08027f9a1e3399": 1797546066.2282372,
   "0b23b8f4ae015cad": 1797435377.1752322,
   "0c00215bb353b8f7": 1797336069.4664187,
@@ -2763,7 +2727,6 @@
   "0f023a59bfc2cee2": 1797536457.9732583,
   "0f036156899a4086": 1797363662.5426,
   "0f0af65b4f3d0f26": 1797507037.139839,
-  "0f4bd1de1f461538": 1797250873.222535,
   "0f5dc45ead697f56": 1797407474.2819293,
   "0fc851aed1099e32": 1797428990.4032528,
   "0fda5ed0e911f738": 1797336069.4664187,
@@ -3102,7 +3065,6 @@
   "4d5079f5efc3f963": 1797493869.2317219,
   "4d87adefab48f5ef": 1797327065.414935,
   "4d9cc5051e93ab8d": 1797280275.7566593,
-  "4de38fc8682bb46a": 1797250873.222535,
   "4dffbcc873802e18": 1797347462.2362323,
   "4e41103245fc0c4a": 1797581471.1709478,
   "4e58738be71e11dc": 1797423665.4126754,
@@ -3840,6 +3802,7 @@
   "f530306f6d63492d": 1797344459.8836644,
   "f53d04eff9d39f2f": 1797358847.5616844,
   "f59807d763298a8f": 1797344459.8836644,
+  "f5988513e5575bd3": 1797596489.8540092,
   "f5b80dcbb8508b0e": 1797366058.5330727,
   "f674769ddfe21cc1": 1797387665.3263545,
   "f6d45f86eadf435a": 1797267064.045465,
