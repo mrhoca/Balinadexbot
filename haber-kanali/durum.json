@@ -3,22 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Petrol devlerinin kârları yükseldi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "devle",
-    "petro",
-    "rları",
-    "yükse"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1797414325.160956
-  },
-  {
    "baslik": "Trump'ın yapay zekâ terminolojisi, Ukrayna savaşına ve iklim değişikliğine yer vermeyen G20 bildirisine girdi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2705,7 +2689,6 @@
   "3982c2a0f3755da1": 1797424869.1009247,
   "39bc04d2b34f851b": 1797399662.2072628,
   "39f990c5ed9f7638": 1797622280.1274877,
-  "39fc61835ac46078": 1797328266.965149,
   "3a56aa9466e02528": 1797373255.0980759,
   "3a599d3ea8f147d9": 1797336069.4664187,
   "3ab28c87eead0ec8": 1797480079.9035258,
@@ -3357,6 +3340,7 @@
   "d4877cb102ad7edd": 1797333056.4625692,
   "d489c676dd764346": 1797349259.1025965,
   "d4b3cc583055a309": 1797526888.1377957,
+  "d4f1678e453dbb2d": 1797673887.0039926,
   "d4fa46dc8b84feef": 1797427263.5448542,
   "d51d8e9f6cdd792f": 1797333670.1493528,
   "d5286094e3e30151": 1797445254.8735974,
