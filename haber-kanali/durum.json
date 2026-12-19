@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Tarım ÜFE kasımda aylık bazda yüzde 2,46 arttı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "46",
-    "arttı",
-    "aylık",
-    "bazda",
-    "kasım",
-    "tarım",
-    "yüzde",
-    "üfe"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "üfe"
-   ],
-   "zaman": 1797406295.505576
-  },
-  {
    "baslik": "Altın faiz artışı beklentisiyle düşüşte",
    "dil": "tr",
    "fiyat_grubu": "altin",
@@ -3677,6 +3655,7 @@
   "f9e77a10ff054bff": 1797614467.201663,
   "f9efb070d84e1a7e": 1797533469.3309422,
   "fa35c6cacec7ef17": 1797344459.8836644,
+  "fa6dbf741b9955a8": 1797665852.1262,
   "fb4ab92abbedd466": 1797490266.4494464,
   "fb7eac308217f417": 1797569471.8802316,
   "fb8392ef6d4e6f16": 1797375057.565596,
