@@ -2177,6 +2177,44 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1797668464.8923438
+  },
+  {
+   "baslik": "Wall Street'in yeni \"çip dolar\" teorisi - yapay zekânın doları güçlendirdiği teorisi - ölümcül bir kusura sahip",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ai",
+    "chipdollar",
+    "dollar",
+    "fatal",
+    "flaw",
+    "fueling",
+    "one",
+    "street",
+    "theory",
+    "wall"
+   ],
+   "kokler": [
+    "dolar",
+    "güçle",
+    "in",
+    "kusur",
+    "nın",
+    "sahip",
+    "stree",
+    "teori",
+    "wall",
+    "yapay",
+    "zek",
+    "çip",
+    "ölümc"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "ai"
+   ],
+   "zaman": 1797687290.4152138
   }
  ],
  "gorulen": {
@@ -2468,6 +2506,7 @@
   "3be433a922f08440": 1797409257.9074244,
   "3c30560299c2afb2": 1797495059.6227064,
   "3ccf93a1c92fa90f": 1797582619.0436196,
+  "3cdf78042b9f275e": 1797687290.4152138,
   "3ce98ca5ff2706db": 1797343871.0924442,
   "3cfbe95adea98b88": 1797603092.2321544,
   "3d9f002367b09704": 1797511269.8303845,
@@ -3229,6 +3268,7 @@
   "f9f3079272ca6e42": 1797675064.1320038,
   "fa35c6cacec7ef17": 1797344459.8836644,
   "fa6dbf741b9955a8": 1797665852.1262,
+  "fb09a53da4ab951d": 1797687290.4152138,
   "fb4ab92abbedd466": 1797490266.4494464,
   "fb7eac308217f417": 1797569471.8802316,
   "fb8392ef6d4e6f16": 1797375057.565596,
