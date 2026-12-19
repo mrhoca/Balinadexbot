@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Küresel piyasalarda Fed ve yapay zeka endişeleri sürüyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "endiş",
-    "fed",
-    "küres",
-    "piyas",
-    "sürüy",
-    "yapay",
-    "zeka"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797401453.6263554
-  },
-  {
    "baslik": "İTO'dan gelir vergisinde ilk üç dilimin yükseltilmesi çağrısı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2594,6 +2575,25 @@
     "waystone"
    ],
    "zaman": 1797658278.8393211
+  },
+  {
+   "baslik": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+   "dil": "tr",
+   "fiyat_grubu": "doviz",
+   "kelimeler": [],
+   "kokler": [
+    "anthr",
+    "aştı",
+    "değer",
+    "dolar",
+    "in",
+    "piyas",
+    "trily"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [],
+   "zaman": 1797660665.596972
   }
  ],
  "gorulen": {
@@ -3313,6 +3313,7 @@
   "9942929e222abf75": 1797372301.9793117,
   "998add5bf7aed5d0": 1797327655.8444154,
   "9a251ec52da99a9f": 1797406295.505576,
+  "9a3fc3c471cdb530": 1797660665.596972,
   "9a4a5fac4fd5c68b": 1797328894.3740048,
   "9a6f78f6bf73b31e": 1797431489.5716643,
   "9a703a8bd34027bf": 1797432311.2413044,
