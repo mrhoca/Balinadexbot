@@ -1571,7 +1571,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797673088.6919744,
+   "ilk:binance-futures": 1797673245.0264418,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
@@ -1929,7 +1929,7 @@
    }
   ],
   "surum": 2,
-  "zaman": 1797651644.8622193
+  "zaman": 1797673245.7196555
  },
  "veri_uyarilari": {
   "1797427800": 1797424247.747472,
