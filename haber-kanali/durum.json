@@ -3,49 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Bankaların rekor düzeydeki kayıp serisi sektörü ayı piyasasına sürüklüyor. Sektörü iki büyük endişe sarmış durumda",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "banks",
-    "bear",
-    "industry",
-    "losing",
-    "major",
-    "market",
-    "plague",
-    "plunges",
-    "record",
-    "sector",
-    "streak",
-    "two",
-    "worries"
-   ],
-   "kokler": [
-    "ayı",
-    "banka",
-    "büyük",
-    "durum",
-    "düzey",
-    "endiş",
-    "iki",
-    "kayıp",
-    "piyas",
-    "rekor",
-    "sarmı",
-    "sektö",
-    "seris",
-    "sürük"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "banks",
-    "two"
-   ],
-   "zaman": 1797442861.1184137
-  },
-  {
    "baslik": "Anthropic, Nvidia çipleri için 17 milyar dolarlık finansman arıyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2376,7 +2333,6 @@
   "47b9a8f6a773db23": 1797676275.0243359,
   "47c1b247c73d2bc2": 1797463215.4556286,
   "47d443cd4904f3e7": 1797486661.5094569,
-  "48dcadfd0dc54699": 1797356465.8080442,
   "48e1956086a110ef": 1797541289.799415,
   "48e3452e139aa719": 1797517260.2879348,
   "490c92ff02140c18": 1797508884.8390396,
@@ -2933,7 +2889,6 @@
   "db84b15dfe6dbe25": 1797540729.4790418,
   "dbb2546d6efdca28": 1797473460.1217527,
   "dbf515016a659e57": 1797667751.185303,
-  "dc4bcbbe2b4f0ea6": 1797356465.8080442,
   "dc58de66fe20c8b9": 1797688275.00942,
   "dc5abfad903bdb0f": 1797432671.430666,
   "dcc7b503296ae8dd": 1797682264.1534846,
