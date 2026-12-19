@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Tahvil piyasasının resesyon göstergesi bu kez endişe vermiyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "endiş",
-    "göste",
-    "kez",
-    "piyas",
-    "reses",
-    "tahvi",
-    "vermi"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1797400260.5159025
-  },
-  {
    "baslik": "Küresel piyasalarda Fed ve yapay zeka endişeleri sürüyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2726,7 +2707,6 @@
   "1706b022d2337493": 1797583880.0726802,
   "170ebcf2e43acc15": 1797419475.077918,
   "17166ce48bda7154": 1797403259.3078644,
-  "171d3490dc942720": 1797313857.6769283,
   "1751e418e3d8752d": 1797602488.2207704,
   "177ddf5e8caf76b1": 1797511269.8303845,
   "178e7238c5a4fd8b": 1797532873.760297,
@@ -3032,7 +3012,6 @@
   "52bc2d807eafd3da": 1797342036.4068067,
   "531700349332db86": 1797502860.1483917,
   "53dbbe6d8b9b1c52": 1797574863.0502012,
-  "53f3e675a80441d4": 1797313857.6769283,
   "5451871e3d9a8b20": 1797361286.682202,
   "5478da9df2df01ce": 1797437931.2750618,
   "5488b02d1f40293c": 1797319886.0442755,
