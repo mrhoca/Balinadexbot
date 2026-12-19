@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "artış",
-    "avrol",
-    "finan",
-    "ihrac",
-    "imkan",
-    "istih",
-    "milya",
-    "reel",
-    "sektö"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1797399077.4805975
-  },
-  {
    "baslik": "Tahvil piyasasının resesyon göstergesi bu kez endişe vermiyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2588,6 +2567,52 @@
     "years"
    ],
    "zaman": 1797620497.3692896
+  },
+  {
+   "baslik": "Bitcoin'in \"Waystone\" kuantum planı Tripwire'ı devre dışı bırakıyor, eski BTC cüzdanlarında 92 milyon dolar hareket ediyor ve daha fazlası",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$92",
+    "bitcoin",
+    "drops",
+    "million",
+    "more",
+    "move",
+    "old",
+    "plan",
+    "quantum",
+    "tripwire",
+    "wallets",
+    "waystone"
+   ],
+   "kokler": [
+    "92",
+    "bitco",
+    "btc",
+    "bırak",
+    "cüzda",
+    "devre",
+    "dolar",
+    "dışı",
+    "ediyo",
+    "eski",
+    "fazla",
+    "harek",
+    "in",
+    "kuant",
+    "milyo",
+    "planı",
+    "tripw",
+    "wayst"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "tripwire",
+    "waystone"
+   ],
+   "zaman": 1797658278.8393211
   }
  ],
  "gorulen": {
@@ -3080,7 +3105,6 @@
   "612b7db65a29708f": 1797331868.8970823,
   "61928550e0d7d14c": 1797442861.1184137,
   "61cfdccbcb60e681": 1797517260.2879348,
-  "61e8a1771b83c064": 1797312673.184799,
   "620c9fb546082f68": 1797598284.232429,
   "6225fc32fa0c684f": 1797537064.5278287,
   "62d951098069c6cd": 1797483677.7389271,
@@ -3602,6 +3626,7 @@
   "dd9196ef5cdd49ba": 1797595880.343579,
   "dd927a81e260fb49": 1797334281.3281689,
   "ddbc4f7d6a9578ae": 1797429687.582755,
+  "de289ad7650da89b": 1797658278.8393211,
   "de69523443a88573": 1797508884.8390396,
   "de9adf43f7d6b177": 1797336069.4664187,
   "deef0e4bf81fbdec": 1797450659.9579155,
