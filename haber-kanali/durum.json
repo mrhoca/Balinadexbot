@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "İsveç Merkez Bankası faiz oranını değiştirmedi, hızlı artış sinyali vermedi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "artış",
-    "banka",
-    "değiş",
-    "faiz",
-    "hızlı",
-    "isveç",
-    "merke",
-    "oranı",
-    "sinya",
-    "verme"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797412259.1169071
-  },
-  {
    "baslik": "New York Fed Başkanı John Williams az önce merkez bankasının elini mi mi ifşa etti? Goldman Sachs öyle düşünüyor.",
    "dil": "en",
    "fiyat_grubu": "",
@@ -3130,7 +3108,6 @@
   "8ca008eca865b866": 1797342036.4068067,
   "8cb6ccb4ddaf845f": 1797495653.1521811,
   "8cb76642d3d25ee6": 1797384667.3446057,
-  "8d10b906abb310a0": 1797325864.5888584,
   "8d531fe4473a7081": 1797511873.1785622,
   "8d54526157e85712": 1797345080.9459105,
   "8d5ece59d606f870": 1797499872.2117207,
@@ -3249,7 +3226,6 @@
   "a9bcffbdf0523746": 1797544274.6398816,
   "aa1e23c10bfe75dc": 1797522062.7592418,
   "aa67b52d9fbb238e": 1797577865.4721029,
-  "aa6a3e20925e56a9": 1797325864.5888584,
   "ab2527f639d85206": 1797446479.4050286,
   "ab4ecc79afeddab8": 1797516671.128721,
   "ab72bf383e72f076": 1797601871.9635303,
@@ -3423,6 +3399,7 @@
   "d30e9a03605bcbca": 1797534103.4771173,
   "d32793dce1f2ae01": 1797340863.6215231,
   "d3376d7163b3080a": 1797440836.9635046,
+  "d3870e90272cf833": 1797671490.3144488,
   "d38a4fe15d031820": 1797448615.0734756,
   "d3926899744b2cc8": 1797422485.9083502,
   "d39f46751ec12663": 1797537064.5278287,
