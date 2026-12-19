@@ -2180,6 +2180,27 @@
     "ai"
    ],
    "zaman": 1797687290.4152138
+  },
+  {
+   "baslik": "Trump'ın Fed yetkilisi Cook'a baskısı bitmiyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "baskı",
+    "bitmi",
+    "cook",
+    "fed",
+    "trump",
+    "yetki",
+    "ın"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "cook"
+   ],
+   "zaman": 1797688882.300113
   }
  ],
  "gorulen": {
@@ -2363,6 +2384,7 @@
   "2414218535d5e8c5": 1797624764.6653755,
   "2494fcb2cb610c95": 1797453108.891479,
   "24c837932cbbe7e0": 1797609991.9374657,
+  "24d38e0e8612018c": 1797688882.300113,
   "24d44aadbc7ba45f": 1797586847.1174645,
   "24e2662b400b1538": 1797527799.9365757,
   "2550481fb58a96ab": 1797408662.9231005,
