@@ -3,46 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Initia, iki aydan kısa bir süre içinde üçüncü kez saldırıya uğrayarak 3,5 milyon dolarlık bir güvenlik açığından etkilendi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$3",
-    "attack",
-    "exploit",
-    "hit",
-    "initia",
-    "less",
-    "million",
-    "months",
-    "third",
-    "two"
-   ],
-   "kokler": [
-    "aydan",
-    "açığı",
-    "dolar",
-    "etkil",
-    "güven",
-    "iki",
-    "içind",
-    "kez",
-    "kısa",
-    "milyo",
-    "saldı",
-    "süre",
-    "uğray",
-    "üçünc",
-    "ıniti"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "initia"
-   ],
-   "zaman": 1797437931.2750618
-  },
-  {
    "baslik": "Fed'in faiz artırımları enflasyonu hızla düşürmeyebilir ve bunun yerine ekonomiye zarar verebilir",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2733,7 +2693,6 @@
   "8df39a17b77d2034": 1797550164.05315,
   "8e04304d8260804d": 1797466268.8074467,
   "8e1d90d56da6dced": 1797515459.115123,
-  "8e414cac2e827ec1": 1797351662.83548,
   "8e60c7f83ae89a77": 1797634615.683987,
   "8ecb8d8a467fb360": 1797583455.3737004,
   "8ed40acd822c8422": 1797603595.3697126,
@@ -2757,7 +2716,6 @@
   "94facd5c596aa657": 1797516098.29023,
   "94fc96c7b3a2ee5d": 1797574288.7153652,
   "9523e3e4b0d84d3e": 1797430183.1095855,
-  "95969b9ee89a16c9": 1797351662.83548,
   "959c53b8b5e9a520": 1797414663.5425067,
   "95b76434d4214d0f": 1797501682.8328674,
   "95d6ed5f79adfe6e": 1797630684.9512277,
