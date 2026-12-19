@@ -1974,6 +1974,49 @@
     "volkswagen"
    ],
    "zaman": 1797695085.0871713
+  },
+  {
+   "baslik": "Gala Games'i hack'leyen kişi, araştırmacının son Fusionist saldırısıyla ilişkilendirdiği bir güvenlik açığından yararlanarak 4,5 milyon dolar kazandı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$4",
+    "attack",
+    "exploit",
+    "fusionist",
+    "gala",
+    "games",
+    "hacker",
+    "links",
+    "million",
+    "nets",
+    "recent",
+    "researcher"
+   ],
+   "kokler": [
+    "araşt",
+    "açığı",
+    "dolar",
+    "fusio",
+    "gala",
+    "games",
+    "güven",
+    "hack",
+    "ilişk",
+    "kazan",
+    "kişi",
+    "leyen",
+    "milyo",
+    "saldı",
+    "yarar"
+   ],
+   "kritik": false,
+   "puan": 13,
+   "varliklar": [
+    "fusionist",
+    "gala games"
+   ],
+   "zaman": 1797705592.8459911
   }
  ],
  "gorulen": {
@@ -2772,6 +2815,7 @@
   "c4c71fae01ea326f": 1797376262.9466655,
   "c4cb818cf6437a81": 1797405061.5254111,
   "c4e2c4e47b4919bc": 1797492669.9365473,
+  "c5122c5d5b5e353c": 1797705592.8459911,
   "c5af6ba6d6ea9736": 1797439868.479806,
   "c5c724f2d9b3b113": 1797596023.133369,
   "c65ec8dbded6b30a": 1797498658.7133415,
