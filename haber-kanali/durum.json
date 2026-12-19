@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Apple Hisselerinden Hazine Bonolarına: Coinbase, BlackRock ETF'lerini Temel Ürün Yelpazesine Ekliyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "adds",
-    "apple",
-    "base",
-    "blackrock",
-    "coinbase",
-    "etfs",
-    "lineup",
-    "shares",
-    "treasuries"
-   ],
-   "kokler": [
-    "apple",
-    "black",
-    "bonol",
-    "coinb",
-    "ekliy",
-    "etf",
-    "hazin",
-    "hisse",
-    "lerin",
-    "temel",
-    "yelpa",
-    "ürün"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "apple shares",
-    "base lineup",
-    "treasuries coinbase adds blackrock"
-   ],
-   "zaman": 1797427872.0093107
-  },
-  {
    "baslik": "Ethereum staking'i, 1.5 milyon ETH'lik çıkış sırasına rağmen ayakta kalıyor: Figment",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2429,7 +2391,6 @@
   "2ac59edcc0d80ce9": 1797523319.589728,
   "2afd8e33f6b39905": 1797604278.589087,
   "2b04c27867989da6": 1797448615.0734756,
-  "2b158e58999f6530": 1797341470.0557296,
   "2b3bb397e8f344b5": 1797595880.343579,
   "2b5030c13ef68db2": 1797496854.1329968,
   "2b5682ab0e7133e9": 1797546066.2282372,
@@ -2572,6 +2533,7 @@
   "492a682a6bc3ff31": 1797405663.9838119,
   "493dc15e9f432851": 1797345674.5425882,
   "49687c54f0189e6b": 1797509462.7715774,
+  "499bff07757292f0": 1797687086.2508268,
   "4a0c22b6a109bfa2": 1797439868.479806,
   "4a0e3bff85c207d3": 1797602488.2207704,
   "4a515f96ba1d5854": 1797445254.8735974,
@@ -3124,7 +3086,6 @@
   "d5286094e3e30151": 1797445254.8735974,
   "d64ab6bdb301856b": 1797609062.635357,
   "d682d53a7b7560f4": 1797545023.9960158,
-  "d72ccc4ec01697e5": 1797341470.0557296,
   "d763f1965766c91f": 1797625299.1248472,
   "d7ab9809d0bc1706": 1797409257.9074244,
   "d84080c280115adc": 1797445254.8735974,
