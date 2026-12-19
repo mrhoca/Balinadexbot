@@ -2098,6 +2098,25 @@
     "cook"
    ],
    "zaman": 1797688882.300113
+  },
+  {
+   "baslik": "Moody's'ten Volkswagen'e kötü haber",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "haber",
+    "kötü",
+    "moody",
+    "ten",
+    "volks"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "volkswagen"
+   ],
+   "zaman": 1797695085.0871713
   }
  ],
  "gorulen": {
@@ -2649,6 +2668,7 @@
   "7b0a5bf4cf0c904d": 1797690713.5439558,
   "7b4686a3226704ba": 1797520880.9847834,
   "7b4d06eda8857499": 1797544886.9675179,
+  "7b93e9dee8fdcfdf": 1797695085.0871713,
   "7c07ce599e8ce555": 1797511269.8303845,
   "7c983b4c12676c9d": 1797365457.6643164,
   "7ca2f22c4a6cb0b1": 1797439868.479806,
