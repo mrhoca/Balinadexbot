@@ -18,30 +18,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Doların Güçlenmesi ve Fed'in Faiz Artırımları Kripto Varlıkları Olumsuz Etkilerken Bitcoin 46.000 $ Altına Düştü",
-   "fiyat_haberi": true,
-   "kelimeler": [
-    "$46k",
-    "bitcoin",
-    "crypto",
-    "dollar",
-    "fed",
-    "hikes",
-    "rate",
-    "slides",
-    "strength",
-    "under",
-    "weigh"
-   ],
-   "puan": 12,
-   "varliklar": [
-    "dollar strength",
-    "fed rate hikes weigh",
-    "slides under"
-   ],
-   "zaman": 1797001838.0232866
-  },
-  {
    "baslik": "\"gg no re\": Hacker, Solana protokolü Hylo'dan 12 saniyede 5,2 milyon dolar kazandı",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -770,6 +746,7 @@
   "719e087891e268cf": 1797599443.2810767,
   "723d927bb550a84e": 1797342013.8522253,
   "74940cfdad511517": 1797426636.7857769,
+  "7559e333d6f3412b": 1797693040.9731114,
   "7724dc0831755491": 1797288091.0788355,
   "77700f0b0c467916": 1797531039.2528284,
   "7afde620551d0ec5": 1797602461.930227,
@@ -1573,7 +1550,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797692793.123363,
+   "ilk:binance-futures": 1797693041.2386913,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
