@@ -3,56 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "Japonya Merkez Bankasının faiz artırımlarının küresel likidite dengelerini değiştirmesi bekleniyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "artır",
-    "banka",
-    "bekle",
-    "denge",
-    "değiş",
-    "faiz",
-    "japon",
-    "küres",
-    "likid",
-    "merke"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "merkez bankasının"
-   ],
-   "zaman": 1797410462.662137
-  },
-  {
-   "baslik": "ING Başekonomisti Blom'dan Fed ve AMB için yakın vadede sınırlı sıkılaşma öngörüsü",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "amb",
-    "başek",
-    "blom",
-    "dan",
-    "fed",
-    "sıkıl",
-    "sınır",
-    "vaded",
-    "yakın",
-    "öngör",
-    "ıng"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "amb",
-    "ıng başekonomisti blom fed"
-   ],
-   "zaman": 1797410462.662137
-  },
-  {
    "baslik": "İsveç Merkez Bankası faiz oranını değiştirmedi, hızlı artış sinyali vermedi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2586,7 +2536,6 @@
   "0cf490b7d83e7757": 1797373255.0980759,
   "0df5168d9d0aafa5": 1797419475.077918,
   "0e01969ae07654f7": 1797549591.1181548,
-  "0e299cf0baecb455": 1797324658.432967,
   "0eb4a0a8bc8eee10": 1797410462.662137,
   "0eef05ff37579c99": 1797548487.8357844,
   "0f023a59bfc2cee2": 1797536457.9732583,
@@ -2719,7 +2668,6 @@
   "232a6cd978b91ffb": 1797326467.7946188,
   "233e654e961e0a69": 1797425466.264917,
   "2414218535d5e8c5": 1797624764.6653755,
-  "246bb50bd3cac391": 1797324658.432967,
   "2494fcb2cb610c95": 1797453108.891479,
   "24c837932cbbe7e0": 1797609991.9374657,
   "24d44aadbc7ba45f": 1797586847.1174645,
