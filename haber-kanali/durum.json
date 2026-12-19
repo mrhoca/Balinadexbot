@@ -3,30 +3,6 @@
  "gece_tarih": "2026-12-18",
  "gonderilenler": [
   {
-   "baslik": "TCMB Başkanı Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "araya",
-    "banka",
-    "başka",
-    "birli",
-    "geldi",
-    "karah",
-    "kurul",
-    "tcmb",
-    "yönet",
-    "üyele"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "tcmb başkanı karahan bankalar birliği yönetim kurulu"
-   ],
-   "zaman": 1797424869.1009247
-  },
-  {
    "baslik": "Coinbase, BlackRock'un IBIT'ini ve diğer 10 iShares ETF'ini takip eden token'ları Base'de piyasaya sürüyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2793,7 +2769,6 @@
   "6c5407cc443308d2": 1797449472.0347736,
   "6c547bd77927449c": 1797609697.3206246,
   "6ca1b7580a3d22bd": 1797507037.139839,
-  "6cd9fd8e527722cc": 1797338459.6378598,
   "6d5b419c3e2bbdb2": 1797395472.2546723,
   "6d8d3aa4900b39cb": 1797582619.0436196,
   "6daf1eb103ed493c": 1797535259.5079513,
@@ -2979,7 +2954,6 @@
   "9dd17da030a77827": 1797429687.582755,
   "9dfa8801972f6a9c": 1797682264.1534846,
   "9e201469c26de015": 1797618064.9810145,
-  "9e3c505e5806260e": 1797338459.6378598,
   "9e5e99f14e49d77a": 1797544274.6398816,
   "9eb56e759cace6c1": 1797489071.731952,
   "9ec67481b01d0657": 1797347462.2362323,
