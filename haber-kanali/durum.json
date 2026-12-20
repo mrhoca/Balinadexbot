@@ -3,29 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Alman Silahlı Kuvvetlerinden Rheinmetall'e 1 milyar avroyu aşan mühimmat siparişi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "alman",
-    "avroy",
-    "aşan",
-    "kuvve",
-    "milya",
-    "mühim",
-    "rhein",
-    "silah",
-    "sipar"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "silahlı kuvvetlerinden rheinmetall"
-   ],
-   "zaman": 1797534103.4771173
-  },
-  {
    "baslik": "Brezilya'nın Mercado Bitcoin Borsası, Hack Saldırısından Altı Hafta Sonra Kripto Para Çekme İşlemlerini Yeniden Başlattı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1219,6 +1196,46 @@
     "north korea can drain"
    ],
    "zaman": 1797779155.2449412
+  },
+  {
+   "baslik": "Hodler’s Digest 2026: Yapay zekâ kıyameti, Bitcoin döngüsü doğrulandı, Trump her şeyi gölgede bıraktı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "2026",
+    "ai",
+    "apocalypse",
+    "bitcoin",
+    "cycle",
+    "digest",
+    "everything",
+    "hodler",
+    "trump",
+    "trumps",
+    "vindicated"
+   ],
+   "kokler": [
+    "2026",
+    "bitco",
+    "bırak",
+    "diges",
+    "doğru",
+    "döngü",
+    "gölge",
+    "hodle",
+    "kıyam",
+    "trump",
+    "yapay",
+    "zek",
+    "şeyi"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "digest ai",
+    "hodler"
+   ],
+   "zaman": 1797793866.7869406
   }
  ],
  "gorulen": {
@@ -1248,6 +1265,7 @@
   "07d70de91aae0a04": 1797454881.693387,
   "08d4af23ee0225ef": 1797758901.0252059,
   "08fcf9f54d69c966": 1797671095.4811609,
+  "093007218c03b62c": 1797793866.7869406,
   "09b94bb2a1e24a24": 1797591679.3253324,
   "09eb591fd02dfe63": 1797579475.508776,
   "0a71626bf2d112d8": 1797616276.2420533,
@@ -1368,7 +1386,6 @@
   "293a42fd6052e0e7": 1797529263.5485458,
   "293eed1724fa16cc": 1797520262.5208154,
   "29bde826c37b6a4e": 1797527477.3278134,
-  "2a3d316b0f9f3a79": 1797447694.3571556,
   "2a408b34dd4b0ae1": 1797564061.8312693,
   "2a789b2f7ff64ef8": 1797682264.1534846,
   "2a86615ca483de96": 1797538898.7925358,
@@ -1392,7 +1409,6 @@
   "303694aa881d2b50": 1797516098.29023,
   "305d55e61f839c75": 1797572476.301855,
   "3060722bed5664df": 1797542049.6698062,
-  "306a3b9380cc5075": 1797447694.3571556,
   "30ca20721afd51f2": 1797582060.2322426,
   "30f811fa812c3a73": 1797499872.2117207,
   "316e1ff6546c72c4": 1797542846.0212572,
@@ -1447,7 +1463,6 @@
   "3fd80df1bac6f980": 1797531065.9020417,
   "40322b6c4e0e8e5a": 1797484547.7897594,
   "414fb1ab3e43bdbe": 1797558673.7964044,
-  "415bb45c175daa5f": 1797447694.3571556,
   "41a8c63ad3204a4b": 1797602813.974193,
   "41dcf1aa08271b99": 1797525329.320914,
   "4228eada3062d876": 1797683831.7137198,
