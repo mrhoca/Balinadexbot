@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Fed/Hammack: 2027'de birkaç faiz artışı daha gerekecek",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "2027",
-    "artış",
-    "birka",
-    "faiz",
-    "fed",
-    "gerek",
-    "hamma"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "hammack"
-   ],
-   "zaman": 1797514417.8807607
-  },
-  {
    "baslik": "ECB, enflasyon baskılarına karşı üç temel politika faizini 25'er baz puan artırdı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1945,6 +1924,7 @@
   "7311d3c4704337ce": 1797623461.9348812,
   "736963399d96cc77": 1797598889.1708996,
   "739554a912b180f9": 1797616276.2420533,
+  "74940cfdad511517": 1797774083.7328186,
   "74fc7ee8d30ce2bb": 1797549591.1181548,
   "7559e333d6f3412b": 1797694080.3246107,
   "75aa22ab15e3c0ec": 1797456668.444863,
@@ -2327,7 +2307,6 @@
   "f35b0fb3b465321f": 1797682264.1534846,
   "f35f1ca854d0f790": 1797675664.0149925,
   "f36032b97bd70192": 1797514074.879385,
-  "f36aed133f063de9": 1797428455.5575733,
   "f49b2b6b19a5f917": 1797444662.6166155,
   "f4a7ebbc671f2164": 1797580269.9044716,
   "f4bf03f4a867fcc3": 1797493869.2317219,
