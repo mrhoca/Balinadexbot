@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Dolardaki ralli küresel piyasalarda \"dot-com\" krizi korkusunu tetikledi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "com",
-    "dolar",
-    "dot",
-    "korku",
-    "krizi",
-    "küres",
-    "piyas",
-    "ralli",
-    "tetik"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1797499872.2117207
-  },
-  {
    "baslik": "Borsa, Wall Street ekonomistlerinin gördüğünden neredeyse iki kat daha fazla resesyon riskini fiyatlıyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2105,7 +2084,6 @@
   "5e5e7d56065fe08c": 1797450069.5955298,
   "5e5eec437891f676": 1797508255.5566921,
   "5e6b61964fb67e22": 1797603092.2321544,
-  "5e90059282e0aff4": 1797413471.183868,
   "5ea92a4b0f3b229c": 1797573684.214102,
   "5fa540d5fd6339ee": 1797585684.6436372,
   "5fb0cebdded4b88f": 1797542846.0212572,
@@ -2362,7 +2340,6 @@
   "adc3188a25df79e4": 1797468662.3146975,
   "ade083da93d66f8b": 1797498658.7133415,
   "ae2bcfe5781df8ea": 1797492096.2741096,
-  "ae3ba8f092968090": 1797413471.183868,
   "ae606a3d2d259b7e": 1797417077.6664448,
   "aec843bff3d4f0c6": 1797649865.6546094,
   "af2bfdc91be3dbb4": 1797588101.55089,
@@ -2504,7 +2481,6 @@
   "d86f1d9e49885e6a": 1797458477.8822608,
   "d8dc0e9510f4456a": 1797604278.589087,
   "d98c24c54f1e5f5f": 1797505860.0302818,
-  "d9a76a8cda2f1ae2": 1797413471.183868,
   "da346f69bc23eb2e": 1797756682.0304086,
   "da3c8056a7cf3465": 1797509971.7853904,
   "da803acbdc72d63a": 1797499872.2117207,
