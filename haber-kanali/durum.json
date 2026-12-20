@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 803 milyar lira oldu",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "29",
-    "803",
-    "banka",
-    "hacmi",
-    "kredi",
-    "lira",
-    "milya",
-    "sektö",
-    "trily"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797519699.381293
-  },
-  {
    "baslik": "Chicago Fed Başkanı Goolsbee, yapay zekânın \"tehlikeli\" bir enflasyon tehdidi oluşturduğu uyarısında bulundu",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1442,6 +1421,46 @@
     "anadolu"
    ],
    "zaman": 1797760278.1798787
+  },
+  {
+   "baslik": "Kuzey Kore Bir Kripto Borsasını Dakikalar İçinde Boşaltabilir. Parayı Çekmek Hâlâ Aylar Sürüyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "can",
+    "cashing",
+    "crypto",
+    "drain",
+    "exchange",
+    "korea",
+    "minutes",
+    "months",
+    "north",
+    "out",
+    "still",
+    "takes"
+   ],
+   "kokler": [
+    "aylar",
+    "borsa",
+    "boşal",
+    "dakik",
+    "içind",
+    "kore",
+    "kript",
+    "kuzey",
+    "paray",
+    "sürüy",
+    "çekme"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "exchange",
+    "minutes. cashing out still takes months",
+    "north korea can drain"
+   ],
+   "zaman": 1797779155.2449412
   }
  ],
  "gorulen": {
@@ -1785,6 +1804,7 @@
   "5bb7ffc060845cb8": 1797685878.9661915,
   "5bf7a4ecd6ae068c": 1797581471.1709478,
   "5c08e98ae22430b5": 1797691905.9409401,
+  "5c23c34e31918b8d": 1797779155.2449412,
   "5cb23727b00aff88": 1797481878.1454692,
   "5d14f09f55fc9525": 1797454267.0622635,
   "5d429e26aec95f36": 1797694276.70996,
@@ -2094,6 +2114,7 @@
   "c5122c5d5b5e353c": 1797705592.8459911,
   "c5af6ba6d6ea9736": 1797439868.479806,
   "c5c724f2d9b3b113": 1797596023.133369,
+  "c6550a3729ec0bd6": 1797779155.2449412,
   "c65ec8dbded6b30a": 1797498658.7133415,
   "c6aab3e95e98e13c": 1797588101.55089,
   "c6ea23553a025385": 1797572476.301855,
@@ -2185,7 +2206,6 @@
   "deef0e4bf81fbdec": 1797450659.9579155,
   "df745d303661dd58": 1797498658.7133415,
   "dfbb1495a583ea42": 1797577865.4721029,
-  "e071a8950bb3a40c": 1797433288.2456079,
   "e0fe34d8e6818266": 1797515459.115123,
   "e147b4c1d8023359": 1797490877.7048006,
   "e1591a6fd4520002": 1797631860.0503724,
