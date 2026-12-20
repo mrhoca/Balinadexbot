@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Kalshi yatırımcıları, Bitcoin'in 100.000 $'a ulaşmadan önce 25.000 $'a ulaşma olasılığını yaklaşık %50 olarak görüyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$100",
-    "$25",
-    "000",
-    "50",
-    "before",
-    "bitcoin",
-    "give",
-    "hits",
-    "kalshi",
-    "nearly",
-    "odds",
-    "traders"
-   ],
-   "kokler": [
-    "000",
-    "100",
-    "25",
-    "50",
-    "bitco",
-    "görüy",
-    "in",
-    "kalsh",
-    "olası",
-    "ulaşm",
-    "yakla",
-    "yatır"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "kalshi"
-   ],
-   "zaman": 1797481256.1491356
-  },
-  {
    "baslik": "BTC sahipleri kuantum risklerini azaltıyor, yapay zeka araştırmaları Bitcoin'in kriptografisini kırmanın pratik olmadığını iddia ediyor ve daha fazlası",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2713,7 +2674,6 @@
   "c2a49da9fa7c0c3f": 1797445254.8735974,
   "c2f7115ac39d867c": 1797417828.5188684,
   "c35c7fdf88aff6f5": 1797541289.799415,
-  "c3bb26f539e68c85": 1797394869.170077,
   "c41a55cc855a0736": 1797509362.1120698,
   "c41cca9f8a028bd6": 1797590320.3431993,
   "c4562933c380b2c6": 1797689488.5314236,
@@ -2883,7 +2843,6 @@
   "ef99be9b514702cc": 1797616754.3033593,
   "efdd178828e75109": 1797619878.256468,
   "efe81e7c77bff936": 1797496854.1329968,
-  "eff0c2501ec269a3": 1797394869.170077,
   "f0450c5475cd59ec": 1797545023.9960158,
   "f0483e83e4e5a00a": 1797466872.66858,
   "f08e04b64ead3f9d": 1797505120.5966625,
