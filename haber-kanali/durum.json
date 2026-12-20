@@ -3,31 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Avro Bölgesi'nde enflasyon enerji fiyatlarındaki yavaşlamayla kasımda yüzde 3,7'ye geriledi",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "avro",
-    "bölge",
-    "enerj",
-    "enfla",
-    "fiyat",
-    "geril",
-    "kasım",
-    "nde",
-    "yavaş",
-    "ye",
-    "yüzde"
-   ],
-   "kritik": false,
-   "puan": 10,
-   "varliklar": [
-    "bölgesi"
-   ],
-   "zaman": 1797507037.139839
-  },
-  {
    "baslik": "İngiltere Merkez Bankası, politika faizini yüzde 4'te sabit bıraktı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1774,7 +1749,6 @@
   "1aa78b8ed8906818": 1797630080.591006,
   "1aaacafee6d89f3c": 1797432072.5321324,
   "1ac9707aed02775a": 1797590320.3431993,
-  "1b073d95f14e664d": 1797420274.0883303,
   "1b5e1c580756d055": 1797441253.1971493,
   "1b99f9db94d473aa": 1797595880.343579,
   "1bc3fbe1eaa29591": 1797446479.4050286,
@@ -2268,11 +2242,9 @@
   "a32a7806f6eaa218": 1797609991.9374657,
   "a43a0f59eee68913": 1797629489.8529623,
   "a4849e2d62141fbb": 1797535259.5079513,
-  "a48a91036f3c9084": 1797420274.0883303,
   "a4f9e22bb4ff6771": 1797492096.2741096,
   "a5abd77be2778a43": 1797516098.29023,
   "a73e9dcf4d094aad": 1797690089.7445803,
-  "a75745e719ca5918": 1797420274.0883303,
   "a795ec541354563b": 1797502860.1483917,
   "a9bcffbdf0523746": 1797544274.6398816,
   "aa1e23c10bfe75dc": 1797522062.7592418,
