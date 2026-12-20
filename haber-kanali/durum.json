@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Merkez Bankası’ndan 200 baz puanlık faiz indirimi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "200",
-    "banka",
-    "baz",
-    "faiz",
-    "indir",
-    "merke",
-    "ndan",
-    "puanl"
-   ],
-   "kritik": true,
-   "puan": 11,
-   "varliklar": [
-    "bankası"
-   ],
-   "zaman": 1797483123.456209
-  },
-  {
    "baslik": "İran'ın tanker saldırıları petrol fiyatlarını yükseltti",
    "dil": "tr",
    "fiyat_grubu": "",
