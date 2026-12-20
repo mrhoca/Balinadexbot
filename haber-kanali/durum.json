@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Avrupa Merkez Bankası Başkanı belli oldu",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "avrup",
-    "banka",
-    "başka",
-    "belli",
-    "merke"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "merkez bankası başkanı"
-   ],
-   "zaman": 1797490877.7048006
-  },
-  {
    "baslik": "Trump, gece yarısı son teslim tarihinden önce Epstein dosyaları tasarısını veto etti, Temsilciler Meclisi vetoyu geçersiz kılma oylaması planlıyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2347,7 +2328,6 @@
   "8236cb52ef859f81": 1797414663.5425067,
   "82f06f55a7438266": 1797588689.755875,
   "834ad6600672c0aa": 1797458820.7350945,
-  "83960a2b28bce5ad": 1797404482.8024633,
   "83b8b2ac7caec561": 1797616754.3033593,
   "8436273e2f6b8c58": 1797435077.8508594,
   "851f6af5dad564ab": 1797495964.4081504,
@@ -2672,7 +2652,6 @@
   "e36600589c6a4730": 1797495059.6227064,
   "e38aa691c28b56d8": 1797422485.9083502,
   "e38d9d60b7d25808": 1797511873.1785622,
-  "e3d71d03d4520765": 1797404482.8024633,
   "e42a25d80b1edf48": 1797606096.5691383,
   "e4fd5b81bdec41a1": 1797519114.7001755,
   "e51ebe69258420bf": 1797516671.128721,
