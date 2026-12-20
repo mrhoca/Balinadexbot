@@ -3,52 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "BTC sahipleri kuantum risklerini azaltıyor, yapay zeka araştırmaları Bitcoin'in kriptografisini kırmanın pratik olmadığını iddia ediyor ve daha fazlası",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ai",
-    "bitcoin",
-    "break",
-    "claims",
-    "cryptography",
-    "exposure",
-    "holders",
-    "impractical",
-    "more",
-    "quantum",
-    "reducing",
-    "research",
-    "their",
-    "way"
-   ],
-   "kokler": [
-    "araşt",
-    "azalt",
-    "bitco",
-    "btc",
-    "ediyo",
-    "fazla",
-    "iddia",
-    "in",
-    "kript",
-    "kuant",
-    "kırma",
-    "olmad",
-    "prati",
-    "riskl",
-    "sahip",
-    "yapay",
-    "zeka"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "ai"
-   ],
-   "zaman": 1797482465.5771015
-  },
-  {
    "baslik": "Merkez Bankası’ndan 200 baz puanlık faiz indirimi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2690,7 +2644,6 @@
   "c7c0303d3fafe4a0": 1797401453.6263554,
   "c81fbedb3fdf21b7": 1797669661.024227,
   "c82034aacc2357c6": 1797610267.963492,
-  "c8446510d915c3a5": 1797396655.127221,
   "c88bc980dd469e6e": 1797685878.9661915,
   "c8c13db61e96d1e1": 1797607874.0216606,
   "c8c4208772b6b106": 1797408662.9231005,
