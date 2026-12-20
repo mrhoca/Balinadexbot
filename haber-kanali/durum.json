@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Borsa, Wall Street ekonomistlerinin gördüğünden neredeyse iki kat daha fazla resesyon riskini fiyatlıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "almost",
-    "double",
-    "economists",
-    "market",
-    "pricing",
-    "recession",
-    "risk",
-    "see",
-    "stock",
-    "street",
-    "wall"
-   ],
-   "kokler": [
-    "borsa",
-    "ekono",
-    "fazla",
-    "fiyat",
-    "gördü",
-    "iki",
-    "kat",
-    "nered",
-    "reses",
-    "riski",
-    "stree",
-    "wall"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1797502267.271882
-  },
-  {
    "baslik": "Küresel faiz politikalarının gelecek yıl emtia piyasasının yönü üzerinde belirleyici olması bekleniyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2608,7 +2572,6 @@
   "f8dda5979edf17fa": 1797423080.0094795,
   "f92e4d1b4740eb40": 1797435077.8508594,
   "f94fc7fd65e6ab3a": 1797602813.974193,
-  "f9b45183924af22e": 1797415863.713019,
   "f9e14143695c9424": 1797670875.0006754,
   "f9e77a10ff054bff": 1797614467.201663,
   "f9efb070d84e1a7e": 1797533469.3309422,
