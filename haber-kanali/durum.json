@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Chicago Fed Başkanı Goolsbee, yapay zekânın \"tehlikeli\" bir enflasyon tehdidi oluşturduğu uyarısında bulundu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ai",
-    "chicago",
-    "dangerous",
-    "fed",
-    "goolsbee",
-    "inflation",
-    "posing",
-    "threat",
-    "warns"
-   ],
-   "kokler": [
-    "başka",
-    "bulun",
-    "chica",
-    "enfla",
-    "fed",
-    "gools",
-    "nın",
-    "oluşt",
-    "tehdi",
-    "tehli",
-    "uyarı",
-    "yapay",
-    "zek"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "ai",
-    "chicago fed's goolsbee"
-   ],
-   "zaman": 1797521684.1734
-  },
-  {
    "baslik": "Bitcoin 45.000 doların üzerine geri döndü; 24 saatlik likidasyonlar 500 milyon doları aştı",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -1498,7 +1460,6 @@
   "0aba589916581a5a": 1797546668.9954083,
   "0b031cf7e7a42a4b": 1797596489.8540092,
   "0b08027f9a1e3399": 1797546066.2282372,
-  "0b23b8f4ae015cad": 1797435377.1752322,
   "0b43cee4842139fc": 1797667751.185303,
   "0c00215bb353b8f7": 1797682264.1534846,
   "0c1cfa2c306e6f12": 1797753066.3676562,
