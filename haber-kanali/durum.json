@@ -3,79 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "İngiltere Merkez Bankası, politika faizini yüzde 4'te sabit bıraktı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "banka",
-    "bırak",
-    "faizi",
-    "ingil",
-    "merke",
-    "polit",
-    "sabit",
-    "te",
-    "yüzde"
-   ],
-   "kritik": true,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797509362.1120698
-  },
-  {
-   "baslik": "İngiltere Merkez Bankası, beklentilerin aksine faiz oranlarını %4'te tuttu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "against",
-    "bank",
-    "england",
-    "expectations",
-    "holds",
-    "interest",
-    "rates"
-   ],
-   "kokler": [
-    "aksin",
-    "banka",
-    "bekle",
-    "faiz",
-    "ingil",
-    "merke",
-    "oranl",
-    "te",
-    "tuttu"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "bank",
-    "england"
-   ],
-   "zaman": 1797509462.7715774
-  },
-  {
-   "baslik": "Merkez Bankası rezervleri 144,3 milyar dolar oldu",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "144",
-    "banka",
-    "dolar",
-    "merke",
-    "milya",
-    "rezer"
-   ],
-   "kritik": false,
-   "puan": 12,
-   "varliklar": [
-    "bankası"
-   ],
-   "zaman": 1797509462.7715774
-  },
-  {
    "baslik": "İngiltere Merkez Bankası'ndan sürpriz faiz kararı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1763,6 +1690,7 @@
   "1d53bf785e0f92fd": 1797472255.2774692,
   "1d60bf4b136a19e9": 1797454881.693387,
   "1d7a328958654e3c": 1797576072.6880617,
+  "1db84aa4bf546f44": 1797768665.0651376,
   "1dd89d2cbb27e70b": 1797502267.271882,
   "1e475403ede579a3": 1797628864.697138,
   "1e6468f138e99f76": 1797682264.1534846,
@@ -2381,7 +2309,6 @@
   "d3376d7163b3080a": 1797440836.9635046,
   "d3870e90272cf833": 1797671490.3144488,
   "d38a4fe15d031820": 1797448615.0734756,
-  "d3926899744b2cc8": 1797422485.9083502,
   "d39f46751ec12663": 1797537064.5278287,
   "d4b3cc583055a309": 1797526888.1377957,
   "d4f1678e453dbb2d": 1797673887.0039926,
@@ -2434,7 +2361,6 @@
   "e34c3d8485909b6f": 1797573067.5042663,
   "e3658694544085c4": 1797594680.6883378,
   "e36600589c6a4730": 1797495059.6227064,
-  "e38aa691c28b56d8": 1797422485.9083502,
   "e38d9d60b7d25808": 1797511873.1785622,
   "e42a25d80b1edf48": 1797606096.5691383,
   "e4fd5b81bdec41a1": 1797519114.7001755,
