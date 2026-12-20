@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "artan",
-    "fatur",
-    "hürmü",
-    "kabar",
-    "petro",
-    "saldı",
-    "uzadı",
-    "yolu"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797498084.0168498
-  },
-  {
    "baslik": "Dolardaki ralli küresel piyasalarda \"dot-com\" krizi korkusunu tetikledi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2431,6 +2411,7 @@
   "bc828bbcd8870233": 1797682264.1534846,
   "bceda4334905a93e": 1797589875.982254,
   "bd2f41cd40074d65": 1797609062.635357,
+  "bd3df80e24e0f466": 1797757584.2892444,
   "bd81926121845fc0": 1797501062.6757019,
   "bdb68158c51e28d5": 1797516098.29023,
   "be1d6acbb031f6b4": 1797690089.7445803,
