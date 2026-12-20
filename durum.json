@@ -1,13 +1,15 @@
 {
  "aksam_analiz": {
   "altlar": [
-   "NEAR"
+   "NEAR",
+   "OP"
   ],
   "tarih": "2026-12-20",
   "yapilan": [
    "780",
    "960",
-   "1140"
+   "1140",
+   "1320"
   ]
  },
  "aksam_analiz_tarih": "2026-12-04",
@@ -1578,7 +1580,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797792637.9168477,
+   "ilk:binance-futures": 1797793260.4044178,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
