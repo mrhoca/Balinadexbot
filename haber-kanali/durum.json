@@ -3,30 +3,6 @@
  "gece_tarih": "2026-12-19",
  "gonderilenler": [
   {
-   "baslik": "Küresel piyasalarda gözler ECB ve BoE'nin faiz kararlarına çevrildi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "boe",
-    "ecb",
-    "faiz",
-    "gözle",
-    "karar",
-    "küres",
-    "nin",
-    "piyas",
-    "çevri"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "boe",
-    "ecb"
-   ],
-   "zaman": 1797487862.243314
-  },
-  {
    "baslik": "Avrupa Merkez Bankası Başkanı belli oldu",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2594,7 +2570,6 @@
   "c7662c6f74b85979": 1797607874.0216606,
   "c766b26f1cb23e14": 1797507037.139839,
   "c7aeeb00af0583b8": 1797437473.8249624,
-  "c7c0303d3fafe4a0": 1797401453.6263554,
   "c81fbedb3fdf21b7": 1797669661.024227,
   "c82034aacc2357c6": 1797610267.963492,
   "c88bc980dd469e6e": 1797685878.9661915,
