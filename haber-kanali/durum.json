@@ -3,37 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin geliştiricileri, BTC'yi kuantum hırsızlığından korumak için \"Waystone\"u tanıttı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "bitcoin",
-    "developers",
-    "protect",
-    "quantum",
-    "theft",
-    "unveil",
-    "waystone"
-   ],
-   "kokler": [
-    "bitco",
-    "btc",
-    "geliş",
-    "hırsı",
-    "korum",
-    "kuant",
-    "tanıt",
-    "wayst",
-    "yi"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "waystone"
-   ],
-   "zaman": 1797589279.474695
-  },
-  {
    "baslik": "On yılı aşkın bir süredir ilk kez dört adet aktif olmayan Bitcoin adresi yaklaşık 92 milyon dolarlık BTC'yi hareket ettirdi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1272,6 +1241,7 @@
   "3946dec56fcd04ca": 1797636087.8154962,
   "394bc8af5fa48dea": 1797589279.474695,
   "396fb003596e78ea": 1797507037.139839,
+  "39d3a9d5048ed492": 1797848801.2036,
   "39f990c5ed9f7638": 1797622280.1274877,
   "3a0b57c2e62ef0fa": 1797702663.6706455,
   "3a599d3ea8f147d9": 1797682264.1534846,
@@ -1669,6 +1639,7 @@
   "c82034aacc2357c6": 1797610267.963492,
   "c88bc980dd469e6e": 1797685878.9661915,
   "c8c13db61e96d1e1": 1797607874.0216606,
+  "c8c9d05a713f616b": 1797848801.2036,
   "c8d402093352a3bd": 1797644876.2348962,
   "c95cbf15df9a4440": 1797646264.243074,
   "c963f9ecd5884325": 1797825691.1023293,
@@ -1702,6 +1673,7 @@
   "d129e21906c0989d": 1797512499.167222,
   "d12bc3aa607b7c94": 1797776464.851052,
   "d16138edb5839383": 1797523319.589728,
+  "d173ee94be44290b": 1797848801.2036,
   "d1a0e4b346e51544": 1797553872.637074,
   "d26ba225bd9a4ba5": 1797627075.9292212,
   "d27c6893c9690efd": 1797769264.4900992,
