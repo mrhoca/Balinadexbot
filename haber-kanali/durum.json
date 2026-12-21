@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Sosyal korumaya 2025'te yaklaşık 6 trilyon 826 milyar lira harcandı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "2025",
-    "826",
-    "harca",
-    "korum",
-    "lira",
-    "milya",
-    "sosya",
-    "te",
-    "trily",
-    "yakla"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797580269.9044716
-  },
-  {
    "baslik": "ECB'nin 2027 rotasını enflasyon ve durgunluk endişeleri şekillendiriyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1364,7 +1342,6 @@
   "4ca77e1864ac3f86": 1797622735.4131758,
   "4caf8132bf8a617c": 1797549591.1181548,
   "4cf266a36a417c3a": 1797594680.6883378,
-  "4d5079f5efc3f963": 1797493869.2317219,
   "4d88a631f9bb869c": 1797668464.8923438,
   "4dcbc179a9925685": 1797749488.2833967,
   "4e41103245fc0c4a": 1797581471.1709478,
@@ -1825,7 +1802,6 @@
   "f35f1ca854d0f790": 1797675664.0149925,
   "f36032b97bd70192": 1797514074.879385,
   "f4a7ebbc671f2164": 1797580269.9044716,
-  "f4bf03f4a867fcc3": 1797493869.2317219,
   "f4c329cf8c74eef4": 1797837685.8864505,
   "f4c62d1d53e77c57": 1797514417.8807607,
   "f53d04eff9d39f2f": 1797705025.1527643,
