@@ -3,7 +3,8 @@
   "altlar": [],
   "tarih": "2026-12-21",
   "yapilan": [
-   "780"
+   "780",
+   "960"
   ]
  },
  "aksam_analiz_tarih": "2026-12-04",
@@ -635,6 +636,28 @@
     "sec cftc"
    ],
    "zaman": 1797850244.9150934
+  },
+  {
+   "baslik": "Hong Kong, kripto brokerlerine güvenlik önlemlerini karşılamadıkları sürece para çekme işlemlerini durdurmalarını söylüyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "brokers",
+    "crypto",
+    "halt",
+    "hong",
+    "kong",
+    "meet",
+    "safeguards",
+    "tells",
+    "they",
+    "unless",
+    "withdrawals"
+   ],
+   "puan": 6,
+   "varliklar": [
+    "hong kong"
+   ],
+   "zaman": 1797858062.7346296
   }
  ],
  "gorulen": {
@@ -665,6 +688,7 @@
   "204799bf70ab8fe6": 1797514834.3291085,
   "20714f3dfbb87dca": 1797528033.8433738,
   "20ae2c8cb6bc5f5f": 1797592840.9203587,
+  "20ec52b6a3728517": 1797858062.7346296,
   "2182a48e5773fa15": 1797850244.9150934,
   "2213cd53362c9fb9": 1797595852.5091727,
   "22576def75d3ac3e": 1797284442.1674273,
@@ -782,6 +806,7 @@
   "a06e144c99c5d812": 1797332463.5570874,
   "a29103c3ed700016": 1797758444.1782353,
   "a2bfbe9fae636991": 1797539443.232927,
+  "a399056f482b0dca": 1797858062.7346296,
   "a4d02b18a0b2e2da": 1797331844.0080726,
   "a4f9e22bb4ff6771": 1797492045.2084255,
   "a68e1d66b4937435": 1797396033.954323,
@@ -1545,7 +1570,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797857435.6518176,
+   "ilk:binance-futures": 1797858068.0779588,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
