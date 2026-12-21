@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Moody's, Volkswagen'in kredi notu görünümünü \"negatif\"e düşürdü",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "düşür",
-    "görün",
-    "in",
-    "kredi",
-    "moody",
-    "negat",
-    "notu",
-    "volks"
-   ],
-   "kritik": false,
-   "puan": 10,
-   "varliklar": [
-    "volkswagen"
-   ],
-   "zaman": 1797618064.9810145
-  },
-  {
    "baslik": "Bitcoin Balinası 15 Yıllık Uykudan Sonra 23 Milyon Dolarlık BTC Hareketi Gerçekleştirdi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1065,6 +1043,7 @@
   "0c8b2b674ed53856": 1797575050.233191,
   "0c959592f6641f9b": 1797583266.7881448,
   "0cab2a485ffe4dd6": 1797585065.0463026,
+  "0d9b850fac5602a8": 1797877268.4971402,
   "0de6ac15f98d2265": 1797829886.6687565,
   "0e01969ae07654f7": 1797549591.1181548,
   "0eef05ff37579c99": 1797548487.8357844,
@@ -1122,6 +1101,7 @@
   "1e6468f138e99f76": 1797682264.1534846,
   "1e852309782588ae": 1797841286.3333187,
   "1ed709d99d9d8ab6": 1797653461.106089,
+  "1f0af53859252867": 1797877268.4971402,
   "1f3a8ef67e3e7728": 1797763478.1708806,
   "1fcec399f2bfcd2d": 1797775878.899853,
   "2031527f4f63beb8": 1797787273.9757328,
