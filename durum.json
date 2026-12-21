@@ -11,7 +11,7 @@
   ]
  },
  "aksam_analiz_tarih": "2026-12-04",
- "aksam_tarih": "2026-12-20",
+ "aksam_tarih": "2026-12-21",
  "analiz_tarih": "2026-12-21",
  "baslatildi": true,
  "bist_acilis": "2026-12-21",
@@ -661,6 +661,27 @@
     "hong kong"
    ],
    "zaman": 1797858062.7346296
+  },
+  {
+   "baslik": "TAC köprüsü 2026'nın 3. güvenlik ihlalini yaşarken token %88 düştü",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "2026",
+    "3rd",
+    "88",
+    "breach",
+    "bridge",
+    "plunges",
+    "security",
+    "suffers",
+    "tac",
+    "token"
+   ],
+   "puan": 8,
+   "varliklar": [
+    "tac"
+   ],
+   "zaman": 1797872467.8075523
   }
  ],
  "gorulen": {
@@ -833,6 +854,7 @@
   "b9e68d24cae94b50": 1797861055.2756257,
   "ba341017857401ed": 1797456647.7479055,
   "bbfe957d9614415c": 1797836459.7748969,
+  "bc100ba888b54482": 1797872467.8075523,
   "bc653cfa97800878": 1797451009.087112,
   "bcdaa1cc3a47e2e5": 1797342013.8522253,
   "be1d6acbb031f6b4": 1797343837.425771,
@@ -1573,7 +1595,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797871843.6336343,
+   "ilk:binance-futures": 1797872474.2622902,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
