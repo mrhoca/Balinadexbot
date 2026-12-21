@@ -3,55 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "JPMorgan, kuantum korkularının Bitcoin yatırımcılarını \"son derece düşüş yönünde\" etkilediğini söylüyor, Justin Drake daha ciddi bir kriptografik saldırı uyarısında bulunuyor ve daha fazlası...",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "attack",
-    "bearish",
-    "bitcoin",
-    "cryptographic",
-    "drake",
-    "extremely",
-    "fears",
-    "jpmorgan",
-    "justin",
-    "more",
-    "quantum",
-    "serious",
-    "traders",
-    "turn",
-    "warns"
-   ],
-   "kokler": [
-    "bitco",
-    "bulun",
-    "ciddi",
-    "derec",
-    "drake",
-    "düşüş",
-    "etkil",
-    "fazla",
-    "jpmor",
-    "justi",
-    "korku",
-    "kript",
-    "kuant",
-    "saldı",
-    "söylü",
-    "uyarı",
-    "yatır",
-    "yönün"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "jpmorgan",
-    "justin drake"
-   ],
-   "zaman": 1797572476.301855
-  },
-  {
    "baslik": "AB'nin Rusya'ya karşı yaptırım paketinde Opet kararı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1129,6 +1080,26 @@
     "rubio"
    ],
    "zaman": 1797829886.6687565
+  },
+  {
+   "baslik": "ABD tahvil piyasasında gözler Ocak verilerinde",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "abd",
+    "gözle",
+    "ocak",
+    "piyas",
+    "tahvi",
+    "veril"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "ocak"
+   ],
+   "zaman": 1797832132.7598305
   }
  ],
  "gorulen": {
@@ -1219,6 +1190,7 @@
   "19321c75f4744a68": 1797513064.4554462,
   "196e50a4133985ec": 1797524482.9013867,
   "1a42bb5a1bec0bf1": 1797694276.70996,
+  "1a5e69b3cd9bbf25": 1797832132.7598305,
   "1a70ad778fbcd54a": 1797516671.128721,
   "1aa78b8ed8906818": 1797630080.591006,
   "1ac9707aed02775a": 1797590320.3431993,
@@ -1253,6 +1225,7 @@
   "22887545355e223e": 1797613128.3011532,
   "22ba94fbdeb75de4": 1797509462.7715774,
   "22fe15761ea8a1e2": 1797521488.6177826,
+  "237bffb57946cb1a": 1797832132.7598305,
   "2397d92c9b6b34ba": 1797803467.3492968,
   "2414218535d5e8c5": 1797624764.6653755,
   "24c837932cbbe7e0": 1797609991.9374657,
@@ -1748,6 +1721,7 @@
   "d03132e78034c7dc": 1797672073.9840016,
   "d0b80d2dc06e42c5": 1797522663.3525593,
   "d0e6b0ff2dc839d7": 1797573684.214102,
+  "d10d41c2d8ff96e9": 1797832132.7598305,
   "d129e21906c0989d": 1797512499.167222,
   "d12bc3aa607b7c94": 1797776464.851052,
   "d16138edb5839383": 1797523319.589728,
