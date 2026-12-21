@@ -3,43 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin 45.000 doların altına düşerken Ether, USDT'den 2. sırayı geri aldı",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$45k",
-    "below",
-    "bitcoin",
-    "ethereum",
-    "no",
-    "reclaims",
-    "slips",
-    "spot",
-    "usdt"
-   ],
-   "kokler": [
-    "000",
-    "45",
-    "aldı",
-    "altın",
-    "bitco",
-    "den",
-    "dolar",
-    "düşer",
-    "ether",
-    "geri",
-    "sıray",
-    "usdt"
-   ],
-   "kritik": false,
-   "puan": 11,
-   "varliklar": [
-    "no.",
-    "usdt"
-   ],
-   "zaman": 1797579091.5245168
-  },
-  {
    "baslik": "Sosyal korumaya 2025'te yaklaşık 6 trilyon 826 milyar lira harcandı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1407,7 +1370,6 @@
   "5683151c8f767e6c": 1797682264.1534846,
   "56cd215c370e3fbc": 1797583266.7881448,
   "56de1d85d6fac69e": 1797535770.1344633,
-  "56e61332ec925a3f": 1797493260.700744,
   "57976293a8bfd3ef": 1797508255.5566921,
   "57f646ea967a087f": 1797586287.7123375,
   "5800b3811a5ed427": 1797680478.006113,
@@ -1731,7 +1693,6 @@
   "cdc52864cdc96b7b": 1797762679.9377406,
   "ce9a9e6697479ed3": 1797588712.0504484,
   "cebcd543758a1dcd": 1797674501.3064702,
-  "cf8ebc7ab4f8591f": 1797492944.3545322,
   "cfe3ed58ab5f5abc": 1797577865.4721029,
   "d03132e78034c7dc": 1797672073.9840016,
   "d0b80d2dc06e42c5": 1797522663.3525593,
@@ -1802,6 +1763,7 @@
   "e6104e8a29276df1": 1797494486.8654068,
   "e638d2fd48b08993": 1797523319.589728,
   "e662493a4196cdf3": 1797547568.4809787,
+  "e6a4b35f25456654": 1797838868.4308248,
   "e746b0bcc7e97648": 1797515459.115123,
   "e7860e56fdcefd34": 1797552673.717828,
   "e7c178cbb3e533e2": 1797535259.5079513,
