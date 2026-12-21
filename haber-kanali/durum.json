@@ -1015,6 +1015,48 @@
    "puan": 9,
    "varliklar": [],
    "zaman": 1797864681.9890015
+  },
+  {
+   "baslik": "Mart ayındaki dip seviyeyi doğru zamanlayarak 300 milyon dolar kazanan yatırımcı, yeni bir S&P 500 yükseliş bahsi oynuyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$300",
+    "500",
+    "bet",
+    "bullish",
+    "low",
+    "made",
+    "makes",
+    "march",
+    "million",
+    "timing",
+    "trader",
+    "who"
+   ],
+   "kokler": [
+    "300",
+    "500",
+    "ayınd",
+    "bahsi",
+    "dip",
+    "dolar",
+    "doğru",
+    "kazan",
+    "mart",
+    "milyo",
+    "oynuy",
+    "seviy",
+    "yatır",
+    "yükse",
+    "zaman"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "trader"
+   ],
+   "zaman": 1797866466.802368
   }
  ],
  "gorulen": {
@@ -1502,6 +1544,7 @@
   "ab72bf383e72f076": 1797601871.9635303,
   "abf521a9ec3fec13": 1797595283.0046284,
   "ac7d0c43de74c77d": 1797865892.7884526,
+  "acb03d389f925cd8": 1797866466.802368,
   "acbcdaa0cec02602": 1797598284.232429,
   "ad013cc095700136": 1797844264.2914114,
   "ad501e186746275d": 1797604278.589087,
