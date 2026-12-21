@@ -3,40 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Coinbase, Müşteri Veri İhlalinin Ardından Kimlik Doğrulama Sağlayıcısı ile İlişkisini Kesti",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "breach",
-    "coinbase",
-    "customer",
-    "data",
-    "drops",
-    "identity",
-    "provider",
-    "verification"
-   ],
-   "kokler": [
-    "ardın",
-    "coinb",
-    "doğru",
-    "ihlal",
-    "ilişk",
-    "kesti",
-    "kimli",
-    "müşte",
-    "sağla",
-    "veri"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "coinbase drops identity verification provider",
-    "customer data breach"
-   ],
-   "zaman": 1797616889.5379755
-  },
-  {
    "baslik": "Moody's, Volkswagen'in kredi notu görünümünü \"negatif\"e düşürdü",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1067,6 +1033,7 @@
   "042b07a8d15edd55": 1797669090.8260126,
   "043a2bf5f6f78168": 1797682264.1534846,
   "04b07362e56e078b": 1797605832.9291701,
+  "050256b2c82c34ed": 1797876663.220673,
   "058cd8216cbf7988": 1797831661.7605906,
   "05c266084c64d129": 1797696684.0930243,
   "060f879c6ad7a91e": 1797790861.715798,
@@ -1596,6 +1563,7 @@
   "c2a49da9fa7c0c3f": 1797790889.4391878,
   "c2d843e9c6d3df8d": 1797772288.6031904,
   "c35c7fdf88aff6f5": 1797541289.799415,
+  "c3c84b722f515f39": 1797876663.220673,
   "c41cca9f8a028bd6": 1797590320.3431993,
   "c41d19710ae40f3c": 1797867672.829411,
   "c4562933c380b2c6": 1797689488.5314236,
