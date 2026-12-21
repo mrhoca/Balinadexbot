@@ -3,23 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Petrolde iki günlük artışa ara",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "ara",
-    "artış",
-    "günlü",
-    "iki",
-    "petro"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1797575480.3916256
-  },
-  {
    "baslik": "AMB yetkililerinin enflasyon endişesi büyüyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1588,7 +1571,6 @@
   "9dfa8801972f6a9c": 1797682264.1534846,
   "9e201469c26de015": 1797618064.9810145,
   "9e5e99f14e49d77a": 1797544274.6398816,
-  "9eb56e759cace6c1": 1797489071.731952,
   "9f2db26479b5e3fd": 1797825691.1023293,
   "a1e31ec829785be8": 1797783085.2637742,
   "a28defe4e54bc8a0": 1797504654.4494843,
