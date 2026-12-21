@@ -3,52 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "On yılı aşkın bir süredir ilk kez dört adet aktif olmayan Bitcoin adresi yaklaşık 92 milyon dolarlık BTC'yi hareket ettirdi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$92",
-    "addresses",
-    "bitcoin",
-    "decade",
-    "dormant",
-    "first",
-    "four",
-    "million",
-    "move",
-    "nearly",
-    "time"
-   ],
-   "kokler": [
-    "92",
-    "adet",
-    "adres",
-    "aktif",
-    "aşkın",
-    "bitco",
-    "btc",
-    "dolar",
-    "dört",
-    "ettir",
-    "harek",
-    "ilk",
-    "kez",
-    "milyo",
-    "olmay",
-    "on",
-    "süred",
-    "yakla",
-    "yi",
-    "yılı"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "four"
-   ],
-   "zaman": 1797591060.385189
-  },
-  {
    "baslik": "Faizi sabit tutan Rusya Merkez Bankası'ndan artış sinyalleri",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1057,6 +1011,36 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1797848463.673741
+  },
+  {
+   "baslik": "ABD Senatosu dört yeni SEC ve CFTC komisyon üyesini onayladı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "cftc",
+    "commissioners",
+    "confirms",
+    "four",
+    "sec",
+    "senate",
+    "us"
+   ],
+   "kokler": [
+    "abd",
+    "cftc",
+    "dört",
+    "komis",
+    "onayl",
+    "sec",
+    "senat",
+    "üyesi"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "sec cftc"
+   ],
+   "zaman": 1797850275.8785503
   }
  ],
  "gorulen": {
@@ -1174,6 +1158,7 @@
   "210dc0f9ed0299ac": 1797834440.07776,
   "2132879560e4af8b": 1797505860.0302818,
   "2147828cf3fd2688": 1797754246.505983,
+  "2182a48e5773fa15": 1797850275.8785503,
   "21b5efdd529090ee": 1797606727.7427263,
   "2213cd53362c9fb9": 1797595880.343579,
   "22149b89ee195ab9": 1797754875.521814,
@@ -1351,7 +1336,6 @@
   "5a920970822df0b6": 1797526888.1377957,
   "5a9611cfc4f812e8": 1797582619.0436196,
   "5aa7fa59b57a0ed7": 1797577865.4721029,
-  "5ac5b49e8cf5bc70": 1797504654.4494843,
   "5b0e2e562effc964": 1797579091.5245168,
   "5b16ac180105167f": 1797506474.6690965,
   "5b2076575079792f": 1797580269.9044716,
@@ -1544,7 +1528,6 @@
   "9e5e99f14e49d77a": 1797544274.6398816,
   "9f2db26479b5e3fd": 1797825691.1023293,
   "a1e31ec829785be8": 1797783085.2637742,
-  "a28defe4e54bc8a0": 1797504654.4494843,
   "a29103c3ed700016": 1797758471.6292217,
   "a2bfbe9fae636991": 1797539479.3815305,
   "a2bfc3a1bcbc6047": 1797768084.366883,
