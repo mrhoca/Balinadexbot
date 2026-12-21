@@ -3,24 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "araçl",
-    "borsa",
-    "hafta",
-    "istan",
-    "kazan",
-    "yatır"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797610837.3362389
-  },
-  {
    "baslik": "TCMB, 2027 Para Politikası Metni'ni yayımladı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1641,6 +1623,7 @@
   "d2a8a3885bbf0c3c": 1797608397.9806912,
   "d2d5c50ff3bdb55a": 1797586847.1174645,
   "d30e9a03605bcbca": 1797534103.4771173,
+  "d34bd1233643eb7c": 1797870069.0540922,
   "d3870e90272cf833": 1797671490.3144488,
   "d39f46751ec12663": 1797537064.5278287,
   "d4b3cc583055a309": 1797526888.1377957,
