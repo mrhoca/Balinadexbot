@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-20",
  "gonderilenler": [
   {
-   "baslik": "Japonya, çekirdek enflasyonun bir yılın en yüksek seviyesine fırlamasıyla faiz oranlarını 31 yılın en yüksek seviyesine çıkardı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "31",
-    "core",
-    "fresh",
-    "high",
-    "highest",
-    "inflation",
-    "japan",
-    "raises",
-    "rates",
-    "surges",
-    "year"
-   ],
-   "kokler": [
-    "31",
-    "enfla",
-    "faiz",
-    "fırla",
-    "japon",
-    "oranl",
-    "seviy",
-    "yükse",
-    "yılın",
-    "çekir",
-    "çıkar"
-   ],
-   "kritik": true,
-   "puan": 11,
-   "varliklar": [],
-   "zaman": 1797563462.899551
-  },
-  {
    "baslik": "Japonya Merkez Bankası faizleri 1995'ten bu yana en yüksek seviyeye çıkardı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1326,7 +1291,6 @@
   "36bf02bdd889de3c": 1797664864.699341,
   "370f339455b4caff": 1797514417.8807607,
   "37328580d162afc2": 1797581471.1709478,
-  "37731a313a3be590": 1797477052.303351,
   "37a03e9918640756": 1797594680.6883378,
   "37a8da137ca402a1": 1797661282.1130357,
   "37b8a5d273552bfb": 1797632348.2189646,
