@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-21",
  "gonderilenler": [
   {
-   "baslik": "Moody's'ten Volkswagen'e kötü haber",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "haber",
-    "kötü",
-    "moody",
-    "ten",
-    "volks"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "volkswagen"
-   ],
-   "zaman": 1797695085.0871713
-  },
-  {
    "baslik": "Gala Games'i hack'leyen kişi, araştırmacının son Fusionist saldırısıyla ilişkilendirdiği bir güvenlik açığından yararlanarak 4,5 milyon dolar kazandı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1176,6 +1157,31 @@
     "market'"
    ],
    "zaman": 1797953440.8399026
+  },
+  {
+   "baslik": "Hegseth, İran saldırıları hakkında ifade vermek üzere Senato'ya çağrıldı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "hakkı",
+    "hegse",
+    "ifade",
+    "iran",
+    "saldı",
+    "senat",
+    "verme",
+    "ya",
+    "çağrı",
+    "üzere"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "iran",
+    "senato"
+   ],
+   "zaman": 1797954674.9444094
   }
  ],
  "gorulen": {
@@ -1518,6 +1524,7 @@
   "77cdc941363334b6": 1797667283.599145,
   "77ee3d451b71660f": 1797860484.7625968,
   "7998522c2a655610": 1797943583.4378967,
+  "79d0b46fe6560453": 1797954674.9444094,
   "7a6f0fdcc1d6fccb": 1797837067.4440706,
   "7a94766eaa0e8a92": 1797853260.4782715,
   "7b0a5bf4cf0c904d": 1797690713.5439558,
@@ -1656,7 +1663,6 @@
   "bc611a35c4420a51": 1797692529.4805498,
   "bc653cfa97800878": 1797796777.4715612,
   "bc828bbcd8870233": 1797682264.1534846,
-  "bd2f41cd40074d65": 1797609062.635357,
   "bd3df80e24e0f466": 1797757584.2892444,
   "bd53d26a74507171": 1797935478.0974476,
   "bd6880bd966622e5": 1797925870.5984383,
@@ -1747,7 +1753,6 @@
   "d59faf3cbec97baf": 1797921663.0715754,
   "d5cb8802c1a9265b": 1797932488.4086673,
   "d6344d9bcd6a3586": 1797838285.3467069,
-  "d64ab6bdb301856b": 1797609062.635357,
   "d6c22cd9abcd99f4": 1797756065.1220105,
   "d751c908d6cbefcd": 1797928294.915551,
   "d758f69732cf5a05": 1797858096.8790007,
