@@ -679,6 +679,27 @@
    "puan": 13,
    "varliklar": [],
    "zaman": 1797932443.9395332
+  },
+  {
+   "baslik": "Bitcoin, çip hisseleri düşerken ve yatırımcılar ABD enflasyon verilerini beklerken 45.000 $ civarında seyrediyor",
+   "fiyat_haberi": true,
+   "kelimeler": [
+    "$45k",
+    "await",
+    "bitcoin",
+    "chip",
+    "data",
+    "fall",
+    "holds",
+    "inflation",
+    "investors",
+    "near",
+    "stocks",
+    "us"
+   ],
+   "puan": 9,
+   "varliklar": [],
+   "zaman": 1797960655.008323
   }
  ],
  "gorulen": {
@@ -687,6 +708,7 @@
   "02cb649976a9a8c4": 1797486039.9698868,
   "043a2bf5f6f78168": 1797709998.542687,
   "076194341ebbe43a": 1797449447.508972,
+  "0775eb685f0dcfaf": 1797960655.008323,
   "08b85fe1e07b5588": 1797434435.9485765,
   "08bfcd3b60b56752": 1797925842.470808,
   "093007218c03b62c": 1797793841.9300358,
@@ -777,7 +799,6 @@
   "6d5b419c3e2bbdb2": 1797395449.2618392,
   "6ec86a3bc45f05aa": 1797605460.641644,
   "6fd20ad1c6f8a710": 1797955845.6029673,
-  "701d7697e4068cfb": 1797355857.9469113,
   "70249fbb304e72e7": 1797453769.6516395,
   "705c6bfd0c58bf7c": 1797864041.6498837,
   "70a2b735fb423966": 1797622839.1305783,
@@ -1577,7 +1598,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797960058.0348427,
+   "ilk:binance-futures": 1797960660.2266598,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
