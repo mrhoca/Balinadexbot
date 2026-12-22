@@ -1203,6 +1203,54 @@
     "binlerce"
    ],
    "zaman": 1797955876.2146244
+  },
+  {
+   "baslik": "CFTC, Kaliforniya'ya ve Başsavcı Rob Bonta'ya dava açtı; Kalshi'ye yönelik baskının \"likidite krizine yol açabileceği\" konusunda uyardı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ag",
+    "bonta",
+    "california",
+    "cftc",
+    "could",
+    "crackdown",
+    "crisis",
+    "kalshi",
+    "liquidity",
+    "rob",
+    "spark",
+    "sues",
+    "warns"
+   ],
+   "kokler": [
+    "açabi",
+    "açtı",
+    "baskı",
+    "başsa",
+    "bonta",
+    "cftc",
+    "dava",
+    "kalif",
+    "kalsh",
+    "konus",
+    "krizi",
+    "likid",
+    "rob",
+    "uyard",
+    "ya",
+    "ye",
+    "yol",
+    "yönel"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "ag rob bonta",
+    "california",
+    "kalshi"
+   ],
+   "zaman": 1797957084.4771895
   }
  ],
  "gorulen": {
@@ -1334,6 +1382,7 @@
   "2cdb2b3ca3ad24e3": 1797769913.5628216,
   "2cf4f33b6ff643a7": 1797931295.7762723,
   "2d9a1920e183d9aa": 1797791488.3288434,
+  "2da97222042abace": 1797957084.4771895,
   "2e713935e2152a36": 1797672073.9840016,
   "2f302ba95c7f511a": 1797875473.9547715,
   "2fffc104017db13d": 1797832883.5427706,
@@ -1464,6 +1513,7 @@
   "5e5184be26f13b47": 1797925244.866208,
   "5e52510a4d420c9e": 1797919886.2282486,
   "5e5838c0e9126a29": 1797617466.7035892,
+  "5e72e60d4b14f804": 1797957084.4771895,
   "5ed4a4e672b41810": 1797941471.79635,
   "5ee046d1d890d0b9": 1797951094.448455,
   "5f654ea3e8619e48": 1797895732.7867622,
@@ -1873,6 +1923,7 @@
   "fc714c13eb837d8e": 1797861304.243561,
   "fc71a3f6a3bd53e2": 1797682864.103302,
   "fd46eebd90054714": 1797927665.8079662,
+  "fdc10084248147db": 1797957084.4771895,
   "fdd342f10176307c": 1797934873.9788754,
   "fe9a1a9022395204": 1797826862.0008578,
   "ff34ba4bb13e68e9": 1797830472.92894,
