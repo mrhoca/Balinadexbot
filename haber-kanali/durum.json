@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-21",
  "gonderilenler": [
   {
-   "baslik": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "anthr",
-    "aştı",
-    "değer",
-    "dolar",
-    "in",
-    "piyas",
-    "trily"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1797660665.596972
-  },
-  {
    "baslik": "Hepsiburada, Nasdaq borsasından çıkma kararı aldı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1237,6 +1218,7 @@
   "5d429e26aec95f36": 1797694276.70996,
   "5d6dd374c2092a17": 1797600675.0428255,
   "5d7ee5593003b27b": 1797842472.168535,
+  "5e52510a4d420c9e": 1797919886.2282486,
   "5e5838c0e9126a29": 1797617466.7035892,
   "5e6b61964fb67e22": 1797603092.2321544,
   "5f654ea3e8619e48": 1797895732.7867622,
@@ -1587,6 +1569,7 @@
   "de289ad7650da89b": 1797658278.8393211,
   "de9adf43f7d6b177": 1797682264.1534846,
   "de9eacedd9729559": 1797683487.809354,
+  "decec0d5dc7b02e9": 1797919886.2282486,
   "dfb15e2d427a7c32": 1797839464.1610198,
   "dfbb1495a583ea42": 1797577865.4721029,
   "dfbd13412c748ad8": 1797902488.3910346,
