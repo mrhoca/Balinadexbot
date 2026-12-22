@@ -1320,6 +1320,40 @@
    "puan": 8,
    "varliklar": [],
    "zaman": 1797967288.1927648
+  },
+  {
+   "baslik": "Kripto borsası Paribu, sıcak cüzdan olayı sonrasında para çekme işlemlerini durdurdu",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "crypto",
+    "exchange",
+    "halts",
+    "hot",
+    "incident",
+    "paribu",
+    "wallet",
+    "withdrawals"
+   ],
+   "kokler": [
+    "borsa",
+    "cüzda",
+    "durdu",
+    "işlem",
+    "kript",
+    "olayı",
+    "para",
+    "parib",
+    "sonra",
+    "sıcak",
+    "çekme"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "paribu"
+   ],
+   "zaman": 1797981077.4679816
   }
  ],
  "gorulen": {
@@ -1816,6 +1850,7 @@
   "bc653cfa97800878": 1797796777.4715612,
   "bc828bbcd8870233": 1797682264.1534846,
   "bcc99d3e5998f58a": 1797967891.938962,
+  "bd12fa3a5243d303": 1797981077.4679816,
   "bd3df80e24e0f466": 1797757584.2892444,
   "bd53d26a74507171": 1797935478.0974476,
   "bd6880bd966622e5": 1797925870.5984383,
