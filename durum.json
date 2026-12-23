@@ -23,24 +23,6 @@
  },
  "gonderilenler": [
   {
-   "baslik": "Bitcoin 44.000 $'a gerilerken ABD üretici fiyatları beklenenden daha az düştü",
-   "fiyat_haberi": true,
-   "kelimeler": [
-    "$44k",
-    "bitcoin",
-    "expected",
-    "fall",
-    "less",
-    "prices",
-    "producer",
-    "slides",
-    "us"
-   ],
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1797360038.1930006
-  },
-  {
    "baslik": "Ethereum, 2 milyar $ değerinde ETH'nin çekilmesini beklerken daha hızlı staking çıkışlarını test ediyor",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -1509,7 +1491,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798050671.3982718,
+   "ilk:binance-futures": 1798051264.2511477,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
