@@ -1592,6 +1592,51 @@
     "cheaper"
    ],
    "zaman": 1798036606.1448932
+  },
+  {
+   "baslik": "Çin'in kritik minerallerin ihracatını yasaklamayı düşünmesi ve yeni bir ABD ticaret savaşı tehdidinde bulunmasıyla nadir toprak elementleri stokları yükseliyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "banning",
+    "china",
+    "critical",
+    "earth",
+    "exports",
+    "mineral",
+    "rare",
+    "stocks",
+    "surge",
+    "threatening",
+    "trade",
+    "war",
+    "weighs"
+   ],
+   "kokler": [
+    "abd",
+    "bulun",
+    "düşün",
+    "eleme",
+    "ihrac",
+    "in",
+    "kriti",
+    "miner",
+    "nadir",
+    "savaş",
+    "stokl",
+    "tehdi",
+    "ticar",
+    "topra",
+    "yasak",
+    "yükse",
+    "çin"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [
+    "rare-earth"
+   ],
+   "zaman": 1798045871.724433
   }
  ],
  "gorulen": {
@@ -2072,6 +2117,7 @@
   "a0852c98428ea87a": 1798010470.6231039,
   "a0a60adf8ee44120": 1797888678.501665,
   "a0b811ed09743019": 1797970272.4023848,
+  "a0be0a94dd94f508": 1798045871.724433,
   "a1774f062d83ef0e": 1798014066.1856737,
   "a19878df73cfb218": 1798038114.1176932,
   "a1cb1b5d97ffbc95": 1798014066.1856737,
