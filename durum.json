@@ -20,30 +20,6 @@
  },
  "gonderilenler": [
   {
-   "baslik": "Binance Soygununun Öne Çıktığı 2023'te Kripto Dolandırıcılığı Kayıpları 9,6 Milyar $'a Ulaşarak Rekor Kırdı: CertiK",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "$9",
-    "2026",
-    "6b",
-    "binance",
-    "certik",
-    "crypto",
-    "dominates",
-    "hack",
-    "heist",
-    "hit",
-    "losses",
-    "record"
-   ],
-   "puan": 8,
-   "varliklar": [
-    "binance heist dominates certik",
-    "hack losses hit"
-   ],
-   "zaman": 1797343837.425771
-  },
-  {
    "baslik": "SEC'in harekete geçmeme mektubu, WisdomTree'nin 500 şirketten oluşan tokenleştirilmiş ETF'ine kapı araladı",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -788,7 +764,6 @@
   "9c7d95abb08f16ad": 1797932443.9395332,
   "9c8295f1c3f94582": 1797717041.7223556,
   "9cfe4d310efcc2c5": 1797459638.0288274,
-  "9dd17da030a77827": 1797429660.2275496,
   "9ed36aadde3b0efe": 1797895059.6640253,
   "9f1c1f43eb5861e2": 1797945038.4509177,
   "a29103c3ed700016": 1797758444.1782353,
@@ -837,7 +812,6 @@
   "d960f86ca2eb682a": 1798027275.6422045,
   "d9f54efee7308c5f": 1797889844.1770055,
   "dd498285dc99e35f": 1797952242.581329,
-  "ddbc4f7d6a9578ae": 1797429660.2275496,
   "de289ad7650da89b": 1797658250.5864422,
   "e1591a6fd4520002": 1797632323.4159522,
   "e1b38990bff3f9c9": 1798018839.3308709,
@@ -1538,7 +1512,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798034459.932573,
+   "ilk:binance-futures": 1798035043.8257692,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
