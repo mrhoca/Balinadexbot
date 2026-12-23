@@ -672,6 +672,27 @@
     "paribu"
    ],
    "zaman": 1797981042.0246017
+  },
+  {
+   "baslik": "Yapay zekâ korsanları Noel'i tehdit ederken hükümetler hizmetleri çevrim dışı bırakıyor",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "ai",
+    "christmas",
+    "governments",
+    "hackers",
+    "offline",
+    "services",
+    "take",
+    "threaten"
+   ],
+   "puan": 6,
+   "varliklar": [
+    "ai",
+    "christmas",
+    "governments"
+   ],
+   "zaman": 1797999423.5863428
   }
  ],
  "gorulen": {
@@ -695,6 +716,7 @@
   "15312d63316f3c3c": 1797948643.6942394,
   "16d2aef6679a6d67": 1797886241.6682634,
   "16e2c0323462d68a": 1797875442.9298477,
+  "1797243922d222d4": 1797999423.5863428,
   "18148638c03e3380": 1797484233.924497,
   "189589c5f3de1646": 1797969043.6024013,
   "18e942346299dbd7": 1797861659.3293173,
@@ -1558,7 +1580,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1797999061.5090375,
+   "ilk:binance-futures": 1797999429.3019927,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
