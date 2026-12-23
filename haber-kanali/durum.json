@@ -3,46 +3,6 @@
  "gece_tarih": "2026-12-22",
  "gonderilenler": [
   {
-   "baslik": "Kuzey Kore Bir Kripto Borsasını Dakikalar İçinde Boşaltabilir. Parayı Çekmek Hâlâ Aylar Sürüyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "can",
-    "cashing",
-    "crypto",
-    "drain",
-    "exchange",
-    "korea",
-    "minutes",
-    "months",
-    "north",
-    "out",
-    "still",
-    "takes"
-   ],
-   "kokler": [
-    "aylar",
-    "borsa",
-    "boşal",
-    "dakik",
-    "içind",
-    "kore",
-    "kript",
-    "kuzey",
-    "paray",
-    "sürüy",
-    "çekme"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "exchange",
-    "minutes. cashing out still takes months",
-    "north korea can drain"
-   ],
-   "zaman": 1797779155.2449412
-  },
-  {
    "baslik": "Hodler’s Digest 2026: Yapay zekâ kıyameti, Bitcoin döngüsü doğrulandı, Trump her şeyi gölgede bıraktı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1938,6 +1898,7 @@
   "619b3ac15779e4ee": 1798027301.4675937,
   "61edfb8c4c283d3b": 1797839464.1610198,
   "622fcad0ef403141": 1797944493.4216945,
+  "627a6f647f0683d3": 1798038675.3503263,
   "6292954e419cd274": 1797836489.016172,
   "62fd35c8c8b22ec2": 1798005066.346191,
   "637404de12c4f565": 1797773479.1591794,
@@ -2185,7 +2146,6 @@
   "bbf272297adcfecc": 1797878359.0095773,
   "bbfe957d9614415c": 1797836489.016172,
   "bc100ba888b54482": 1797872508.3373034,
-  "bc611a35c4420a51": 1797692529.4805498,
   "bc653cfa97800878": 1797796777.4715612,
   "bc828bbcd8870233": 1798029082.717416,
   "bcc99d3e5998f58a": 1797967891.938962,
