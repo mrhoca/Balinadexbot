@@ -1376,6 +1376,42 @@
     "ımf ukrayna"
    ],
    "zaman": 1797998521.2585537
+  },
+  {
+   "baslik": "Yapay zekâ korsanları Noel'i tehdit ederken hükümetler hizmetleri çevrim dışı bırakıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ai",
+    "christmas",
+    "governments",
+    "hackers",
+    "offline",
+    "services",
+    "take",
+    "threaten"
+   ],
+   "kokler": [
+    "bırak",
+    "dışı",
+    "ederk",
+    "hizme",
+    "hüküm",
+    "korsa",
+    "noel",
+    "tehdi",
+    "yapay",
+    "zek",
+    "çevri"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "ai",
+    "christmas",
+    "governments"
+   ],
+   "zaman": 1797999720.8170857
   }
  ],
  "gorulen": {
@@ -1451,6 +1487,7 @@
   "16d2aef6679a6d67": 1797886293.035123,
   "16e2c0323462d68a": 1797875473.9547715,
   "178e545093295774": 1797940283.0305011,
+  "1797243922d222d4": 1797999720.8170857,
   "1805bc84831a4db7": 1797937824.3436663,
   "183f60e16d87df55": 1797838285.3467069,
   "189589c5f3de1646": 1797969686.9447527,
