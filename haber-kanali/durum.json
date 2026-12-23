@@ -1,6 +1,6 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-22",
+ "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
    "baslik": "Hodler’s Digest 2026: Yapay zekâ kıyameti, Bitcoin döngüsü doğrulandı, Trump her şeyi gölgede bıraktı",
@@ -1749,6 +1749,26 @@
    "puan": 8,
    "varliklar": [],
    "zaman": 1798048885.148095
+  },
+  {
+   "baslik": "Avusturyalı enerji şirketi Kelag'a siber saldırı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "avust",
+    "enerj",
+    "kelag",
+    "saldı",
+    "siber",
+    "şirke"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "kelag"
+   ],
+   "zaman": 1798052496.5386748
   }
  ],
  "gorulen": {
@@ -2500,6 +2520,7 @@
   "ee3c01f30cd3ada1": 1797826076.4571438,
   "eec545d8b845ed22": 1797954079.783125,
   "eeec5d9c85561149": 1797790861.715798,
+  "eff749e2d74d635c": 1798052496.5386748,
   "f0483e83e4e5a00a": 1797813079.9329972,
   "f0694afd8adfdd5e": 1797883872.0870125,
   "f0c5592b8e9c1fcd": 1797934873.9788754,
