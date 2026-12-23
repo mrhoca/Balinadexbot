@@ -1354,6 +1354,28 @@
     "paribu"
    ],
    "zaman": 1797981077.4679816
+  },
+  {
+   "baslik": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "den",
+    "dolar",
+    "finan",
+    "imkan",
+    "milya",
+    "ukray",
+    "ya",
+    "ımf"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "ımf ukrayna"
+   ],
+   "zaman": 1797998521.2585537
   }
  ],
  "gorulen": {
@@ -1588,6 +1610,7 @@
   "502efeff441dddc7": 1797798081.6501257,
   "5050b841f696d312": 1797681250.3652816,
   "5052cc80800207bb": 1797682264.1534846,
+  "50d08a5c065455ce": 1797998521.2585537,
   "50fbc366eaa058f5": 1797891683.0853868,
   "51e90c6054ccc638": 1797941471.79635,
   "5246b8979ad5ebc3": 1797841286.3333187,
