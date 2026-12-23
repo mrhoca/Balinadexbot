@@ -1729,6 +1729,39 @@
     "kelag"
    ],
    "zaman": 1798052496.5386748
+  },
+  {
+   "baslik": "Bitcoin'de 2026 Yılı: Savaş ve Kriptografi Tehditleri Yatırımcıları Korkutuyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "2026",
+    "bitcoin",
+    "cryptography",
+    "investors",
+    "scare",
+    "threats",
+    "war",
+    "year"
+   ],
+   "kokler": [
+    "2026",
+    "bitco",
+    "korku",
+    "kript",
+    "savaş",
+    "tehdi",
+    "yatır",
+    "yılı"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "cryptography threats scare investors",
+    "war",
+    "year"
+   ],
+   "zaman": 1798056673.259663
   }
  ],
  "gorulen": {
@@ -2487,6 +2520,7 @@
   "f0483e83e4e5a00a": 1797813079.9329972,
   "f0694afd8adfdd5e": 1797883872.0870125,
   "f0c5592b8e9c1fcd": 1797934873.9788754,
+  "f0e1866da24b6e3b": 1798056673.259663,
   "f2323e868253242e": 1798024099.2390952,
   "f246c4a7c62b1449": 1798056086.0664716,
   "f26094a484be67a5": 1797936069.1838224,
