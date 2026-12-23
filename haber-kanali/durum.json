@@ -1440,6 +1440,27 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1798017072.851393
+  },
+  {
+   "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "altın",
+    "artış",
+    "asgar",
+    "fırsa",
+    "istey",
+    "işlet",
+    "merce",
+    "çevir",
+    "ücret"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1798019466.03019
   }
  ],
  "gorulen": {
@@ -1987,6 +2008,7 @@
   "be99261c20fd90fd": 1797862266.130073,
   "bf60d81c1cf61172": 1797840101.5364258,
   "bfdefda3877151f1": 1798002974.0471897,
+  "c02fb4dcf12256a2": 1798019466.03019,
   "c06daa98c50cc8d5": 1797942699.7842941,
   "c092558b34a11be9": 1797840684.853787,
   "c0c9da4caffa2ffe": 1797760278.1798787,
