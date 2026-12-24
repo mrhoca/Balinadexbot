@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Hong Kong, kripto brokerlerine güvenlik önlemlerini karşılamadıkları sürece para çekme işlemlerini durdurmalarını söylüyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "brokers",
-    "crypto",
-    "halt",
-    "hong",
-    "kong",
-    "meet",
-    "safeguards",
-    "tells",
-    "they",
-    "unless",
-    "withdrawals"
-   ],
-   "kokler": [
-    "broke",
-    "durdu",
-    "güven",
-    "hong",
-    "işlem",
-    "karşı",
-    "kong",
-    "kript",
-    "para",
-    "söylü",
-    "sürec",
-    "çekme",
-    "önlem"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "hong kong"
-   ],
-   "zaman": 1797858096.8790007
-  },
-  {
    "baslik": "Rosatom: Ukrayna, Zaporijya NGS ve çevresine binden fazla saldırı düzenledi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2085,6 +2046,7 @@
   "56f552df4885f062": 1797924075.8223362,
   "572851cc67472677": 1798113618.338606,
   "58b89f72e3cf9730": 1797864070.2399008,
+  "59ba34d3a066d211": 1798117863.260221,
   "5a4068c4cabc042d": 1797943629.874055,
   "5a5d4b7263d4d7d7": 1798104089.4785755,
   "5a69604afa2c80f6": 1797967891.938962,
@@ -2191,6 +2153,7 @@
   "7444e757c415a369": 1798063735.3311775,
   "74940cfdad511517": 1797774083.7328186,
   "74c23a477ceb9630": 1797927070.72247,
+  "750850e268c9c63b": 1798117863.260221,
   "753d2a11594e178e": 1797972674.0621247,
   "75411f0aaf5761c4": 1797970878.3180485,
   "754dc4583e99328f": 1798038114.1176932,
@@ -2567,6 +2530,7 @@
   "e17882b182b29d85": 1798009864.5546663,
   "e1b38990bff3f9c9": 1798019106.0897818,
   "e1ed401dfd3aaace": 1797871260.9703033,
+  "e1f431bad3102a55": 1798117863.260221,
   "e293439dbd7736e3": 1797942699.7842941,
   "e2abcf6bede24da5": 1797960695.0337222,
   "e2ee56e03177edcd": 1797860484.7625968,
@@ -2581,6 +2545,7 @@
   "e77ec778028c6045": 1797875473.9547715,
   "e7d522b4138ecda1": 1798028465.9989438,
   "e7e1a17772d3d6f2": 1798032067.7430243,
+  "e837826bda1ffd84": 1798117863.260221,
   "e859016b26263914": 1798093271.044982,
   "e86a24285353ffd5": 1797943583.4378967,
   "e896dbc42758605e": 1798104089.4785755,
