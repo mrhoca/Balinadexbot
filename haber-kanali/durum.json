@@ -1634,6 +1634,44 @@
     "bolat kimya"
    ],
    "zaman": 1798125680.533093
+  },
+  {
+   "baslik": "Küresel gerilimler azalırken Bitcoin 50 bin dolara yaklaşıyor, ancak Noel rallisi risklerle karşı karşıya",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$50k",
+    "bitcoin",
+    "but",
+    "christmas",
+    "ease",
+    "faces",
+    "global",
+    "nears",
+    "rally",
+    "risks",
+    "tensions"
+   ],
+   "kokler": [
+    "50",
+    "azalı",
+    "bin",
+    "bitco",
+    "dolar",
+    "geril",
+    "karşı",
+    "küres",
+    "noel",
+    "ralli",
+    "riskl",
+    "yakla"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [
+    "christmas"
+   ],
+   "zaman": 1798130444.3688288
   }
  ],
  "gorulen": {
@@ -1876,6 +1914,7 @@
   "3dd4071601e7cf31": 1798032067.7430243,
   "3e30a7f2271b5b29": 1798100485.5468862,
   "3e68162951f2aa32": 1798008678.6542184,
+  "3f52218fae9f7f1b": 1798130444.3688288,
   "3f5a45c045e9849a": 1798048280.169764,
   "3f6029b9a2d632a2": 1797841875.4513466,
   "3f653bc6bc414571": 1797940283.0305011,
@@ -2013,6 +2052,7 @@
   "6468cd030b1fa1d6": 1797837685.8864505,
   "648c74ddb6b8f49a": 1797925870.5984383,
   "64960752b7738b31": 1797907919.21741,
+  "649b25d295bd1ba7": 1798130444.3688288,
   "651427dfb7d07bbe": 1797921663.0715754,
   "651d942fe14031b1": 1798029082.717416,
   "65544d2995dda2ea": 1798019106.0897818,
