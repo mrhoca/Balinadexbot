@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Türkiye'nin 11 aylık makine ihracatı 26 milyar dolara yükseldi",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "11",
-    "26",
-    "aylık",
-    "dolar",
-    "ihrac",
-    "makin",
-    "milya",
-    "nin",
-    "türki",
-    "yükse"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1797846578.5860882
-  },
-  {
    "baslik": "Bitcoin, haftalık ETF çıkışlarının 900 milyon $'a ulaşmasının ardından 46 bin $'ın altına düştü",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -1770,6 +1748,33 @@
     "temmuz"
    ],
    "zaman": 1798104681.7110357
+  },
+  {
+   "baslik": "El Nino'nun küresel ekonomide yol açabileceği kayıp 6 yılda 17,6 trilyon doları bulabilir",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "17",
+    "açabi",
+    "bulab",
+    "dolar",
+    "ekono",
+    "el",
+    "kayıp",
+    "küres",
+    "nino",
+    "nun",
+    "trily",
+    "yol",
+    "yılda"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "nino"
+   ],
+   "zaman": 1798105865.2018206
   }
  ],
  "gorulen": {
@@ -1780,6 +1785,7 @@
   "01164735b5d8337a": 1797987686.4365232,
   "018842a5450169e4": 1797874551.750005,
   "027a8b99fb758d13": 1798014066.1856737,
+  "0316b6e0728c2811": 1798105865.2018206,
   "03e2d0a149790fa2": 1797772288.6031904,
   "03e80eaf06c6e585": 1797932488.4086673,
   "0405e85361b1ffad": 1798009298.8061543,
@@ -2637,6 +2643,7 @@
   "fa2687e806689534": 1798050069.394358,
   "fa48ccbf4a306836": 1797917226.8112197,
   "fa921e0b1cdd4efa": 1798030047.1003458,
+  "fadc0569d1fce0e1": 1798105865.2018206,
   "fb2e3b3a789403e0": 1797963068.0265934,
   "fb3eb1a826336a87": 1797976267.534406,
   "fb9c00c67468a828": 1798099872.9160044,
