@@ -1649,6 +1649,26 @@
     "içişleri bakanlığı"
    ],
    "zaman": 1798116971.1042407
+  },
+  {
+   "baslik": "Yunanistan'da bankalar arası ödeme sistemine siber saldırı düzenlendi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "arası",
+    "banka",
+    "düzen",
+    "saldı",
+    "siber",
+    "siste",
+    "yunan",
+    "ödeme"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [],
+   "zaman": 1798123268.6820164
   }
  ],
  "gorulen": {
@@ -2533,6 +2553,7 @@
   "f34bf267b10f32db": 1797920470.967668,
   "f35b0fb3b465321f": 1798029082.717416,
   "f3b022f01b91d7ec": 1797945062.3761566,
+  "f3f1a292d5fa5b7e": 1798123268.6820164,
   "f46b499c090cca56": 1797842472.168535,
   "f49b2b6b19a5f917": 1798048280.169764,
   "f4c329cf8c74eef4": 1797837685.8864505,
