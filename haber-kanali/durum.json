@@ -1762,6 +1762,44 @@
     "year"
    ],
    "zaman": 1798056673.259663
+  },
+  {
+   "baslik": "Evernode, hack saldırısının ardından kapanacak ve yeniden başlatılacak; EVR satın alınmaması konusunda uyarıda bulunuyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "against",
+    "buying",
+    "down",
+    "evernode",
+    "evr",
+    "hack",
+    "relaunch",
+    "shut",
+    "warns"
+   ],
+   "kokler": [
+    "alınm",
+    "ardın",
+    "başla",
+    "bulun",
+    "evern",
+    "evr",
+    "hack",
+    "kapan",
+    "konus",
+    "saldı",
+    "satın",
+    "uyarı",
+    "yenid"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [
+    "evernode",
+    "evr"
+   ],
+   "zaman": 1798076469.1869326
   }
  ],
  "gorulen": {
@@ -2342,6 +2380,7 @@
   "b9dea9211fbae414": 1797869472.6824095,
   "b9e68d24cae94b50": 1797860484.7625968,
   "b9fcc94eb9c7c762": 1797937287.683897,
+  "ba733464ec25c381": 1798076469.1869326,
   "badafe21d0b402d4": 1798036296.249253,
   "bb3d20785a0c08f8": 1797953440.8399026,
   "bbccc43b66630dc0": 1797835269.1503017,
