@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "TAC köprüsü 2026'nın 3. güvenlik ihlaline uğradı, token %88 düştü",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "2026",
-    "3rd",
-    "88",
-    "breach",
-    "bridge",
-    "plunges",
-    "security",
-    "suffers",
-    "tac",
-    "token"
-   ],
-   "kokler": [
-    "2026",
-    "88",
-    "düştü",
-    "güven",
-    "ihlal",
-    "köprü",
-    "nın",
-    "tac",
-    "token",
-    "uğrad"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "tac"
-   ],
-   "zaman": 1797872508.3373034
-  },
-  {
    "baslik": "İran'ın ABD donanmasının uyguladığı ablukayı kırma sözü vermesiyle Bitcoin 45.000 $'a doğru düşüyor",
    "dil": "en",
    "fiyat_grubu": "kripto",
