@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Mart ayındaki dip seviyeyi doğru zamanlayarak 300 milyon dolar kazanan yatırımcı, yeni bir S&P 500 yükseliş bahsi oynuyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$300",
-    "500",
-    "bet",
-    "bullish",
-    "low",
-    "made",
-    "makes",
-    "march",
-    "million",
-    "timing",
-    "trader",
-    "who"
-   ],
-   "kokler": [
-    "300",
-    "500",
-    "ayınd",
-    "bahsi",
-    "dip",
-    "dolar",
-    "doğru",
-    "kazan",
-    "mart",
-    "milyo",
-    "oynuy",
-    "seviy",
-    "yatır",
-    "yükse",
-    "zaman"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "trader"
-   ],
-   "zaman": 1797866466.802368
-  },
-  {
    "baslik": "TAC köprüsü 2026'nın 3. güvenlik ihlaline uğradı, token %88 düştü",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1648,6 +1606,34 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1798123268.6820164
+  },
+  {
+   "baslik": "Bakan Bolat: Kimya sektörümüzün ihracatı, 2026'nın ocak-kasım döneminde 31,7 milyar dolara ulaştı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "2026",
+    "31",
+    "bakan",
+    "bolat",
+    "dolar",
+    "dönem",
+    "ihrac",
+    "kasım",
+    "kimya",
+    "milya",
+    "nın",
+    "ocak",
+    "sektö",
+    "ulaşt"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "bolat kimya"
+   ],
+   "zaman": 1798125680.533093
   }
  ],
  "gorulen": {
@@ -1901,6 +1887,7 @@
   "40fa3c19cff3d3b7": 1798100485.5468862,
   "417c3848475bcac0": 1798072885.4528909,
   "41845bfc557f5366": 1798116069.3789527,
+  "41bd4903e224584b": 1798125680.533093,
   "41e4b29525cba39f": 1797959470.7594278,
   "420bc7e9aff40f4e": 1798044069.6860921,
   "421c814edbf64a42": 1798092088.611708,
@@ -1994,6 +1981,7 @@
   "5adaf49d24e90feb": 1798017673.976559,
   "5ae124d358255413": 1798018882.6059272,
   "5b61ff7abec24523": 1797864412.8091886,
+  "5c23c34e31918b8d": 1798125680.533093,
   "5c24342650222ab2": 1797895732.7867622,
   "5c3a66e843a6c44f": 1797925870.5984383,
   "5c5dfbf4266411c9": 1797945670.4970214,
