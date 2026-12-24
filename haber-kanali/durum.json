@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Yurt dışı ÜFE aylık bazda geriledi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "aylık",
-    "bazda",
-    "dışı",
-    "geril",
-    "yurt",
-    "üfe"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "üfe"
-   ],
-   "zaman": 1797838285.3467069
-  },
-  {
    "baslik": "Microsoft CEO'sundan yapay zeka destekli siber saldırı uyarısı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1922,6 +1902,7 @@
   "27a6b59e2324ce07": 1797847882.7490296,
   "27e36c9ed2a28007": 1797943583.4378967,
   "282a7e39bbd9daa5": 1797968467.0935187,
+  "28a15a5a7707b1e0": 1798097504.9018688,
   "2919b6cdb526f6c6": 1798027301.4675937,
   "29334a240e9ac168": 1798022485.3016179,
   "2961ef359c943241": 1798050069.394358,
