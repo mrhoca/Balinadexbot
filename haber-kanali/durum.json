@@ -3,40 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin, haftalık ETF çıkışlarının 900 milyon $'a ulaşmasının ardından 46 bin $'ın altına düştü",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$46k",
-    "$900m",
-    "below",
-    "bitcoin",
-    "etf",
-    "outflows",
-    "slips",
-    "weekly"
-   ],
-   "kokler": [
-    "46",
-    "900",
-    "altın",
-    "ardın",
-    "bin",
-    "bitco",
-    "düştü",
-    "etf",
-    "hafta",
-    "milyo",
-    "ulaşm",
-    "çıkış",
-    "ın"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1797848463.673741
-  },
-  {
    "baslik": "ABD Senatosu dört yeni SEC ve CFTC komisyon üyesini onayladı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2392,6 +2358,7 @@
   "b626d12652e6779e": 1797874093.461743,
   "b690eb21a619497c": 1798095686.8584766,
   "b69c32762524f50a": 1797961869.3598018,
+  "b7002492989d8548": 1798107696.7129343,
   "b7762d739a0ed4b1": 1797965503.3659277,
   "b79ed393859fec38": 1797874551.750005,
   "b83302299fa5108d": 1797833468.047983,
