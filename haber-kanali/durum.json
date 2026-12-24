@@ -1637,6 +1637,49 @@
     "christmas"
    ],
    "zaman": 1798130444.3688288
+  },
+  {
+   "baslik": "Butter Network, güvenlik açığından kaynaklanan kayıpların 3 milyon doları aşması üzerine kullanıcıları token onaylarını iptal etmeye çağırıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$3",
+    "approvals",
+    "butter",
+    "exploit",
+    "losses",
+    "million",
+    "network",
+    "revoke",
+    "token",
+    "top",
+    "urges",
+    "users"
+   ],
+   "kokler": [
+    "açığı",
+    "aşmas",
+    "butte",
+    "dolar",
+    "etmey",
+    "güven",
+    "iptal",
+    "kayna",
+    "kayıp",
+    "kulla",
+    "milyo",
+    "netwo",
+    "onayl",
+    "token",
+    "çağır",
+    "üzeri"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "butter network"
+   ],
+   "zaman": 1798134066.1206617
   }
  ],
  "gorulen": {
@@ -1782,6 +1825,7 @@
   "227ab784f7eb8634": 1798098666.529049,
   "229df4abb91d41de": 1798029803.0202127,
   "22aa3cf3152c29a4": 1797860484.7625968,
+  "22ccb3f8237db103": 1798134066.1206617,
   "22d35905af50ef4e": 1798002974.0471897,
   "22ea36a29d10d451": 1798046243.598009,
   "2309d82791768348": 1798118469.9531453,
