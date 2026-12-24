@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "İran'ın ABD donanmasının uyguladığı ablukayı kırma sözü vermesiyle Bitcoin 45.000 $'a doğru düşüyor",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$45k",
-    "bitcoin",
-    "blockade",
-    "break",
-    "falls",
-    "iran",
-    "naval",
-    "toward",
-    "us",
-    "vows"
-   ],
-   "kokler": [
-    "000",
-    "45",
-    "abd",
-    "abluk",
-    "bitco",
-    "donan",
-    "doğru",
-    "düşüy",
-    "iran",
-    "kırma",
-    "sözü",
-    "uygul",
-    "verme",
-    "ın"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "iran"
-   ],
-   "zaman": 1797875473.9547715
-  },
-  {
    "baslik": "Bitmine, 11 milyar dolarlık kâğıt üzerindeki zarara rağmen Ether arzının %5'ine ulaştı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1868,6 +1829,7 @@
   "2e1399b5b8000f61": 1798009864.5546663,
   "2f13d6fe3d56a83f": 1798038114.1176932,
   "2f302ba95c7f511a": 1797875473.9547715,
+  "2fa0b71ccefd2f3b": 1798134677.8301942,
   "2fffc104017db13d": 1797832883.5427706,
   "3005d5692a551aa4": 1798089668.7577837,
   "307009db6e4bb231": 1798056086.0664716,
@@ -2582,6 +2544,7 @@
   "f4c329cf8c74eef4": 1797837685.8864505,
   "f4e17df4bf3ca82c": 1797862266.130073,
   "f50a218b3a90cbbd": 1797955876.2146244,
+  "f538ee19d34cd54d": 1798134677.8301942,
   "f5568d3fdd912b2a": 1798131682.937559,
   "f5d3e396184a01f1": 1798032684.3596475,
   "f5e564d75b8cdac3": 1797855662.621324,
