@@ -1800,6 +1800,42 @@
     "evr"
    ],
    "zaman": 1798076469.1869326
+  },
+  {
+   "baslik": "Singapur polisi ve Tether, çalınan 3,8 milyon dolarlık kriptoyu 6 saat içinde geri aldı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$3",
+    "8m",
+    "crypto",
+    "hours",
+    "police",
+    "recover",
+    "singapore",
+    "stolen",
+    "tether"
+   ],
+   "kokler": [
+    "aldı",
+    "dolar",
+    "geri",
+    "içind",
+    "kript",
+    "milyo",
+    "polis",
+    "saat",
+    "singa",
+    "tethe",
+    "çalın"
+   ],
+   "kritik": true,
+   "puan": 9,
+   "varliklar": [
+    "singapore",
+    "tether"
+   ],
+   "zaman": 1798081286.8932967
   }
  ],
  "gorulen": {
@@ -2100,6 +2136,7 @@
   "566ab3009ff62548": 1797763880.8273163,
   "5683151c8f767e6c": 1798029082.717416,
   "56cc57101dcda3e3": 1798049467.7268903,
+  "56eddcc7f89b21de": 1798081286.8932967,
   "56f552df4885f062": 1797924075.8223362,
   "58b89f72e3cf9730": 1797864070.2399008,
   "5a4068c4cabc042d": 1797943629.874055,
@@ -2245,6 +2282,7 @@
   "845998732e6655e2": 1797918665.502481,
   "84dc53f964ec4c8c": 1797974947.7927632,
   "85b81e002e062205": 1797964298.2325995,
+  "85b89cd9453175da": 1798081286.8932967,
   "86bf777469eb0140": 1797942092.1600225,
   "86c015ccbc7d6743": 1797873071.028871,
   "86fab94fe774550b": 1797861088.8850236,
