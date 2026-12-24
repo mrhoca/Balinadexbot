@@ -3,29 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Rosatom: Ukrayna, Zaporijya NGS ve çevresine binden fazla saldırı düzenledi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "binde",
-    "düzen",
-    "fazla",
-    "ngs",
-    "rosat",
-    "saldı",
-    "ukray",
-    "zapor",
-    "çevre"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "ukrayna zaporijya ngs"
-   ],
-   "zaman": 1797860484.7625968
-  },
-  {
    "baslik": "Strategy, hisse satışlarından 630 milyon dolar elde ederken Bitcoin alımlarını üç katına çıkararak 1.500 BTC'ye ulaştırdı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2152,7 +2129,6 @@
   "73ee88e8765cfa0c": 1798094481.667025,
   "74003e2704bccde0": 1797846578.5860882,
   "7444e757c415a369": 1798063735.3311775,
-  "74940cfdad511517": 1797774083.7328186,
   "74c23a477ceb9630": 1797927070.72247,
   "750850e268c9c63b": 1798117863.260221,
   "753d2a11594e178e": 1797972674.0621247,
