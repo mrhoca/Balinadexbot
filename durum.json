@@ -3,7 +3,8 @@
   "altlar": [],
   "tarih": "2026-12-24",
   "yapilan": [
-   "780"
+   "780",
+   "960"
   ]
  },
  "aksam_analiz_tarih": "2026-12-04",
@@ -16,31 +17,6 @@
  "borsa_kapanis": "2026-12-23",
  "fiyat_uyarilari": {},
  "gonderilenler": [
-  {
-   "baslik": "Coinbase, BlackRock'un IBIT'ini ve diğer 10 iShares ETF'ini takip eden token'ları Base'de piyasaya sürüyor",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "10",
-    "base",
-    "blackrock",
-    "coinbase",
-    "etfs",
-    "ibit",
-    "ishares",
-    "launches",
-    "other",
-    "tokens",
-    "tracking"
-   ],
-   "puan": 10,
-   "varliklar": [
-    "base",
-    "blackrock",
-    "coinbase",
-    "ibit"
-   ],
-   "zaman": 1797426059.1092777
-  },
   {
    "baslik": "ETF'lerden çıkan para akışları sürekli talep konusunda şüpheler uyandırırken Bitcoin 44.000 $ seviyesinin altında kaldı",
    "fiyat_haberi": true,
@@ -1522,7 +1498,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798116945.9385147,
+   "ilk:binance-futures": 1798117265.1821892,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
