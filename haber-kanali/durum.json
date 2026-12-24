@@ -3,48 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Rubio, Hürmüz'deki saldırılar devam ederken ABD'nin İran savaşına çözüm bulmaya yakın olmadığını doğruladı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "attacks",
-    "close",
-    "confirms",
-    "continue",
-    "hormuz",
-    "iran",
-    "not",
-    "resolving",
-    "rubio",
-    "war"
-   ],
-   "kokler": [
-    "abd",
-    "bulma",
-    "deki",
-    "devam",
-    "doğru",
-    "ederk",
-    "hürmü",
-    "iran",
-    "nin",
-    "olmad",
-    "rubio",
-    "saldı",
-    "savaş",
-    "yakın",
-    "çözüm"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "hormuz",
-    "iran",
-    "rubio"
-   ],
-   "zaman": 1797829886.6687565
-  },
-  {
    "baslik": "ABD tahvil piyasasında gözler Ocak verilerinde",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2475,6 +2433,7 @@
   "c55748efced01abd": 1798086690.9348838,
   "c55c498fff666619": 1797847287.4436386,
   "c607cebc1fd7e949": 1797841286.3333187,
+  "c6496d6b1856b001": 1798089511.658585,
   "c6550a3729ec0bd6": 1797779155.2449412,
   "c73751ea3e53895e": 1797847287.4436386,
   "c7505a3358bebb16": 1797847287.4436386,
