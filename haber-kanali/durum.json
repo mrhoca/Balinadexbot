@@ -3,36 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "ABD Senatosu dört yeni SEC ve CFTC komisyon üyesini onayladı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "cftc",
-    "commissioners",
-    "confirms",
-    "four",
-    "sec",
-    "senate",
-    "us"
-   ],
-   "kokler": [
-    "abd",
-    "cftc",
-    "dört",
-    "komis",
-    "onayl",
-    "sec",
-    "senat",
-    "üyesi"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "sec cftc"
-   ],
-   "zaman": 1797850275.8785503
-  },
-  {
    "baslik": "Coinbase ve Kakao Pay, Kore wonu sabit kripto para işinde ortaklık kurdu",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2054,7 +2024,6 @@
   "55604891fc0b3123": 1797925244.866208,
   "55d129dbbe7903ae": 1797938481.014192,
   "55e78d36df89fbf4": 1798032067.7430243,
-  "566ab3009ff62548": 1797763880.8273163,
   "5683151c8f767e6c": 1798029082.717416,
   "56b8d53cf4d2a8a2": 1798101074.642063,
   "56cc57101dcda3e3": 1798049467.7268903,
