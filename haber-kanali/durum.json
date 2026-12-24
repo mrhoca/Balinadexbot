@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Ethereum'un öncülerinden biri, altı yıl boyunca hareketsiz kaldıktan sonra 152 milyon dolarlık ETH'yi hareket ettirdi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$152",
-    "dormancy",
-    "ethereum",
-    "million",
-    "moves",
-    "og",
-    "six",
-    "years"
-   ],
-   "kokler": [
-    "152",
-    "altı",
-    "biri",
-    "boyun",
-    "dolar",
-    "eth",
-    "ether",
-    "ettir",
-    "harek",
-    "kaldı",
-    "milyo",
-    "un",
-    "yi",
-    "yıl",
-    "öncül"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "og"
-   ],
-   "zaman": 1797842472.168535
-  },
-  {
    "baslik": "Türkiye'nin 11 aylık makine ihracatı 26 milyar dolara yükseldi",
    "dil": "tr",
    "fiyat_grubu": "doviz",
@@ -1723,6 +1685,30 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1798101074.642063
+  },
+  {
+   "baslik": "Trilyon dolarlık yapay zeka yarışında yükselen tahvil faizleri ve gelir endişeleri sektörü zorluyor",
+   "dil": "tr",
+   "fiyat_grubu": "doviz",
+   "kelimeler": [],
+   "kokler": [
+    "dolar",
+    "endiş",
+    "faizl",
+    "gelir",
+    "sektö",
+    "tahvi",
+    "trily",
+    "yapay",
+    "yarış",
+    "yükse",
+    "zeka",
+    "zorlu"
+   ],
+   "kritik": false,
+   "puan": 11,
+   "varliklar": [],
+   "zaman": 1798102269.3136883
   }
  ],
  "gorulen": {
@@ -2210,6 +2196,7 @@
   "8e1136a2b6489800": 1797816685.8559659,
   "8e7212b2bee4f9a4": 1798095686.8584766,
   "8e949dfe487edbc7": 1798023061.7605052,
+  "8f0d68d05a0ac749": 1798102269.3136883,
   "9084ae0c8c37e3b6": 1797873071.028871,
   "90c000aa708e28a8": 1797983373.6631289,
   "90d1da48ddc2bb19": 1798027862.8734026,
@@ -2229,6 +2216,7 @@
   "963d8a712c3d9fc0": 1797861088.8850236,
   "96d610962b78072b": 1798003874.5235648,
   "96e4bfaee1e4b8b4": 1797874886.0222359,
+  "96e6b6a9a6ce09cd": 1798102269.3136883,
   "9758d8e98bae750f": 1798018882.6059272,
   "97722fd83e82b37e": 1797878359.0095773,
   "977df048ba1d2c71": 1798071076.1043317,
