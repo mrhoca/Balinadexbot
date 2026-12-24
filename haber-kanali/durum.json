@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-23",
  "gonderilenler": [
   {
-   "baslik": "Coinbase ve Kakao Pay, Kore wonu sabit kripto para işinde ortaklık kurdu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "business",
-    "coinbase",
-    "kakao",
-    "korean",
-    "partner",
-    "pay",
-    "stablecoin",
-    "won"
-   ],
-   "kokler": [
-    "coinb",
-    "işind",
-    "kakao",
-    "kore",
-    "kript",
-    "kurdu",
-    "ortak",
-    "para",
-    "pay",
-    "sabit",
-    "wonu"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "coinbase kakao pay",
-    "korean"
-   ],
-   "zaman": 1797855662.621324
-  },
-  {
    "baslik": "Hong Kong, kripto brokerlerine güvenlik önlemlerini karşılamadıkları sürece para çekme işlemlerini durdurmalarını söylüyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2489,6 +2454,7 @@
   "cd625d399bf1627d": 1797835269.1503017,
   "cd83b421a93dd4ed": 1798101074.642063,
   "cdd082d2dac52ba8": 1798015864.1996503,
+  "cddc161b7d52cefc": 1798114873.474682,
   "cdf16b51bf20d1fe": 1797926332.5358424,
   "ce1caf3b02ad5f0c": 1797881968.0834184,
   "ce8b2215932fb77e": 1797972674.0621247,
@@ -2508,7 +2474,6 @@
   "d1f5042e6de0bae9": 1797915075.3018632,
   "d205bce4bb5b9a76": 1797939079.3713205,
   "d275951bae4a8a0e": 1797961110.60749,
-  "d27c6893c9690efd": 1797769264.4900992,
   "d2a16cf347c07097": 1797837067.4440706,
   "d30e9a03605bcbca": 1797879854.5790198,
   "d32d9fdc4e5127b5": 1797918665.502481,
@@ -2606,12 +2571,14 @@
   "ecd83ff9a3f1ce0d": 1798060288.147368,
   "ecdb058df7539660": 1798005705.2473042,
   "ed4f795fdb433fcf": 1798050069.394358,
+  "ed53813120781e7d": 1798114873.474682,
   "ed9668a7caa390a6": 1798030891.9467742,
   "edc90daf885d6a66": 1798000276.01107,
   "ee04f0765c259e86": 1798096317.9776576,
   "ee3c01f30cd3ada1": 1797826076.4571438,
   "eec545d8b845ed22": 1797954079.783125,
   "eeec5d9c85561149": 1797790861.715798,
+  "ef5f17737345cc0b": 1798114873.474682,
   "efcfb583fbfdb587": 1798114272.8954802,
   "efdffeedaac98dae": 1798100485.5468862,
   "eff749e2d74d635c": 1798052496.5386748,
