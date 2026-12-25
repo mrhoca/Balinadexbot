@@ -3,39 +3,6 @@
  "gece_tarih": "2026-12-24",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin 45.000 $'a Yakın Seyrederken \"Kaldıraç Piyasadan Çıkmadı\"",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$45k",
-    "bitcoin",
-    "holds",
-    "left",
-    "leverage",
-    "market",
-    "near",
-    "not"
-   ],
-   "kokler": [
-    "000",
-    "45",
-    "bitco",
-    "kaldı",
-    "piyas",
-    "seyre",
-    "yakın",
-    "çıkma"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "holds near",
-    "leverage has not left",
-    "market'"
-   ],
-   "zaman": 1797953440.8399026
-  },
-  {
    "baslik": "Hegseth, İran saldırıları hakkında ifade vermek üzere Senato'ya çağrıldı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2168,7 +2135,6 @@
   "ab1ef55b3b49a7b2": 1798093271.044982,
   "ab3fc749ffcbeb3f": 1798002667.592792,
   "ac4a81b12381c9a8": 1797907565.3273678,
-  "acb03d389f925cd8": 1797866466.802368,
   "ad3d64295eff0ab3": 1798126627.377959,
   "adb48437ac8c3a03": 1798135887.959698,
   "adce759a6afc6bb7": 1797971296.1641097,
