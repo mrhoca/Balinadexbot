@@ -3,54 +3,6 @@
  "gece_tarih": "2026-12-24",
  "gonderilenler": [
   {
-   "baslik": "CFTC, Kaliforniya'ya ve Başsavcı Rob Bonta'ya dava açtı; Kalshi'ye yönelik baskının \"likidite krizine yol açabileceği\" konusunda uyardı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ag",
-    "bonta",
-    "california",
-    "cftc",
-    "could",
-    "crackdown",
-    "crisis",
-    "kalshi",
-    "liquidity",
-    "rob",
-    "spark",
-    "sues",
-    "warns"
-   ],
-   "kokler": [
-    "açabi",
-    "açtı",
-    "baskı",
-    "başsa",
-    "bonta",
-    "cftc",
-    "dava",
-    "kalif",
-    "kalsh",
-    "konus",
-    "krizi",
-    "likid",
-    "rob",
-    "uyard",
-    "ya",
-    "ye",
-    "yol",
-    "yönel"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "ag rob bonta",
-    "california",
-    "kalshi"
-   ],
-   "zaman": 1797957084.4771895
-  },
-  {
    "baslik": "Bitcoin, çip hisseleri düşerken ve yatırımcılar ABD enflasyon verilerini beklerken 45.000 $ civarında seyrediyor",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -1749,7 +1701,6 @@
   "3c3ef797a2e53551": 1798187333.5562022,
   "3ca29abc6f183045": 1797954079.783125,
   "3cef14c5d2e6a62d": 1797921663.0715754,
-  "3d1e5653d60dde92": 1797870681.6493928,
   "3d25e0644eb419f8": 1798015286.008291,
   "3db8d5d122aa006d": 1798165876.1842272,
   "3dd4071601e7cf31": 1798032067.7430243,
