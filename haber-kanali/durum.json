@@ -1,6 +1,6 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-24",
+ "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
    "baslik": "\"Asgari ücret artışının enflasyona etkisi 2,5-3,5 puan olabilir\"",
@@ -1394,6 +1394,61 @@
    "puan": 10,
    "varliklar": [],
    "zaman": 1798224068.4895365
+  },
+  {
+   "baslik": "Kripto dünyasında 2023'ün en önemli 12 olayı: Bitcoin'in ayı piyasasından Strategy'nin BTC satışlarına, tokenleştirilmiş hisse senetlerinden 6,3 milyar dolarlık Binance hack'ine kadar",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$6",
+    "12",
+    "2026",
+    "bear",
+    "biggest",
+    "billion",
+    "binance",
+    "bitcoin",
+    "crypto",
+    "hack",
+    "market",
+    "sales",
+    "stocks",
+    "stories",
+    "strategy",
+    "tokenized"
+   ],
+   "kokler": [
+    "12",
+    "2023",
+    "ayı",
+    "binan",
+    "bitco",
+    "btc",
+    "dolar",
+    "dünya",
+    "hack",
+    "hisse",
+    "in",
+    "ine",
+    "kript",
+    "milya",
+    "nin",
+    "olayı",
+    "piyas",
+    "satış",
+    "senet",
+    "strat",
+    "token",
+    "öneml",
+    "ün"
+   ],
+   "kritik": true,
+   "puan": 15,
+   "varliklar": [
+    "binance",
+    "strategy"
+   ],
+   "zaman": 1798225289.1248484
   }
  ],
  "gorulen": {
@@ -1568,6 +1623,7 @@
   "2da97222042abace": 1797957084.4771895,
   "2e0250c7dc8e4f33": 1798197667.0884361,
   "2e1399b5b8000f61": 1798009864.5546663,
+  "2ee3530b4aaceba0": 1798225289.1248484,
   "2ee9322bbdd8d8cf": 1798194681.7227957,
   "2f13d6fe3d56a83f": 1798038114.1176932,
   "2f245949f242fc52": 1798201266.5411062,
