@@ -15,33 +15,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Kuzey Koreli hacker'ların rekor 8 milyar dolarlık vurgunu, yapay zekâ IPO'ları kripto piyasasını etkileyebilir: Hodler's Digest",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "$8b",
-    "ai",
-    "could",
-    "crypto",
-    "digest",
-    "hackers",
-    "haul",
-    "hit",
-    "hodler",
-    "ipos",
-    "korean",
-    "north",
-    "record"
-   ],
-   "puan": 6,
-   "varliklar": [
-    "ai ipos",
-    "digest",
-    "hodler",
-    "north korean"
-   ],
-   "zaman": 1797545328.0778039
-  },
-  {
    "baslik": "JPMorgan, kuantum korkularının bitcoin yatırımcılarını \"son derece düşüş yanlısı\" hale getirdiğini söylüyor, Justin Drake daha ciddi bir kriptografik saldırı uyarısında bulunuyor ve daha fazlası...",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -662,7 +635,6 @@
   "c347caf08461b5c2": 1797972042.2199311,
   "c5122c5d5b5e353c": 1797705556.7579844,
   "c73751ea3e53895e": 1797847263.2429147,
-  "c95cbf15df9a4440": 1797631834.9648263,
   "ca04c7890e8ab29d": 1797801638.8991532,
   "caa663e0e79c881e": 1797848441.1175337,
   "ccd3bcf86a44ad14": 1797721841.1688006,
@@ -1378,7 +1350,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798236062.500061,
+   "ilk:binance-futures": 1798236645.4778197,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
