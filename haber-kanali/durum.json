@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-24",
  "gonderilenler": [
   {
-   "baslik": "S&P Global, Nvidia'nın kredi notunu düşürdü",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "düşür",
-    "globa",
-    "kredi",
-    "notun",
-    "nvidi",
-    "nın"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "s&p global nvidia"
-   ],
-   "zaman": 1797964298.2325995
-  },
-  {
    "baslik": "\"Asgari ücret artışının enflasyona etkisi 2,5-3,5 puan olabilir\"",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1438,7 +1418,6 @@
   "0d16b0fff0122449": 1797956467.0169399,
   "0d2517b6e6d7f175": 1798120267.79968,
   "0d3a0f5e6c1773a1": 1798183892.7818718,
-  "0d9b850fac5602a8": 1797877268.4971402,
   "0dc8e5569c8c3023": 1798005705.2473042,
   "0de86e900365508b": 1797914488.7247264,
   "0e0c39cdb196187e": 1797925244.866208,
@@ -1511,7 +1490,6 @@
   "1ed709d99d9d8ab6": 1797999474.1688848,
   "1ef6391c5f96fd35": 1798056086.0664716,
   "1f04af342d6b6d88": 1798099158.6836486,
-  "1f0af53859252867": 1797877268.4971402,
   "1f67bca651cf9f4e": 1797966669.172272,
   "1f9762c1900922a8": 1797943266.9731405,
   "1fdcf074f9abac9a": 1798207290.4520369,
