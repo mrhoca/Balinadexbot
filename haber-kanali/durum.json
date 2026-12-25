@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-24",
  "gonderilenler": [
   {
-   "baslik": "Net asgari ücret ilk kez 700 doları aştı",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "700",
-    "asgar",
-    "aştı",
-    "dolar",
-    "ilk",
-    "kez",
-    "net",
-    "ücret"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1797963068.0265934
-  },
-  {
    "baslik": "S&P Global, Nvidia'nın kredi notunu düşürdü",
    "dil": "tr",
    "fiyat_grubu": "",
