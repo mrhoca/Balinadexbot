@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-24",
  "gonderilenler": [
   {
-   "baslik": "Fransa'da siber saldırı: Binlerce gazetecinin verileri çalındı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "binle",
-    "frans",
-    "gazet",
-    "saldı",
-    "siber",
-    "veril",
-    "çalın"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "binlerce"
-   ],
-   "zaman": 1797955876.2146244
-  },
-  {
    "baslik": "CFTC, Kaliforniya'ya ve Başsavcı Rob Bonta'ya dava açtı; Kalshi'ye yönelik baskının \"likidite krizine yol açabileceği\" konusunda uyardı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2286,7 +2265,6 @@
   "d30e9a03605bcbca": 1797879854.5790198,
   "d32d9fdc4e5127b5": 1797918665.502481,
   "d348b80a758d3adf": 1798023691.270781,
-  "d34bd1233643eb7c": 1797870069.0540922,
   "d36bd68d8fe90ca1": 1798203702.8988476,
   "d3867a1127be1cc8": 1798020097.303197,
   "d395740155833281": 1797897099.9085267,
@@ -2415,6 +2393,7 @@
   "f34bf267b10f32db": 1797920470.967668,
   "f35b0fb3b465321f": 1798029082.717416,
   "f3b022f01b91d7ec": 1797945062.3761566,
+  "f3cf2d620f3b11d0": 1798215671.233349,
   "f3f1a292d5fa5b7e": 1798123268.6820164,
   "f49b2b6b19a5f917": 1798048280.169764,
   "f4faedbb626b7c6d": 1798195212.3274477,
