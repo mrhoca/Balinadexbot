@@ -3,21 +3,6 @@
  "gece_tarih": "2026-12-24",
  "gonderilenler": [
   {
-   "baslik": "Motorine zam geldi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "geldi",
-    "motor",
-    "zam"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1797918665.502481
-  },
-  {
    "baslik": "Petrolde yönü Trump-Eisenkot görüşmesi belirleyecek",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1851,7 +1836,6 @@
   "2f13d6fe3d56a83f": 1798038114.1176932,
   "2f302ba95c7f511a": 1797875473.9547715,
   "2fa0b71ccefd2f3b": 1798134677.8301942,
-  "2fffc104017db13d": 1797832883.5427706,
   "3005d5692a551aa4": 1798089668.7577837,
   "307009db6e4bb231": 1798056086.0664716,
   "30c5be63637589f9": 1797923467.64043,
@@ -2614,5 +2598,5 @@
   "ffeb76826f21cf87": 1798095066.8329787
  },
  "kanal_hata_tarih": "2026-12-07",
- "sabah_tarih": "2026-12-24"
+ "sabah_tarih": "2026-12-25"
 }
