@@ -1430,6 +1430,40 @@
     "strategy"
    ],
    "zaman": 1798225289.1248484
+  },
+  {
+   "baslik": "Lido operatörü Launchnodes, güvenlik ihlalinin ardından Ethereum validatörlüğünden çekiliyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "breach",
+    "ethereum",
+    "exit",
+    "following",
+    "launchnodes",
+    "lido",
+    "operator",
+    "security",
+    "validators"
+   ],
+   "kokler": [
+    "ardın",
+    "ether",
+    "güven",
+    "ihlal",
+    "launc",
+    "lido",
+    "opera",
+    "valid",
+    "çekil"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "launchnodes",
+    "lido"
+   ],
+   "zaman": 1798235863.6536689
   }
  ],
  "gorulen": {
@@ -1779,6 +1813,7 @@
   "619b3ac15779e4ee": 1798027301.4675937,
   "61a1ba42338f0b43": 1798184467.362992,
   "622fcad0ef403141": 1797944493.4216945,
+  "625f928363d3e61e": 1798235863.6536689,
   "627a6f647f0683d3": 1798038675.3503263,
   "62fd35c8c8b22ec2": 1798005066.346191,
   "645c1c50532b2f5f": 1798002667.592792,
