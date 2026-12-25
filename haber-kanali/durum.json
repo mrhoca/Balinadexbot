@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-24",
  "gonderilenler": [
   {
-   "baslik": "AMB yetkilisinden 2027 için daha fazla faiz artışı sinyali",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "2027",
-    "amb",
-    "artış",
-    "faiz",
-    "fazla",
-    "sinya",
-    "yetki"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "amb"
-   ],
-   "zaman": 1797925244.866208
-  },
-  {
    "baslik": "Küresel piyasalarda yüksek faiz dönemi dengeleri değiştiriyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1973,6 +1952,7 @@
   "60d0c8fdcf9a772d": 1797930664.367852,
   "60fcd7f64405f6ee": 1797936124.9488018,
   "619b3ac15779e4ee": 1798027301.4675937,
+  "61a1ba42338f0b43": 1798184467.362992,
   "61edfb8c4c283d3b": 1797839464.1610198,
   "622fcad0ef403141": 1797944493.4216945,
   "627a6f647f0683d3": 1798038675.3503263,
