@@ -15,33 +15,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "JPMorgan, kuantum korkularının bitcoin yatırımcılarını \"son derece düşüş yanlısı\" hale getirdiğini söylüyor, Justin Drake daha ciddi bir kriptografik saldırı uyarısında bulunuyor ve daha fazlası...",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "attack",
-    "bearish",
-    "bitcoin",
-    "cryptographic",
-    "drake",
-    "extremely",
-    "fears",
-    "jpmorgan",
-    "justin",
-    "more",
-    "quantum",
-    "serious",
-    "traders",
-    "turn",
-    "warns"
-   ],
-   "puan": 6,
-   "varliklar": [
-    "jpmorgan",
-    "justin drake"
-   ],
-   "zaman": 1797572441.9917614
-  },
-  {
    "baslik": "Bitcoin 45.000 doların altına düşerken Ether, USDT'den 2. sırayı geri aldı",
    "fiyat_haberi": true,
    "kelimeler": [
@@ -1348,7 +1321,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798263640.4717793,
+   "ilk:binance-futures": 1798263686.792425,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
