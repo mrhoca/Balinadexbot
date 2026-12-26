@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
-   "baslik": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "açıkl",
-    "fiyat",
-    "geril",
-    "iran",
-    "petro",
-    "trump",
-    "ın"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "iran"
-   ],
-   "zaman": 1798004473.0755126
-  },
-  {
    "baslik": "Altın düşüş eğilimini sürdürüyor",
    "dil": "tr",
    "fiyat_grubu": "altin",
@@ -1633,7 +1612,6 @@
   "47c976500c589823": 1798030262.657831,
   "47cf936a4eeefb42": 1798005066.346191,
   "47f6ef51d7eb79c6": 1798090868.9034455,
-  "47fc7d6ff9329fab": 1797918068.917601,
   "48088e89da92e80d": 1798095066.8329787,
   "4815bc049be97d04": 1798026661.371211,
   "4823db85d0ce078a": 1797927070.72247,
