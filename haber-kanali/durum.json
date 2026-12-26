@@ -3,22 +3,6 @@
  "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
-   "baslik": "S&P'den asgari ücret açıklaması",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "asgar",
-    "açıkl",
-    "den",
-    "ücret"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1798035684.6832871
-  },
-  {
    "baslik": "Daha ucuz gaz, Kasım ayında enflasyonu azalttı ancak fiyat baskıları ekonomiyi hâlâ zorluyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2008,6 +1992,7 @@
   "f85ee66351822540": 1798115479.1641107,
   "f8ad2e3314fbd52b": 1798008060.556545,
   "f94eace13b1f4d25": 1798099872.9160044,
+  "f94fc7fd65e6ab3a": 1798295238.2077453,
   "f97dbd201d1ecda7": 1798099158.6836486,
   "f984e44ccce2cb96": 1798181481.9389641,
   "f9895de032985d27": 1798183279.308048,
