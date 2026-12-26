@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
-   "baslik": "Yapay zekâ korsanları Noel'i tehdit ederken hükümetler hizmetleri çevrim dışı bırakıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ai",
-    "christmas",
-    "governments",
-    "hackers",
-    "offline",
-    "services",
-    "take",
-    "threaten"
-   ],
-   "kokler": [
-    "bırak",
-    "dışı",
-    "ederk",
-    "hizme",
-    "hüküm",
-    "korsa",
-    "noel",
-    "tehdi",
-    "yapay",
-    "zek",
-    "çevri"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "ai",
-    "christmas",
-    "governments"
-   ],
-   "zaman": 1797999720.8170857
-  },
-  {
    "baslik": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2041,7 +2005,6 @@
   "bd53d26a74507171": 1797935478.0974476,
   "bd5f34b8f030a3e2": 1798025472.588151,
   "bd6880bd966622e5": 1797925870.5984383,
-  "bd6995316cbbcd24": 1797913267.197212,
   "be239022ec8e672f": 1798029082.717416,
   "bed6dba5dab80796": 1798047579.9739485,
   "bf6c5471dc19d171": 1798198534.3221464,
