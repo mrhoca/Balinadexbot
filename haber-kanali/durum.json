@@ -3,35 +3,6 @@
  "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
-   "baslik": "İranlı ekonomist Macidi: Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "24",
-    "dolar",
-    "ekono",
-    "gelir",
-    "iran",
-    "iranl",
-    "kayıp",
-    "macid",
-    "milya",
-    "petro",
-    "savaş",
-    "sonra",
-    "yaşan",
-    "ın"
-   ],
-   "kritik": true,
-   "puan": 10,
-   "varliklar": [
-    "iran",
-    "macidi savaş"
-   ],
-   "zaman": 1798046243.598009
-  },
-  {
    "baslik": "ABD'de enflasyonun faiz artırımı beklentilerini körüklemesiyle Bitcoin 47.000 $ civarında işlem görüyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1370,6 +1341,7 @@
   "3f52218fae9f7f1b": 1798130444.3688288,
   "3f5a45c045e9849a": 1798048280.169764,
   "3f7812ff0a6cd150": 1798103470.2481875,
+  "3f902bcd1332692d": 1798305546.5164173,
   "3fbd4184df2a61d7": 1798228815.607113,
   "40322b6c4e0e8e5a": 1798177269.6690998,
   "40bbbfe491d81d4b": 1798110942.9621482,
@@ -1409,6 +1381,7 @@
   "4addc084faeada5e": 1798188664.8620985,
   "4ae14e563be877e1": 1798102428.7493608,
   "4bbb0d4141c8cce9": 1798283476.1578076,
+  "4c3a6dec5441b0ee": 1798305546.5164173,
   "4d07341df53f4aa0": 1798017072.851393,
   "4d6f45a7215066a6": 1798273035.202396,
   "4dd3caa046cb85c5": 1798041697.030806,
