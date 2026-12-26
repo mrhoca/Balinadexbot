@@ -6,7 +6,7 @@
  },
  "aksam_analiz_tarih": "2026-12-04",
  "aksam_tarih": "2026-12-25",
- "analiz_tarih": "2026-12-25",
+ "analiz_tarih": "2026-12-26",
  "baslatildi": true,
  "bist_acilis": "2026-12-25",
  "bist_kapanis": "2026-12-25",
@@ -14,27 +14,6 @@
  "borsa_kapanis": "2026-12-24",
  "fiyat_uyarilari": {},
  "gonderilenler": [
-  {
-   "baslik": "Bitcoin 45.000 doların altına düşerken Ether, USDT'den 2. sırayı geri aldı",
-   "fiyat_haberi": true,
-   "kelimeler": [
-    "$45k",
-    "below",
-    "bitcoin",
-    "ethereum",
-    "no",
-    "reclaims",
-    "slips",
-    "spot",
-    "usdt"
-   ],
-   "puan": 11,
-   "varliklar": [
-    "no.",
-    "usdt"
-   ],
-   "zaman": 1797579047.158721
-  },
   {
    "baslik": "Bitcoin Balinası 15 Yıllık Uykudan Sonra 23 Milyon Dolarlık BTC Hareketi Gerçekleştirdi",
    "fiyat_haberi": false,
@@ -1321,7 +1300,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798270088.0547009,
+   "ilk:binance-futures": 1798270253.0982687,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
