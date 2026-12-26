@@ -3,39 +3,6 @@
  "gece_tarih": "2026-12-26",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin'de 2026 Yılı: Savaş ve Kriptografi Tehditleri Yatırımcıları Korkutuyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "2026",
-    "bitcoin",
-    "cryptography",
-    "investors",
-    "scare",
-    "threats",
-    "war",
-    "year"
-   ],
-   "kokler": [
-    "2026",
-    "bitco",
-    "korku",
-    "kript",
-    "savaş",
-    "tehdi",
-    "yatır",
-    "yılı"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "cryptography threats scare investors",
-    "war",
-    "year"
-   ],
-   "zaman": 1798056673.259663
-  },
-  {
    "baslik": "Evernode, hack saldırısının ardından kapanacak ve yeniden başlatılacak; EVR satın alınmaması konusunda uyarıda bulunuyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1470,6 +1437,7 @@
   "725c6c03247259e7": 1798111887.3121603,
   "72734fd351aae1ce": 1798049467.7268903,
   "72bfbdc66dfb11e9": 1798264895.7129488,
+  "7311d3c4704337ce": 1798315880.9386675,
   "73954d67249156ae": 1798044069.6860921,
   "73c6854d65681fed": 1798278678.0316195,
   "73ee88e8765cfa0c": 1798094481.667025,
@@ -1596,7 +1564,6 @@
   "9f4e0c3f5c52e06a": 1798194069.5046096,
   "9f7ecc2a0a3425b7": 1798104681.7110357,
   "a0852c98428ea87a": 1798010470.6231039,
-  "a0b811ed09743019": 1797970272.4023848,
   "a0be0a94dd94f508": 1798045871.724433,
   "a0ca66d446f9d383": 1798063286.7246473,
   "a0e2111103657bef": 1798230672.2212086,
