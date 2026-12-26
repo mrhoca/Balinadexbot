@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
-   "baslik": "ABD'de enflasyonun faiz artırımı beklentilerini körüklemesiyle Bitcoin 47.000 $ civarında işlem görüyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$47k",
-    "bitcoin",
-    "expectations",
-    "fuels",
-    "hike",
-    "inflation",
-    "near",
-    "rate",
-    "trades",
-    "us"
-   ],
-   "kokler": [
-    "000",
-    "47",
-    "abd",
-    "artır",
-    "bekle",
-    "bitco",
-    "civar",
-    "enfla",
-    "faiz",
-    "görüy",
-    "işlem",
-    "körük"
-   ],
-   "kritik": true,
-   "puan": 13,
-   "varliklar": [],
-   "zaman": 1798048280.169764
-  },
-  {
    "baslik": "Bitcoin'in dört yıllık döngüsü, faiz oranlarındaki artışlar ve kuantumla ilgili endişelerin kurumsal talebi zorlaması nedeniyle 2027'de büyük bir sınavla karşı karşıya kalacak.",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1682,7 +1647,6 @@
   "b5a1850ef14dc12c": 1798010470.6231039,
   "b5c591feded42cd1": 1798179667.6677887,
   "b690eb21a619497c": 1798095686.8584766,
-  "b69c32762524f50a": 1797961869.3598018,
   "b6cf2d489b2765ac": 1798135300.038961,
   "b7002492989d8548": 1798107696.7129343,
   "b7762d739a0ed4b1": 1797965503.3659277,
@@ -1869,7 +1833,6 @@
   "f2323e868253242e": 1798024099.2390952,
   "f246c4a7c62b1449": 1798056086.0664716,
   "f28335f8b89a5034": 1798126278.7555666,
-  "f2e68cd3f18e0981": 1797961869.3598018,
   "f2f6b4af0595d362": 1798180286.3238435,
   "f31e30000357ef49": 1797970878.3180485,
   "f31efce845a2b39e": 1798210885.3375988,
