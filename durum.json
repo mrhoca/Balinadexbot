@@ -21,27 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Bitcoin Balinası 15 Yıllık Uykudan Sonra 23 Milyon Dolarlık BTC Hareketi Gerçekleştirdi",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "$23",
-    "15",
-    "bitcoin",
-    "dormancy",
-    "million",
-    "moves",
-    "whale",
-    "years"
-   ],
-   "puan": 10,
-   "varliklar": [
-    "dormancy",
-    "whale moves million",
-    "years"
-   ],
-   "zaman": 1797613851.265729
-  },
-  {
    "baslik": "Japonya faiz oranlarını 31 yılın en yüksek seviyesine çıkarmasıyla Bitcoin 45.000 $'a yükseldi",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -1309,7 +1288,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798305042.2565825,
+   "ilk:binance-futures": 1798305521.9790397,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
