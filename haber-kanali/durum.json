@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
-   "baslik": "Gelecek yıl Türkiye'de enerji depolama sektöründe 3,5 milyar dolarlık yeni yatırım öngörülüyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "depol",
-    "dolar",
-    "enerj",
-    "gelec",
-    "milya",
-    "sektö",
-    "türki",
-    "yatır",
-    "yıl",
-    "öngör"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1798017072.851393
-  },
-  {
    "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2137,6 +2115,7 @@
   "e5498e90e2b350f7": 1798273035.202396,
   "e5817c8f8accc8cc": 1798038114.1176932,
   "e6018e5293dcafa6": 1798143070.1477294,
+  "e65650c43e9d4831": 1798276883.2394595,
   "e71f3067b30db912": 1798033283.5308523,
   "e7575ac24ee5395c": 1798068711.489166,
   "e7d522b4138ecda1": 1798028465.9989438,
