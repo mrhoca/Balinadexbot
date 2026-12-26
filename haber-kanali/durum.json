@@ -1,27 +1,7 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-25",
+ "gece_tarih": "2026-12-26",
  "gonderilenler": [
-  {
-   "baslik": "Avusturyalı enerji şirketi Kelag'a siber saldırı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "avust",
-    "enerj",
-    "kelag",
-    "saldı",
-    "siber",
-    "şirke"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "kelag"
-   ],
-   "zaman": 1798052496.5386748
-  },
   {
    "baslik": "Bitcoin'de 2026 Yılı: Savaş ve Kriptografi Tehditleri Yatırımcıları Korkutuyor",
    "dil": "en",
@@ -1624,7 +1604,6 @@
   "af38ebff31740409": 1798137463.845284,
   "afbd815b8d689e78": 1798230672.2212086,
   "b052d57cb38a13c7": 1798026830.694306,
-  "b06a43d387a62046": 1797965503.3659277,
   "b0e6c86e0730a0f0": 1798004473.0755126,
   "b11ca856ae21fed1": 1798016480.5209963,
   "b1a4bd0246388667": 1798029082.717416,
@@ -1647,7 +1626,6 @@
   "b690eb21a619497c": 1798095686.8584766,
   "b6cf2d489b2765ac": 1798135300.038961,
   "b7002492989d8548": 1798107696.7129343,
-  "b7762d739a0ed4b1": 1797965503.3659277,
   "b7cf8f9ce81999fc": 1798138893.79143,
   "b8abf70fb8784fc3": 1798122678.197111,
   "b9e68d24cae94b50": 1798206665.7108123,
