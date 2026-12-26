@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-25",
  "gonderilenler": [
   {
-   "baslik": "Daha ucuz gaz, Kasım ayında enflasyonu azalttı ancak fiyat baskıları ekonomiyi hâlâ zorluyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "bedevil",
-    "but",
-    "cheaper",
-    "economy",
-    "edge",
-    "gas",
-    "inflation",
-    "november",
-    "off",
-    "pressures",
-    "price",
-    "still",
-    "took"
-   ],
-   "kokler": [
-    "ayınd",
-    "azalt",
-    "baskı",
-    "ekono",
-    "enfla",
-    "fiyat",
-    "gaz",
-    "kasım",
-    "ucuz",
-    "zorlu"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "cheaper"
-   ],
-   "zaman": 1798036606.1448932
-  },
-  {
    "baslik": "Çin'in kritik minerallerin ihracatını yasaklamayı düşünmesi ve yeni bir ABD ticaret savaşı tehdidinde bulunmasıyla nadir toprak elementleri stokları yükseliyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1345,6 +1307,7 @@
   "270204878dffdb0f": 1798121469.9440432,
   "2702c1d139d320f7": 1798152070.514274,
   "274030fabe11b655": 1798203071.8840723,
+  "281cdcdae0799d4b": 1798296085.1185014,
   "282a7e39bbd9daa5": 1797968467.0935187,
   "28641a7ed71bbd59": 1798174889.8130019,
   "2870c07f5ef17297": 1798189285.8297272,
