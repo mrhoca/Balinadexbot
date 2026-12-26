@@ -1080,6 +1080,54 @@
     "coinbase"
    ],
    "zaman": 1798309278.7654874
+  },
+  {
+   "baslik": "Kuzey Koreli hacker'lar, ayrı bir grubun 6,3 milyar dolar çalmasından önce iki Binance yöneticisinin bilgisayarlarını hack'ledi: WSJ",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$6",
+    "before",
+    "billion",
+    "binance",
+    "breached",
+    "computers",
+    "executives",
+    "group",
+    "hackers",
+    "korean",
+    "north",
+    "separate",
+    "stole",
+    "two",
+    "wsj"
+   ],
+   "kokler": [
+    "ayrı",
+    "bilgi",
+    "binan",
+    "dolar",
+    "grubu",
+    "hack",
+    "hacke",
+    "iki",
+    "korel",
+    "kuzey",
+    "lar",
+    "ledi",
+    "milya",
+    "wsj",
+    "yönet",
+    "çalma"
+   ],
+   "kritik": true,
+   "puan": 12,
+   "varliklar": [
+    "binance",
+    "north korean",
+    "wsj"
+   ],
+   "zaman": 1798312270.4271283
   }
  ],
  "gorulen": {
@@ -1176,7 +1224,6 @@
   "1ef6391c5f96fd35": 1798056086.0664716,
   "1f04af342d6b6d88": 1798099158.6836486,
   "1f1457c25613ba2e": 1798280468.552727,
-  "1f67bca651cf9f4e": 1797966669.172272,
   "1fdcf074f9abac9a": 1798207290.4520369,
   "20517379687e01ad": 1798200667.445408,
   "20ec52b6a3728517": 1798204263.9948225,
@@ -1576,6 +1623,7 @@
   "a54d6a4ab09514a0": 1798023061.7605052,
   "a553ea2eeefd89b6": 1798268489.1195045,
   "a561f7a4ee4f3749": 1798012725.4887683,
+  "a5a638c276e083b0": 1798312270.4271283,
   "a6417903912763fe": 1798027862.8734026,
   "a6989b1270852b9a": 1798188664.8620985,
   "a6ab6c3d15eaafe2": 1798190469.9452055,
