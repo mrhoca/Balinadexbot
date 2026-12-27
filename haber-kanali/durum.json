@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-26",
  "gonderilenler": [
   {
-   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 841,1 milyar lira oldu",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "29",
-    "841",
-    "banka",
-    "hacmi",
-    "kredi",
-    "lira",
-    "milya",
-    "sektö",
-    "trily"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1798111887.3121603
-  },
-  {
    "baslik": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1427,7 +1406,6 @@
   "bc828bbcd8870233": 1798029082.717416,
   "bcbfc591fc17d8da": 1798362667.289292,
   "bd51098fef7ebf5b": 1798220483.2886539,
-  "bd5f34b8f030a3e2": 1798025472.588151,
   "bd968ab6de967562": 1798267260.1716306,
   "be239022ec8e672f": 1798029082.717416,
   "bed6dba5dab80796": 1798047579.9739485,
