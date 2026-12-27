@@ -3,30 +3,6 @@
  "gece_tarih": "2026-12-26",
  "gonderilenler": [
   {
-   "baslik": "Trilyon dolarlık yapay zeka yarışında yükselen tahvil faizleri ve gelir endişeleri sektörü zorluyor",
-   "dil": "tr",
-   "fiyat_grubu": "doviz",
-   "kelimeler": [],
-   "kokler": [
-    "dolar",
-    "endiş",
-    "faizl",
-    "gelir",
-    "sektö",
-    "tahvi",
-    "trily",
-    "yapay",
-    "yarış",
-    "yükse",
-    "zeka",
-    "zorlu"
-   ],
-   "kritik": false,
-   "puan": 11,
-   "varliklar": [],
-   "zaman": 1798102269.3136883
-  },
-  {
    "baslik": "Bitcoin ve Asya borsaları, ABD-Çin ticaret ateşkesiyle Noel neşesi buldu",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1033,6 +1009,26 @@
    "puan": 8,
    "varliklar": [],
    "zaman": 1798360301.7069464
+  },
+  {
+   "baslik": "Türkiye tarımı 2026'da üretim ve rekor ihracatla öne çıktı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "2026",
+    "ihrac",
+    "rekor",
+    "tarım",
+    "türki",
+    "çıktı",
+    "öne",
+    "üreti"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1798361472.2539775
   }
  ],
  "gorulen": {
@@ -1143,6 +1139,7 @@
   "264c320c3403310e": 1798018882.6059272,
   "26538d01f9f07939": 1798048885.148095,
   "26665689f50166ab": 1798170067.3327472,
+  "268e05c9a568d03f": 1798361472.2539775,
   "26e1249889ffaf92": 1798047579.9739485,
   "270204878dffdb0f": 1798121469.9440432,
   "2702c1d139d320f7": 1798152070.514274,
@@ -1464,6 +1461,7 @@
   "a0be0a94dd94f508": 1798045871.724433,
   "a0ca66d446f9d383": 1798063286.7246473,
   "a0e2111103657bef": 1798230672.2212086,
+  "a1224cf8cded5212": 1798361472.2539775,
   "a130b5150867b495": 1798138893.79143,
   "a19878df73cfb218": 1798038114.1176932,
   "a1b2e96b7a8a83a7": 1798354885.1077323,
@@ -1576,7 +1574,6 @@
   "cd4a5ec8d2ecbcb3": 1798090868.9034455,
   "cd576ba723ac5d67": 1798044679.2270627,
   "cd83b421a93dd4ed": 1798101074.642063,
-  "cdd082d2dac52ba8": 1798015864.1996503,
   "cddc161b7d52cefc": 1798114873.474682,
   "ce9a9e6697479ed3": 1798281673.9461036,
   "cedcd6e32fc35522": 1798111887.3121603,
