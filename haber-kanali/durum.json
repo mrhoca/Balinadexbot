@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-26",
  "gonderilenler": [
   {
-   "baslik": "Küresel gerilimler azalırken Bitcoin 50 bin dolara yaklaşıyor, ancak Noel rallisi risklerle karşı karşıya",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$50k",
-    "bitcoin",
-    "but",
-    "christmas",
-    "ease",
-    "faces",
-    "global",
-    "nears",
-    "rally",
-    "risks",
-    "tensions"
-   ],
-   "kokler": [
-    "50",
-    "azalı",
-    "bin",
-    "bitco",
-    "dolar",
-    "geril",
-    "karşı",
-    "küres",
-    "noel",
-    "ralli",
-    "riskl",
-    "yakla"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "christmas"
-   ],
-   "zaman": 1798130444.3688288
-  },
-  {
    "baslik": "Butter Network, güvenlik açığından kaynaklanan kayıpların 3 milyon doları aşması üzerine kullanıcıları token onaylarını iptal etmeye çağırıyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1039,7 +1001,6 @@
   "41845bfc557f5366": 1798116069.3789527,
   "41a75fb43d1a0c97": 1798309278.7654874,
   "41bd4903e224584b": 1798125680.533093,
-  "420bc7e9aff40f4e": 1798044069.6860921,
   "421c814edbf64a42": 1798092088.611708,
   "42e0ca492e14c316": 1798183892.7818718,
   "432b81e4b75841da": 1798375267.6860456,
@@ -1152,7 +1113,6 @@
   "72734fd351aae1ce": 1798049467.7268903,
   "72bfbdc66dfb11e9": 1798264895.7129488,
   "7311d3c4704337ce": 1798315880.9386675,
-  "73954d67249156ae": 1798044069.6860921,
   "73c6854d65681fed": 1798278678.0316195,
   "73ee88e8765cfa0c": 1798094481.667025,
   "7444e757c415a369": 1798063735.3311775,
