@@ -1,6 +1,6 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-26",
+ "gece_tarih": "2026-12-27",
  "gonderilenler": [
   {
    "baslik": "Şimşek: Gelir vergisi, kurumlar vergisi ve KDV'de artış olmayacak",
@@ -781,6 +781,50 @@
     "don"
    ],
    "zaman": 1798377680.0445187
+  },
+  {
+   "baslik": "Bitcoin ETF'leri Noel Arifesi'nde 282 milyon dolarlık bir toparlanma yaşarken Zcash fonu zirveye çıktı",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$282",
+    "bitcoin",
+    "christmas",
+    "crown",
+    "etfs",
+    "eve",
+    "fund",
+    "million",
+    "rebound",
+    "see",
+    "takes",
+    "while",
+    "zcash"
+   ],
+   "kokler": [
+    "282",
+    "arife",
+    "bitco",
+    "dolar",
+    "etf",
+    "fonu",
+    "leri",
+    "milyo",
+    "nde",
+    "noel",
+    "topar",
+    "yaşar",
+    "zcash",
+    "zirve",
+    "çıktı"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "christmas eve",
+    "zcash"
+   ],
+   "zaman": 1798398114.103336
   }
  ],
  "gorulen": {
@@ -1082,6 +1126,7 @@
   "7bef3d68281f818a": 1798224068.4895365,
   "7c17e79217a7991a": 1798189868.6557696,
   "7d6654d682de34f7": 1798059692.8581226,
+  "7d6759f269e3c192": 1798398114.103336,
   "7dcc30e3e759ac66": 1798189285.8297272,
   "7f1511005fda955b": 1798272085.6716635,
   "7fae871c980608be": 1798291911.8685458,
@@ -1312,7 +1357,6 @@
   "dd498285dc99e35f": 1798299103.9712508,
   "de064473f58f13ce": 1798275068.0563817,
   "de9adf43f7d6b177": 1798375267.6860456,
-  "df208f251aef2f62": 1798052012.384255,
   "df9d11eceb9bc148": 1798113065.1696465,
   "dfb36dfddee778a6": 1798093881.915207,
   "e01d3a5461615b67": 1798089069.2757387,
@@ -1360,7 +1404,6 @@
   "ef5f17737345cc0b": 1798114873.474682,
   "efcfb583fbfdb587": 1798114272.8954802,
   "efdffeedaac98dae": 1798100485.5468862,
-  "eff749e2d74d635c": 1798052496.5386748,
   "f009f8a9a21ac7d3": 1798185623.8783834,
   "f0483e83e4e5a00a": 1798159874.269056,
   "f0c5592b8e9c1fcd": 1798310386.8489716,
