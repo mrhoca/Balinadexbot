@@ -822,6 +822,41 @@
    "puan": 9,
    "varliklar": [],
    "zaman": 1798404067.0388913
+  },
+  {
+   "baslik": "Trump tehditleri yoğunlaştırırken, yasa koyucular Küba ile olası bir savaştan geri adım atıyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "cuba",
+    "intensifies",
+    "lawmakers",
+    "potential",
+    "recoil",
+    "threats",
+    "trump",
+    "war"
+   ],
+   "kokler": [
+    "adım",
+    "atıyo",
+    "geri",
+    "koyuc",
+    "küba",
+    "olası",
+    "savaş",
+    "tehdi",
+    "trump",
+    "yasa",
+    "yoğun"
+   ],
+   "kritik": true,
+   "puan": 6,
+   "varliklar": [
+    "cuba",
+    "lawmakers"
+   ],
+   "zaman": 1798411867.4908593
   }
  ],
  "gorulen": {
@@ -861,6 +896,7 @@
   "0fda5ed0e911f738": 1798375267.6860456,
   "0fe753c7b8203e43": 1798292704.8460076,
   "1024d485f7cbaba0": 1798282587.9445622,
+  "10510f02a6187d99": 1798411867.4908593,
   "10655720cdb548a2": 1798118469.9531453,
   "10797225514f29a9": 1798387285.411151,
   "10bd2cb12d4bda2d": 1798096317.9776576,
@@ -1034,6 +1070,7 @@
   "56b8d53cf4d2a8a2": 1798101074.642063,
   "56eddcc7f89b21de": 1798081286.8932967,
   "572851cc67472677": 1798113618.338606,
+  "57d6a6e61e619a11": 1798411867.4908593,
   "58a43707f33d2023": 1798132692.5916817,
   "58b0bc072e70caab": 1798320417.189946,
   "58f47530f3e08e65": 1798379236.4693038,
