@@ -3,22 +3,6 @@
  "gece_tarih": "2026-12-26",
  "gonderilenler": [
   {
-   "baslik": "Altın fiyatında toparlanma çabaları",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "altın",
-    "fiyat",
-    "topar",
-    "çabal"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1798101074.642063
-  },
-  {
    "baslik": "Trilyon dolarlık yapay zeka yarışında yükselen tahvil faizleri ve gelir endişeleri sektörü zorluyor",
    "dil": "tr",
    "fiyat_grubu": "doviz",
@@ -1026,6 +1010,29 @@
    "puan": 10,
    "varliklar": [],
    "zaman": 1798359069.137099
+  },
+  {
+   "baslik": "Emtia piyasasında bu hafta faiz endişeleri, jeopolitik gelişmeler ve küresel arz riskleri belirleyici oldu",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "arz",
+    "belir",
+    "emtia",
+    "endiş",
+    "faiz",
+    "geliş",
+    "hafta",
+    "jeopo",
+    "küres",
+    "piyas",
+    "riskl"
+   ],
+   "kritik": false,
+   "puan": 8,
+   "varliklar": [],
+   "zaman": 1798360301.7069464
   }
  ],
  "gorulen": {
@@ -1118,6 +1125,7 @@
   "21bb99e036dbade4": 1798164080.7975004,
   "2208231b491bf19e": 1798332076.9109972,
   "221f76d860c46484": 1798032067.7430243,
+  "2235d795d4a6c1d4": 1798360301.7069464,
   "2257dbab512571f9": 1798281084.2299316,
   "227a9b1aa15cafd9": 1798188082.1712785,
   "227ab784f7eb8634": 1798098666.529049,
@@ -1125,6 +1133,7 @@
   "22ccb3f8237db103": 1798134066.1206617,
   "22d829eade571f5d": 1798138290.1380296,
   "22ea36a29d10d451": 1798046243.598009,
+  "23056d1ae04317d2": 1798360301.7069464,
   "2309d82791768348": 1798118469.9531453,
   "235212bd7e489f9f": 1798096317.9776576,
   "2387a07240a50ae1": 1798275068.0563817,
@@ -1686,7 +1695,6 @@
   "f3323d96a5e70dc2": 1798137463.845284,
   "f33862726c58443c": 1798305068.9980009,
   "f33de0e6c1ddeff4": 1798101669.2851915,
-  "f343c368682d3e11": 1798014673.778844,
   "f35b0fb3b465321f": 1798029082.717416,
   "f3cf2d620f3b11d0": 1798215671.233349,
   "f3f1a292d5fa5b7e": 1798123268.6820164,
@@ -1696,6 +1704,7 @@
   "f538ee19d34cd54d": 1798134677.8301942,
   "f5568d3fdd912b2a": 1798131682.937559,
   "f5d3e396184a01f1": 1798032684.3596475,
+  "f67a90bbf576101e": 1798360301.7069464,
   "f68d8c2ee8700d66": 1798182098.1949365,
   "f691c1af2a90a34a": 1798180878.9814055,
   "f6d267c7dd09bab6": 1798207866.2978394,
