@@ -972,6 +972,25 @@
     "dünya savaşı"
    ],
    "zaman": 1798446678.2346902
+  },
+  {
+   "baslik": "Çin, siber saldırılara karşı ödeme kontrollerini sıkılaştırıyor",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "karşı",
+    "kontr",
+    "saldı",
+    "siber",
+    "sıkıl",
+    "çin",
+    "ödeme"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [],
+   "zaman": 1798451972.1333923
   }
  ],
  "gorulen": {
@@ -1076,6 +1095,7 @@
   "26e1249889ffaf92": 1798393862.8948174,
   "270204878dffdb0f": 1798121469.9440432,
   "2702c1d139d320f7": 1798152070.514274,
+  "2737f88560afcc1d": 1798451972.1333923,
   "274030fabe11b655": 1798203071.8840723,
   "281cdcdae0799d4b": 1798296085.1185014,
   "28641a7ed71bbd59": 1798174889.8130019,
