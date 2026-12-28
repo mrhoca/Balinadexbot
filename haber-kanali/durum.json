@@ -967,6 +967,21 @@
     "no merry christmas"
    ],
    "zaman": 1798433968.438267
+  },
+  {
+   "baslik": "Altında da çip gerilimi",
+   "dil": "tr",
+   "fiyat_grubu": "altin",
+   "kelimeler": [],
+   "kokler": [
+    "altın",
+    "geril",
+    "çip"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [],
+   "zaman": 1798437077.8803432
   }
  ],
  "gorulen": {
@@ -1438,6 +1453,7 @@
   "c78d8fbc20000b65": 1798126278.7555666,
   "c78f5c238439229c": 1798356072.2043147,
   "c7eb2a0e8bc40c47": 1798093881.915207,
+  "c872b58ffa86effe": 1798437077.8803432,
   "c9103a9aaf829a19": 1798183279.308048,
   "c941d4d874a92432": 1798356072.2043147,
   "c94ee56ca18ef403": 1798099872.9160044,
