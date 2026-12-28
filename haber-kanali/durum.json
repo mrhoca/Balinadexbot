@@ -3,42 +3,6 @@
  "gece_tarih": "2026-12-27",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin 50.000 $'a ulaştı ancak Glassnode piyasanın henüz dipte olmayabileceği uyarısında bulunuyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$50k",
-    "bitcoin",
-    "bottom",
-    "but",
-    "glassnode",
-    "market",
-    "may",
-    "not",
-    "taps",
-    "warns"
-   ],
-   "kokler": [
-    "000",
-    "50",
-    "bitco",
-    "bulun",
-    "dipte",
-    "glass",
-    "henüz",
-    "olmay",
-    "piyas",
-    "ulaşt",
-    "uyarı"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "glassnode"
-   ],
-   "zaman": 1798215069.9449832
-  },
-  {
    "baslik": "İhracatta 287 milyar dolarlık rekor",
    "dil": "tr",
    "fiyat_grubu": "doviz",
@@ -1349,6 +1313,7 @@
   "81545e9c95af3846": 1798309278.7654874,
   "8194c1bf5a2c702f": 1798461673.2750154,
   "81af5abef590f088": 1798206071.5517008,
+  "81c3651b0fc64f6c": 1798474869.6509984,
   "81f2ad03218a363f": 1798373274.2714565,
   "81f5db7b33014014": 1798218926.640073,
   "82b8a703f1757124": 1798207290.4520369,
@@ -1423,6 +1388,7 @@
   "a1b2e96b7a8a83a7": 1798354885.1077323,
   "a1d109da06b4755f": 1798471817.7792711,
   "a1f9156d20461ed6": 1798182098.1949365,
+  "a22f7fcdb57efec2": 1798474869.6509984,
   "a27a6f0c6716e5b6": 1798182692.5527933,
   "a2986c31341590c4": 1798464680.3399258,
   "a2b2e24f914049d6": 1798447372.9065056,
