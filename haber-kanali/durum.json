@@ -3,24 +3,6 @@
  "gece_tarih": "2026-12-27",
  "gonderilenler": [
   {
-   "baslik": "Asgari ücretin enflasyona etkisi ne olacak?",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "asgar",
-    "enfla",
-    "etkis",
-    "ne",
-    "olaca",
-    "ücret"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1798172396.3076324
-  },
-  {
    "baslik": "Tokyo'da enflasyon hızlandı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1027,6 +1009,7 @@
   "28a15a5a7707b1e0": 1798097504.9018688,
   "29484bdb313bd8af": 1798147767.496883,
   "29b0ebeed0d3166e": 1798357265.641141,
+  "29fa278b605824f4": 1798431686.2192316,
   "2a36d34c4d6b947a": 1798090868.9034455,
   "2a408b34dd4b0ae1": 1798256312.1509862,
   "2a643b6bc63aaa74": 1798293683.6892817,
