@@ -3,40 +3,6 @@
  "gece_tarih": "2026-12-28",
  "gonderilenler": [
   {
-   "baslik": "Lido operatörü Launchnodes, güvenlik ihlalinin ardından Ethereum validatörlüğünden çekiliyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "breach",
-    "ethereum",
-    "exit",
-    "following",
-    "launchnodes",
-    "lido",
-    "operator",
-    "security",
-    "validators"
-   ],
-   "kokler": [
-    "ardın",
-    "ether",
-    "güven",
-    "ihlal",
-    "launc",
-    "lido",
-    "opera",
-    "valid",
-    "çekil"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "launchnodes",
-    "lido"
-   ],
-   "zaman": 1798235863.6536689
-  },
-  {
    "baslik": "Fed'in 2026'da faiz artırımlarına dönmesinin ardından 2027'de de sıkı duruşunu sürdürmesi bekleniyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1077,7 +1043,6 @@
   "0dd7981a9aefda87": 1798449074.339226,
   "0e1f213de05e38b6": 1798445471.5454955,
   "0e97bd79cdf965d6": 1798475484.7901223,
-  "0eb955d9ab038406": 1798149685.7378957,
   "0f9600c1e2865ec0": 1798275068.0563817,
   "0fda5ed0e911f738": 1798375267.6860456,
   "0fe753c7b8203e43": 1798292704.8460076,
