@@ -1,16 +1,8 @@
 {
  "aksam_analiz": {
-  "altlar": [
-   "ARB",
-   "LTC"
-  ],
-  "tarih": "2026-12-28",
-  "yapilan": [
-   "780",
-   "960",
-   "1140",
-   "1320"
-  ]
+  "altlar": [],
+  "tarih": "2026-12-29",
+  "yapilan": []
  },
  "aksam_analiz_tarih": "2026-12-04",
  "aksam_tarih": "2026-12-28",
@@ -19,7 +11,7 @@
  "bist_acilis": "2026-12-28",
  "bist_kapanis": "2026-12-28",
  "borsa_acilis": "2026-12-01",
- "borsa_kapanis": "2026-12-24",
+ "borsa_kapanis": "2026-12-28",
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
@@ -506,6 +498,27 @@
     "trump drops bombs"
    ],
    "zaman": 1798480866.348307
+  },
+  {
+   "baslik": "Aave, Kelp güvenlik açığı borcunu Ethereum'da kapatmak için 63 milyon dolara kadar onay verdi",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$63m",
+    "aave",
+    "approves",
+    "debt",
+    "ethereum",
+    "exploit",
+    "kelp",
+    "settle",
+    "up"
+   ],
+   "puan": 8,
+   "varliklar": [
+    "aave",
+    "kelp"
+   ],
+   "zaman": 1798491664.2570245
   }
  ],
  "gorulen": {
@@ -527,7 +540,6 @@
   "1418c3fbc7123dba": 1798121442.3098702,
   "151aa34b8b8759f7": 1798473662.1575181,
   "15312d63316f3c3c": 1797948643.6942394,
-  "16d2aef6679a6d67": 1797886241.6682634,
   "1797243922d222d4": 1797999423.5863428,
   "17f0b4229494a9d6": 1798463442.5378363,
   "189589c5f3de1646": 1797969043.6024013,
@@ -586,6 +598,7 @@
   "72210c65b646d7ab": 1797891048.4394064,
   "7559e333d6f3412b": 1798298439.10489,
   "75e5a062b7dd8fff": 1797898256.000266,
+  "765453a3afa679ac": 1798491664.2570245,
   "77b8145c4fb1217a": 1798121442.3098702,
   "79cfbace0a8ac285": 1798222239.4642642,
   "7d6759f269e3c192": 1798398640.3169167,
@@ -1350,7 +1363,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798491039.8975527,
+   "ilk:binance-futures": 1798491669.9603672,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
