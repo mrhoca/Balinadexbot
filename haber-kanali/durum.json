@@ -1010,6 +1010,28 @@
     "küba"
    ],
    "zaman": 1798471268.6594155
+  },
+  {
+   "baslik": "Vodafone siber saldırıda, 25 bine yakın müşteri bilgisinin çalındığını doğruladı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "25",
+    "bilgi",
+    "bine",
+    "doğru",
+    "müşte",
+    "saldı",
+    "siber",
+    "vodaf",
+    "yakın",
+    "çalın"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [],
+   "zaman": 1798473070.0152197
   }
  ],
  "gorulen": {
@@ -1126,6 +1148,7 @@
   "2a643b6bc63aaa74": 1798293683.6892817,
   "2a789b2f7ff64ef8": 1798375267.6860456,
   "2abfaa0001b5ee23": 1798354885.1077323,
+  "2b1bdabcac63439b": 1798473070.0152197,
   "2b954c141ea65785": 1798208466.9432886,
   "2cbbe5c304cd8913": 1798191691.0072238,
   "2cfd5fc9a0b4bf3e": 1798204868.5025,
