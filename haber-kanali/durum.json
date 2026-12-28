@@ -944,6 +944,44 @@
     "singapore"
    ],
    "zaman": 1798431768.5450153
+  },
+  {
+   "baslik": "Tatil döneminde yaşanan hack'leme olaylarının rekor seviyeye ulaşmasıyla kripto dünyası için \"Mutlu Noeller\" yok",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "christmas",
+    "crypto",
+    "hacks",
+    "high",
+    "hit",
+    "holiday",
+    "merry",
+    "no",
+    "record"
+   ],
+   "kokler": [
+    "dönem",
+    "dünya",
+    "hack",
+    "kript",
+    "leme",
+    "mutlu",
+    "noell",
+    "olayl",
+    "rekor",
+    "seviy",
+    "tatil",
+    "ulaşm",
+    "yaşan",
+    "yok"
+   ],
+   "kritik": true,
+   "puan": 7,
+   "varliklar": [
+    "no merry christmas"
+   ],
+   "zaman": 1798433968.438267
   }
  ],
  "gorulen": {
@@ -1289,6 +1327,7 @@
   "8f0d68d05a0ac749": 1798102269.3136883,
   "904d37eb14924494": 1798122076.477252,
   "90baaa4bd6b76862": 1798195212.3274477,
+  "913e89f396251e8e": 1798433968.438267,
   "91feb2bdaf91ffe6": 1798176687.7658944,
   "92c30cc686e58464": 1798395071.919743,
   "93005ea3d1b79231": 1798275693.0709252,
@@ -1534,6 +1573,7 @@
   "f20c6e6371b1ffa5": 1798362667.289292,
   "f246c4a7c62b1449": 1798401822.7828848,
   "f28335f8b89a5034": 1798126278.7555666,
+  "f2af3c48c746ee0a": 1798433968.438267,
   "f2f6b4af0595d362": 1798180286.3238435,
   "f31efce845a2b39e": 1798210885.3375988,
   "f3323d96a5e70dc2": 1798137463.845284,
