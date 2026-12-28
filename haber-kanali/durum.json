@@ -893,6 +893,28 @@
     "santa"
    ],
    "zaman": 1798422668.0946977
+  },
+  {
+   "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "abd",
+    "büyük",
+    "düşma",
+    "fed",
+    "nin",
+    "nitel",
+    "tehli",
+    "trump"
+   ],
+   "kritik": false,
+   "puan": 13,
+   "varliklar": [
+    "fed abd"
+   ],
+   "zaman": 1798430486.6447153
   }
  ],
  "gorulen": {
@@ -1153,6 +1175,7 @@
   "6e6d2ee5b50908a9": 1798092681.3179708,
   "6f408ac3932f76a3": 1798177856.5339706,
   "6f5fe8e1f028b2df": 1798379236.4693038,
+  "6faf36d394e7377f": 1798430486.6447153,
   "6faff7b8cf3badb5": 1798213265.8623893,
   "6fd20ad1c6f8a710": 1798302063.9945855,
   "705c6bfd0c58bf7c": 1798210286.6489747,
