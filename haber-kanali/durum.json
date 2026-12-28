@@ -897,6 +897,53 @@
     "fed abd"
    ],
    "zaman": 1798430486.6447153
+  },
+  {
+   "baslik": "Singapur, Nvidia'nın eski müşterisi Megaspeed'e suçtan elde edildiği iddia edilen 162 milyon doların üzerinde gelir nedeniyle dava açtı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$162",
+    "alleged",
+    "charges",
+    "criminal",
+    "customer",
+    "former",
+    "megaspeed",
+    "million",
+    "nvidia",
+    "proceeds",
+    "singapore"
+   ],
+   "kokler": [
+    "162",
+    "açtı",
+    "dava",
+    "dolar",
+    "edild",
+    "edile",
+    "elde",
+    "eski",
+    "gelir",
+    "iddia",
+    "megas",
+    "milyo",
+    "müşte",
+    "neden",
+    "nvidi",
+    "nın",
+    "singa",
+    "suçta",
+    "üzeri"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "megaspeed",
+    "nvidia",
+    "singapore"
+   ],
+   "zaman": 1798431768.5450153
   }
  ],
  "gorulen": {
@@ -994,6 +1041,7 @@
   "2395f1777a1d1bdf": 1798111289.244893,
   "23fe221f4a410c23": 1798185623.8783834,
   "2530888ac5319e20": 1798400473.1273034,
+  "254497205c6f1627": 1798431768.5450153,
   "260e2a9f03ce526c": 1798193453.9821022,
   "26538d01f9f07939": 1798395666.3207352,
   "26665689f50166ab": 1798170067.3327472,
@@ -1052,6 +1100,7 @@
   "3a599d3ea8f147d9": 1798375267.6860456,
   "3b947a422bb4570f": 1798182098.1949365,
   "3c3ef797a2e53551": 1798187333.5562022,
+  "3c7ecbbeb993096c": 1798431768.5450153,
   "3db8d5d122aa006d": 1798165876.1842272,
   "3e30a7f2271b5b29": 1798100485.5468862,
   "3e72f23e459eaf3a": 1798365701.279716,
