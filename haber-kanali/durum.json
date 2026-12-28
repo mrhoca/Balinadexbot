@@ -3,43 +3,6 @@
  "gece_tarih": "2026-12-27",
  "gonderilenler": [
   {
-   "baslik": "Bitcoin, Noel rallisi sürerken iki hafta içinde ilk kez 50.000 $'a ulaştı",
-   "dil": "en",
-   "fiyat_grubu": "kripto",
-   "kelimeler": [
-    "$50k",
-    "bitcoin",
-    "first",
-    "holds",
-    "rally",
-    "santa",
-    "taps",
-    "time",
-    "two",
-    "weeks"
-   ],
-   "kokler": [
-    "000",
-    "50",
-    "bitco",
-    "hafta",
-    "iki",
-    "ilk",
-    "içind",
-    "kez",
-    "noel",
-    "ralli",
-    "sürer",
-    "ulaşt"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "santa"
-   ],
-   "zaman": 1798192268.4543564
-  },
-  {
    "baslik": "Güney Kore'deki siber saldırıda 860 bin kişinin verisi sızdırılmış olabilir",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1285,6 +1248,7 @@
   "71134c93eefb97fd": 1798359069.137099,
   "7189b3e63e144c33": 1798118469.9531453,
   "719e087891e268cf": 1798292365.697434,
+  "71f0b0f1949761aa": 1798451586.1665726,
   "71f626c8c8a70a85": 1798353077.5438476,
   "7250dbd20f84239d": 1798195888.5990272,
   "725c6c03247259e7": 1798111887.3121603,
