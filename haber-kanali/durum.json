@@ -1007,6 +1007,40 @@
     "kelp"
    ],
    "zaman": 1798491699.7130888
+  },
+  {
+   "baslik": "İran savaşı kriptoyu test etti. İşte Dubai ve Bitcoin'in durumu",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "bitcoin",
+    "crypto",
+    "dubai",
+    "fared",
+    "here",
+    "how",
+    "iran",
+    "tested",
+    "war"
+   ],
+   "kokler": [
+    "bitco",
+    "dubai",
+    "durum",
+    "in",
+    "iran",
+    "işte",
+    "kript",
+    "savaş",
+    "test"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "dubai",
+    "iran"
+   ],
+   "zaman": 1798504290.9178708
   }
  ],
  "gorulen": {
@@ -1414,6 +1448,7 @@
   "a2f1461616dcc1f4": 1798362087.9346907,
   "a3c8aaea9a04bd2e": 1798461081.0410256,
   "a3ee8f7e3db418dd": 1798190350.1937892,
+  "a3f599294fda487d": 1798504290.9178708,
   "a42715ba16d8f7fe": 1798445471.5454955,
   "a4f925a7455e5a26": 1798445471.5454955,
   "a502cc25a61c6bf6": 1798189868.6557696,
@@ -1560,6 +1595,7 @@
   "e4c36eb7a7e32e71": 1798288276.0182655,
   "e50d5be84bc424fe": 1798468565.090352,
   "e5498e90e2b350f7": 1798273035.202396,
+  "e628589146d045a0": 1798504290.9178708,
   "e65650c43e9d4831": 1798276883.2394595,
   "e7575ac24ee5395c": 1798414874.770595,
   "e76ed91ecf0b7215": 1798404067.0388913,
