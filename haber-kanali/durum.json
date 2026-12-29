@@ -1041,6 +1041,40 @@
     "iran"
    ],
    "zaman": 1798504290.9178708
+  },
+  {
+   "baslik": "Coinbase'i hack'leyen kişi, saldırıdan 19 ay önce kripto borsalarını araştırmış",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "19",
+    "attack",
+    "before",
+    "coinbase",
+    "crypto",
+    "exchanges",
+    "hacker",
+    "months",
+    "probed"
+   ],
+   "kokler": [
+    "19",
+    "araşt",
+    "ay",
+    "borsa",
+    "coinb",
+    "hack",
+    "kişi",
+    "kript",
+    "leyen",
+    "saldı"
+   ],
+   "kritik": true,
+   "puan": 11,
+   "varliklar": [
+    "coinbase"
+   ],
+   "zaman": 1798521074.126577
   }
  ],
  "gorulen": {
@@ -1271,6 +1305,7 @@
   "5961270725aad715": 1798450296.6458263,
   "598bf6bccdbcd8e2": 1798358488.328069,
   "59d40d21908d0780": 1798185623.8783834,
+  "5a2352364c25bc59": 1798521074.126577,
   "5abde78ceaa6ed7c": 1798438273.280534,
   "5b465b48fa821d3e": 1798354270.9820583,
   "5bc693101ac21354": 1798186870.0775745,
