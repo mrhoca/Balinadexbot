@@ -1,6 +1,6 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-28",
+ "gece_tarih": "2026-12-29",
  "gonderilenler": [
   {
    "baslik": "Kuzey Koreli hacker'lar, ayrı bir grubun 6,3 milyar dolar çalmasından önce iki Binance yöneticisinin bilgisayarlarını hack'ledi: WSJ",
@@ -1360,6 +1360,50 @@
     "brasil"
    ],
    "zaman": 1798566673.8788376
+  },
+  {
+   "baslik": "Yargıç, CFTC'nin tek hisse senedine dayalı vadeli sürekli işlemlerine onay vermesini durdurdu ve kurumun \"yasalara aykırı davrandığını\" söyledi",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "acted",
+    "agency",
+    "approval",
+    "cftc",
+    "futures",
+    "halts",
+    "judge",
+    "perpetual",
+    "single",
+    "stock",
+    "unlawfully"
+   ],
+   "kokler": [
+    "aykır",
+    "cftc",
+    "davra",
+    "dayal",
+    "durdu",
+    "hisse",
+    "işlem",
+    "kurum",
+    "nin",
+    "onay",
+    "sened",
+    "söyle",
+    "sürek",
+    "tek",
+    "vadel",
+    "verme",
+    "yargı",
+    "yasal"
+   ],
+   "kritik": false,
+   "puan": 11,
+   "varliklar": [
+    "judge"
+   ],
+   "zaman": 1798570912.9273152
   }
  ],
  "gorulen": {
@@ -1497,7 +1541,6 @@
   "2d106459eafc9b02": 1798556490.2750778,
   "2d8239265134c091": 1798470108.8167427,
   "2da97222042abace": 1798303774.2868896,
-  "2ee3530b4aaceba0": 1798225289.1248484,
   "305f834f88cb3954": 1798273880.547926,
   "30a8d0131754b5c8": 1798378878.4125593,
   "3215d2ba8ae3d203": 1798537267.9238532,
@@ -1851,6 +1894,7 @@
   "b478412349ff22bc": 1798556490.2750778,
   "b47a1fe10b2f9c26": 1798278077.471981,
   "b47d0df4ac6bde7a": 1798536066.750393,
+  "b52ac6c50c0c7169": 1798570912.9273152,
   "b53704957f5cb295": 1798512107.7467666,
   "b5613691af47b5a3": 1798297195.3406157,
   "b58c97f87e958ecf": 1798462893.1086211,
