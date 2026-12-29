@@ -1378,6 +1378,50 @@
     "cleverreach"
    ],
    "zaman": 1798572092.225434
+  },
+  {
+   "baslik": "Yargıç, CFTC'nin Sürekli Vadeli Hisse Senetlerini Onaylarken Haddini Aştığına Hükmederek Kalshi ve Coinbase Bahislerini Durdurdu",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "approving",
+    "bets",
+    "cftc",
+    "coinbase",
+    "halting",
+    "judge",
+    "kalshi",
+    "overstepped",
+    "perps",
+    "rules",
+    "stock"
+   ],
+   "kokler": [
+    "aştığ",
+    "bahis",
+    "cftc",
+    "coinb",
+    "durdu",
+    "haddi",
+    "hisse",
+    "hükme",
+    "kalsh",
+    "nin",
+    "onayl",
+    "senet",
+    "sürek",
+    "vadel",
+    "yargı"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "approving",
+    "cftc overstepped",
+    "coinbase bets",
+    "perps judge rules halting kalshi"
+   ],
+   "zaman": 1798575502.4021502
   }
  ],
  "gorulen": {
@@ -2005,6 +2049,7 @@
   "e80a598161cc01ed": 1798552269.7601252,
   "e82bf0640fa91902": 1798468897.2153504,
   "e837826bda1ffd84": 1798464075.5088184,
+  "e8e453f182362659": 1798575502.4021502,
   "e93a1492fb47773e": 1798446069.4070973,
   "ea7404cc351ae959": 1798449666.8804135,
   "eb7c4f8cf95c08cc": 1798533093.520312,
