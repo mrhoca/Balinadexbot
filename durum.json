@@ -21,27 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "İran'ın ABD donanmasının ablukasını kırma sözü vermesiyle Bitcoin 45.000 $'a doğru düşüyor",
-   "fiyat_haberi": true,
-   "kelimeler": [
-    "$45k",
-    "bitcoin",
-    "blockade",
-    "break",
-    "falls",
-    "iran",
-    "naval",
-    "toward",
-    "us",
-    "vows"
-   ],
-   "puan": 8,
-   "varliklar": [
-    "iran"
-   ],
-   "zaman": 1797875442.9298477
-  },
-  {
    "baslik": "Strategy'den Saylor, Bitcoin'in kuantum yükseltmesi için acele edilmemesi uyarısında bulundu, Ethereum OG 152 milyon dolar taşıdı ve daha fazlası",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -525,6 +504,27 @@
     "initia"
    ],
    "zaman": 1798561253.001993
+  },
+  {
+   "baslik": "Kripto borsası Brasil Bitcoin, 6,7 milyon dolarlık bir hack saldırısı şüphesi üzerine faaliyetlerini durdurdu",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$6",
+    "7m",
+    "bitcoin",
+    "brasil",
+    "crypto",
+    "exchange",
+    "hack",
+    "halts",
+    "operations",
+    "suspected"
+   ],
+   "puan": 8,
+   "varliklar": [
+    "brasil"
+   ],
+   "zaman": 1798566639.2584033
   }
  ],
  "gorulen": {
@@ -643,6 +643,7 @@
   "adb48437ac8c3a03": 1798135844.2784064,
   "b25c0511762e5cec": 1797969043.6024013,
   "b3010038e9e54d7b": 1798218895.0865393,
+  "b35445e68544b25b": 1798566639.2584033,
   "b5248c7b5e9f1128": 1798204242.1478894,
   "b7509f8fe89ddda6": 1798461053.7664735,
   "b9e68d24cae94b50": 1798467041.1174498,
@@ -1368,7 +1369,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798566045.3683827,
+   "ilk:binance-futures": 1798566645.1152546,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
