@@ -1460,6 +1460,47 @@
     "months stole million analysts say"
    ],
    "zaman": 1798580471.6227787
+  },
+  {
+   "baslik": "Solana kredi sağlayıcısı Save, yapay zekâ güvenlik risklerini gerekçe göstererek güvenlik açığından yararlanılmasının ardından kapanacak",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "ai",
+    "citing",
+    "down",
+    "exploit",
+    "lender",
+    "risks",
+    "save",
+    "security",
+    "shut",
+    "solana"
+   ],
+   "kokler": [
+    "ardın",
+    "açığı",
+    "gerek",
+    "göste",
+    "güven",
+    "kapan",
+    "kredi",
+    "riskl",
+    "save",
+    "sağla",
+    "solan",
+    "yapay",
+    "yarar",
+    "zek"
+   ],
+   "kritik": true,
+   "puan": 10,
+   "varliklar": [
+    "ai",
+    "save",
+    "solana"
+   ],
+   "zaman": 1798582884.6489546
   }
  ],
  "gorulen": {
@@ -1676,6 +1717,7 @@
   "4e0f8f61af85a10a": 1798267381.0413375,
   "4e19125d5cb09619": 1798441879.064879,
   "4ebade5004bd5676": 1798378878.4125593,
+  "4f6a6e179b6fe270": 1798582884.6489546,
   "4f743fc3ef83b564": 1798378306.1236713,
   "5002f658f43baedd": 1798447861.2516565,
   "5052cc80800207bb": 1798375267.6860456,
@@ -2058,6 +2100,7 @@
   "dc7033dcabc9dc5a": 1798561285.2554967,
   "dcc7b503296ae8dd": 1798375267.6860456,
   "dcd6a6f306e60bd9": 1798255887.0076902,
+  "dd465a9f299553d7": 1798582884.6489546,
   "dd47d445cf558cbd": 1798270111.9224846,
   "dd498285dc99e35f": 1798299103.9712508,
   "dd4b79b16bf97c29": 1798456870.5480154,
