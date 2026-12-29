@@ -3,30 +3,6 @@
  "gece_tarih": "2026-12-28",
  "gonderilenler": [
   {
-   "baslik": "Bitkisel üretim rekorunda \"yüzde 100\"ün üzerinde artış yaşanan meyveler öne çıktı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "100",
-    "artış",
-    "bitki",
-    "meyve",
-    "rekor",
-    "yaşan",
-    "yüzde",
-    "çıktı",
-    "öne",
-    "ün",
-    "üreti",
-    "üzeri"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1798275693.0709252
-  },
-  {
    "baslik": "Fed'in toplantı tutanakları bekleniyor",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1554,6 +1530,7 @@
   "9d1260268133d451": 1798192268.4543564,
   "9d41b71affd6cde6": 1798233508.6824827,
   "9dfa8801972f6a9c": 1798375267.6860456,
+  "9eef3ac6506614f9": 1798535304.4739704,
   "9f1c1f43eb5861e2": 1798291268.6946704,
   "9f4e0c3f5c52e06a": 1798194069.5046096,
   "9f741e86953bd4bc": 1798458670.9615908,
@@ -1783,6 +1760,7 @@
   "f49f005fcda1565e": 1798441879.064879,
   "f4e570025dd44aa3": 1798438273.280534,
   "f4faedbb626b7c6d": 1798195212.3274477,
+  "f56d416e0b4f3187": 1798535304.4739704,
   "f5d3e396184a01f1": 1798378878.4125593,
   "f617c1889a1c0c57": 1798446678.2346902,
   "f67a90bbf576101e": 1798360301.7069464,
