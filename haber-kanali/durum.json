@@ -3,43 +3,6 @@
  "gece_tarih": "2026-12-28",
  "gonderilenler": [
   {
-   "baslik": "XRP İçin 2026 Yılı: XRP 1 $'ın Altına Düşerken Ripple Bir Banka Hâline Geliyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$1",
-    "2026",
-    "bank",
-    "becomes",
-    "below",
-    "breaks",
-    "ripple",
-    "xrp",
-    "year"
-   ],
-   "kokler": [
-    "2026",
-    "altın",
-    "banka",
-    "düşer",
-    "geliy",
-    "line",
-    "rippl",
-    "xrp",
-    "yılı",
-    "ın"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "bank",
-    "xrp breaks below",
-    "xrp ripple becomes",
-    "year"
-   ],
-   "zaman": 1798305068.9980009
-  },
-  {
    "baslik": "Coinbase, Noel Günü'ndeki hack saldırısında 86 milyon dolar kaybetti; bu rakam, geçen çeyreğin faaliyet gelirinden daha fazla: zincir içi veriler",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1760,6 +1723,7 @@
   "81545e9c95af3846": 1798309278.7654874,
   "8194c1bf5a2c702f": 1798461673.2750154,
   "81c3651b0fc64f6c": 1798474869.6509984,
+  "81c653593d117861": 1798564274.6494944,
   "81f2ad03218a363f": 1798373274.2714565,
   "81f5db7b33014014": 1798218926.640073,
   "82fbe1ff0cc8b1f1": 1798372890.172654,
