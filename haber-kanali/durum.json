@@ -3,55 +3,6 @@
  "gece_tarih": "2026-12-28",
  "gonderilenler": [
   {
-   "baslik": "Coinbase, Noel Günü'ndeki hack saldırısında 86 milyon dolar kaybetti; bu rakam, geçen çeyreğin faaliyet gelirinden daha fazla: zincir içi veriler",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$86",
-    "christmas",
-    "coinbase",
-    "data",
-    "day",
-    "hack",
-    "income",
-    "last",
-    "loses",
-    "million",
-    "more",
-    "onchain",
-    "operating",
-    "quarter"
-   ],
-   "kokler": [
-    "86",
-    "coinb",
-    "dolar",
-    "faali",
-    "fazla",
-    "gelir",
-    "geçen",
-    "günü",
-    "hack",
-    "içi",
-    "kaybe",
-    "milyo",
-    "ndeki",
-    "noel",
-    "rakam",
-    "saldı",
-    "veril",
-    "zinci",
-    "çeyre"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "christmas day",
-    "coinbase"
-   ],
-   "zaman": 1798309278.7654874
-  },
-  {
    "baslik": "Kuzey Koreli hacker'lar, ayrı bir grubun 6,3 milyar dolar çalmasından önce iki Binance yöneticisinin bilgisayarlarını hack'ledi: WSJ",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1876,6 +1827,7 @@
   "a88b4e16eab5fc99": 1798527687.8590078,
   "a9caff4ab8791dd8": 1798548672.6729703,
   "aab2226833f0a643": 1798533675.1065965,
+  "ab17fde7e1eba69a": 1798569089.2572644,
   "ab8cd76ddb0106e4": 1798528274.9221056,
   "abcdc15b65a8f087": 1798454465.0723975,
   "adb48437ac8c3a03": 1798482683.381062,
