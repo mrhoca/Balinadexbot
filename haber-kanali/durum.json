@@ -3,54 +3,6 @@
  "gece_tarih": "2026-12-29",
  "gonderilenler": [
   {
-   "baslik": "Kuzey Koreli hacker'lar, ayrı bir grubun 6,3 milyar dolar çalmasından önce iki Binance yöneticisinin bilgisayarlarını hack'ledi: WSJ",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$6",
-    "before",
-    "billion",
-    "binance",
-    "breached",
-    "computers",
-    "executives",
-    "group",
-    "hackers",
-    "korean",
-    "north",
-    "separate",
-    "stole",
-    "two",
-    "wsj"
-   ],
-   "kokler": [
-    "ayrı",
-    "bilgi",
-    "binan",
-    "dolar",
-    "grubu",
-    "hack",
-    "hacke",
-    "iki",
-    "korel",
-    "kuzey",
-    "lar",
-    "ledi",
-    "milya",
-    "wsj",
-    "yönet",
-    "çalma"
-   ],
-   "kritik": true,
-   "puan": 12,
-   "varliklar": [
-    "binance",
-    "north korean",
-    "wsj"
-   ],
-   "zaman": 1798312270.4271283
-  },
-  {
    "baslik": "Yapay zeka destekli siber saldırılar ilk kez Çin'e sıçradı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1404,6 +1356,28 @@
     "judge"
    ],
    "zaman": 1798570912.9273152
+  },
+  {
+   "baslik": "AMB'nin bülten sağlayıcısı CleverReach'e siber saldırı",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "amb",
+    "bülte",
+    "cleve",
+    "nin",
+    "saldı",
+    "sağla",
+    "siber"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [
+    "amb",
+    "cleverreach"
+   ],
+   "zaman": 1798572092.225434
   }
  ],
  "gorulen": {
@@ -1430,7 +1404,6 @@
   "08bfcd3b60b56752": 1798272677.9907591,
   "08c8f8b66074f8ef": 1798537874.0462918,
   "08ea7ecc2f5dbc51": 1798424525.5712,
-  "0937d29aa7057893": 1798226171.1104274,
   "097db9db25610ca0": 1798234862.3787968,
   "0991db5bc1d016bd": 1798277482.8401318,
   "09aa1b92134d5282": 1798395071.919743,
@@ -1465,6 +1438,7 @@
   "1429075b8a30991a": 1798533675.1065965,
   "14beef1d904de2de": 1798453891.5693705,
   "151aa34b8b8759f7": 1798473689.3881063,
+  "176a753cd60cd63c": 1798572092.225434,
   "17e29578b87de147": 1798527071.674625,
   "17f0b4229494a9d6": 1798463469.0500197,
   "18d45d7846ece00a": 1798564869.9598618,
@@ -1955,6 +1929,7 @@
   "cd45c4399824874a": 1798468296.6961987,
   "cd576ba723ac5d67": 1798412392.8814003,
   "cd64a0983dc79631": 1798493485.8373585,
+  "cdaa93f6ce7347ed": 1798572092.225434,
   "cdfd0cd2dbc41c90": 1798446069.4070973,
   "ce9a9e6697479ed3": 1798281673.9461036,
   "cf5fb8e424f2fdf2": 1798493485.8373585,
@@ -2006,6 +1981,7 @@
   "e116ac12546a8e27": 1798267381.0413375,
   "e147a8f3b81e816b": 1798451466.7176595,
   "e1b38990bff3f9c9": 1798365701.279716,
+  "e1dcb8b9e8cb4739": 1798572092.225434,
   "e1f431bad3102a55": 1798464075.5088184,
   "e1fd28f0381b8efe": 1798466490.7030523,
   "e2425f7b928f637f": 1798531293.7095385,
