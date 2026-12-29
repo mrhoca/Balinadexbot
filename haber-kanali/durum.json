@@ -1372,6 +1372,43 @@
    "puan": 10,
    "varliklar": [],
    "zaman": 1798563685.8965106
+  },
+  {
+   "baslik": "Kripto borsası Brasil Bitcoin, 6,7 milyon dolarlık bir hack saldırısı şüphesi üzerine faaliyetlerini durdurdu",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$6",
+    "7m",
+    "bitcoin",
+    "brasil",
+    "crypto",
+    "exchange",
+    "hack",
+    "halts",
+    "operations",
+    "suspected"
+   ],
+   "kokler": [
+    "bitco",
+    "borsa",
+    "brasi",
+    "dolar",
+    "durdu",
+    "faali",
+    "hack",
+    "kript",
+    "milyo",
+    "saldı",
+    "üzeri",
+    "şüphe"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "brasil"
+   ],
+   "zaman": 1798566673.8788376
   }
  ],
  "gorulen": {
@@ -1853,6 +1890,7 @@
   "b0bdc924a4ad3b80": 1798559475.7019734,
   "b2c518c5849fdd63": 1798533093.520312,
   "b3010038e9e54d7b": 1798313501.1689198,
+  "b35445e68544b25b": 1798566673.8788376,
   "b37287773d3f7bd2": 1798375267.6860456,
   "b38152570697fb4f": 1798278678.0316195,
   "b3f94ea5d848a2f5": 1798291268.6946704,
@@ -1876,7 +1914,6 @@
   "bc828bbcd8870233": 1798375267.6860456,
   "bcbfc591fc17d8da": 1798362667.289292,
   "bd250811ca919ddd": 1798518676.318469,
-  "bd51098fef7ebf5b": 1798220483.2886539,
   "bd968ab6de967562": 1798267260.1716306,
   "be239022ec8e672f": 1798375267.6860456,
   "bed6dba5dab80796": 1798393862.8948174,
