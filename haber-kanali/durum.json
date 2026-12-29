@@ -1376,6 +1376,39 @@
     "initia"
    ],
    "zaman": 1798561285.2554967
+  },
+  {
+   "baslik": "ABD Hazine tahvili faizleri yükselirken Bitcoin 45.000 $'a düşme riskiyle karşı karşıya",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "$45k",
+    "bitcoin",
+    "climb",
+    "downside",
+    "faces",
+    "risk",
+    "treasury",
+    "us",
+    "yields"
+   ],
+   "kokler": [
+    "000",
+    "45",
+    "abd",
+    "bitco",
+    "düşme",
+    "faizl",
+    "hazin",
+    "karşı",
+    "riski",
+    "tahvi",
+    "yükse"
+   ],
+   "kritik": false,
+   "puan": 10,
+   "varliklar": [],
+   "zaman": 1798563685.8965106
   }
  ],
  "gorulen": {
@@ -1585,6 +1618,7 @@
   "4d6f45a7215066a6": 1798273035.202396,
   "4d8fdea9e18854cf": 1798538829.2305424,
   "4dd222331af8fc3b": 1798480903.6502876,
+  "4e060dee27e411b4": 1798563685.8965106,
   "4e0f8f61af85a10a": 1798267381.0413375,
   "4e19125d5cb09619": 1798441879.064879,
   "4ebade5004bd5676": 1798378878.4125593,
