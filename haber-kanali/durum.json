@@ -1787,6 +1787,56 @@
     "nrg"
    ],
    "zaman": 1798648865.308944
+  },
+  {
+   "baslik": "Fed, enflasyonu bastırmak için ne kadar ileri gitmeye istekli? Toplantı tutanakları, Aralık ayındaki oylama ve bir sonraki oylama hakkında daha fazla ipucu verebilir.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "about",
+    "clues",
+    "december",
+    "far",
+    "fed",
+    "go",
+    "how",
+    "inflation",
+    "may",
+    "meeting",
+    "minutes",
+    "more",
+    "next",
+    "offer",
+    "one",
+    "smother",
+    "vote",
+    "willing"
+   ],
+   "kokler": [
+    "aralı",
+    "ayınd",
+    "bastı",
+    "enfla",
+    "fazla",
+    "fed",
+    "gitme",
+    "hakkı",
+    "ileri",
+    "ipucu",
+    "istek",
+    "ne",
+    "oylam",
+    "sonra",
+    "topla",
+    "tutan",
+    "vereb"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "meeting"
+   ],
+   "zaman": 1798650088.2873719
   }
  ],
  "gorulen": {
@@ -1882,7 +1932,6 @@
   "20fe3d061c734b76": 1798621877.2275956,
   "210d36f96855d69c": 1798547506.0774002,
   "21233e9c0bd55a7a": 1798545681.1451743,
-  "219f7678c64ed94d": 1798304489.6125064,
   "21bb99e036dbade4": 1798510271.8034906,
   "21cc53f0eeee6063": 1798556490.2750778,
   "2208231b491bf19e": 1798332076.9109972,
@@ -2040,6 +2089,7 @@
   "50fcb854d59466bf": 1798557703.1916928,
   "52446f61b62b1e37": 1798460472.9882286,
   "525f4fb739a7edb9": 1798443667.9851482,
+  "528fcd14aa24be79": 1798650088.2873719,
   "52a82ef2af85518b": 1798617068.4716518,
   "52bc2d807eafd3da": 1798380662.7690737,
   "52c2994112619d2b": 1798393862.8948174,
@@ -2508,6 +2558,7 @@
   "e3fba8dc62d41fd5": 1798601494.2361648,
   "e47249449fee795e": 1798454465.0723975,
   "e50d5be84bc424fe": 1798468565.090352,
+  "e542092f138b370e": 1798650088.2873719,
   "e628589146d045a0": 1798504290.9178708,
   "e7575ac24ee5395c": 1798414874.770595,
   "e76ed91ecf0b7215": 1798404067.0388913,
