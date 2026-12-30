@@ -563,6 +563,26 @@
     "coinbase"
    ],
    "zaman": 1798603843.3141856
+  },
+  {
+   "baslik": "50.000 $'lık kırılma seviyesi devam ederken Coinbase ve Binance'teki Bitcoin alıcıları odak noktası oldu",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$50k",
+    "binance",
+    "bitcoin",
+    "breakout",
+    "buyers",
+    "coinbase",
+    "focus",
+    "play",
+    "stays"
+   ],
+   "puan": 10,
+   "varliklar": [
+    "coinbase binance"
+   ],
+   "zaman": 1798628462.1151104
   }
  ],
  "gorulen": {
@@ -601,6 +621,7 @@
   "2ee3530b4aaceba0": 1798225841.1459913,
   "34de17680e58b8c0": 1798110064.974279,
   "35151e4605915969": 1798024068.0252979,
+  "363b895fcfa68755": 1798628462.1151104,
   "374df57ea3d4a4e2": 1798072252.7947695,
   "38781698eb3c0eb7": 1798422637.4815698,
   "3a3a4bd45f795b1e": 1798215041.112403,
@@ -697,7 +718,7 @@
   "cf5fb8e424f2fdf2": 1798492844.1073732,
   "cfba41fe14650883": 1798164055.5261748,
   "d1f2126eb58d22f5": 1798576839.2753088,
-  "d348b80a758d3adf": 1798023664.6514509,
+  "d39c89d9faf25d6d": 1798628462.1151104,
   "d56bf246ae616917": 1798031441.8381996,
   "d591d836cc06f97c": 1798579849.204186,
   "d5eed9736cce90ac": 1798406443.7300322,
@@ -1413,7 +1434,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798627847.3239508,
+   "ilk:binance-futures": 1798628467.900172,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
