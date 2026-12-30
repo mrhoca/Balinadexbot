@@ -15,24 +15,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Bitcoin çıkışları yeniden başlarken Ether ETF'leri 3 günlük giriş serisi yakaladı",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "bitcoin",
-    "day",
-    "etfs",
-    "ethereum",
-    "inflow",
-    "notch",
-    "outflows",
-    "resume",
-    "streak"
-   ],
-   "puan": 13,
-   "varliklar": [],
-   "zaman": 1797932443.9395332
-  },
-  {
    "baslik": "Bitcoin, çip hisseleri düşerken ve yatırımcılar ABD enflasyon verilerini beklerken 45.000 $ civarında seyrediyor",
    "fiyat_haberi": true,
    "kelimeler": [
@@ -723,7 +705,6 @@
   "da133fdcab68729b": 1798053039.0871887,
   "dd465a9f299553d7": 1798582242.4760966,
   "e0390095e41d48d9": 1798466462.3453186,
-  "e1b38990bff3f9c9": 1798018839.3308709,
   "e1dcb8b9e8cb4739": 1798572060.7727537,
   "e350d71d98b3cf9b": 1798596060.7859602,
   "e7575ac24ee5395c": 1798069245.016259,
@@ -1430,7 +1411,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798623049.4130976,
+   "ilk:binance-futures": 1798623643.2787879,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
