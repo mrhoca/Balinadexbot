@@ -21,27 +21,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Bitcoin, çip hisseleri düşerken ve yatırımcılar ABD enflasyon verilerini beklerken 45.000 $ civarında seyrediyor",
-   "fiyat_haberi": true,
-   "kelimeler": [
-    "$45k",
-    "await",
-    "bitcoin",
-    "chip",
-    "data",
-    "fall",
-    "holds",
-    "inflation",
-    "investors",
-    "near",
-    "stocks",
-    "us"
-   ],
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1797960655.008323
-  },
-  {
    "baslik": "Kripto borsası Paribu, sıcak cüzdan olayı sonrasında para çekme işlemlerini durdurdu",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -680,7 +659,6 @@
   "4f6a6e179b6fe270": 1798582846.6798205,
   "4f743fc3ef83b564": 1798637451.209762,
   "52a82ef2af85518b": 1798617041.9548013,
-  "52c2994112619d2b": 1798047052.3287122,
   "53458d6a74cd973c": 1798540253.0378313,
   "535aae2f0527215d": 1798576839.2753088,
   "5372d43e438acc91": 1798639276.7370183,
@@ -754,6 +732,7 @@
   "b9e68d24cae94b50": 1798467041.1174498,
   "ba733464ec25c381": 1798076438.8699791,
   "bb843092359382e6": 1798648841.3453567,
+  "bcd91e2254a2fc24": 1798651857.3341846,
   "c2ea6d1210bdc08c": 1798533644.3317175,
   "c3599bfe2f992c0a": 1798380639.2790325,
   "c60c5d109438b876": 1798537845.6927216,
@@ -1480,7 +1459,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798651242.1999495,
+   "ilk:binance-futures": 1798651857.4968572,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
