@@ -1710,6 +1710,29 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1798638683.4914625
+  },
+  {
+   "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "başba",
+    "benze",
+    "boyut",
+    "eşi",
+    "frans",
+    "görül",
+    "lecor",
+    "saldı",
+    "siber"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "başbakanı lecornu siber"
+   ],
+   "zaman": 1798646498.1029906
   }
  ],
  "gorulen": {
@@ -1943,6 +1966,7 @@
   "4a4c0b2ba1305d1b": 1798446678.2346902,
   "4a5a24ce6a0816a0": 1798366213.892411,
   "4b3811529bc16992": 1798458670.9615908,
+  "4b5d22e17a34d590": 1798646498.1029906,
   "4bcb617ec8eacb77": 1798479078.7057173,
   "4bfefea088c23d1d": 1798644071.7818353,
   "4c3a6dec5441b0ee": 1798305546.5164173,
@@ -2459,7 +2483,6 @@
   "ee494d86836092b0": 1798629664.6531668,
   "ee850fb759347223": 1798460472.9882286,
   "eeba9a43a67c95f2": 1798461135.1793723,
-  "eec545d8b845ed22": 1798300886.5330212,
   "eee9ede26475c88f": 1798543277.7766712,
   "ef2429fe542de789": 1798443104.3067842,
   "ef577fba4ceec373": 1798441879.064879,
