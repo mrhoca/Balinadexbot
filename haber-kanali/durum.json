@@ -1888,6 +1888,49 @@
     "trillion-dollar haircut"
    ],
    "zaman": 1798652466.1762521
+  },
+  {
+   "baslik": "New York'taki düzenleyici kurum, Ocak ayındaki uygulamaya geçmeden önce stabil coin kurallarını GENIUS Yasası ile uyumlu hâle getiriyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "act",
+    "ahead",
+    "aligns",
+    "genius",
+    "january",
+    "regulator",
+    "rollout",
+    "rules",
+    "stablecoin",
+    "york"
+   ],
+   "kokler": [
+    "ayınd",
+    "coin",
+    "düzen",
+    "genıu",
+    "getir",
+    "geçme",
+    "kural",
+    "kurum",
+    "le",
+    "new",
+    "ocak",
+    "stabi",
+    "taki",
+    "uygul",
+    "uyuml",
+    "yasas",
+    "york"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "genius act",
+    "york"
+   ],
+   "zaman": 1798653690.4726803
   }
  ],
  "gorulen": {
@@ -2485,6 +2528,7 @@
   "bc828bbcd8870233": 1798375267.6860456,
   "bcbfc591fc17d8da": 1798362667.289292,
   "bcd011b5ddf9fab1": 1798622492.1782267,
+  "bcd91e2254a2fc24": 1798653690.4726803,
   "bd250811ca919ddd": 1798518676.318469,
   "bd271b60cb8f41c9": 1798616470.8981476,
   "be239022ec8e672f": 1798375267.6860456,
