@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "Trump tehditleri yoğunlaştırırken, yasa koyucular Küba ile olası bir savaştan geri adım atıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "cuba",
-    "intensifies",
-    "lawmakers",
-    "potential",
-    "recoil",
-    "threats",
-    "trump",
-    "war"
-   ],
-   "kokler": [
-    "adım",
-    "atıyo",
-    "geri",
-    "koyuc",
-    "küba",
-    "olası",
-    "savaş",
-    "tehdi",
-    "trump",
-    "yasa",
-    "yoğun"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "cuba",
-    "lawmakers"
-   ],
-   "zaman": 1798411867.4908593
-  },
-  {
    "baslik": "Coinbase'in Noel fırsatı, Bitcoin'in Noel öncesi rallisi: Hodler's Digest",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -2514,6 +2479,7 @@
   "a55d3c6ed8a6b70b": 1798465268.6024752,
   "a6417903912763fe": 1798374069.3125973,
   "a6766ede99585fca": 1798636886.5834336,
+  "a6770e44427906d1": 1798671068.6970596,
   "a68dfc34950c1a3c": 1798450885.7348065,
   "a697853e656054b7": 1798626070.2907422,
   "a7131dc82e5cbf43": 1798366874.9922328,
