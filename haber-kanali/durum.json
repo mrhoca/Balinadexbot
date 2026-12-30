@@ -1,6 +1,6 @@
 {
  "baslatildi": true,
- "gece_tarih": "2026-12-29",
+ "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
    "baslik": "Bitcoin ETF'leri Noel Arifesi'nde 282 milyon dolarlık bir toparlanma yaşarken Zcash fonu zirveye çıktı",
@@ -1984,6 +1984,38 @@
     "venezuela's"
    ],
    "zaman": 1798656067.1059728
+  },
+  {
+   "baslik": "Coinbase'in Bitcoin vadeli işlemler için neden yeni bir takas odasına ihtiyacı olabilir?",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "bitcoin",
+    "clearinghouse",
+    "coinbase",
+    "may",
+    "need",
+    "perpetuals",
+    "why"
+   ],
+   "kokler": [
+    "bitco",
+    "coinb",
+    "ihtiy",
+    "in",
+    "işlem",
+    "neden",
+    "odası",
+    "olabi",
+    "takas",
+    "vadel"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "coinbase"
+   ],
+   "zaman": 1798657300.8264863
   }
  ],
  "gorulen": {
@@ -2207,6 +2239,7 @@
   "4718b098506672bb": 1798467671.4873817,
   "4739f8941d82216c": 1798627880.8282084,
   "477a8ba0e33a8c5d": 1798486825.820597,
+  "47ea81db522bc1e7": 1798657300.8264863,
   "485f4a1bef4a5072": 1798459286.6057904,
   "4880019898ba130b": 1798612298.4080312,
   "4967549aa5471eea": 1798557065.547778,
@@ -2823,6 +2856,7 @@
   "ff5dc567488e4e32": 1798485672.4888217,
   "ff6a1349030038df": 1798617068.4716518,
   "ffb4abc38f31aba3": 1798579290.114098,
+  "ffd8babf646f906f": 1798657300.8264863,
   "ffe619cd4b05103f": 1798489273.1171842
  },
  "kanal_hata_tarih": "2026-12-07",
