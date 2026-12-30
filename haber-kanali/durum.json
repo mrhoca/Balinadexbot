@@ -1501,6 +1501,42 @@
     "solana"
    ],
    "zaman": 1798582884.6489546
+  },
+  {
+   "baslik": "Coinbase, Noel Günü'ndeki güvenlik açığından kaynaklanan 87,5 milyon dolarlık kaybı doğruladı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$87",
+    "5m",
+    "christmas",
+    "coinbase",
+    "confirms",
+    "day",
+    "exploit",
+    "loss"
+   ],
+   "kokler": [
+    "87",
+    "açığı",
+    "coinb",
+    "dolar",
+    "doğru",
+    "günü",
+    "güven",
+    "kaybı",
+    "kayna",
+    "milyo",
+    "ndeki",
+    "noel"
+   ],
+   "kritik": true,
+   "puan": 8,
+   "varliklar": [
+    "christmas day",
+    "coinbase"
+   ],
+   "zaman": 1798603885.084582
   }
  ],
  "gorulen": {
@@ -1559,6 +1595,7 @@
   "13c4af320d06acf7": 1798454465.0723975,
   "1418c3fbc7123dba": 1798468296.6961987,
   "1429075b8a30991a": 1798533675.1065965,
+  "145dffe095fc5e63": 1798603885.084582,
   "14beef1d904de2de": 1798453891.5693705,
   "151aa34b8b8759f7": 1798473689.3881063,
   "176a753cd60cd63c": 1798572092.225434,
