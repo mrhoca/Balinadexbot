@@ -3,29 +3,6 @@
  "gece_tarih": "2026-12-29",
  "gonderilenler": [
   {
-   "baslik": "Emtia piyasasında bu hafta faiz endişeleri, jeopolitik gelişmeler ve küresel arz riskleri belirleyici oldu",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "arz",
-    "belir",
-    "emtia",
-    "endiş",
-    "faiz",
-    "geliş",
-    "hafta",
-    "jeopo",
-    "küres",
-    "piyas",
-    "riskl"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1798360301.7069464
-  },
-  {
    "baslik": "Türkiye tarımı 2026'da üretim ve rekor ihracatla öne çıktı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1740,6 +1717,7 @@
   "2235d795d4a6c1d4": 1798360301.7069464,
   "2257dbab512571f9": 1798281084.2299316,
   "229df4abb91d41de": 1798376477.5798247,
+  "22aa3cf3152c29a4": 1798620069.830819,
   "22ccb3f8237db103": 1798480290.2920527,
   "22fe071d1553dd03": 1798466278.9035838,
   "23056d1ae04317d2": 1798360301.7069464,
@@ -1928,7 +1906,6 @@
   "5ea6cea09c87d689": 1798604471.418341,
   "5eb98f782d8a2dc6": 1798471268.6594155,
   "600978b744a6c9e1": 1798546273.1802955,
-  "60110fdfbeb6feeb": 1798274224.0146625,
   "604b1cf74f10650b": 1798451466.7176595,
   "61e5fb60decb074c": 1798613490.7951205,
   "622f88e800acfaea": 1798565481.7711222,
@@ -1970,7 +1947,6 @@
   "6aca040ae190ebb4": 1798612298.4080312,
   "6ace48acef0c80fb": 1798449666.8804135,
   "6b169c4b1250895b": 1798543277.7766712,
-  "6b72b2316913c87f": 1798274224.0146625,
   "6b7f8817b79a68f6": 1798480290.2920527,
   "6bc73fb143b14e5b": 1798531293.7095385,
   "6bd03064d636f1ba": 1798572702.0027516,
