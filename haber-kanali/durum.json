@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "Tatil döneminde yaşanan hack'leme olaylarının rekor seviyeye ulaşmasıyla kripto dünyası için \"Mutlu Noeller\" yok",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "christmas",
-    "crypto",
-    "hacks",
-    "high",
-    "hit",
-    "holiday",
-    "merry",
-    "no",
-    "record"
-   ],
-   "kokler": [
-    "dönem",
-    "dünya",
-    "hack",
-    "kript",
-    "leme",
-    "mutlu",
-    "noell",
-    "olayl",
-    "rekor",
-    "seviy",
-    "tatil",
-    "ulaşm",
-    "yaşan",
-    "yok"
-   ],
-   "kritik": true,
-   "puan": 7,
-   "varliklar": [
-    "no merry christmas"
-   ],
-   "zaman": 1798433968.438267
-  },
-  {
    "baslik": "Altında da çip gerilimi",
    "dil": "tr",
    "fiyat_grubu": "altin",
@@ -2566,6 +2528,7 @@
   "c78f5c238439229c": 1798356072.2043147,
   "c7b510d036bb8840": 1798539663.3435972,
   "c8256f872d2bc9b0": 1798446069.4070973,
+  "c85007ca3697dd06": 1798693285.02195,
   "c872b58ffa86effe": 1798437077.8803432,
   "c897bc79aad0e9f4": 1798570282.8695781,
   "c8e9350f63f2dd5b": 1798459286.6057904,
