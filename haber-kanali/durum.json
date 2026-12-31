@@ -3,25 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "Çin, siber saldırılara karşı ödeme kontrollerini sıkılaştırıyor",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "karşı",
-    "kontr",
-    "saldı",
-    "siber",
-    "sıkıl",
-    "çin",
-    "ödeme"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1798451972.1333923
-  },
-  {
    "baslik": "GOPAX, 52 günlük aranın ardından kripto para yatırma ve çekme işlemlerine kısmen devam ediyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1989,6 +1970,34 @@
     "iran"
    ],
    "zaman": 1798708871.5882998
+  },
+  {
+   "baslik": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu: Türkiye'ye 9,3 milyar dolar civarı doğrudan yatırım geldi",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "başka",
+    "civar",
+    "cumhu",
+    "dağlı",
+    "dolar",
+    "doğru",
+    "finan",
+    "geldi",
+    "milya",
+    "ofisi",
+    "türki",
+    "yatır",
+    "ye"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "finans ofisi başkanı dağlıoğlu türkiye",
+    "yatırım"
+   ],
+   "zaman": 1798711292.2307427
   }
  ],
  "gorulen": {
@@ -2478,6 +2487,7 @@
   "865da3e04bbaa47c": 1798446678.2346902,
   "868ea78186af521b": 1798552882.5187047,
   "8695fe737934976e": 1798436469.9654849,
+  "87bc2e24cda15daf": 1798711292.2307427,
   "88156349021bcbc2": 1798561285.2554967,
   "885402d1cac1da9c": 1798447861.2516565,
   "887492f00dd42056": 1798538829.2305424,
@@ -2557,6 +2567,7 @@
   "9fd56273c99e6a66": 1798537874.0462918,
   "a0026456f30fa01f": 1798446678.2346902,
   "a02a4d4db1bb4f56": 1798657875.5533583,
+  "a045fd5dd23c87bc": 1798711292.2307427,
   "a04f2f72e85321f2": 1798626070.2907422,
   "a07daa2c095ef804": 1798531293.7095385,
   "a093e7eeb2856240": 1798705292.5970266,
@@ -2583,6 +2594,7 @@
   "a6770e44427906d1": 1798671068.6970596,
   "a68dfc34950c1a3c": 1798450885.7348065,
   "a697853e656054b7": 1798626070.2907422,
+  "a6e0277926e508a0": 1798711292.2307427,
   "a7131dc82e5cbf43": 1798366874.9922328,
   "a73b94dd07c1674e": 1798434666.2533195,
   "a73e9dcf4d094aad": 1798383068.5304663,
@@ -2662,6 +2674,7 @@
   "bdd7bae1f518fb28": 1798692066.288982,
   "be239022ec8e672f": 1798375267.6860456,
   "be2b6ea64fb0aa3d": 1798696889.146427,
+  "be3a549fb4cac7f9": 1798711292.2307427,
   "be87fc380b6c023e": 1798608694.4841309,
   "bed6dba5dab80796": 1798393862.8948174,
   "beda473c7c11edc2": 1798562473.0947418,
