@@ -590,6 +590,24 @@
    "puan": 12,
    "varliklar": [],
    "zaman": 1798683642.7587643
+  },
+  {
+   "baslik": "Bitcoin ETF'lerine 2026'nın sondan bir önceki işlem gününde 53 milyon $ giriş oldu",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$53m",
+    "2026",
+    "bitcoin",
+    "day",
+    "draw",
+    "etfs",
+    "inflows",
+    "penultimate",
+    "trading"
+   ],
+   "puan": 9,
+   "varliklar": [],
+   "zaman": 1798707040.726955
   }
  ],
  "gorulen": {
@@ -743,6 +761,7 @@
   "d5eed9736cce90ac": 1798406443.7300322,
   "d63866b017a6d1e1": 1798683642.7587643,
   "d67c17e6d2dc6abe": 1798536038.0249133,
+  "dac931006d32acc5": 1798707040.726955,
   "db3c7c35f62f8413": 1798629042.2148979,
   "dd465a9f299553d7": 1798582242.4760966,
   "e0390095e41d48d9": 1798466462.3453186,
@@ -1452,7 +1471,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798706444.4472694,
+   "ilk:binance-futures": 1798707046.0159836,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/en-us/help/okx-completed-ton-token-migration": 1796208607.8216798,
