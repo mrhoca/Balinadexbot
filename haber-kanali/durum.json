@@ -3,41 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "2026'da Stabil Coinler Yılı: Arz Daralırken Wall Street Sahneye Çıkıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "2026",
-    "moves",
-    "shrinks",
-    "stablecoins",
-    "street",
-    "supply",
-    "wall",
-    "year"
-   ],
-   "kokler": [
-    "2026",
-    "arz",
-    "coinl",
-    "daral",
-    "sahne",
-    "stabi",
-    "stree",
-    "wall",
-    "yılı",
-    "çıkıy"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "stablecoins wall street moves",
-    "supply shrinks",
-    "year"
-   ],
-   "zaman": 1798459875.6540956
-  },
-  {
    "baslik": "Trump: Küba misilleme yaparsa cevap vermeye hazırız",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2023,6 +1988,21 @@
    "puan": 14,
    "varliklar": [],
    "zaman": 1798714887.1357844
+  },
+  {
+   "baslik": "TCMB rezervlerinde toparlanma",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "rezer",
+    "tcmb",
+    "topar"
+   ],
+   "kritik": false,
+   "puan": 9,
+   "varliklar": [],
+   "zaman": 1798719084.8965237
   }
  ],
  "gorulen": {
@@ -2242,6 +2222,7 @@
   "3ef0fedf2a7b1adc": 1798627880.8282084,
   "3ef416060d8e35cb": 1798452669.3336368,
   "3f13d43ba5887ab9": 1798441879.064879,
+  "3f2365cf0fe05261": 1798719084.8965237,
   "3f52218fae9f7f1b": 1798476250.4882646,
   "3f5a45c045e9849a": 1798394278.7005043,
   "3f7812ff0a6cd150": 1798449666.8804135,
@@ -2500,7 +2481,6 @@
   "8194c1bf5a2c702f": 1798461673.2750154,
   "81c3651b0fc64f6c": 1798474869.6509984,
   "81c653593d117861": 1798564274.6494944,
-  "81f2ad03218a363f": 1798373274.2714565,
   "81f5db7b33014014": 1798565481.7711222,
   "8360627b4e95c775": 1798708871.5882998,
   "83f217604e80d155": 1798687895.3301225,
@@ -2802,7 +2782,6 @@
   "d897590d3198d812": 1798437687.3905735,
   "d9328d0602fe3632": 1798583474.603386,
   "d93feab6948385f0": 1798525881.507486,
-  "d960f86ca2eb682a": 1798373274.2714565,
   "d9fea9234a60050c": 1798534888.476686,
   "da133fdcab68729b": 1798398949.9381099,
   "dac931006d32acc5": 1798707698.0927458,
@@ -2896,7 +2875,9 @@
   "f1a0d24d1d7fd03e": 1798467066.039186,
   "f1d21e9077dbfe1c": 1798526465.3175952,
   "f217052a06deba97": 1798477875.9557796,
+  "f2324c6b3a1c7374": 1798719084.8965237,
   "f246c4a7c62b1449": 1798401822.7828848,
+  "f26e040827b87891": 1798719084.8965237,
   "f2af3c48c746ee0a": 1798433968.438267,
   "f2d9fea13ec4a14e": 1798467066.039186,
   "f2deaff8dacb7b73": 1798714269.4043548,
