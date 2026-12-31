@@ -3,27 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "Trump: Küba misilleme yaparsa cevap vermeye hazırız",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "cevap",
-    "hazır",
-    "küba",
-    "misil",
-    "trump",
-    "verme",
-    "yapar"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "küba"
-   ],
-   "zaman": 1798471268.6594155
-  },
-  {
    "baslik": "Vodafone siber saldırıda, 25 bine yakın müşteri bilgisinin çalındığını doğruladı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2080,6 +2059,26 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1798728071.8017259
+  },
+  {
+   "baslik": "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "146",
+    "banka",
+    "dolar",
+    "merke",
+    "milya",
+    "rezer"
+   ],
+   "kritik": false,
+   "puan": 12,
+   "varliklar": [
+    "bankası"
+   ],
+   "zaman": 1798731076.0753577
   }
  ],
  "gorulen": {
@@ -2112,6 +2111,7 @@
   "06cb6ed63662b718": 1798678264.7663133,
   "0763efe27165973b": 1798695087.056966,
   "07fdbc65bf93d6bc": 1798705292.5970266,
+  "08041edcd603d096": 1798731076.0753577,
   "0837c78a6ec2ebe6": 1798516664.078751,
   "08a02b8bd985b4a8": 1798485672.4888217,
   "08bd98b2acac476b": 1798522876.9529002,
@@ -2302,6 +2302,7 @@
   "3e7f6c45b54605e9": 1798662065.5458775,
   "3e9284a0d7f3f6bd": 1798612298.4080312,
   "3ee0da7ac9c0efdd": 1798523467.9570282,
+  "3eebe234abed2828": 1798731076.0753577,
   "3ef0fedf2a7b1adc": 1798627880.8282084,
   "3ef416060d8e35cb": 1798452669.3336368,
   "3f13d43ba5887ab9": 1798441879.064879,
@@ -2643,6 +2644,7 @@
   "985250284cf6e1bb": 1798442462.2304823,
   "986320529fcf4140": 1798435878.805149,
   "989539eb0eee7c00": 1798721478.1192093,
+  "9910312b49fdcd9e": 1798731076.0753577,
   "992cad25babd505a": 1798441289.5601377,
   "993279fa1e2b2107": 1798626675.2465174,
   "99658a97b38aa18f": 1798654869.7729743,
@@ -3030,6 +3032,7 @@
   "fd225c868cabab15": 1798525881.507486,
   "fd4422bae12abe30": 1798477291.8192422,
   "fd68bc6b34691541": 1798551666.00489,
+  "fda62c605a865521": 1798731076.0753577,
   "fe0aea536bce8ebc": 1798554068.6356032,
   "fe81308bc0ab3311": 1798414299.7441173,
   "ff0a842749e0e8f9": 1798461673.2750154,
