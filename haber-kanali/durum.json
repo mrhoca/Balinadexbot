@@ -3,53 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "Singapur, Nvidia'nın eski müşterisi Megaspeed'e suçtan elde edildiği iddia edilen 162 milyon doların üzerinde gelir nedeniyle dava açtı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$162",
-    "alleged",
-    "charges",
-    "criminal",
-    "customer",
-    "former",
-    "megaspeed",
-    "million",
-    "nvidia",
-    "proceeds",
-    "singapore"
-   ],
-   "kokler": [
-    "162",
-    "açtı",
-    "dava",
-    "dolar",
-    "edild",
-    "edile",
-    "elde",
-    "eski",
-    "gelir",
-    "iddia",
-    "megas",
-    "milyo",
-    "müşte",
-    "neden",
-    "nvidi",
-    "nın",
-    "singa",
-    "suçta",
-    "üzeri"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "megaspeed",
-    "nvidia",
-    "singapore"
-   ],
-   "zaman": 1798431768.5450153
-  },
-  {
    "baslik": "Tatil döneminde yaşanan hack'leme olaylarının rekor seviyeye ulaşmasıyla kripto dünyası için \"Mutlu Noeller\" yok",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1964,6 +1917,7 @@
  ],
  "gorulen": {
   "005b79a3fbb40927": 1798542676.249386,
+  "00626e87700897a0": 1798691485.9073195,
   "0079bceefb0e04ff": 1798356689.6172748,
   "007c0b3a811e3299": 1798611065.8683305,
   "012c4eb0d1b7f74d": 1798633262.71218,
@@ -2048,7 +2002,6 @@
   "1db4ee7b4aee87c1": 1798614670.4249017,
   "1df22492c6c0fd56": 1798351601.0321307,
   "1e6468f138e99f76": 1798375267.6860456,
-  "1ed709d99d9d8ab6": 1798345877.3637655,
   "1f10e87171ae4b35": 1798545681.1451743,
   "200a0897139aa943": 1798370467.8839972,
   "205c02ae43297944": 1798352468.0876372,
@@ -2319,6 +2272,7 @@
   "6b7f8817b79a68f6": 1798480290.2920527,
   "6bc73fb143b14e5b": 1798531293.7095385,
   "6bd03064d636f1ba": 1798572702.0027516,
+  "6c6b10a8830abdfb": 1798691485.9073195,
   "6c6fe3f7267af893": 1798621306.5027082,
   "6c7e7fbd7dc019fc": 1798446678.2346902,
   "6caf9a25f2a884c8": 1798612298.4080312,
