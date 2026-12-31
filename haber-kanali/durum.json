@@ -1904,6 +1904,50 @@
     "neredeyse"
    ],
    "zaman": 1798658484.689526
+  },
+  {
+   "baslik": "Kripto saldırıları nedeniyle yaşanan kayıplar 2026'da üç kattan fazla artarak rekor seviyeye ulaştı ve toplamda 10 milyar $ tutarında hırsızlık gerçekleşti.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$10",
+    "2026",
+    "billion",
+    "crypto",
+    "hack",
+    "high",
+    "losses",
+    "more",
+    "overall",
+    "record",
+    "theft",
+    "tripled"
+   ],
+   "kokler": [
+    "10",
+    "2026",
+    "artar",
+    "fazla",
+    "gerçe",
+    "hırsı",
+    "katta",
+    "kayıp",
+    "kript",
+    "milya",
+    "neden",
+    "rekor",
+    "saldı",
+    "seviy",
+    "topla",
+    "tutar",
+    "ulaşt",
+    "yaşan",
+    "üç"
+   ],
+   "kritik": true,
+   "puan": 11,
+   "varliklar": [],
+   "zaman": 1798687895.3301225
   }
  ],
  "gorulen": {
@@ -2342,6 +2386,7 @@
   "81f2ad03218a363f": 1798373274.2714565,
   "81f5db7b33014014": 1798565481.7711222,
   "82fbe1ff0cc8b1f1": 1798372890.172654,
+  "83f217604e80d155": 1798687895.3301225,
   "84717588a8853019": 1798611065.8683305,
   "84dcfd89715183db": 1798632083.0491712,
   "8511c78ad36c6ba1": 1798547506.0774002,
