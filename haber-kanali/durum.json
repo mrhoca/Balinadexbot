@@ -1998,6 +1998,42 @@
     "yatırım"
    ],
    "zaman": 1798711292.2307427
+  },
+  {
+   "baslik": "Bakır fiyatları yükseliyor. İşte Trump'ın son gümrük vergisi hamlesinin kazananları ve kaybedenleri.",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "action",
+    "copper",
+    "here",
+    "latest",
+    "losers",
+    "prices",
+    "surging",
+    "tariff",
+    "trump",
+    "winners"
+   ],
+   "kokler": [
+    "bakır",
+    "fiyat",
+    "gümrü",
+    "hamle",
+    "işte",
+    "kaybe",
+    "kazan",
+    "trump",
+    "vergi",
+    "yükse",
+    "ın"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "copper"
+   ],
+   "zaman": 1798712435.9382486
   }
  ],
  "gorulen": {
@@ -2235,6 +2271,7 @@
   "432b81e4b75841da": 1798375267.6860456,
   "439160fa53fa61ed": 1798439454.6020384,
   "4425aa961a6ad63c": 1798621306.5027082,
+  "44880b812293e3dc": 1798712435.9382486,
   "44f9771d88ec4256": 1798587081.5710702,
   "452bc4e539fafc55": 1798697466.595448,
   "45433cc21d7cf935": 1798456870.5480154,
@@ -2788,6 +2825,7 @@
   "dd465a9f299553d7": 1798582884.6489546,
   "dd4b79b16bf97c29": 1798456870.5480154,
   "de7693b4b02721f4": 1798538829.2305424,
+  "de9682ee3cf5e28b": 1798712435.9382486,
   "de9adf43f7d6b177": 1798375267.6860456,
   "dee0e98f5b45b77f": 1798695087.056966,
   "df208f251aef2f62": 1798398674.1592684,
