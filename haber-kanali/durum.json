@@ -3,45 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Aave, Kelp güvenlik açığı nedeniyle oluşan borcu Ethereum'da kapatmak için 63 milyon dolara kadar onay verdi",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$63m",
-    "aave",
-    "approves",
-    "debt",
-    "ethereum",
-    "exploit",
-    "kelp",
-    "settle",
-    "up"
-   ],
-   "kokler": [
-    "63",
-    "aave",
-    "açığı",
-    "borcu",
-    "dolar",
-    "ether",
-    "güven",
-    "kapat",
-    "kelp",
-    "milyo",
-    "neden",
-    "oluşa",
-    "onay",
-    "verdi"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "aave",
-    "kelp"
-   ],
-   "zaman": 1798491699.7130888
-  },
-  {
    "baslik": "İran savaşı kriptoyu test etti. İşte Dubai ve Bitcoin'in durumu",
    "dil": "en",
    "fiyat_grubu": "",
