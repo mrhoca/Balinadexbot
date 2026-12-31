@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "abd",
-    "büyük",
-    "düşma",
-    "fed",
-    "nin",
-    "nitel",
-    "tehli",
-    "trump"
-   ],
-   "kritik": false,
-   "puan": 13,
-   "varliklar": [
-    "fed abd"
-   ],
-   "zaman": 1798430486.6447153
-  },
-  {
    "baslik": "Singapur, Nvidia'nın eski müşterisi Megaspeed'e suçtan elde edildiği iddia edilen 162 milyon doların üzerinde gelir nedeniyle dava açtı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1948,6 +1926,40 @@
    "puan": 11,
    "varliklar": [],
    "zaman": 1798687895.3301225
+  },
+  {
+   "baslik": "350 milyon dolarlık BTC short pozisyonu tasfiye edilirken Bitcoin kısa bir süreliğine 51.000 doları aştı",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$350m",
+    "$51k",
+    "bitcoin",
+    "briefly",
+    "liquidated",
+    "shorts",
+    "tops"
+   ],
+   "kokler": [
+    "000",
+    "350",
+    "51",
+    "aştı",
+    "bitco",
+    "btc",
+    "dolar",
+    "edili",
+    "kısa",
+    "milyo",
+    "pozis",
+    "short",
+    "sürel",
+    "tasfi"
+   ],
+   "kritik": false,
+   "puan": 12,
+   "varliklar": [],
+   "zaman": 1798689703.8466654
   }
  ],
  "gorulen": {
@@ -2652,6 +2664,7 @@
   "d591d836cc06f97c": 1798579875.4897277,
   "d5eed9736cce90ac": 1798406471.8547337,
   "d61c16ad1bb8cb1e": 1798534888.476686,
+  "d63866b017a6d1e1": 1798689703.8466654,
   "d67c17e6d2dc6abe": 1798536066.750393,
   "d6e57a4e4b7d76dd": 1798654869.7729743,
   "d6f7c320febe77b2": 1798647077.122536,
