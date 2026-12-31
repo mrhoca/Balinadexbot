@@ -2173,6 +2173,45 @@
     "us critical materials"
    ],
    "zaman": 1798741266.20381
+  },
+  {
+   "baslik": "CryptoQuant, Fed ve kuantum gelişmelerine bağlı olarak Bitcoin fiyatının 2027'de 99.000 $'a ulaşabileceğini söylüyor",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$99",
+    "000",
+    "2027",
+    "bitcoin",
+    "could",
+    "cryptoquant",
+    "depending",
+    "developments",
+    "fed",
+    "hit",
+    "price",
+    "quantum"
+   ],
+   "kokler": [
+    "000",
+    "2027",
+    "99",
+    "bağlı",
+    "bitco",
+    "crypt",
+    "fed",
+    "fiyat",
+    "geliş",
+    "kuant",
+    "söylü",
+    "ulaşa"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "cryptoquant"
+   ],
+   "zaman": 1798744260.1224895
   }
  ],
  "gorulen": {
@@ -2664,7 +2703,6 @@
   "7ccb73f1f2f18cc9": 1798630874.754498,
   "7d120568ab631fdb": 1798449074.339226,
   "7d6654d682de34f7": 1798557703.1916928,
-  "7d6759f269e3c192": 1798398114.103336,
   "7da1b8efa414dcf5": 1798611065.8683305,
   "7da8ce1baf3ad230": 1798483866.425266,
   "7da9f28877cf326b": 1798542080.877404,
@@ -2794,6 +2832,7 @@
   "9f9222b0c580fbc5": 1798554683.2044904,
   "9fd56273c99e6a66": 1798537874.0462918,
   "a0026456f30fa01f": 1798446678.2346902,
+  "a0271c1a15c09c2c": 1798744260.1224895,
   "a02a4d4db1bb4f56": 1798657875.5533583,
   "a045fd5dd23c87bc": 1798711292.2307427,
   "a04f2f72e85321f2": 1798626070.2907422,
