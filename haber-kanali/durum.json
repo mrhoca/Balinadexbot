@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-30",
  "gonderilenler": [
   {
-   "baslik": "Vodafone siber saldırıda, 25 bine yakın müşteri bilgisinin çalındığını doğruladı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "25",
-    "bilgi",
-    "bine",
-    "doğru",
-    "müşte",
-    "saldı",
-    "siber",
-    "vodaf",
-    "yakın",
-    "çalın"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1798473070.0152197
-  },
-  {
    "baslik": "ABD'nin Küba'ya yönelik saldırıları hisse senetlerini olumsuz etkilerken Bitcoin 48.500 $ civarında seyrediyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2144,7 +2122,6 @@
   "10004f13277ba07e": 1798459875.6540956,
   "1030d71aa4e19cd8": 1798548672.6729703,
   "10510f02a6187d99": 1798411867.4908593,
-  "10797225514f29a9": 1798387285.411151,
   "1122633cdc0b879e": 1798612863.0324943,
   "11a0e63dc8928272": 1798629070.4282587,
   "11c3f79a98c7b646": 1798464075.5088184,
@@ -2237,6 +2214,7 @@
   "2b55910352f6af57": 1798674066.999034,
   "2bc5d6219e54dedd": 1798561285.2554967,
   "2bde80d6b6e30bb6": 1798730462.4740982,
+  "2cecb602b0293777": 1798732892.7095559,
   "2cfee1483d673d77": 1798612863.0324943,
   "2d106459eafc9b02": 1798556490.2750778,
   "2d23e0943aa9600c": 1798611673.0586824,
