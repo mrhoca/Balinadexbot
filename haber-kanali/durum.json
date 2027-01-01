@@ -3,44 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Analistlere Göre Coinbase Bilgisayar Korsanı 19 Ay Boyunca Hazırlık Yaptı ve 87 Milyon $ Çaldı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$87",
-    "19",
-    "analysts",
-    "coinbase",
-    "hacker",
-    "million",
-    "months",
-    "prepped",
-    "say",
-    "stole"
-   ],
-   "kokler": [
-    "19",
-    "87",
-    "anali",
-    "ay",
-    "bilgi",
-    "boyun",
-    "coinb",
-    "hazır",
-    "korsa",
-    "milyo",
-    "yaptı",
-    "çaldı"
-   ],
-   "kritik": true,
-   "puan": 6,
-   "varliklar": [
-    "coinbase hacker prepped",
-    "months stole million analysts say"
-   ],
-   "zaman": 1798580471.6227787
-  },
-  {
    "baslik": "Solana kredi sağlayıcısı Save, yapay zekâ güvenlik risklerini gerekçe göstererek güvenlik açığından yararlanılmasının ardından kapanacak",
    "dil": "en",
    "fiyat_grubu": "",
