@@ -3,22 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Gemini modellerine siber saldırı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "gemin",
-    "model",
-    "saldı",
-    "siber"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1798560689.0682411
-  },
-  {
    "baslik": "Initia, bir dizi saldırıda 6,8 milyon dolar kaybettikten sonra blokzincirini sonlandırıyor ve token'ını Ethereum'a taşıyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2066,6 +2050,7 @@
   "1030d71aa4e19cd8": 1798548672.6729703,
   "1122633cdc0b879e": 1798612863.0324943,
   "11a0e63dc8928272": 1798629070.4282587,
+  "11afe7d22404c2fe": 1798820460.7509558,
   "12124b8a2a04824f": 1798532468.9578345,
   "12f41e4de2b0607c": 1798808480.2082627,
   "131dd5a539f363ba": 1798795871.505139,
