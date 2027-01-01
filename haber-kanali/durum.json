@@ -3,31 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Türkiye'de turizm amaçlı toplam tüketim değeri 2025'te 5 trilyon 166 milyar liraya yaklaştı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "166",
-    "2025",
-    "amaçl",
-    "değer",
-    "liray",
-    "milya",
-    "te",
-    "topla",
-    "trily",
-    "turiz",
-    "tüket",
-    "türki",
-    "yakla"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1798529486.362233
-  },
-  {
    "baslik": "Petrol, diplomasinin çıkmaza girmesiyle yükseldi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2264,6 +2239,7 @@
   "3e7f6c45b54605e9": 1798662065.5458775,
   "3e9284a0d7f3f6bd": 1798612298.4080312,
   "3ed1c1b2e77846a7": 1798773656.8621244,
+  "3edc8286fd57c36b": 1798788700.9971662,
   "3ee0da7ac9c0efdd": 1798523467.9570282,
   "3eebe234abed2828": 1798731076.0753577,
   "3ef0fedf2a7b1adc": 1798627880.8282084,
