@@ -3,50 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Yargıç, CFTC'nin Sürekli Vadeli Hisse Senetlerini Onaylarken Haddini Aştığına Hükmederek Kalshi ve Coinbase Bahislerini Durdurdu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "approving",
-    "bets",
-    "cftc",
-    "coinbase",
-    "halting",
-    "judge",
-    "kalshi",
-    "overstepped",
-    "perps",
-    "rules",
-    "stock"
-   ],
-   "kokler": [
-    "aştığ",
-    "bahis",
-    "cftc",
-    "coinb",
-    "durdu",
-    "haddi",
-    "hisse",
-    "hükme",
-    "kalsh",
-    "nin",
-    "onayl",
-    "senet",
-    "sürek",
-    "vadel",
-    "yargı"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "approving",
-    "cftc overstepped",
-    "coinbase bets",
-    "perps judge rules halting kalshi"
-   ],
-   "zaman": 1798575502.4021502
-  },
-  {
    "baslik": "Analistlere Göre Coinbase Bilgisayar Korsanı 19 Ay Boyunca Hazırlık Yaptı ve 87 Milyon $ Çaldı",
    "dil": "en",
    "fiyat_grubu": "",
