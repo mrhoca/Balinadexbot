@@ -3,40 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Coinbase'i hack'leyen kişi, saldırıdan 19 ay önce kripto borsalarını araştırmış",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "19",
-    "attack",
-    "before",
-    "coinbase",
-    "crypto",
-    "exchanges",
-    "hacker",
-    "months",
-    "probed"
-   ],
-   "kokler": [
-    "19",
-    "araşt",
-    "ay",
-    "borsa",
-    "coinb",
-    "hack",
-    "kişi",
-    "kript",
-    "leyen",
-    "saldı"
-   ],
-   "kritik": true,
-   "puan": 11,
-   "varliklar": [
-    "coinbase"
-   ],
-   "zaman": 1798521074.126577
-  },
-  {
    "baslik": "Küresel piyasalarda ABD'nin Küba saldırısı iştahı düşürdü",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2664,7 +2630,6 @@
   "8ab7d719be54bea7": 1798707698.0927458,
   "8abe29fd23ec87e3": 1798575068.1580434,
   "8ace0faf03f0ba46": 1798720898.8465958,
-  "8b2bf409896908af": 1798434666.2533195,
   "8c001e4ed15c6d02": 1798720898.8465958,
   "8c1f0aab87e61c30": 1798470690.5313165,
   "8c6ff8ccc1467421": 1798738268.8400135,
@@ -2771,7 +2736,6 @@
   "a697853e656054b7": 1798626070.2907422,
   "a6aae57a729c6888": 1798720898.8465958,
   "a6e0277926e508a0": 1798711292.2307427,
-  "a73b94dd07c1674e": 1798434666.2533195,
   "a73e9dcf4d094aad": 1798729292.0342393,
   "a75a117af61838c8": 1798551082.817405,
   "a7ba8a4f4ac48cb7": 1798484492.3441346,
