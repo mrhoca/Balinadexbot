@@ -3,30 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Singapur'da piyango şirketine yönelik siber saldırıda 494 bin müşterinin verileri ele geçirildi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "494",
-    "bin",
-    "ele",
-    "geçir",
-    "müşte",
-    "piyan",
-    "saldı",
-    "siber",
-    "singa",
-    "veril",
-    "yönel",
-    "şirke"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [],
-   "zaman": 1798556490.2750778
-  },
-  {
    "baslik": "Gemini modellerine siber saldırı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2155,7 +2131,6 @@
   "2d106459eafc9b02": 1798556490.2750778,
   "2d23e0943aa9600c": 1798611673.0586824,
   "2d2cfaa8bed5b03d": 1798723894.3266094,
-  "2d8239265134c091": 1798470108.8167427,
   "2e69daf60c7fe555": 1798804264.1055784,
   "2e6c663bfe7f2107": 1798737680.5233128,
   "2ea6a348fa27276d": 1798664503.5616584,
@@ -2725,7 +2700,6 @@
   "c897bc79aad0e9f4": 1798570282.8695781,
   "c89d1e3b322241d5": 1798805820.2231743,
   "c8f5930ae6732b7f": 1798639868.9873629,
-  "c959419db0fd2f2e": 1798470108.8167427,
   "ca5ee13346de11cc": 1798576295.270025,
   "caab57afbdb8c0f7": 1798611673.0586824,
   "cae901a949ee0a5a": 1798529486.362233,
