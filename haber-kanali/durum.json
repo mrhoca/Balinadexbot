@@ -3,28 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Küresel piyasalarda ABD'nin Küba saldırısı iştahı düşürdü",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "abd",
-    "düşür",
-    "iştah",
-    "küba",
-    "küres",
-    "nin",
-    "piyas",
-    "saldı"
-   ],
-   "kritik": false,
-   "puan": 8,
-   "varliklar": [
-    "abd küba"
-   ],
-   "zaman": 1798523467.9570282
-  },
-  {
    "baslik": "Asgari ücret artışını fırsata çevirmek isteyenlere taviz yok",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2612,7 +2590,6 @@
   "8647931b1619b5cf": 1798552269.7601252,
   "865da3e04bbaa47c": 1798446678.2346902,
   "868ea78186af521b": 1798552882.5187047,
-  "8695fe737934976e": 1798436469.9654849,
   "871e5d88173fd73b": 1798744864.2277358,
   "87350b338230b120": 1798754509.8242157,
   "87bc2e24cda15daf": 1798711292.2307427,
