@@ -3,44 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Initia, bir dizi saldırıda 6,8 milyon dolar kaybettikten sonra blokzincirini sonlandırıyor ve token'ını Ethereum'a taşıyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$6",
-    "blockchain",
-    "ethereum",
-    "exploits",
-    "initia",
-    "losing",
-    "migrates",
-    "million",
-    "string",
-    "sunsets",
-    "token"
-   ],
-   "kokler": [
-    "blokz",
-    "dizi",
-    "dolar",
-    "ether",
-    "kaybe",
-    "milyo",
-    "saldı",
-    "sonla",
-    "taşıy",
-    "token",
-    "ıniti",
-    "ını"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [
-    "initia"
-   ],
-   "zaman": 1798561285.2554967
-  },
-  {
    "baslik": "ABD Hazine tahvili faizleri yükselirken Bitcoin 45.000 $'a düşme riskiyle karşı karşıya",
    "dil": "en",
    "fiyat_grubu": "kripto",
@@ -2072,6 +2034,7 @@
   "1b69910fe548ef22": 1798519291.4923477,
   "1b69efb2768b8137": 1798634469.8816016,
   "1b6bfd58bdecce9a": 1798665669.7868788,
+  "1b87d3ce80bd987f": 1798821076.60572,
   "1cadd0c50e57c5af": 1798561285.2554967,
   "1cb307a17618268e": 1798721478.1192093,
   "1ce50044b2865bd5": 1798488689.4836452,
@@ -2453,7 +2416,6 @@
   "8179e5a792f665cc": 1798565481.7711222,
   "817d4bf51cb852c5": 1798799464.8066654,
   "818aad9474c47474": 1798732261.215176,
-  "81c3651b0fc64f6c": 1798474869.6509984,
   "81c653593d117861": 1798564274.6494944,
   "81f5db7b33014014": 1798565481.7711222,
   "8360627b4e95c775": 1798708871.5882998,
@@ -2572,7 +2534,6 @@
   "a1431298fda85939": 1798593070.1292875,
   "a1addab6e67b3c3b": 1798644071.7818353,
   "a208ca359e5c671b": 1798553479.1383846,
-  "a22f7fcdb57efec2": 1798474869.6509984,
   "a23cffae4bd875f4": 1798550471.6788752,
   "a30c6f8c2d4d085d": 1798585291.9809318,
   "a3f599294fda487d": 1798504290.9178708,
@@ -2907,6 +2868,7 @@
   "ff5dc567488e4e32": 1798485672.4888217,
   "ff6a1349030038df": 1798617068.4716518,
   "ff9925e5b6717fb4": 1798708871.5882998,
+  "ffab6693c58fd199": 1798821076.60572,
   "ffb4abc38f31aba3": 1798579290.114098,
   "ffd2e153128b06cc": 1798735881.9169624,
   "ffd8babf646f906f": 1798657300.8264863,
