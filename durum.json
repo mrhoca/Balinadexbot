@@ -549,6 +549,27 @@
     "relay"
    ],
    "zaman": 1798804236.2355938
+  },
+  {
+   "baslik": "ABD'deki Bitcoin ETF'leri, yatırımcıların 7,3 milyar $ çekmesiyle ilk yıllık net çıkışlarını kaydetti",
+   "fiyat_haberi": false,
+   "kelimeler": [
+    "$7",
+    "3b",
+    "annual",
+    "bitcoin",
+    "etfs",
+    "first",
+    "investors",
+    "net",
+    "outflows",
+    "post",
+    "pull",
+    "us"
+   ],
+   "puan": 11,
+   "varliklar": [],
+   "zaman": 1798810835.323622
   }
  ],
  "gorulen": {
@@ -704,6 +725,7 @@
   "e0390095e41d48d9": 1798466462.3453186,
   "e1dcb8b9e8cb4739": 1798572060.7727537,
   "e350d71d98b3cf9b": 1798596060.7859602,
+  "e65665b6b8989da8": 1798810835.323622,
   "e79b50a7f91d51de": 1798629042.2148979,
   "e7b0ade7fd58e363": 1798746043.6259701,
   "e80278675ee6d8a1": 1798455041.0675085,
@@ -1379,7 +1401,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798810248.502062,
+   "ilk:binance-futures": 1798810841.2006297,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/help/okx-to-enable-margin-trading-simple-earn-and-flexible-loan-for-xcrcl-xmstr": 1796301058.6720552,
