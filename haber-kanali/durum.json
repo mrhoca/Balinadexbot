@@ -3,23 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Çinli bankalar siber saldırı teyakkuzunda",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "banka",
-    "saldı",
-    "siber",
-    "teyak",
-    "çinli"
-   ],
-   "kritik": true,
-   "puan": 9,
-   "varliklar": [],
-   "zaman": 1798545681.1451743
-  },
-  {
    "baslik": "ABD'de restoran iflasları pandemi dönemi seviyelerini aştı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2289,7 +2272,6 @@
   "47ea81db522bc1e7": 1798657300.8264863,
   "47ed82b89f16768d": 1798663284.4292078,
   "48014ae737afdfcc": 1798709472.2991765,
-  "485f4a1bef4a5072": 1798459286.6057904,
   "4880019898ba130b": 1798612298.4080312,
   "48f988699a7cc7a2": 1798658484.689526,
   "4967549aa5471eea": 1798557065.547778,
@@ -2755,7 +2737,6 @@
   "c7b510d036bb8840": 1798539663.3435972,
   "c85007ca3697dd06": 1798693285.02195,
   "c897bc79aad0e9f4": 1798570282.8695781,
-  "c8e9350f63f2dd5b": 1798459286.6057904,
   "c8f5930ae6732b7f": 1798639868.9873629,
   "c959419db0fd2f2e": 1798470108.8167427,
   "ca5ee13346de11cc": 1798576295.270025,
