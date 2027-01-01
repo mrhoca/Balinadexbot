@@ -3,26 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
-   "dil": "tr",
-   "fiyat_grubu": "altin",
-   "kelimeler": [],
-   "kokler": [
-    "12",
-    "altın",
-    "bin",
-    "düştü",
-    "fiyat",
-    "kilog",
-    "liray",
-    "milyo"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [],
-   "zaman": 1798551666.00489
-  },
-  {
    "baslik": "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2005,6 +1985,44 @@
    "puan": 6,
    "varliklar": [],
    "zaman": 1798806691.3806312
+  },
+  {
+   "baslik": "ABD'deki Bitcoin ETF'leri, yatırımcıların 7,3 milyar $ çekmesiyle ilk yıllık net çıkışlarını kaydetti",
+   "dil": "en",
+   "fiyat_grubu": "",
+   "kelimeler": [
+    "$7",
+    "3b",
+    "annual",
+    "bitcoin",
+    "etfs",
+    "first",
+    "investors",
+    "net",
+    "outflows",
+    "post",
+    "pull",
+    "us"
+   ],
+   "kokler": [
+    "abd",
+    "bitco",
+    "deki",
+    "etf",
+    "ilk",
+    "kayde",
+    "leri",
+    "milya",
+    "net",
+    "yatır",
+    "yıllı",
+    "çekme",
+    "çıkış"
+   ],
+   "kritik": false,
+   "puan": 11,
+   "varliklar": [],
+   "zaman": 1798810863.3194363
   }
  ],
  "gorulen": {
@@ -2124,7 +2142,6 @@
   "22aa3cf3152c29a4": 1798620069.830819,
   "22ccb3f8237db103": 1798480290.2920527,
   "22fe071d1553dd03": 1798466278.9035838,
-  "2309d82791768348": 1798464680.3399258,
   "238d3f16d93f0409": 1798619482.485923,
   "2395f1777a1d1bdf": 1798804875.6350586,
   "23cd570c2d54bd66": 1798534888.476686,
@@ -2513,6 +2530,7 @@
   "894d8c7dbc7e93d8": 1798644695.0411296,
   "89850f3e96b2bf7e": 1798653083.4942822,
   "89c857cefe79d0e5": 1798725687.8075645,
+  "8a098262c9a4dd03": 1798810863.3194363,
   "8a575fc2430bdba2": 1798482683.381062,
   "8a7e9ccbbf3ad016": 1798562473.0947418,
   "8a7f73a2cb0248cf": 1798743068.164871,
@@ -2604,7 +2622,6 @@
   "a208ca359e5c671b": 1798553479.1383846,
   "a22f7fcdb57efec2": 1798474869.6509984,
   "a23cffae4bd875f4": 1798550471.6788752,
-  "a2986c31341590c4": 1798464680.3399258,
   "a30c6f8c2d4d085d": 1798585291.9809318,
   "a3f599294fda487d": 1798504290.9178708,
   "a4c41eab216a6dd8": 1798651880.201533,
@@ -2829,6 +2846,7 @@
   "e1854dfd7bc908ac": 1798742478.1394007,
   "e1bc2ea3e4b1c432": 1798629664.6531668,
   "e1dcb8b9e8cb4739": 1798572092.225434,
+  "e1f431bad3102a55": 1798810863.3194363,
   "e1fd28f0381b8efe": 1798466490.7030523,
   "e211b21a773fae3a": 1798745478.5377636,
   "e2425f7b928f637f": 1798531293.7095385,
@@ -2846,6 +2864,7 @@
   "e50d5be84bc424fe": 1798468565.090352,
   "e542092f138b370e": 1798650088.2873719,
   "e628589146d045a0": 1798504290.9178708,
+  "e65665b6b8989da8": 1798810863.3194363,
   "e723417eca53b17e": 1798789860.7732093,
   "e79b50a7f91d51de": 1798629070.4282587,
   "e7b0ade7fd58e363": 1798745478.5377636,
