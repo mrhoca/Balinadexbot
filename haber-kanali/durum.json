@@ -3,36 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Yatırımcılar Fed tutanaklarını beklerken Hazine tahvili faizleri yükseliyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "await",
-    "fed",
-    "investors",
-    "minutes",
-    "rise",
-    "treasury",
-    "yields"
-   ],
-   "kokler": [
-    "bekle",
-    "faizl",
-    "fed",
-    "hazin",
-    "tahvi",
-    "tutan",
-    "yatır",
-    "yükse"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "fed minutes"
-   ],
-   "zaman": 1798536680.7169533
-  },
-  {
    "baslik": "Akaryakıtta ÖTV artışı uygulanmayacak",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2359,7 +2329,6 @@
   "58d000de0c26c056": 1798594870.2995126,
   "592e747d85cabe00": 1798619482.485923,
   "594902fac3c0c0e9": 1798531861.983022,
-  "5961270725aad715": 1798450296.6458263,
   "597e6716406fcb76": 1798693875.6154113,
   "5985c73ae7b682dd": 1798722085.816619,
   "5a2352364c25bc59": 1798521074.126577,
