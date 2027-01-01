@@ -3,40 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "İran savaşı kriptoyu test etti. İşte Dubai ve Bitcoin'in durumu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "bitcoin",
-    "crypto",
-    "dubai",
-    "fared",
-    "here",
-    "how",
-    "iran",
-    "tested",
-    "war"
-   ],
-   "kokler": [
-    "bitco",
-    "dubai",
-    "durum",
-    "in",
-    "iran",
-    "işte",
-    "kript",
-    "savaş",
-    "test"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "dubai",
-    "iran"
-   ],
-   "zaman": 1798504290.9178708
-  },
-  {
    "baslik": "Coinbase'i hack'leyen kişi, saldırıdan 19 ay önce kripto borsalarını araştırmış",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2817,7 +2783,6 @@
   "a73e9dcf4d094aad": 1798729292.0342393,
   "a75a117af61838c8": 1798551082.817405,
   "a7ba8a4f4ac48cb7": 1798484492.3441346,
-  "a84f35ba83c4feea": 1798417274.0007236,
   "a88b4e16eab5fc99": 1798527687.8590078,
   "a88fb2b421071170": 1798615278.6093488,
   "a93ba0ae0ed4b863": 1798746659.0262973,
