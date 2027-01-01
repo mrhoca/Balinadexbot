@@ -3,23 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Petrol, diplomasinin çıkmaza girmesiyle yükseldi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "diplo",
-    "girme",
-    "petro",
-    "yükse",
-    "çıkma"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1798530666.1336174
-  },
-  {
    "baslik": "Bitcoin ETF'leri, 3 günde 449 milyon $ tutarında girişle Noel dönemindeki toparlanmayı sürdürüyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2268,7 +2251,6 @@
   "44f9771d88ec4256": 1798587081.5710702,
   "452bc4e539fafc55": 1798697466.595448,
   "45433cc21d7cf935": 1798456870.5480154,
-  "4552996f82ff6432": 1798444768.687364,
   "4680a43801574c1c": 1798723894.3266094,
   "4718b098506672bb": 1798467671.4873817,
   "4739f8941d82216c": 1798627880.8282084,
@@ -2831,6 +2813,7 @@
   "dac931006d32acc5": 1798707698.0927458,
   "db3c7c35f62f8413": 1798629070.4282587,
   "dbe4f604cbc27219": 1798618872.328731,
+  "dc12876174674ba1": 1798790478.567979,
   "dc6266f770de69d1": 1798533675.1065965,
   "dc673280333facf4": 1798527071.674625,
   "dc7033dcabc9dc5a": 1798561285.2554967,
