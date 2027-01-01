@@ -3,43 +3,6 @@
  "gece_tarih": "2026-12-31",
  "gonderilenler": [
   {
-   "baslik": "Kripto borsası Brasil Bitcoin, 6,7 milyon dolarlık bir hack saldırısı şüphesi üzerine faaliyetlerini durdurdu",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "$6",
-    "7m",
-    "bitcoin",
-    "brasil",
-    "crypto",
-    "exchange",
-    "hack",
-    "halts",
-    "operations",
-    "suspected"
-   ],
-   "kokler": [
-    "bitco",
-    "borsa",
-    "brasi",
-    "dolar",
-    "durdu",
-    "faali",
-    "hack",
-    "kript",
-    "milyo",
-    "saldı",
-    "üzeri",
-    "şüphe"
-   ],
-   "kritik": true,
-   "puan": 8,
-   "varliklar": [
-    "brasil"
-   ],
-   "zaman": 1798566673.8788376
-  },
-  {
    "baslik": "Yargıç, CFTC'nin tek hisse senedine dayalı vadeli sürekli işlemlerine onay vermesini durdurdu ve kurumun \"yasalara aykırı davrandığını\" söyledi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2030,7 +1993,6 @@
   "21bb99e036dbade4": 1798510271.8034906,
   "21cc53f0eeee6063": 1798556490.2750778,
   "22aa3cf3152c29a4": 1798620069.830819,
-  "22ccb3f8237db103": 1798480290.2920527,
   "238d3f16d93f0409": 1798619482.485923,
   "2395f1777a1d1bdf": 1798804875.6350586,
   "23cd570c2d54bd66": 1798534888.476686,
@@ -2298,7 +2260,6 @@
   "6a6900ab434af1fe": 1798585291.9809318,
   "6aca040ae190ebb4": 1798612298.4080312,
   "6b169c4b1250895b": 1798543277.7766712,
-  "6b7f8817b79a68f6": 1798480290.2920527,
   "6bc73fb143b14e5b": 1798531293.7095385,
   "6bd03064d636f1ba": 1798572702.0027516,
   "6c6b10a8830abdfb": 1798691485.9073195,
@@ -2331,6 +2292,7 @@
   "7311d3c4704337ce": 1798662065.5458775,
   "73ee52afefa945c9": 1798718494.2000241,
   "7464f7aa2944190b": 1798538829.2305424,
+  "747a8f61671006c9": 1798826497.8425136,
   "74c08964d3e252b7": 1798702870.901898,
   "74edb2152fbe6eb1": 1798741871.9878428,
   "75c996e904a5ca97": 1798651268.4277732,
