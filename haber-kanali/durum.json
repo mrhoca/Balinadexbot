@@ -3,28 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "AMB'nin bülten sağlayıcısı CleverReach'e siber saldırı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "amb",
-    "bülte",
-    "cleve",
-    "nin",
-    "saldı",
-    "sağla",
-    "siber"
-   ],
-   "kritik": false,
-   "puan": 9,
-   "varliklar": [
-    "amb",
-    "cleverreach"
-   ],
-   "zaman": 1798572092.225434
-  },
-  {
    "baslik": "Yargıç, CFTC'nin Sürekli Vadeli Hisse Senetlerini Onaylarken Haddini Aştığına Hükmederek Kalshi ve Coinbase Bahislerini Durdurdu",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1870,7 +1848,6 @@
   "07fdbc65bf93d6bc": 1798705292.5970266,
   "08041edcd603d096": 1798731076.0753577,
   "0837c78a6ec2ebe6": 1798516664.078751,
-  "08a02b8bd985b4a8": 1798485672.4888217,
   "08bd98b2acac476b": 1798522876.9529002,
   "08c8f8b66074f8ef": 1798537874.0462918,
   "0a3050d1d65204d3": 1798819862.3756864,
@@ -2724,7 +2701,6 @@
   "f8dee475449837af": 1798545945.9477715,
   "f94fc7fd65e6ab3a": 1798641685.2253783,
   "f96901b047adae51": 1798740084.4878957,
-  "f96a3436883686b6": 1798485672.4888217,
   "f9cef75814db68cb": 1798614100.7685924,
   "f9f779b8c7b3f787": 1798536066.750393,
   "faa2af378e81d84a": 1798560689.0682411,
@@ -2739,7 +2715,6 @@
   "fd68bc6b34691541": 1798551666.00489,
   "fda62c605a865521": 1798731076.0753577,
   "fe0aea536bce8ebc": 1798554068.6356032,
-  "ff5dc567488e4e32": 1798485672.4888217,
   "ff6a1349030038df": 1798617068.4716518,
   "ff9925e5b6717fb4": 1798708871.5882998,
   "ffab6693c58fd199": 1798821076.60572,
