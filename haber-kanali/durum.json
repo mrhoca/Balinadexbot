@@ -3,47 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Solana kredi sağlayıcısı Save, yapay zekâ güvenlik risklerini gerekçe göstererek güvenlik açığından yararlanılmasının ardından kapanacak",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "ai",
-    "citing",
-    "down",
-    "exploit",
-    "lender",
-    "risks",
-    "save",
-    "security",
-    "shut",
-    "solana"
-   ],
-   "kokler": [
-    "ardın",
-    "açığı",
-    "gerek",
-    "göste",
-    "güven",
-    "kapan",
-    "kredi",
-    "riskl",
-    "save",
-    "sağla",
-    "solan",
-    "yapay",
-    "yarar",
-    "zek"
-   ],
-   "kritik": true,
-   "puan": 10,
-   "varliklar": [
-    "ai",
-    "save",
-    "solana"
-   ],
-   "zaman": 1798582884.6489546
-  },
-  {
    "baslik": "Coinbase, Noel Günü'ndeki güvenlik açığından kaynaklanan 87,5 milyon dolarlık kaybı doğruladı",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2033,7 +1992,6 @@
   "57b0be8a063349cb": 1798560689.0682411,
   "585404721121b309": 1798533093.520312,
   "58642e410f3956b5": 1798620679.727398,
-  "586e6b05ca49a43e": 1798496475.9799738,
   "58b4fca39bfeee0f": 1798827057.4459019,
   "58d000de0c26c056": 1798594870.2995126,
   "592e747d85cabe00": 1798619482.485923,
