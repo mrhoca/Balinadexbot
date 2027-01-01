@@ -2063,6 +2063,28 @@
    "puan": 7,
    "varliklar": [],
    "zaman": 1798744864.2277358
+  },
+  {
+   "baslik": "Trump'tan \"Komünist Kontrol Yasası\"nın uygulanması için kararname",
+   "dil": "tr",
+   "fiyat_grubu": "",
+   "kelimeler": [],
+   "kokler": [
+    "karar",
+    "komün",
+    "kontr",
+    "nın",
+    "tan",
+    "trump",
+    "uygul",
+    "yasas"
+   ],
+   "kritik": false,
+   "puan": 6,
+   "varliklar": [
+    "komünist kontrol yasası"
+   ],
+   "zaman": 1798784473.955094
   }
  ],
  "gorulen": {
@@ -2736,7 +2758,6 @@
   "ae267f36724a5a1b": 1798618872.328731,
   "ae6a6d559fa4ad35": 1798440067.7007987,
   "ae878d9af15a5132": 1798615278.6093488,
-  "af1abbaa20a2aad8": 1798438866.438656,
   "af3a66dbde0f5927": 1798655485.1567776,
   "af95e60f7effddd4": 1798637480.4771862,
   "afbd815b8d689e78": 1798576880.5743208,
@@ -2851,6 +2872,7 @@
   "ce9a9e6697479ed3": 1798627880.8282084,
   "cf02cfd368f0e1ba": 1798696261.9863296,
   "cf5fb8e424f2fdf2": 1798493485.8373585,
+  "cf7333564c4a7e9a": 1798784473.955094,
   "cfe7fbf6086ee1d6": 1798638683.4914625,
   "d03b04a313fb6bf1": 1798630874.754498,
   "d03fdc5c998cec2f": 1798727471.706163,
