@@ -3,49 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "New York'taki düzenleyici kurum, Ocak ayındaki uygulamaya geçmeden önce stabil coin kurallarını GENIUS Yasası ile uyumlu hâle getiriyor",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "act",
-    "ahead",
-    "aligns",
-    "genius",
-    "january",
-    "regulator",
-    "rollout",
-    "rules",
-    "stablecoin",
-    "york"
-   ],
-   "kokler": [
-    "ayınd",
-    "coin",
-    "düzen",
-    "genıu",
-    "getir",
-    "geçme",
-    "kural",
-    "kurum",
-    "le",
-    "new",
-    "ocak",
-    "stabi",
-    "taki",
-    "uygul",
-    "uyuml",
-    "yasas",
-    "york"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "genius act",
-    "york"
-   ],
-   "zaman": 1798653690.4726803
-  },
-  {
    "baslik": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1524,6 +1481,7 @@
   "1db4ee7b4aee87c1": 1798614670.4249017,
   "1dd7c1c84b66610a": 1798726301.2177188,
   "1dd87d29f052265c": 1798696261.9863296,
+  "1e080bf0f5b28d52": 1798913456.3497825,
   "1ed709d99d9d8ab6": 1798692066.288982,
   "1f0f972a446eba29": 1798750758.8364313,
   "1f49729bc620e8e9": 1798824059.663634,
@@ -1550,6 +1508,7 @@
   "2812456e354e74d9": 1798892474.7844503,
   "2843f74e221312c4": 1798705920.6948035,
   "28b085a92a881ac7": 1798647077.122536,
+  "28d25b5b29201cdc": 1798913456.3497825,
   "29fa3088b94264d8": 1798731668.811595,
   "2a2686a3cfe52328": 1798648865.308944,
   "2a408b34dd4b0ae1": 1798602673.2741277,
@@ -2170,6 +2129,7 @@
   "e9bbf122d7311a63": 1798736494.4177275,
   "e9c211e984038ed5": 1798614100.7685924,
   "e9f372763f31dffc": 1798704082.173451,
+  "ea34881cca271391": 1798913456.3497825,
   "ea4e096b3f0b9edf": 1798879865.6974394,
   "eaca3348c8c45e34": 1798887672.4555163,
   "eb10f09f22395c29": 1798655485.1567776,
