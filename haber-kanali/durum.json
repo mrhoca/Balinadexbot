@@ -3,29 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "başba",
-    "benze",
-    "boyut",
-    "eşi",
-    "frans",
-    "görül",
-    "lecor",
-    "saldı",
-    "siber"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "başbakanı lecornu siber"
-   ],
-   "zaman": 1798646498.1029906
-  },
-  {
    "baslik": "Bitcoin fiyatı, piyasalar Fed tutanaklarına hazırlanırken 49 bin doları test ediyor",
    "dil": "en",
    "fiyat_grubu": "",
@@ -2151,7 +2128,6 @@
   "afbd815b8d689e78": 1798576880.5743208,
   "afcbabbeec3b4890": 1798798257.012015,
   "b051cccf5b033b1d": 1798599096.701097,
-  "b0bdc924a4ad3b80": 1798559475.7019734,
   "b0da4adc595ed2de": 1798879279.7965772,
   "b19ac29d97c43436": 1798879865.6974394,
   "b1bd4ce7c5bb095d": 1798644071.7818353,
@@ -2216,7 +2192,6 @@
   "c08ac67827123e9c": 1798730462.4740982,
   "c09ce56e0b032653": 1798659670.3245656,
   "c1d1736342341954": 1798737058.7988517,
-  "c1d3fe73ab871bc8": 1798560088.4994526,
   "c24c96782adac2bb": 1798614670.4249017,
   "c371456ac87dd093": 1798711868.9738028,
   "c3d6c75a725c48bc": 1798634469.8816016,
