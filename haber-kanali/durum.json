@@ -3,38 +3,6 @@
  "gece_tarih": "2027-01-02",
  "gonderilenler": [
   {
-   "baslik": "Coinbase'in Bitcoin vadeli işlemler için neden yeni bir takas odasına ihtiyacı olabilir?",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "bitcoin",
-    "clearinghouse",
-    "coinbase",
-    "may",
-    "need",
-    "perpetuals",
-    "why"
-   ],
-   "kokler": [
-    "bitco",
-    "coinb",
-    "ihtiy",
-    "in",
-    "işlem",
-    "neden",
-    "odası",
-    "olabi",
-    "takas",
-    "vadel"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "coinbase"
-   ],
-   "zaman": 1798657300.8264863
-  },
-  {
    "baslik": "Fed tutanakları: Neredeyse tüm üyelerden ilave faiz artışı sinyali",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1604,6 +1572,7 @@
   "5372d43e438acc91": 1798639305.4321108,
   "5396f39b02872478": 1798614670.4249017,
   "53ee9af95901db63": 1798727471.706163,
+  "550414dbe9f1ae74": 1798917067.8451853,
   "554a1d4862bc55cd": 1798775455.9351566,
   "55dac84841334b39": 1798724456.7861698,
   "565c2549fba46a04": 1798614670.4249017,
@@ -1899,7 +1868,6 @@
   "b47d0df4ac6bde7a": 1798882862.824876,
   "b4dc918237b09680": 1798610492.9206786,
   "b52491ec0a26ecf7": 1798701072.7904017,
-  "b52ac6c50c0c7169": 1798570912.9273152,
   "b53704957f5cb295": 1798908658.5185509,
   "b54799fe25a88e48": 1798806691.3806312,
   "b5613691af47b5a3": 1798659670.3245656,
