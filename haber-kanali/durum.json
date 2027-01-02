@@ -3,29 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Johnson & Johnson'dan yılın ilk çeyreğinde 3 milyar dolarlık uzlaşı ödemesi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "dan",
-    "dolar",
-    "ilk",
-    "johns",
-    "milya",
-    "uzlaş",
-    "yılın",
-    "çeyre",
-    "ödeme"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "johnson"
-   ],
-   "zaman": 1798610492.9206786
-  },
-  {
    "baslik": "Altında gözler Fed tutanaklarında",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1890,13 +1867,11 @@
   "3ec7dd45a3fbf21f": 1798819291.546484,
   "3ed1c1b2e77846a7": 1798773656.8621244,
   "3edc8286fd57c36b": 1798788700.9971662,
-  "3ee0da7ac9c0efdd": 1798523467.9570282,
   "3eebe234abed2828": 1798731076.0753577,
   "3ef0fedf2a7b1adc": 1798627880.8282084,
   "3f2365cf0fe05261": 1798719084.8965237,
   "3f956ed0b48adad7": 1798748463.5082977,
   "3fdbc0e34f776311": 1798642267.3139992,
-  "40322b6c4e0e8e5a": 1798523467.9570282,
   "4068caba1b4dcbc9": 1798525269.3624454,
   "407fde77938c64f5": 1798624275.8825612,
   "40906699d236dcc2": 1798792259.848876,
@@ -2569,5 +2544,5 @@
   "ffe05d4cdcdb6086": 1798739485.1283088
  },
  "kanal_hata_tarih": "2026-12-07",
- "sabah_tarih": "2027-01-01"
+ "sabah_tarih": "2027-01-02"
 }
