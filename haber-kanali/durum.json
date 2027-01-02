@@ -3,49 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Kripto ETF'lerinde 2026 Yılı: Yatırımcılar Çıkışa Yönelirken Wall Street Daha Fazla Kapı Açtı",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "2026",
-    "built",
-    "crypto",
-    "doors",
-    "etfs",
-    "exits",
-    "headed",
-    "investors",
-    "more",
-    "street",
-    "wall",
-    "year"
-   ],
-   "kokler": [
-    "2026",
-    "açtı",
-    "etf",
-    "fazla",
-    "kapı",
-    "kript",
-    "lerin",
-    "stree",
-    "wall",
-    "yatır",
-    "yönel",
-    "yılı",
-    "çıkış"
-   ],
-   "kritik": false,
-   "puan": 7,
-   "varliklar": [
-    "exits",
-    "investors headed",
-    "wall street built more doors",
-    "year"
-   ],
-   "zaman": 1798629070.4282587
-  },
-  {
    "baslik": "Coinbase yöneticisi, Satoshi Nakamoto ile 1 milyar dolarlık daha Bitcoin'i ilişkilendirdi",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1637,7 +1594,6 @@
  ],
  "gorulen": {
   "00096fe1cddaff05": 1798750279.4088511,
-  "005b79a3fbb40927": 1798542676.249386,
   "00626e87700897a0": 1798691485.9073195,
   "007c0b3a811e3299": 1798611065.8683305,
   "012233b768ddfb5b": 1798696261.9863296,
@@ -1956,7 +1912,6 @@
   "62d26e105e59d272": 1798837277.527603,
   "62ddb12d2c0c2ee8": 1798611065.8683305,
   "63938ed624c702b0": 1798726301.2177188,
-  "63cb82a000c8cab9": 1798542676.249386,
   "645c1c50532b2f5f": 1798695087.056966,
   "64960752b7738b31": 1798601494.2361648,
   "6497ee21e8c1b0e1": 1798632669.7181003,
