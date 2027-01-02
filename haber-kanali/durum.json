@@ -3,23 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Gümrük müşavirliğinde asgari ücretler belirlendi",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "asgar",
-    "belir",
-    "gümrü",
-    "müşav",
-    "ücret"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1798614100.7685924
-  },
-  {
    "baslik": "Hizmet ÜFE'de artış Kasım'da da sürdü",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -2190,7 +2173,6 @@
   "a73e9dcf4d094aad": 1798729292.0342393,
   "a75a117af61838c8": 1798551082.817405,
   "a7ba8a4f4ac48cb7": 1798831258.4785588,
-  "a88b4e16eab5fc99": 1798527687.8590078,
   "a88fb2b421071170": 1798615278.6093488,
   "a93ba0ae0ed4b863": 1798746659.0262973,
   "a94315a3c61d9dca": 1798579290.114098,
@@ -2441,7 +2423,6 @@
   "f0483e83e4e5a00a": 1798852858.3956215,
   "f0607cf0c1134c13": 1798651880.201533,
   "f07c92ddfa3b342b": 1798654869.7729743,
-  "f07f00ff2614f96b": 1798527687.8590078,
   "f0c5592b8e9c1fcd": 1798819862.3756864,
   "f1400530ecb03a86": 1798804875.6350586,
   "f2324c6b3a1c7374": 1798719084.8965237,
