@@ -23,34 +23,6 @@
  "fiyat_uyarilari": {},
  "gonderilenler": [
   {
-   "baslik": "Kripto dünyasında 2023'ün en önemli 12 olayı: Bitcoin'in ayı piyasasından Strategy'nin BTC satışlarına, tokenleştirilmiş hisse senetlerine ve 6,3 milyar dolarlık Binance hack'ine kadar",
-   "fiyat_haberi": false,
-   "kelimeler": [
-    "$6",
-    "12",
-    "2026",
-    "bear",
-    "biggest",
-    "billion",
-    "binance",
-    "bitcoin",
-    "crypto",
-    "hack",
-    "market",
-    "sales",
-    "stocks",
-    "stories",
-    "strategy",
-    "tokenized"
-   ],
-   "puan": 11,
-   "varliklar": [
-    "binance",
-    "strategy"
-   ],
-   "zaman": 1798225841.1459913
-  },
-  {
    "baslik": "Lido operatörü Launchnodes, güvenlik ihlali nedeniyle Ethereum validatörlüğünden çekiliyor",
    "fiyat_haberi": false,
    "kelimeler": [
@@ -665,7 +637,6 @@
   "a2b2e24f914049d6": 1798447839.4674633,
   "a35d395bb38cbda9": 1798834236.3235312,
   "a3f599294fda487d": 1798504261.4312682,
-  "a5a638c276e083b0": 1798312238.55455,
   "a6766ede99585fca": 1798636850.2571878,
   "a7ba8a4f4ac48cb7": 1798484462.1659904,
   "a96c8617dc297738": 1798569640.1621714,
@@ -1372,7 +1343,7 @@
    "bitget:12560603902690": 1796798445.1038656,
    "bitget:12560603902789": 1796830846.0316446,
    "ilk:binance": 1796832068.75625,
-   "ilk:binance-futures": 1798916454.7340658,
+   "ilk:binance-futures": 1798917040.9387,
    "ilk:bitget": 1796832068.75625,
    "ilk:okx": 1796832068.75625,
    "okx:https://www.okx.com/help/okx-to-list-crwdusd-equity-x-perps": 1796830915.5619128,
