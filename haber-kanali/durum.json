@@ -3,41 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Trump, Küba'da rejim değişikliğini zorlamak için Venezuela'nın petrolünü nasıl kullanıyor?",
-   "dil": "en",
-   "fiyat_grubu": "",
-   "kelimeler": [
-    "change",
-    "cuba",
-    "how",
-    "oil",
-    "push",
-    "regime",
-    "trump",
-    "venezuela",
-    "wielding"
-   ],
-   "kokler": [
-    "değiş",
-    "kulla",
-    "küba",
-    "nasıl",
-    "nın",
-    "petro",
-    "rejim",
-    "trump",
-    "venez",
-    "zorla"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [
-    "cuba",
-    "venezuela's"
-   ],
-   "zaman": 1798656067.1059728
-  },
-  {
    "baslik": "Coinbase'in Bitcoin vadeli işlemler için neden yeni bir takas odasına ihtiyacı olabilir?",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1899,7 +1864,6 @@
   "a88fb2b421071170": 1798615278.6093488,
   "a93ba0ae0ed4b863": 1798746659.0262973,
   "a94315a3c61d9dca": 1798579290.114098,
-  "a96c8617dc297738": 1798569665.6174235,
   "a96d6229e3f2b109": 1798629070.4282587,
   "aa719b9f66d90e30": 1798714269.4043548,
   "aaf472e3c57fee53": 1798810267.0446901,
