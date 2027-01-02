@@ -3,23 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Küresel piyasalarda siber saldırı endişeleri",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "endiş",
-    "küres",
-    "piyas",
-    "saldı",
-    "siber"
-   ],
-   "kritik": false,
-   "puan": 10,
-   "varliklar": [],
-   "zaman": 1798609284.0472338
-  },
-  {
    "baslik": "Johnson & Johnson'dan yılın ilk çeyreğinde 3 milyar dolarlık uzlaşı ödemesi",
    "dil": "tr",
    "fiyat_grubu": "",
@@ -1728,7 +1711,6 @@
   "0763efe27165973b": 1798695087.056966,
   "07fdbc65bf93d6bc": 1798705292.5970266,
   "08041edcd603d096": 1798731076.0753577,
-  "08bd98b2acac476b": 1798522876.9529002,
   "08c8f8b66074f8ef": 1798537874.0462918,
   "0a3050d1d65204d3": 1798819862.3756864,
   "0ac1a362cc75d125": 1798606886.324564,
