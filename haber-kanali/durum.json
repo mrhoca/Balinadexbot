@@ -1684,6 +1684,46 @@
     "roketsan"
    ],
    "zaman": 1798816852.1509097
+  },
+  {
+   "baslik": "ABD ve İsrail'in İran'a yeni saldırılar başlatmasıyla petrol fiyatları offshore piyasalarında yükselirken Bitcoin değer kaybetti",
+   "dil": "en",
+   "fiyat_grubu": "kripto",
+   "kelimeler": [
+    "bitcoin",
+    "iran",
+    "israel",
+    "jumps",
+    "launch",
+    "offshore",
+    "oil",
+    "slides",
+    "strikes",
+    "trading"
+   ],
+   "kokler": [
+    "abd",
+    "başla",
+    "bitco",
+    "değer",
+    "fiyat",
+    "in",
+    "iran",
+    "israi",
+    "kaybe",
+    "offsh",
+    "petro",
+    "piyas",
+    "saldı",
+    "yükse"
+   ],
+   "kritik": false,
+   "puan": 7,
+   "varliklar": [
+    "iran",
+    "israel"
+   ],
+   "zaman": 1798862476.9107883
   }
  ],
  "gorulen": {
@@ -1724,7 +1764,6 @@
   "0763efe27165973b": 1798695087.056966,
   "07fdbc65bf93d6bc": 1798705292.5970266,
   "08041edcd603d096": 1798731076.0753577,
-  "0837c78a6ec2ebe6": 1798516664.078751,
   "08bd98b2acac476b": 1798522876.9529002,
   "08c8f8b66074f8ef": 1798537874.0462918,
   "0a3050d1d65204d3": 1798819862.3756864,
@@ -1810,7 +1849,6 @@
   "259cae7da752b392": 1798701072.7904017,
   "25b09a2bd3acdb1b": 1798724456.7861698,
   "264e198cc1376716": 1798708265.6380725,
-  "26665689f50166ab": 1798516288.0312335,
   "2674bc2e1056c4c6": 1798532468.9578345,
   "2722367b87ac694a": 1798625480.1651537,
   "277cc003169e2981": 1798702289.6087909,
@@ -1966,6 +2004,7 @@
   "50fcb854d59466bf": 1798557703.1916928,
   "5143cd4fce262d09": 1798704082.173451,
   "516b5f09ab1b0c82": 1798656067.1059728,
+  "5178acfc957b8cb1": 1798862476.9107883,
   "525b4d1db91f916a": 1798709472.2991765,
   "528fcd14aa24be79": 1798650088.2873719,
   "52a82ef2af85518b": 1798617068.4716518,
