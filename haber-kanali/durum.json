@@ -3,24 +3,6 @@
  "gece_tarih": "2027-01-01",
  "gonderilenler": [
   {
-   "baslik": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
-   "dil": "tr",
-   "fiyat_grubu": "",
-   "kelimeler": [],
-   "kokler": [
-    "akary",
-    "enfla",
-    "fiyat",
-    "ikiye",
-    "katla",
-    "rusya"
-   ],
-   "kritik": false,
-   "puan": 6,
-   "varliklar": [],
-   "zaman": 1798654869.7729743
-  },
-  {
    "baslik": "Trump, Küba'da rejim değişikliğini zorlamak için Venezuela'nın petrolünü nasıl kullanıyor?",
    "dil": "en",
    "fiyat_grubu": "",
@@ -1780,7 +1762,6 @@
   "78c40ce491952abb": 1798629664.6531668,
   "796e2009f713b636": 1798634469.8816016,
   "7992357fe121ded1": 1798656067.1059728,
-  "79cfbace0a8ac285": 1798568472.498869,
   "7a837d1869a55ea1": 1798628494.85836,
   "7abff3769741fcf6": 1798734675.475136,
   "7b669fdf3d603c50": 1798787485.997066,
